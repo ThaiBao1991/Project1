@@ -2401,3 +2401,16 @@ console; `verify_online.py` **9/9 PASS**; live `sw.js` = `vocab-v8`.
   lưu tuần tự, ưu tiên BelowNormal).
 - `docs/PAUSE_STATE.md` cập nhật lệnh chạy tiếp.
 - Đĩa: C: 35,8 GB · D: 39,0 GB.
+
+## 2026-12-01 (12:22) — Tự động hoá hội thoại hằng ngày, dừng sạch khi hết API
+
+- `regen_dialogues.py`: thêm `--max-fail` (mặc định 4). Gặp `no_key/quota/rate`
+  liên tiếp 4 ngày ⇒ **dừng ngay**, lưu state, trả mã 2. Không còn quay vòng
+  cooldown 12 lần/ngày (tránh đốt API vô ích).
+- Thêm `tools/dialogue_daily.py`: 1 lượt = sinh hội thoại (dừng khi hết API) →
+  audio `--only-new --workers 3`; đạt ≥1.200 ngày thì tạo cờ
+  `dialogue_ja_done.flag` và các lượt sau chỉ chạy audio.
+- Tạo automation **00:10 hằng ngày** (Asia/Ho_Chi_Minh), id
+  `aut_2300cb33c001VA0W7VAnzfU0n4`, chạy `dialogue_daily.py`; đã test lệnh
+  (vào đúng thư mục, gặp lock thì thoát sạch).
+- Chạy lượt đầu lúc 12:20: quota hoạt động, đang sinh lại từ 324 ngày.

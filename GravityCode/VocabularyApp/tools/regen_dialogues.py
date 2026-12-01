@@ -91,6 +91,8 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--min-hits", type=int, default=2)
+    ap.add_argument("--max-fail", type=int, default=4,
+                    help="dừng khi N ngày liên tiếp lỗi API (quota/no_key)")
     args = ap.parse_args()
 
     from ai import course_db
@@ -150,6 +152,8 @@ def main() -> int:
     coord = chain.providers[0].coord
 
     changed = 0
+    api_fail = 0
+    exhausted = False
     for i, les in enumerate(candidates, 1):
         dn = int(les.get("day", 0))
         try:
@@ -160,8 +164,18 @@ def main() -> int:
                 level_tag=level_tag, review=bool(les.get("is_review_day")))
             res = coord.request(prompt, response_schema=DIALOGUE_SCHEMA)
             if not res.get("ok"):
-                log(f"  ✗ ngày {dn}: {(res.get('error') or {}).get('kind')}")
+                kind = str((res.get("error") or {}).get("kind") or "")
+                log(f"  ✗ ngày {dn}: {kind}")
+                # Hết quota/no key: dừng sạch, không quay vòng đốt API.
+                if kind in ("no_key", "quota", "quota_daily", "rate", "stopped"):
+                    api_fail += 1
+                    if api_fail >= args.max_fail:
+                        log(f"⛔ {api_fail} ngày liên tiếp lỗi API ({kind}) — "
+                            f"DỪNG để không vi phạm quota. Chạy lại sau khi reset.")
+                        exhausted = True
+                        break
                 continue
+            api_fail = 0
             dialogues = parse_dialogue_json(res.get("text", ""))
             hits = _hits(les, dialogues)
             invalid = [e for v in _validate_dialogues(dialogues, les)
@@ -227,7 +241,7 @@ def main() -> int:
     save_state(slug, {"done_days": sorted(done),
                       "at": f"{datetime.now():%Y-%m-%d %H:%M:%S}"})
     log(f"HOÀN TẤT: cập nhật {changed} ngày")
-    return 0
+    return 2 if exhausted else 0
 
 
 if __name__ == "__main__":
