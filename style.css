@@ -1270,6 +1270,11 @@ tr:last-child td {
     margin-right: 6px;
 }
 .media-audio-wrap { display: inline-block; }
+.media-audio-row .media-audio-wrap {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+}
 
 /* ─── Responsive (Gói 3): trước đây KHÔNG có @media nào ─────────────────────── */
 @media (max-width: 720px) {

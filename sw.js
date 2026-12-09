@@ -8,7 +8,7 @@
 //     trong CacheStorage "vocab-media-v1" (xem _fetchBundleBytes).
 //
 // Äá»•i VERSION khi sá»­a app shell Ä‘á»ƒ buá»™c cáº­p nháº­t.
-const VERSION = "vocab-v19";
+const VERSION = "vocab-v20";
 const SHELL = [
     "./",
     "./index.html",
