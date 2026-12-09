@@ -8,12 +8,13 @@
 //     trong CacheStorage "vocab-media-v1" (xem _fetchBundleBytes).
 //
 // Äá»•i VERSION khi sá»­a app shell Ä‘á»ƒ buá»™c cáº­p nháº­t.
-const VERSION = "vocab-v10";
+const VERSION = "vocab-v19";
 const SHELL = [
     "./",
     "./index.html",
     "./style.css",
     "./script.js",
+    "./lesson.js",
     "./paths.js",
     "./zipreader.js",
     "./data-config.js",
@@ -34,7 +35,7 @@ self.addEventListener("install", (e) => {
 self.addEventListener("activate", (e) => {
     e.waitUntil((async () => {
         const keys = await caches.keys();
-        await Promise.all(keys.filter((k) => k !== VERSION && k !== "vocab-media-v1")
+        await Promise.all(keys.filter((k) => /^vocab-v\d+$/.test(k) && k !== VERSION)
             .map((k) => caches.delete(k)));
         await self.clients.claim();
     })());
@@ -52,18 +53,48 @@ self.addEventListener("fetch", (e) => {
     if (req.method !== "GET") return;
     let url;
     try { url = new URL(req.url); } catch (_) { return; }
-    if (url.origin !== self.location.origin) return;   // GitHub API/Release: Ä‘á»ƒ trÃ¬nh duyá»‡t tá»± lo
+    const publicRecording = url.origin === "https://raw.githubusercontent.com" &&
+        /^\/ThaiBao1991\/VocabularyData\/main\/course-audio\/[0-9a-f]{2}\/[0-9a-f]{16}\.mp3$/.test(url.pathname);
+    if (url.origin !== self.location.origin && !publicRecording) return;
 
+    if ((url.pathname.includes("/lessons/") || url.pathname.includes("/course-audio/")) && url.pathname.endsWith(".mp3")) {
+        e.respondWith((async () => {
+            const cache = await caches.open("vocab-guided-v1").catch(() => null);
+            let hit = cache && await cache.match(url.href).catch(() => null);
+            if (!hit) {
+                hit = await fetch(url.href);
+                if (!hit.ok) return hit;
+                if (cache && hit.status === 200) {
+                    await cache.put(url.href, hit.clone()).catch(() => {});
+                }
+            }
+            const range = req.headers.get("Range");
+            if (!range) return hit;
+            const blob = await hit.blob(), match = /^bytes=(\d+)-(\d*)$/.exec(range);
+            if (!match) return hit;
+            const start = Number(match[1]), end = match[2] ? Math.min(Number(match[2]), blob.size-1) : blob.size-1;
+            if (start > end) return new Response(null, {status:416,headers:{"Content-Range":"bytes */"+blob.size}});
+            return new Response(blob.slice(start,end+1), {status:206,headers:{
+                "Content-Type":"audio/mpeg","Accept-Ranges":"bytes","Content-Length":String(end-start+1),
+                "Content-Range":"bytes "+start+"-"+end+"/"+blob.size}});
+        })());
+        return;
+    }
     // Ná»™i dung ngÃ y: stale-while-revalidate
     if (isDayJson(url)) {
         e.respondWith((async () => {
             const c = await caches.open(VERSION);
-            const hit = await c.match(req);
+            const saved = await caches.open("vocab-guided-v1");
+            const hit = await c.match(req) || await saved.match(req);
             const net = fetch(req).then((r) => {
                 if (r && r.ok) c.put(req, r.clone()).catch(() => {});
                 return r;
             }).catch(() => null);
-            return hit || (await net) || new Response("{}", { headers: { "Content-Type": "application/json" } });
+            if (hit) return hit;
+            const fresh = await net;
+            if (fresh?.ok) return fresh;
+            return await saved.match(req, {ignoreSearch:true}) || fresh ||
+                new Response("{}", { status: 503, headers: { "Content-Type": "application/json" } });
         })());
         return;
     }
@@ -77,7 +108,7 @@ self.addEventListener("fetch", (e) => {
                 if (r && r.ok) c.put(req, r.clone()).catch(() => {});
                 return r;
             } catch (err) {
-                const hit = await c.match(req);
+                const hit = await c.match(req) || await (await caches.open("vocab-guided-v1")).match(req, {ignoreSearch:true});
                 if (hit) return hit;
                 throw err;
             }
@@ -97,7 +128,7 @@ self.addEventListener("fetch", (e) => {
                 if (r && r.ok) c.put(req, r.clone()).catch(() => {});
                 return r;
             } catch (err) {
-                const hit = await c.match(req, { ignoreSearch: true });
+                const hit = await c.match(req, {ignoreSearch:true}) || await (await caches.open("vocab-guided-v1")).match(req);
                 if (hit) return hit;
                 throw err;
             }

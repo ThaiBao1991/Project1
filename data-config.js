@@ -34,6 +34,9 @@
         // ── MEDIA: repo dữ liệu riêng + raw.githubusercontent.com ──────────
         // (raw CÓ CORS; release asset thì KHÔNG — xem docs/ONLINE_PHONE.md §3)
         mediaRepo: "ThaiBao1991/VocabularyData",
+        courseAudioBase: host === "thaibao1991.github.io"
+            ? {"tiếng_nhật":"https://raw.githubusercontent.com/ThaiBao1991/VocabularyData/main/course-audio"}
+            : {},
         mediaRawBase: "https://raw.githubusercontent.com/ThaiBao1991/VocabularyData/main/media",
 
         // Fallback: GitHub Releases (chỉ dùng khi raw lỗi; có thể bị CORS chặn)

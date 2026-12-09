@@ -1,13 +1,13 @@
 let currentLanguage = "";
 // Tăng chuỗi này mỗi lần nội dung ngày thay đổi để bỏ qua HTTP/CDN cache cũ.
-const COURSE_DATA_VERSION = "2026-11-19-4";
+const COURSE_DATA_VERSION = "2026-12-10-ja1";
 const LAST_STATE_KEY = "vocabapp_last_state_v1";
 const LAST_VIEW_KEY = "vocabapp_last_view_v1";
 let languageLoadToken = 0;
 let courseLoadToken = 0;
 let courseRenderToken = 0;
 let pendingDay = 0;
-let courseTotalDays = 2520;
+let courseDayNumbers = [];
 let currentView = "list";   // view đang hiện (Gói 10: dùng để nạp lại khóa học khi đổi ngôn ngữ)
 let vocabularies = [];
 let filteredVocabs = [];
@@ -48,6 +48,8 @@ const btnReview = document.getElementById("btn-review");
 const viewReview = document.getElementById("review-view");
 
 async function switchView(name, opts = {}) {
+    GuidedLesson.stop();
+    document.body.dataset.view = name;
     currentView = name;
     try { localStorage.setItem(LAST_VIEW_KEY, name); } catch (e) { }
     const views = {
@@ -153,15 +155,17 @@ async function init() {
             });
             // Khôi phục ngôn ngữ + view lần trước (nếu còn hợp lệ).
             const last = getLastState();
-            const chosen = (last.lang && data.languages.includes(last.lang))
+            const link = new URLSearchParams(location.search);
+            const requested = link.get("lang");
+            const chosen = data.languages.includes(requested) ? requested : (last.lang && data.languages.includes(last.lang))
                 ? last.lang : data.languages[0];
-            const lastView = localStorage.getItem(LAST_VIEW_KEY) || "list";
-            if (lastView === "course") currentView = "course";
+            const linkedDay = Number(link.get("day"));
+            const linked = data.languages.includes(requested) && Number.isInteger(linkedDay) && linkedDay >= 1 && linkedDay <= 2520;
+            const lastView = linked ? "course" : localStorage.getItem(LAST_VIEW_KEY) || "course";
+            currentView = ["course","list","review","flashcard"].includes(lastView) ? lastView : "course";
             langSelect.value = chosen;
-            await loadLanguage(chosen);
-            if (lastView === "course") {
-                try { await switchView("course", { skipEnsure: true }); } catch (e) { }
-            }
+            await loadLanguage(chosen, linked ? linkedDay : 0);
+            await switchView(currentView, { skipEnsure: true });
         } else {
             langSelect.innerHTML = "<option>Chưa có khóa học nào</option>";
         }
@@ -207,7 +211,8 @@ async function ensureVocabLoaded(lang) {
     }
 }
 
-async function loadLanguage(lang) {
+async function loadLanguage(lang, initialDay = 0) {
+    GuidedLesson.stop();
     const token = ++languageLoadToken;
     currentLanguage = lang;
     try { localStorage.setItem("vocabapp_last_lang", lang); } catch (e) { }
@@ -219,7 +224,7 @@ async function loadLanguage(lang) {
     courseDayCache = {};
     staticCourseMeta = null;
     staticMediaMap = {};
-    pendingDay = 0;
+    pendingDay = initialDay;
     const key = slugOf(lang);
     vocabularies = vocabCache[key] || [];
     filteredVocabs = [];
@@ -536,7 +541,10 @@ btnList.addEventListener("click", () => switchView("list"));
 
 btnFlashcard.addEventListener("click", () => switchView("flashcard"));
 
-btnCourse.addEventListener("click", () => switchView("course"));
+btnCourse.addEventListener("click", () => {
+    courseStudyMode = "today";
+    switchView("course");
+});
 
 btnReview.addEventListener("click", () => switchView("review"));
 
@@ -551,15 +559,32 @@ const progressBadge = document.getElementById("course-progress-badge");
 
 let courseData = null;
 let courseSlug = "";
+let courseStudyMode = "today";
+
+function studyModeNav(active, changeMode, alphabetOnly = false) {
+    const nav = document.createElement("nav");
+    nav.className = "study-modes";
+    nav.setAttribute("aria-label", "Chế độ học của ngày");
+    for (const [mode, label] of [["full","Tất cả"], ["vocab","Từ vựng"], ["grammar","Ngữ pháp"], ["dialogue","Hội thoại"]]) {
+        if (alphabetOnly && mode === "dialogue") continue;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = label;
+        button.dataset.mode = mode;
+        button.setAttribute("aria-pressed", String(active === mode));
+        button.onclick = () => changeMode(mode);
+        nav.appendChild(button);
+    }
+    return nav;
+}
 
 function updateDayPicker(dayNum, lesson) {
     const days = (courseData && courseData.days) || [];
-    const total = days.length || courseTotalDays || 2520;
-    courseTotalDays = total;
     if (dayInput) {
-        dayInput.max = String(total);
         dayInput.value = String(dayNum);
     }
+    if (dayPrev) dayPrev.disabled = dayNum <= courseDayNumbers[0];
+    if (dayNext) dayNext.disabled = dayNum >= courseDayNumbers.at(-1);
     const meta = days.find(d => Number(d.day) === Number(dayNum));
     const title = (lesson && lesson.title) || (meta && meta.title) || "";
     if (dayLabel) {
@@ -573,19 +598,24 @@ function goToDay(n) {
         if (dayInput) dayInput.value = String(currentLessonDay || 1);
         return;
     }
-    const total = courseTotalDays || ((courseData && courseData.days || []).length);
-    if (!courseData || !total) {
+    if (!courseData || !courseDayNumbers.length) {
         pendingDay = n;   // đang tải khóa — áp dụng sau khi renderCourseShell
         return;
     }
-    n = Math.min(total, n);
+    n = Math.min(courseDayNumbers.at(-1), Math.max(courseDayNumbers[0], n));
+    if (!courseDayNumbers.includes(n)) {
+        dayInput.setCustomValidity(`Ngày ${n} chưa có trong gói học này.`);
+        dayInput.reportValidity();
+        dayInput.setCustomValidity("");
+        return;
+    }
     if (dayInput) dayInput.value = String(n);
     renderCourseDay(n);
 }
 
 if (dayGo) dayGo.addEventListener("click", () => goToDay(dayInput && dayInput.value));
-if (dayPrev) dayPrev.addEventListener("click", () => goToDay((currentLessonDay || 1) - 1));
-if (dayNext) dayNext.addEventListener("click", () => goToDay((currentLessonDay || 1) + 1));
+if (dayPrev) dayPrev.addEventListener("click", () => goToDay(courseDayNumbers[courseDayNumbers.indexOf(currentLessonDay) - 1]));
+if (dayNext) dayNext.addEventListener("click", () => goToDay(courseDayNumbers[courseDayNumbers.indexOf(currentLessonDay) + 1]));
 if (dayInput) {
     dayInput.addEventListener("keydown", (e) => {
         if (e.key === "Enter") {
@@ -715,8 +745,13 @@ async function _releaseAssets(tag) {
  *   "blocked by CORS policy: No 'Access-Control-Allow-Origin'"). Phải đi qua
  *   api.github.com (có CORS) với header Accept: application/octet-stream.
  */
-async function _fetchBundleBytes(slug, monthKey) {
-    const cacheKey = `https://vocab.local/media/${encodeURIComponent(slug)}/m${monthKey}.zip`;
+function bundleRevision(slug, monthKey) {
+    const meta = courseIndexCache[slug]?.meta;
+    return meta?.months?.find(m => m.key === monthKey)?.revision || "";
+}
+async function _fetchBundleBytes(slug, monthKey, revision) {
+    const suffix = revision ? "?v=" + encodeURIComponent(revision) : "";
+    const cacheKey = `https://vocab.local/media/${encodeURIComponent(slug)}/m${monthKey}.zip` + suffix;
     let cache = null;
     try {
         if (typeof caches !== "undefined") cache = await caches.open("vocab-media-v1");
@@ -732,10 +767,20 @@ async function _fetchBundleBytes(slug, monthKey) {
         const idx = await _mediaIndex();
         const info = idx[slug];
         if (info && info.dir) {
-            const url = `${VOCAB_DATA_CFG.mediaRawBase}/${info.dir}/m${monthKey}.zip`;
-            const r = await fetch(url);
+            const month = courseIndexCache[slug]?.meta?.months?.find(m => m.key === monthKey);
+            const commit = month?.media_commit || "";
+            const base = /^[a-f0-9]{40}$/.test(commit)
+                ? VOCAB_DATA_CFG.mediaRawBase.replace(/\/main\/media$/, "/" + commit + "/media")
+                : VOCAB_DATA_CFG.mediaRawBase;
+            const url = `${base}/${info.dir}/m${monthKey}.zip`;
+            const r = await fetch(url + suffix);
             if (r.ok) {
                 const buf = await r.arrayBuffer();
+                if (revision) {
+                    const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", buf));
+                    const actual = Array.from(bytes, b => b.toString(16).padStart(2, "0")).join("");
+                    if (actual !== revision) throw Error("Gói âm thanh chưa khớp phiên bản bài học.");
+                }
                 if (cache && buf.byteLength > 1024) {
                     try { await cache.put(cacheKey, new Response(buf.slice(0))); } catch (e) { }
                 }
@@ -744,8 +789,10 @@ async function _fetchBundleBytes(slug, monthKey) {
             if (r.status === 404) return null;   // tháng chưa có gói
         }
     } catch (e) {
+        if (revision) throw e;
         console.warn("raw media lỗi, thử GitHub API", e);
     }
+    if (revision) return null;
 
     // 2) Fallback: GitHub Releases qua API (có thể bị CORS ở bước tải bytes)
     const tag = VOCAB_DATA_CFG.releases && VOCAB_DATA_CFG.releases[slug];
@@ -767,7 +814,8 @@ async function _fetchBundleBytes(slug, monthKey) {
 /** Tải + giải nén 1 gói media (nếu chưa có) → map đường dẫn → object URL. */
 async function ensureMediaBundle(slug, monthKey) {
     if (_cfgMode() !== "static") return null;
-    const key = `${slug}|m${monthKey}`;
+    const revision = bundleRevision(slug, monthKey);
+    const key = `${slug}|m${monthKey}|${revision}`;
     if (mediaBundles[key]) return mediaBundles[key];
     if (mediaBundlePromise[key]) return mediaBundlePromise[key];
     mediaBundlePromise[key] = (async () => {
@@ -776,7 +824,7 @@ async function ensureMediaBundle(slug, monthKey) {
                 console.warn("Bộ giải nén ZIP không khả dụng (DecompressionStream)");
                 return null;
             }
-            const buf = await _fetchBundleBytes(slug, monthKey);
+            const buf = await _fetchBundleBytes(slug, monthKey, revision);
             if (!buf) return null;
             const files = await VOCAB_ZIP.read(buf);
             const map = {};
@@ -842,7 +890,7 @@ const prefetchingDays = new Set();
 function prefetchDay(dayNum) {
     const n = Number(dayNum);
     const slug = slugOf(currentLanguage);
-    if (!n || n < 1 || n > courseTotalDays || !slug || !courseIndex) return;
+    if (!n || !slug || !courseIndex) return;
     if (courseDayCache[n] || prefetchingDays.has(n)) return;
     if (!VOCAB_DATA_CFG) return;
     if (navigator.connection && (navigator.connection.saveData
@@ -1021,6 +1069,7 @@ async function loadMediaIndex(day) {
 
 function mediaEntry(ref) {
     if (!ref) return null;
+    if (isCourseRecording(ref)) return {url:courseAudioUrl(ref, slugOf(currentLanguage))};
     // BẢN ONLINE: ref → đường dẫn file lấy từ `media_map` của ngày (đã tải).
     if (_cfgMode() === "static") {
         const rel = staticMediaMap[ref];
@@ -1040,6 +1089,17 @@ function mediaEntry(ref) {
     return { rel_path: safe, _direct: true };
 }
 
+function isCourseRecording(ref) {
+    return typeof ref === "string" && /^course-audio\/[0-9a-f]{16}\.mp3$/.test(ref);
+}
+
+function courseAudioUrl(ref, slug) {
+    const base = VOCAB_DATA_CFG?.courseAudioBase?.[slug];
+    if (!base || !isCourseRecording(ref)) return ref;
+    const file = ref.slice("course-audio/".length);
+    return base + "/" + file.slice(0, 2) + "/" + file;
+}
+
 function mediaUrl(ref) {
     const e = mediaEntry(ref);
     if (!e) return "";
@@ -1048,9 +1108,11 @@ function mediaUrl(ref) {
     // Bản ONLINE: file nằm trong gói .zip đã giải nén ⇒ dùng object URL.
     if (e._static) {
         const rel = e.rel_path;
-        for (const k of Object.keys(mediaBundles)) {
-            const b = mediaBundles[k];
-            if (b && b[rel]) return b[rel];
+        const parts = /^media\/([^/]+)\/d(\d+)\//.exec(rel);
+        if (parts) {
+            const month = _monthKeyOf(parts[2]);
+            const key = parts[1] + "|m" + month + "|" + bundleRevision(parts[1], month);
+            if (mediaBundles[key]?.[rel]) return mediaBundles[key][rel];
         }
         return "";      // chưa có gói media ⇒ không hiện ảnh/audio
     }
@@ -1062,7 +1124,7 @@ function mediaImgHtml(ref, alt) {
     const e = mediaEntry(ref);
     if (!e) return "";
     const url = mediaUrl(ref);
-    if (!url) return "";
+    if (!url) return e._static ? '<span data-pending-image="' + escapeHtml(ref) + '" data-label="' + escapeHtml(alt || "") + '"></span>' : "";
     const credit = e.credit ? `<div class="media-credit">📷 ${escapeHtml(e.credit)}${e.license ? " · " + escapeHtml(e.license) : ""}</div>` : "";
     // FIX 2026-11-12 (Gói 3): file hỏng → hiện chip cảnh báo thay vì xoá im
     // lặng (trước: onerror xoá element ⇒ người dùng không biết là "không có
@@ -1078,7 +1140,7 @@ function mediaAudioHtml(ref, label) {
     const e = mediaEntry(ref);
     if (!e) return "";
     const url = mediaUrl(ref);
-    if (!url) return "";
+    if (!url) return e._static ? '<span data-pending-audio="' + escapeHtml(ref) + '" data-label="' + escapeHtml(label || "") + '"></span>' : "";
     // FIX 2026-11-12 (Gói 3): lỗi/404 → chip "⚠ Không có audio" (thay vì
     // xoá lặng lẽ ⇒ không phân biệt được "chưa sinh" với "file hỏng").
     return `<span class="media-audio-wrap">
@@ -1089,6 +1151,7 @@ function mediaAudioHtml(ref, label) {
 
 function renderCourseShell() {
     const days = (courseData.days || []).slice().sort((a, b) => a.day - b.day);
+    courseDayNumbers = days.map(d => Number(d.day));
     if (!days.length) {
         // Không có ngày (dữ liệu lỗi/stub) ⇒ vẫn phải mở khoá ô ngày để người
         // dùng thử khóa khác, không được để kẹt disabled.
@@ -1096,10 +1159,10 @@ function renderCourseShell() {
         courseContent.innerHTML = `<p style="color:var(--text-muted);padding:20px;text-align:center;">Khóa học chưa có ngày nào.</p>`;
         return;
     }
-    courseTotalDays = days.length || 2520;
     if (dayInput) {
         dayInput.disabled = false;
-        dayInput.max = String(courseTotalDays);
+        dayInput.min = String(courseDayNumbers[0]);
+        dayInput.max = String(courseDayNumbers.at(-1));
     }
     const prog = getCourseProgress();
     const completed = new Set(prog.completed_days || []);
@@ -1112,10 +1175,10 @@ function renderCourseShell() {
     const hasLast = last >= 1 && days.some(d => Number(d.day) === last);
     const firstPending = days.find(d => !completed.has(d.day));
     let initialDay = hasLast ? last : (firstPending || days[0]).day;
-    if (pendingDay && pendingDay >= 1 && pendingDay <= courseTotalDays) {
+    if (courseDayNumbers.includes(pendingDay)) {
         initialDay = pendingDay;
-        pendingDay = 0;
     }
+    pendingDay = 0;
     updateDayPicker(initialDay, null);
     renderCourseDay(initialDay);
 }
@@ -1137,9 +1200,9 @@ function flattenQuiz(quizData) {
 }
 
 /** Bao bọc render: lỗi dữ liệu không được để màn hình kẹt "Đang tải…". */
-async function renderCourseDay(dayNum) {
+async function renderCourseDay(dayNum, mode = courseStudyMode) {
     try {
-        return await _renderCourseDay(dayNum);
+        return await _renderCourseDay(dayNum, mode);
     } catch (e) {
         console.error("renderCourseDay lỗi", dayNum, e);
         const box = document.getElementById("course-content");
@@ -1152,14 +1215,28 @@ async function renderCourseDay(dayNum) {
     }
 }
 
-async function _renderCourseDay(dayNum) {
+async function _renderCourseDay(dayNum, mode) {
     const slug = slugOf(currentLanguage);
     const token = ++courseRenderToken;
+    GuidedLesson.stop();
+    courseContent.querySelectorAll("audio").forEach(player => player.pause());
     if (!courseData || !Array.isArray(courseData.days)) return;
+    const changeMode = async next => {
+        if (token !== courseRenderToken || slug !== slugOf(currentLanguage)) return;
+        // The original is a reference for this day only. Next day resumes the main dialogue.
+        courseStudyMode = next === "original" ? "dialogue" : next;
+        await renderCourseDay(dayNum, next);
+        if (token + 1 === courseRenderToken) {
+            courseContent.querySelector(".study-modes [aria-pressed=true]")?.focus({preventScroll:true});
+        }
+    };
+    const guideRequest = mode === "today" || mode === "dialogue"
+        ? GuidedLesson.find(slug, dayNum).catch(() => null) : null;
     let lesson = (courseData.days || []).find(d => Number(d.day) === Number(dayNum));
     // Gói 3: khi dùng API theo ngày, `courseData.days` chỉ là metadata ⇒ phải
     // tải nội dung ngày đó (cache theo ngày).
-    if (!lesson || !(lesson.vocab || lesson.quiz || lesson.dialogue)) {
+    const hasContent = d => d && (d.vocab || d.quiz || d.dialogue || d.alphabet || d.grammar || d.sentence_patterns || d.common_sentences);
+    if (!hasContent(lesson)) {
         const cached = courseDayCache[dayNum];
         if (cached) {
             lesson = cached;
@@ -1178,7 +1255,7 @@ async function _renderCourseDay(dayNum) {
                     if (r.ok) {
                         const j = await r.json();
                         if (token !== courseRenderToken || slug !== slugOf(currentLanguage)) return;
-                        if (j && (j.vocab || j.quiz || j.dialogue)) {
+                        if (hasContent(j)) {
                             lesson = j;
                             courseDayCache[dayNum] = lesson;
                             if (_cfgMode() === "static") {
@@ -1188,9 +1265,9 @@ async function _renderCourseDay(dayNum) {
                     }
                 } catch (e) { /* không có ⇒ thử API bên dưới */ }
             }
-            if (!lesson) {
+            if (!hasContent(lesson) && _cfgMode() !== "static") {
                 try {
-                    const r = await fetch(`api/vocab/course/${encodeURIComponent(slug)}/day/${dayNum}`);
+                    const r = await fetchWithTimeout(`api/vocab/course/${encodeURIComponent(slug)}/day/${dayNum}`, {}, 10000);
                     if (token !== courseRenderToken || slug !== slugOf(currentLanguage)) return;
                     if (r.ok) {
                         const j = await r.json();
@@ -1204,16 +1281,42 @@ async function _renderCourseDay(dayNum) {
             }
         }
     }
-    if (!lesson) return;
+    const guide = await guideRequest;
     if (token !== courseRenderToken || slug !== slugOf(currentLanguage)) return;
+    const alphabetOnly = lesson?.alphabet?.rows?.length && !lesson.vocab?.length
+        && !lesson.sentence_patterns?.length && !lesson.common_sentences?.length
+        && !(Array.isArray(lesson.grammar) ? lesson.grammar.length : lesson.grammar?.title);
+    if (guide && !alphabetOnly) {
+        currentLessonDay = Number(dayNum);
+        updateDayPicker(dayNum, lesson);
+        if (dayInput) dayInput.disabled = false;
+        saveLastDay(slug, dayNum);
+        const body = document.createElement("div");
+        courseContent.replaceChildren(studyModeNav("dialogue", changeMode), body);
+        GuidedLesson.mount(body, slug, guide, () => changeMode("original"), lesson);
+        return;
+    }
+    if (!hasContent(lesson)) {
+        const note = document.createElement("p");
+        note.textContent = "Chưa tải được tài liệu của ngày này. Hãy thử lại khi có mạng.";
+        courseContent.replaceChildren(studyModeNav(mode === "original" ? "dialogue" : mode, changeMode), note);
+        return;
+    }
     currentLessonDay = Number(dayNum) || 1;
+    if (alphabetOnly && ["today", "dialogue", "original"].includes(mode)) mode = "vocab";
+    if (mode === "today") mode = !alphabetOnly && lesson.dialogue?.some(d => d.turns?.length) ? "dialogue" : "full";
+    const showVocabulary = mode === "full" || mode === "vocab";
+    const showGrammar = mode === "full" || mode === "grammar";
+    const showDialogue = !alphabetOnly && (mode === "full" || mode === "dialogue" || mode === "original");
+    if (_cfgMode() === "static") staticMediaMap = lesson.media_map || {};
     // Gói 9 (17/11): nạp manifest media CỦA NGÀY NÀY (vài KB) trước khi vẽ
     // ⇒ không phải tải manifest 103 MB. Nếu API lỗi ⇒ fallback tải file.
-    if (_cfgMode() !== "static") {
+    let bundle;
+    if (mode !== "grammar" && _cfgMode() !== "static") {
         try { await loadMediaIndex(dayNum); } catch (e) { /* bỏ qua */ }
-    } else if (VOCAB_DATA_CFG.autoFetchMedia) {
+    } else if (mode !== "grammar" && VOCAB_DATA_CFG.autoFetchMedia && Object.keys(staticMediaMap).length) {
         // Bản ONLINE: tải gói .zip của nhóm 30 ngày chứa ngày này (~11 MB)
-        try { await ensureMediaBundle(slugOf(currentLanguage), _monthKeyOf(dayNum)); } catch (e) { }
+        bundle = ensureMediaBundle(slug, _monthKeyOf(dayNum));
     }
     const prog = getCourseProgress();
     const alreadyDone = new Set(prog.completed_days || []).has(Number(dayNum));
@@ -1226,7 +1329,7 @@ async function _renderCourseDay(dayNum) {
 
     // ── Bảng chữ cái (Hiragana / Katakana / Hangul / Cyrillic…) ──
     const alpha = lesson.alphabet;
-    if (alpha && Array.isArray(alpha.rows) && alpha.rows.length) {
+    if (showVocabulary && alpha && Array.isArray(alpha.rows) && alpha.rows.length) {
         html += `<div class="section-title">🔤 ${escapeHtml(alpha.title || "Bảng chữ cái")}</div>`;
         if (alpha.note) html += `<div class="alphabet-note">${escapeHtml(alpha.note)}</div>`;
         html += `<div class="alphabet-grid">`;
@@ -1241,7 +1344,7 @@ async function _renderCourseDay(dayNum) {
     }
 
     // ── Từ vựng ──
-    (lesson.vocab || []).forEach((v, i) => {
+    (showVocabulary ? lesson.vocab || [] : []).forEach((v, i) => {
         const ipa = v.ipa || v.pronunciation || "";
         const showIpa = ipa && ipa !== v.pronunciation;
         const sources = (Array.isArray(v.sources) ? v.sources : []).filter(Boolean);
@@ -1253,6 +1356,7 @@ async function _renderCourseDay(dayNum) {
             <div class="vocab-header">
                 <div>
                     <div class="vocab-word">${i + 1}. ${escapeHtml(v.word)}</div>
+                    ${v.reading && v.reading !== v.word && v.reading !== v.pronunciation ? `<div class="vocab-pronunciation">${escapeHtml(v.reading)}</div>` : ""}
                     ${v.pronunciation ? `<div class="vocab-pronunciation">/${escapeHtml(v.pronunciation)}/</div>` : ""}
                     ${showIpa ? `<div class="vocab-ipa" title="Phiên âm quốc tế">🔊 ${escapeHtml(ipa)}</div>` : ""}
                     ${v.ipa_ev && v.ipa_ev !== ipa ? `<div class="vocab-ipa" title="IPA chuẩn theo Wiktionary">📖 ${escapeHtml(v.ipa_ev)}</div>` : ""}
@@ -1289,7 +1393,7 @@ async function _renderCourseDay(dayNum) {
     });
 
     // ── Cách dùng câu ──
-    const patterns = lesson.sentence_patterns || [];
+    const patterns = showGrammar ? lesson.sentence_patterns || [] : [];
     if (patterns.length) {
         html += `<div class="section-title">📝 Cách dùng câu / Mẫu câu</div>`;
         patterns.forEach((p, i) => {
@@ -1306,7 +1410,7 @@ async function _renderCourseDay(dayNum) {
     const coreHtml = html;
 
     // ── Câu thông dụng ──
-    const common = lesson.common_sentences || [];
+    const common = showGrammar ? lesson.common_sentences || [] : [];
     if (common.length) {
         html += `<div class="section-title">💬 Câu thông dụng giao tiếp</div>`;
         common.forEach((s, i) => {
@@ -1318,7 +1422,7 @@ async function _renderCourseDay(dayNum) {
     }
 
     // ── Ngữ pháp (list hoặc dict cũ) ──
-    let grammarItems = lesson.grammar || [];
+    let grammarItems = showGrammar ? lesson.grammar || [] : [];
     if (!Array.isArray(grammarItems)) grammarItems = grammarItems.title ? [grammarItems] : [];
     if (grammarItems.length) {
         html += `<div class="section-title">📐 Ngữ pháp</div>`;
@@ -1353,9 +1457,9 @@ async function _renderCourseDay(dayNum) {
     }
 
     // ── HộI THOẠI (roleplay) ──
-    const dialogues = lesson.dialogue || [];
+    const dialogues = showDialogue ? lesson.dialogue || [] : [];
     if (dialogues.length) {
-        html += `<div class="section-title">💬 Hội thoại (Roleplay)</div>`;
+        html += `<div class="section-title">💬 Hội thoại gốc của giáo trình</div>`;
         dialogues.forEach((dlg, di) => {
             const dAudio = (lesson.media && lesson.media.dialogue_audio)
                 ? (lesson.media.dialogue_audio[String(di)] || dlg.audio_ref) : dlg.audio_ref;
@@ -1372,6 +1476,10 @@ async function _renderCourseDay(dayNum) {
                         <div class="dialogue-line">
                             <div class="dialogue-target">${formatText(t.line_target || "")}</div>
                             ${t.line_vi ? `<div class="vocab-example-meaning">${formatText(t.line_vi)}</div>` : ""}
+                            ${(t.audio_ref || t.vi_audio_ref) ? `<div class="dialogue-audio-inline">
+                                ${t.audio_ref ? `<span class="dlg-audio-chip">🔊 Gốc ${mediaAudioHtml(t.audio_ref, "gốc")}</span>` : ""}
+                                ${t.vi_audio_ref ? `<span class="dlg-audio-chip">🔊 Việt ${mediaAudioHtml(t.vi_audio_ref, "vi")}</span>` : ""}
+                            </div>` : ""}
                             ${t.tone || t.emotion ? `<div class="dialogue-tone">🎭 ${escapeHtml([t.emotion, t.tone].filter(Boolean).join(" · "))}</div>` : ""}
                         </div>
                     </div>`).join("")}
@@ -1381,7 +1489,10 @@ async function _renderCourseDay(dayNum) {
     }
 
     // ── Trắc nghiệm ──
-    const quiz = flattenQuiz(lesson.quiz);
+    if (mode === "vocab" && !lesson.vocab?.length && !alpha?.rows?.length) html += "<p>Ngày này chưa có mục từ vựng.</p>";
+    if (mode === "grammar" && !patterns.length && !common.length && !grammarItems.length) html += "<p>Ngày này chưa có mục ngữ pháp.</p>";
+    if ((mode === "dialogue" || mode === "original") && !dialogues.some(d => d.turns?.length)) html += "<p>Ngày này chưa có hội thoại. Bạn có thể chọn Tất cả để học nội dung của ngày.</p>";
+    const quiz = mode === "full" ? flattenQuiz(lesson.quiz) : [];
     if (quiz.length) {
         const catCounts = {};
         quiz.forEach(q => { const c = q._category || ""; catCounts[c] = (catCounts[c] || 0) + 1; });
@@ -1410,6 +1521,7 @@ async function _renderCourseDay(dayNum) {
     const restHtml = html.slice(coreHtml.length);
     courseContent.innerHTML = coreHtml
         + `<div id="course-rest" class="course-rest-loading">⏳ Đang tải phần còn lại…</div>`;
+    courseContent.prepend(studyModeNav(mode === "original" ? "dialogue" : mode, changeMode, alphabetOnly));
     window.scrollTo({ top: 0 });
     if (dayInput) dayInput.disabled = false;
     updateDayPicker(dayNum, lesson);
@@ -1422,6 +1534,25 @@ async function _renderCourseDay(dayNum) {
         if (restHtml) rest.outerHTML = restHtml;
         else rest.remove();
         if (quiz.length) bindQuiz(lesson, quiz);
+        if (bundle) {
+            const hydrate = assets => {
+                if (token !== courseRenderToken || slug !== slugOf(currentLanguage)) return;
+                if (!assets) {
+                    let retry = courseContent.querySelector(".media-retry");
+                    if (retry) return;
+                    retry = document.createElement("button");
+                    retry.className = "media-retry"; retry.textContent = "Chưa tải được ảnh và âm thanh · Thử lại";
+                    retry.onclick = () => { retry.remove(); ensureMediaBundle(slug, _monthKeyOf(dayNum)).then(hydrate); };
+                    courseContent.prepend(retry); return;
+                }
+                courseContent.querySelectorAll("[data-pending-image],[data-pending-audio]").forEach(node => {
+                    const d = node.dataset;
+                    const ref = d.pendingImage || d.pendingAudio;
+                    if (mediaUrl(ref)) node.outerHTML = d.pendingImage ? mediaImgHtml(ref, d.label) : mediaAudioHtml(ref, d.label);
+                });
+            };
+            bundle.then(hydrate);
+        }
     };
     if (window.requestIdleCallback) {
         requestIdleCallback(renderRest, { timeout: 250 });
@@ -1430,8 +1561,9 @@ async function _renderCourseDay(dayNum) {
     }
     // Tải trước 2 ngày kế bên sau khi trang đã rảnh.
     setTimeout(() => {
-        prefetchDay(dayNum - 1);
-        prefetchDay(dayNum + 1);
+        const dayPosition = courseDayNumbers.indexOf(Number(dayNum));
+        prefetchDay(courseDayNumbers[dayPosition - 1]);
+        prefetchDay(courseDayNumbers[dayPosition + 1]);
     }, 1200);
 }
 
@@ -1448,6 +1580,13 @@ function bindQuiz(lesson, quiz) {
     });
 
     document.getElementById("btn-submit-quiz").addEventListener("click", () => {
+        const submit = document.getElementById("btn-submit-quiz");
+        if (submit.disabled) return;
+        if (Object.keys(answers).length !== quiz.length) {
+            document.getElementById("quiz-result").textContent = "Hãy trả lời đủ " + quiz.length + " câu trước khi nộp.";
+            return;
+        }
+        submit.disabled = true;
         let correct = 0;
         quiz.forEach((q, qi) => {
             const qEl = document.querySelector(`.quiz-q[data-qi="${qi}"]`);
@@ -1471,7 +1610,8 @@ function bindQuiz(lesson, quiz) {
         // Lưu tiến độ vào localStorage (database phía người dùng)
         const prog = getCourseProgress();
         prog.completed_days = prog.completed_days || [];
-        if (!prog.completed_days.includes(lesson.day)) prog.completed_days.push(lesson.day);
+        if (score >= 80 && !prog.completed_days.includes(lesson.day)) prog.completed_days.push(lesson.day);
+        if (score < 80) document.getElementById("quiz-result").append(" Cần luyện lại để đạt 80%.");
         prog.quiz_scores = prog.quiz_scores || {};
         const old = prog.quiz_scores[String(lesson.day)];
         if (!old || score > old.score) {
@@ -1749,6 +1889,11 @@ function _srsItemFromVocab(v) {
 }
 
 /** Hàng đợi ôn tập cục bộ: thẻ đến hạn trước, sau đó thẻ mới. */
+function dueQuizCards(slug) {
+    return Object.entries(_srsLoad(slug).cards).filter(([id,c]) => id.startsWith("quiz:") && c.prompt && c.due <= Date.now())
+        .map(([word,c]) => ({word, prompt:c.prompt, meaning_vi:c.meaning_vi, day:c.day, clip:c.clip, localQuiz:true}));
+}
+
 function localSrsQueue(slug, limit = 20) {
     const data = _srsLoad(slug);
     const now = Date.now();
@@ -1761,7 +1906,7 @@ function localSrsQueue(slug, limit = 20) {
         if ((c.due || 0) <= now) due.push(v);
     }
     due.sort((a, b) => (data.cards[a.word].due || 0) - (data.cards[b.word].due || 0));
-    const items = due.concat(fresh).slice(0, limit).map(_srsItemFromVocab);
+    const items = dueQuizCards(slug).concat(due.concat(fresh).slice(0, limit).map(_srsItemFromVocab)).slice(0, limit);
     return { items, stats: localSrsStats(slug) };
 }
 
@@ -1861,7 +2006,7 @@ async function loadSrsQueue() {
         const r = await fetch(`api/vocab/srs/queue?lang=${encodeURIComponent(slug)}&limit=20`);
         if (!r.ok) throw new Error("HTTP " + r.status);
         const j = await r.json();
-        srsState.items = j.items || [];
+        srsState.items = dueQuizCards(slug).concat(j.items || []).slice(0, 20);
         srsState.stats = j.stats || null;
         srsState.idx = 0;
         srsState.revealed = false;
@@ -1902,10 +2047,11 @@ function renderSrsCard() {
         return;
     }
     if (actions) actions.hidden = false;
-    const audio = mediaAudioHtml(it.audio_ref);
+    const audio = /^media\/[a-f0-9]{16}\.mp3$/.test(it.clip || "")
+        ? '<audio controls src="lessons/' + it.clip + '"></audio>' : mediaAudioHtml(it.audio_ref);
     if (!srsState.revealed) {
         card.innerHTML = `
-            <div class="srs-word">${escapeHtml(it.word)}</div>
+            <div class="srs-word">${escapeHtml(it.prompt || it.word)}</div>
             <div class="srs-pron">${it.pronunciation ? "/" + escapeHtml(it.pronunciation) + "/" : ""}</div>
             ${audio}
             <button class="srs-reveal" id="srs-reveal">👀 Xem nghĩa</button>`;
@@ -1919,7 +2065,7 @@ function renderSrsCard() {
     } else {
         const meanAudio = it.meaning_audio_ref ? mediaAudioHtml(it.meaning_audio_ref) : "";
         card.innerHTML = `
-            <div class="srs-word">${escapeHtml(it.word)}</div>
+            <div class="srs-word">${escapeHtml(it.prompt || it.word)}</div>
             <div class="srs-pron">${it.pronunciation ? "/" + escapeHtml(it.pronunciation) + "/" : ""}</div>
             <div class="srs-meaning">${escapeHtml(it.meaning_vi || "")}</div>
             ${it.example_sentence ? `<div class="srs-example">${formatText(it.example_sentence)}
@@ -1935,7 +2081,7 @@ async function srsGrade(grade) {
     const fb = document.getElementById("srs-feedback");
     if (!it) return;
     // BẢN ONLINE: lưu vào localStorage, không gọi server.
-    if (_cfgMode() === "static") {
+    if (_cfgMode() === "static" || it.localQuiz) {
         try {
             const info = localSrsGrade(slugOf(currentLanguage), it.word, grade);
             const d = info.next_review_in_days;
