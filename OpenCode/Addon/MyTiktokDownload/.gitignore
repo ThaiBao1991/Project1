@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configs & Credentials (Tuyệt đối không đẩy token/key/cookie lên GitHub)
+.config.json
+.deploy_config.json
+settings.json
+src/settings.json
+*.env
+*.env.*
+credentials.json
+token.json
+secret_vault.dat
+*cookie*
+*.cookies
+cookies.txt
+cookies_tiktok.txt
+
+# Runtime logs, Local Native Host paths & Media Downloads
+downloads/
+src/downloads/
+logs/
+addon/native_host/
+addon/*.zip
+*.zip
+*.mp4
+*.jpg
+*.jpeg
+*.png
+!addon/myfaveTTT-custom/icon-256.png
+!addon/src_patch/vendor_1.12.84/icon-256.png
+*.webp
+*.sqlite3
+*.db
+
+# Webapp personal data & nested git
+webapp/data.json
+webapp/.git/
+
+# IDE / OS files
+.vscode/
+.idea/
+*.code-workspace
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,2945 @@
+{
+ "v3:von neumann fetch decode execute": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg",
+  "alt": "Central processing unit",
+  "credit": "Wikimedia / Wikipedia (Central processing unit)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Central_processing_unit"
+ },
+ "v3:little endian big endian memory": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Little-Endian_%28true%29.svg/960px-Little-Endian_%28true%29.svg.png",
+  "alt": "Little-Endian (true)",
+  "credit": "Wikimedia Commons (Little-Endian (true) · Nomen4Omen)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Little-Endian_(true).svg"
+ },
+ "v3:x86 64 registers virtual address space": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/AMD_Opteron_146_Venus%2C_2005.jpg/960px-AMD_Opteron_146_Venus%2C_2005.jpg",
+  "alt": "X86-64",
+  "credit": "Wikimedia / Wikipedia (X86-64)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/X86-64"
+ },
+ "v3:cpp compilation pipeline preprocessor assembler": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/C%2B%2B_empty_class.png/960px-C%2B%2B_empty_class.png",
+  "alt": "C++ syntax",
+  "credit": "Wikimedia / Wikipedia (C++ syntax)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/C%2B%2B_syntax"
+ },
+ "v3:elf object file symbol table": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0_%D0%B8%D0%B7_%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80%D0%B0%2C_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_2.jpg/960px-%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0_%D0%B8%D0%B7_%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80%D0%B0%2C_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_2.jpg",
+  "alt": "Выписка из ипотечного реестра, Западная Беларусь 2",
+  "credit": "Wikimedia Commons (Выписка из ипотечного реестра, Западная Беларусь 2 · Office of the mortgage clerk attached to the District Court )",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0_%D0%B8%D0%B7_%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80%D0%B0,_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_2.jpg"
+ },
+ "v3:x86 64 assembly machine code executable": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Elf-layout--en.svg/960px-Elf-layout--en.svg.png",
+  "alt": "Executable and Linkable Format",
+  "credit": "Wikimedia / Wikipedia (Executable and Linkable Format)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Executable_and_Linkable_Format"
+ },
+ "v3:static dynamic linking diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Static_and_dynamic_data_structures.svg/960px-Static_and_dynamic_data_structures.svg.png",
+  "alt": "Static and dynamic data structures",
+  "credit": "Wikimedia Commons (Static and dynamic data structures · Sagargurav123)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Static_and_dynamic_data_structures.svg"
+ },
+ "v3:object file elf sections": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Rotor_lift_aviation_Bell_206B_VH-ELF_Agfest_2010.jpg/960px-Rotor_lift_aviation_Bell_206B_VH-ELF_Agfest_2010.jpg",
+  "alt": "Rotor lift aviation Bell 206B VH-ELF Agfest 2010",
+  "credit": "Wikimedia Commons (Rotor lift aviation Bell 206B VH-ELF Agfest 2010 · Peripitus)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rotor_lift_aviation_Bell_206B_VH-ELF_Agfest_2010.jpg"
+ },
+ "v3:dynamic linker symbol resolution": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Linker.svg/960px-Linker.svg.png",
+  "alt": "Linker (computing)",
+  "credit": "Wikimedia / Wikipedia (Linker (computing))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Linker_(computing)"
+ },
+ "v3:modern cmake target dependencies": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cmake_with_Clang_screenshot.png",
+  "alt": "CMake",
+  "credit": "Wikimedia / Wikipedia (CMake)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/CMake"
+ },
+ "v3:ninja build system graph": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/vi/thumb/a/aa/Microsoft_Copilot_Icon.svg/960px-Microsoft_Copilot_Icon.svg.png",
+  "alt": "Microsoft Copilot",
+  "credit": "Wikimedia / Wikipedia (Microsoft Copilot)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Microsoft_Copilot"
+ },
+ "v3:sanitizer memory error report": null,
+ "v3:twos complement binary representation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bire_tumleyen_4_bit_tr.svg/960px-Bire_tumleyen_4_bit_tr.svg.png",
+  "alt": "Bire tumleyen 4 bit tr",
+  "credit": "Wikimedia Commons (Bire tumleyen 4 bit tr · Oğuz Ergin)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bire_tumleyen_4_bit_tr.svg"
+ },
+ "v3:signed integer overflow compiler optimization": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Odometer_rollover.jpg",
+  "alt": "Integer overflow",
+  "credit": "Wikimedia / Wikipedia (Integer overflow)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Integer_overflow"
+ },
+ "v3:integer data types width diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Climate_diagram_of_Paris_40750_bp_1.svg/960px-Climate_diagram_of_Paris_40750_bp_1.svg.png",
+  "alt": "Climate diagram of Paris 40750 bp 1",
+  "credit": "Wikimedia Commons (Climate diagram of Paris 40750 bp 1 · Merikanto)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Climate_diagram_of_Paris_40750_bp_1.svg"
+ },
+ "v3:brace initialization cpp narrowing conversion": null,
+ "v3:signed unsigned integer comparison mismatch": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/C1stEdition.svg/960px-C1stEdition.svg.png",
+  "alt": "C (programming language)",
+  "credit": "Wikimedia / Wikipedia (C (programming language))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/C_(programming_language)"
+ },
+ "v3:cpp type deduction auto initializer list": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/C%2B%2B_empty_class.png/960px-C%2B%2B_empty_class.png",
+  "alt": "C++ syntax",
+  "credit": "Wikimedia / Wikipedia (C++ syntax)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/C%2B%2B_syntax"
+ },
+ "v3:ieee 754 floating point representation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/IEEE_754_relative_precision.svg/960px-IEEE_754_relative_precision.svg.png",
+  "alt": "IEEE 754 relative precision",
+  "credit": "Wikimedia Commons (IEEE 754 relative precision · Edgar Bonet)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:IEEE_754_relative_precision.svg"
+ },
+ "v3:floating point precision epsilon comparison": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Z3_Deutsches_Museum.JPG/960px-Z3_Deutsches_Museum.JPG",
+  "alt": "Floating-point arithmetic",
+  "credit": "Wikimedia / Wikipedia (Floating-point arithmetic)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Floating-point_arithmetic"
+ },
+ "v3:nan and infinity ieee 754": null,
+ "v3:bitwise mask packing diagram": null,
+ "v3:network packet header fields": null,
+ "v3:cpu shift register logic": null,
+ "v3:finite state machine diagram": null,
+ "v3:scoped enumeration c++ type safety": null,
+ "v3:control flow switch fallthrough diagram": null,
+ "v3:constexpr function compile time evaluation": null,
+ "v3:function overloading resolution rules cpp": null,
+ "v3:tail recursion call stack optimization": null,
+ "v3:cmake build pipeline diagram": null,
+ "v3:binary bitwise operations representation": null,
+ "v3:c++ compiler warning flags architecture": null,
+ "v3:process virtual memory layout segments diagram": null,
+ "v3:x86 64 stack frame rsp rbp diagram": null,
+ "v3:stack overflow recursion call stack diagram": null,
+ "v3:memory alignment struct padding": null,
+ "v3:struct field layout offsetof": null,
+ "v3:cpu cache line alignment": null,
+ "v3:cpp pointer memory address diagram": null,
+ "v3:pointer arithmetic array offset diagram": null,
+ "v3:const pointer vs pointer to const": null,
+ "v3:x86-64 calling convention registers diagram": null,
+ "v3:c++ reference vs pointer memory layout": null,
+ "v3:std::string view memory layout diagram": null,
+ "v3:std vector reallocation diagram": null,
+ "v3:stack vs heap memory layout": null,
+ "v3:dangling pointer use after free": null,
+ "v3:std span memory layout": null,
+ "v3:array decay pointer size": null,
+ "v3:sliding window signal processing": null,
+ "v3:std string view memory layout": null,
+ "v3:short string optimization heap buffer": null,
+ "v3:zero copy string parsing slice": null,
+ "v3:hardware watchpoint memory debugger": null,
+ "v3:call stack backtrace frame inspection": null,
+ "v3:cpu debug registers stack frame": null,
+ "v3:addresssanitizer shadow memory redzone diagram": null,
+ "v3:undefinedbehaviorsanitizer shift overflow detection": null,
+ "v3:memory sanitizer quarantine use after free": null,
+ "v3:dangling string view lifetime": null,
+ "v3:temporary object lifetime diagram": null,
+ "v3:stack frame memory layout": null,
+ "v3:memory layout stack heap diagram": null,
+ "v3:std span string view non owning pointer size": null,
+ "v3:address sanitizer shadow memory diagram": null,
+ "v3:member initializer list cpp": null,
+ "v3:explicit constructor implicit conversion cpp": null,
+ "v3:class invariant object lifecycle diagram": null,
+ "v3:raii resource acquisition initialization cpp": null,
+ "v3:stack unwinding deterministic destructor diagram": null,
+ "v3:unique ownership file handle wrapper": null,
+ "v3:lvalue prvalue xvalue diagram": null,
+ "v3:move constructor pointer stealing": null,
+ "v3:cpp rvalue reference lifetime": null,
+ "v3:rule of five cpp": null,
+ "v3:small string optimization memory layout": null,
+ "v3:copy and swap idiom cpp": null,
+ "v3:rule of zero c++ idiom": null,
+ "v3:std::move if noexcept vector reallocation": null,
+ "v3:noexcept move constructor c++": null,
+ "v3:guaranteed copy elision c++17": null,
+ "v3:named return value optimization nrvo": null,
+ "v3:pessimizing move compiler warning c++": null,
+ "v3:cpp20 spaceship operator comparison": null,
+ "v3:hidden friend operator overloading cpp": null,
+ "v3:semantic versioning semver numbers": null,
+ "v3:c++ lambda closure struct operator()": null,
+ "v3:c++ init capture move semantics memory": null,
+ "v3:std sort custom comparator predicate c++": null,
+ "v3:cpp move semantics rvalue reference": null,
+ "v3:raii resource acquisition is initialization": null,
+ "v3:cpp copy elision return value optimization": null,
+ "v3:unique ptr ownership diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pointers.svg/960px-Pointers.svg.png",
+  "alt": "Pointer (computer programming)",
+  "credit": "Wikimedia / Wikipedia (Pointer (computer programming))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Pointer_(computer_programming)"
+ },
+ "v3:pimpl idiom compilation firewall": null,
+ "v3:raii resource management c++": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Polygonum_oxyspermum_subsp._raii_herbarium_%2801%29.jpg/960px-Polygonum_oxyspermum_subsp._raii_herbarium_%2801%29.jpg",
+  "alt": "Polygonum oxyspermum subsp. raii herbarium (01)",
+  "credit": "Wikimedia Commons (Polygonum oxyspermum subsp. raii herbarium (01) · Rolf Wisskirchen, 1929 Herbarium Hamburg. R. Wißkirchen (spe)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Polygonum_oxyspermum_subsp._raii_herbarium_(01).jpg"
+ },
+ "v3:shared ptr control block memory": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shared_memory.svg/960px-Shared_memory.svg.png",
+  "alt": "Shared memory",
+  "credit": "Wikimedia / Wikipedia (Shared memory)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Shared_memory"
+ },
+ "v3:weak ptr cyclic reference breaker": null,
+ "v3:atomic reference counting diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Caesium_clock_block.svg/960px-Caesium_clock_block.svg.png",
+  "alt": "Atomic clock",
+  "credit": "Wikimedia / Wikipedia (Atomic clock)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Atomic_clock"
+ },
+ "v3:virtual table vptr diagram": null,
+ "v3:c++ virtual destructor memory layout": null,
+ "v3:polymorphism vtable inheritance c++": null,
+ "v3:tagged union memory layout diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/960px-Tux.svg.png",
+  "alt": "Linux kernel",
+  "credit": "Wikimedia / Wikipedia (Linux kernel)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Linux_kernel"
+ },
+ "v3:abstract syntax tree expression diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Syntax_tree_of_arithmetic_expression_wrt_Chomsky_normal_form_grammar.gif/960px-Syntax_tree_of_arithmetic_expression_wrt_Chomsky_normal_form_grammar.gif",
+  "alt": "Syntax tree of arithmetic expression wrt Chomsky normal form grammar",
+  "credit": "Wikimedia Commons (Syntax tree of arithmetic expression wrt Chomsky normal form grammar · Jochen Burghardt)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Syntax_tree_of_arithmetic_expression_wrt_Chomsky_normal_form_grammar.gif"
+ },
+ "v3:finite state machine transition diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/State_diagram_3_state_busy_beaver_2B.svg/960px-State_diagram_3_state_busy_beaver_2B.svg.png",
+  "alt": "State diagram 3 state busy beaver 2B",
+  "credit": "Wikimedia Commons (State diagram 3 state busy beaver 2B · Diego Queiroz)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:State_diagram_3_state_busy_beaver_2B.svg"
+ },
+ "v3:object slicing cpp memory layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/C%2B%2B_empty_class.png/960px-C%2B%2B_empty_class.png",
+  "alt": "C++ syntax",
+  "credit": "Wikimedia / Wikipedia (C++ syntax)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/C%2B%2B_syntax"
+ },
+ "v3:name hiding inheritance cpp diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/C%2B%2B_empty_class.png/960px-C%2B%2B_empty_class.png",
+  "alt": "C++ syntax",
+  "credit": "Wikimedia / Wikipedia (C++ syntax)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/C%2B%2B_syntax"
+ },
+ "v3:composition over inheritance software design": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/UML_diagram_of_composition_over_inheritance.svg/960px-UML_diagram_of_composition_over_inheritance.svg.png",
+  "alt": "UML diagram of composition over inheritance",
+  "credit": "Wikimedia Commons (UML diagram of composition over inheritance · Sae1962)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:UML_diagram_of_composition_over_inheritance.svg"
+ },
+ "v3:c++ exception handling stack unwinding": null,
+ "v3:dwarf call frame unwind table": null,
+ "v3:raii copy and swap idiom": null,
+ "v3:little endian binary file format": null,
+ "v3:filesystem directory tree traversal diagram": null,
+ "v3:struct memory alignment padding bytes": null,
+ "v3:cmake ctest unit testing workflow": null,
+ "v3:boundary value analysis software testing": null,
+ "v3:address sanitizer memory error detection": null,
+ "v3:smart pointers memory diagram c++": null,
+ "v3:tagged union variant data structure diagram": null,
+ "v3:binary file format endianness layout diagram": null,
+ "v3:placement new construct at": null,
+ "v3:raw aligned memory allocation": null,
+ "v3:cpp object lifetime diagram": null,
+ "v3:dynamic array geometric growth reallocation": null,
+ "v3:strong exception safety move if noexcept diagram": null,
+ "v3:vector middle erase element shift": null,
+ "v3:bump allocator memory layout diagram": null,
+ "v3:memory alignment padding offset diagram": null,
+ "v3:arena memory allocation stack pointer": null,
+ "v3:embedded freelist memory pool": null,
+ "v3:fixed size object pool": null,
+ "v3:slab allocation memory blocks": null,
+ "v3:intrusive doubly linked list diagram": null,
+ "v3:linux kernel list head memory layout": null,
+ "v3:lru cache doubly linked list structure": null,
+ "v3:circular ring buffer diagram": null,
+ "v3:bitwise and mask power of two": null,
+ "v3:audio stream ring buffer diagram": null,
+ "v3:hash table collision avalanche effect": null,
+ "v3:murmurhash fnv1a non cryptographic hash": null,
+ "v3:hash collision denial of service attack": null,
+ "v3:linear probing hash table array": null,
+ "v3:robin hood hashing displacement swaps": null,
+ "v3:backward shift deletion open addressing": null,
+ "v3:array binary heap representation": null,
+ "v3:binary min heap sift down": null,
+ "v3:floyd heap construction algorithm": null,
+ "v3:radix tree compressed trie diagram": null,
+ "v3:url prefix routing lookup tree": null,
+ "v3:arena memory allocator contiguous buffer": null,
+ "v3:database slotted page layout": null,
+ "v3:variable length record storage": null,
+ "v3:b tree leaf node page": null,
+ "v3:b+ tree node split": null,
+ "v3:cache friendly search tree": null,
+ "v3:b+ tree leaf scan": null,
+ "v3:probabilistic bloom filter bit array": null,
+ "v3:kirsch mitzenmacher double hashing formula": null,
+ "v3:bit vector uint64 mask operation": null,
+ "v3:leb128 varint encoding diagram": null,
+ "v3:zigzag signed integer bit shifting": null,
+ "v3:protocol buffers varint binary encoding": null,
+ "v3:unaligned pointer memory access": null,
+ "v3:object lifetime placement new launder": null,
+ "v3:exception safety constructor rollback diagram": null,
+ "v3:heap memory allocation profiling diagram": null,
+ "v3:arena allocator memory layout diagram": null,
+ "v3:hash table cache locality benchmark": null,
+ "v3:zero copy string view memory": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Palque_in_memory_of_surveyors_near_Pune_Zero_Stone.jpg/960px-Palque_in_memory_of_surveyors_near_Pune_Zero_Stone.jpg",
+  "alt": "Palque in memory of surveyors near Pune Zero Stone",
+  "credit": "Wikimedia Commons (Palque in memory of surveyors near Pune Zero Stone · DesiBoy101)",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Palque_in_memory_of_surveyors_near_Pune_Zero_Stone.jpg"
+ },
+ "v3:command line repl parser architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Linux_command-line._Bash._GNOME_Terminal._screenshot.png/960px-Linux_command-line._Bash._GNOME_Terminal._screenshot.png",
+  "alt": "Command-line interface",
+  "credit": "Wikimedia / Wikipedia (Command-line interface)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Command-line_interface"
+ },
+ "v3:abstract syntax tree parse tree": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Python_add5_parse.png",
+  "alt": "Python add5 parse",
+  "credit": "Wikimedia Commons (Python add5 parse · Lulu of the Lotus-Eaters at English Wikipedia)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Python_add5_parse.png"
+ },
+ "v3:result monad error handling diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/A_history_of_Chinese_literature_-_Giles.djvu/page1-960px-A_history_of_Chinese_literature_-_Giles.djvu.jpg",
+  "alt": "A history of Chinese literature - Giles",
+  "credit": "Wikimedia Commons (A history of Chinese literature - Giles · Herbert Giles)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_history_of_Chinese_literature_-_Giles.djvu"
+ },
+ "v3:disk corruption error code flow": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/POST_of_ASUS_P5KPL_on_SyncMaster_740N_20081006.jpg/960px-POST_of_ASUS_P5KPL_on_SyncMaster_740N_20081006.jpg",
+  "alt": "Power-on self-test",
+  "credit": "Wikimedia / Wikipedia (Power-on self-test)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Power-on_self-test"
+ },
+ "v3:linux page cache fsync diagram": null,
+ "v3:write ahead log crash recovery diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Groussbus_Wal_map.svg/960px-Groussbus_Wal_map.svg.png",
+  "alt": "Groussbus Wal map",
+  "credit": "Wikimedia Commons (Groussbus Wal map · Procrastineur49)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Groussbus_Wal_map.svg"
+ },
+ "v3:atomic file rename tmpfsync diagram": null,
+ "v3:b+ tree index structure diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/D%C3%BClmen%2C_Buldern%2C_Schloss_Buldern_--_2015_--_0040-4.jpg/960px-D%C3%BClmen%2C_Buldern%2C_Schloss_Buldern_--_2015_--_0040-4.jpg",
+  "alt": "Dülmen, Buldern, Schloss Buldern -- 2015 -- 0040-4",
+  "credit": "Wikimedia Commons (Dülmen, Buldern, Schloss Buldern -- 2015 -- 0040-4 · Dietmar Rabich)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Buldern,_Schloss_Buldern_--_2015_--_0040-4.jpg"
+ },
+ "v3:write ahead log database architecture": null,
+ "v3:hash table open addressing collision diagram": null,
+ "v3:write ahead log diagram": null,
+ "v3:cyclic redundancy check crc32 diagram": null,
+ "v3:variable length quantity varint encoding": null,
+ "v3:memory arena allocator diagram": null,
+ "v3:b plus tree index structure": null,
+ "v3:hash table open addressing robin hood": null,
+ "v3:slotted page layout": null,
+ "v3:sparse index sorted blocks": null,
+ "v3:memtable flush segment file": null,
+ "v3:bloom filter bit array diagram": null,
+ "v3:lru cache doubly linked list hash map": null,
+ "v3:lsm tree read path block cache": null,
+ "v3:k way merge sort heap": null,
+ "v3:lsm compaction tombstone removal": null,
+ "v3:min heap priority queue": null,
+ "v3:atomic write batch log": null,
+ "v3:range iterator merge scan": null,
+ "v3:write ahead log commit": null,
+ "v3:write ahead log crash recovery": null,
+ "v3:crc32 checksum data integrity diagram": null,
+ "v3:storage engine disk corruption audit": null,
+ "v3:cmake modern target dependency graph": null,
+ "v3:addresssanitizer memory error detection workflow": null,
+ "v3:storage engine benchmark throughput architecture": null,
+ "v3:template instantiation two phase lookup": null,
+ "v3:class template argument deduction guides": null,
+ "v3:ring buffer span memory layout": null,
+ "v3:c++ template partial specialization": null,
+ "v3:type traits customization diagram": null,
+ "v3:memory layout pointer integer serialization": null,
+ "v3:c++ auto type deduction": null,
+ "v3:decltype auto return type": null,
+ "v3:c++ value categories lvalue prvalue": null,
+ "v3:forwarding reference cpp diagram": null,
+ "v3:reference collapsing rules cpp": null,
+ "v3:lvalue rvalue reference cpp": null,
+ "v3:variadic parameter packs pack expansion": null,
+ "v3:cpp17 fold expressions left right": null,
+ "v3:binary logger endianness memory layout": null,
+ "v3:tuple index sequence compile loop": null,
+ "v3:variadic parameter pack expansion cpp": null,
+ "v3:serialization pipeline data flow diagram": null,
+ "v3:cpp20 structural nttp diagram": null,
+ "v3:compile time string literal cpp": null,
+ "v3:si units dimensional analysis diagram": null,
+ "v3:trivially copyable bitwise memcpy diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Nvidia_CUDA_Logo.jpg",
+  "alt": "CUDA",
+  "credit": "Wikimedia / Wikipedia (CUDA)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/CUDA"
+ },
+ "v3:c++ template substitution sfinae pipeline": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/C%2B%2B_empty_class.png/960px-C%2B%2B_empty_class.png",
+  "alt": "C++ syntax",
+  "credit": "Wikimedia / Wikipedia (C++ syntax)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/C%2B%2B_syntax"
+ },
+ "v3:c++20 concepts template constraint diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Concepts_for_detection_of_extraterrestrial_life.djvu/page1-960px-Concepts_for_detection_of_extraterrestrial_life.djvu.jpg",
+  "alt": "Concepts for detection of extraterrestrial life",
+  "credit": "Wikimedia Commons (Concepts for detection of extraterrestrial life · Quimby, Freeman Henry, 1915-)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Concepts_for_detection_of_extraterrestrial_life.djvu"
+ },
+ "v3:cpp20 requires expression": null,
+ "v3:concept subsumption order": null,
+ "v3:template overload resolution": null,
+ "v3:variadic templates fold expressions": null,
+ "v3:c++20 concepts constraints diagram": null,
+ "v3:static type checking compiler": null,
+ "v3:compile time branching diagram": null,
+ "v3:std memcpy memory layout": null,
+ "v3:trivially copyable object layout": null,
+ "v3:constexpr transient allocation diagram": null,
+ "v3:consteval immediate function evaluation": null,
+ "v3:constinit static initialization order": null,
+ "v3:crtp static polymorphism c++": null,
+ "v3:c++23 deducing this feature": null,
+ "v3:explicit object parameter c++": null,
+ "v3:type erasure idiom c++": null,
+ "v3:small buffer optimization layout": null,
+ "v3:move only function c++23": null,
+ "v3:template code bloat diagram": null,
+ "v3:explicit template instantiation extern template": null,
+ "v3:object file symbol size nm": null,
+ "v3:red black tree memory layout": null,
+ "v3:contiguous array cpu cache locality": null,
+ "v3:hash table bucket array structure": null,
+ "v3:quickselect partition algorithm diagram": null,
+ "v3:lower bound binary search sorted array": null,
+ "v3:parallel reduction vectorization execution policy": null,
+ "v3:monotonic buffer allocator stack diagram": null,
+ "v3:memory pool allocator block layout": null,
+ "v3:bump pointer arena memory allocation": null,
+ "v3:cpp20 iterator sentinel diagram": null,
+ "v3:contiguous iterator memory layout diagram": null,
+ "v3:bidirectional iterator doubly linked list diagram": null,
+ "v3:c++20 concepts template metaprogramming": null,
+ "v3:memory pool allocator cache locality": null,
+ "v3:x86 assembly instruction pipeline": null,
+ "v3:std ranges projections algorithm": null,
+ "v3:dangling iterator temporary range": null,
+ "v3:pointer memory address lifetime": null,
+ "v3:cpp23 std ranges views pipeline": null,
+ "v3:sliding window time series analysis": null,
+ "v3:lazy evaluation pull iterator stream": null,
+ "v3:c++23 ranges pipe operator pipeline": null,
+ "v3:lazy evaluation sliding window stream": null,
+ "v3:data pipeline architecture flow diagram": null,
+ "v3:cpp23 std expected monadic error": null,
+ "v3:monadic operators railway oriented programming": null,
+ "v3:cpp23 standard library features overview": null,
+ "v3:row major column major memory": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Spatial_locality_row_column_traversal_tr.gif",
+  "alt": "Spatial locality row column traversal tr",
+  "credit": "Wikimedia Commons (Spatial locality row column traversal tr · Oğuz Ergin)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Spatial_locality_row_column_traversal_tr.gif"
+ },
+ "v3:matrix multiplication blocking cache diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Transformer%2C_full_architecture.png/960px-Transformer%2C_full_architecture.png",
+  "alt": "Transformer (deep learning)",
+  "credit": "Wikimedia / Wikipedia (Transformer (deep learning))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+ },
+ "v3:multidimensional array stride memory layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Row_and_column_major_order.svg/960px-Row_and_column_major_order.svg.png",
+  "alt": "Row- and column-major order",
+  "credit": "Wikimedia / Wikipedia (Row- and column-major order)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Row-_and_column-major_order"
+ },
+ "v3:c++ std::format formatter architecture diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/1553_fig_1.jpg",
+  "alt": "1553 fig 1",
+  "credit": "Wikimedia Commons (1553 fig 1 · US Government)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1553_fig_1.jpg"
+ },
+ "v3:utf-8 unicode terminal rendering pipeline": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Powershell_128.svg/960px-Powershell_128.svg.png",
+  "alt": "PowerShell",
+  "credit": "Wikimedia / Wikipedia (PowerShell)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/PowerShell"
+ },
+ "v3:ascii table formatting column alignment": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wikipedia_favicon_hexdump.svg/960px-Wikipedia_favicon_hexdump.svg.png",
+  "alt": "Hex dump",
+  "credit": "Wikimedia / Wikipedia (Hex dump)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Hex_dump"
+ },
+ "v3:monotonic clock vs wall clock": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Saint_Theresa_of_Avila_%28Gilman_1889%29.djvu/page1-960px-Saint_Theresa_of_Avila_%28Gilman_1889%29.djvu.jpg",
+  "alt": "Saint Theresa of Avila (Gilman 1889)",
+  "credit": "Wikimedia Commons (Saint Theresa of Avila (Gilman 1889) · Mary Rebecca Gilman)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Theresa_of_Avila_(Gilman_1889).djvu"
+ },
+ "v3:time zone conversion utc offset": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/North_American_Time_Zones.png/960px-North_American_Time_Zones.png",
+  "alt": "Mountain Time Zone",
+  "credit": "Wikimedia / Wikipedia (Mountain Time Zone)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Mountain_Time_Zone"
+ },
+ "v3:calendar date time representation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shepheards_Calendar-Crane_1898.djvu/page1-960px-Shepheards_Calendar-Crane_1898.djvu.jpg",
+  "alt": "Shepheards Calendar-Crane 1898",
+  "credit": "Wikimedia Commons (Shepheards Calendar-Crane 1898 · Edmund Spenser)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Shepheards_Calendar-Crane_1898.djvu"
+ },
+ "v3:filter view begin cache": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/HTTP_logo.svg/960px-HTTP_logo.svg.png",
+  "alt": "HTTP cookie",
+  "credit": "Wikimedia / Wikipedia (HTTP cookie)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/HTTP_cookie"
+ },
+ "v3:dangling reference lifetime diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/In_The_Cage_%28London%2C_Duckworth%2C_1898%29.djvu/page1-960px-In_The_Cage_%28London%2C_Duckworth%2C_1898%29.djvu.jpg",
+  "alt": "In The Cage (London, Duckworth, 1898)",
+  "credit": "Wikimedia Commons (In The Cage (London, Duckworth, 1898) · Henry James)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:In_The_Cage_(London,_Duckworth,_1898).djvu"
+ },
+ "v3:const iterable views ranges": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Demm_2000_Mandelbrot_set.jpg/960px-Demm_2000_Mandelbrot_set.jpg",
+  "alt": "Demm 2000 Mandelbrot set",
+  "credit": "Wikimedia Commons (Demm 2000 Mandelbrot set · Adam majewski)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Demm_2000_Mandelbrot_set.jpg"
+ },
+ "v3:row major vs column major matrix": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Row_and_column_major_order.svg/960px-Row_and_column_major_order.svg.png",
+  "alt": "Row- and column-major order",
+  "credit": "Wikimedia / Wikipedia (Row- and column-major order)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Row-_and_column-major_order"
+ },
+ "v3:monadic error handling railway pipeline": null,
+ "v3:lazy iterator range pipeline diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Control_room_pt_tupper.jpg/960px-Control_room_pt_tupper.jpg",
+  "alt": "Automation",
+  "credit": "Wikimedia / Wikipedia (Automation)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Automation"
+ },
+ "v3:stackless coroutine state machine": null,
+ "v3:coroutine frame heap layout": null,
+ "v3:stackful fiber vs stackless coroutine": null,
+ "v3:co yield generator diagram": null,
+ "v3:cpp23 std generator coroutine": null,
+ "v3:recursive tree traversal generator": null,
+ "v3:coroutine symmetric transfer diagram": null,
+ "v3:stack frame call stack diagram": null,
+ "v3:state machine diagram programming": null,
+ "v3:coroutine frame heap elision": null,
+ "v3:when all parallel task synchronization": null,
+ "v3:arena memory pool allocator": null,
+ "v3:dangling pointer memory lifetime diagram": null,
+ "v3:heap use after free sanitizer diagram": null,
+ "v3:stack frame memory layout diagram": null,
+ "v3:cpp20 module partitions architecture": null,
+ "v3:c++20 binary module interface": null,
+ "v3:header include vs c++ module": null,
+ "v3:global module fragment cpp20": null,
+ "v3:incremental module migration architecture": null,
+ "v3:cpp20 module interface unit compilation": null,
+ "v3:directed acyclic graph pipeline": null,
+ "v3:sender receiver execution model": null,
+ "v3:parallel task synchronization graph": null,
+ "v3:c++26 static reflection operator": null,
+ "v3:std inplace vector memory layout": null,
+ "v3:programming by contracts preconditions postconditions": null,
+ "v3:coroutines symmetric transfer diagram": null,
+ "v3:cpp20 modules architecture diagram": null,
+ "v3:senders receivers execution graph cpp26": null,
+ "v3:policy based design cpp": null,
+ "v3:cpp20 concepts template constraints": null,
+ "v3:lru cache data structure": null,
+ "v3:phantom types compile time safety": null,
+ "v3:strong types wrapper zero overhead": null,
+ "v3:type safe sql query builder": null,
+ "v3:expression templates syntax tree": null,
+ "v3:vector loop fusion evaluation": null,
+ "v3:eigen expression tree representation": null,
+ "v3:customization point object cpp": null,
+ "v3:argument dependent lookup adl cpp": null,
+ "v3:tag invoke customization cpp": null,
+ "v3:typestate pattern finite state machine": null,
+ "v3:tagged union sum type diagram": null,
+ "v3:network connection state machine": null,
+ "v3:perfect hash table collision": null,
+ "v3:compile time hash function": null,
+ "v3:hash table bucket mapping": null,
+ "v3:structure of arrays memory layout": null,
+ "v3:cache line spatial locality vectorization": null,
+ "v3:c++ variadic template proxy reference": null,
+ "v3:recursive descent parser expression tree": null,
+ "v3:parser combinator abstract syntax tree": null,
+ "v3:abstract syntax tree evaluation": null,
+ "v3:small buffer optimization": null,
+ "v3:stack heap allocation": null,
+ "v3:contiguous memory layout": null,
+ "v3:parquet bit packing diagram": null,
+ "v3:columnar storage bit width encoding": null,
+ "v3:bitwise integer representation memory": null,
+ "v3:dictionary encoding columnar database": null,
+ "v3:string interning arena memory pool": null,
+ "v3:hash table lookup index array": null,
+ "v3:arrow validity bitmap": null,
+ "v3:bitwise null propagation": null,
+ "v3:columnar memory layout": null,
+ "v3:jump table function pointer dispatch": null,
+ "v3:cpp template metaprogramming index sequence": null,
+ "v3:columnar database execution engine": null,
+ "v3:bounded buffer producer consumer diagram": null,
+ "v3:coroutine suspension state machine diagram": null,
+ "v3:backpressure flow control pipeline diagram": null,
+ "v3:clang ftime trace flamegraph": null,
+ "v3:precompiled headers pch cmake": null,
+ "v3:cpp20 modules compilation model": null,
+ "v3:c++ abi compatibility diagram": null,
+ "v3:shared library symbol versioning diagram": null,
+ "v3:inline namespace c++ version": null,
+ "v3:constexpr compile time runtime evaluation": null,
+ "v3:static assertion compile time error": null,
+ "v3:fuzz testing software verification": null,
+ "v3:dangling pointer lifetime diagram": null,
+ "v3:c++ move semantics reference": null,
+ "v3:perfect forwarding template argument": null,
+ "v3:vectorized query execution pipeline": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pipeline.svg/960px-Pipeline.svg.png",
+  "alt": "Pipeline (Unix)",
+  "credit": "Wikimedia / Wikipedia (Pipeline (Unix))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Pipeline_(Unix)"
+ },
+ "v3:columnar memory layout diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kinkaku-ji_the_Golden_Temple_in_Kyoto_overlooking_the_lake_-_high_rez.JPG/960px-Kinkaku-ji_the_Golden_Temple_in_Kyoto_overlooking_the_lake_-_high_rez.JPG",
+  "alt": "Japanese architecture",
+  "credit": "Wikimedia / Wikipedia (Japanese architecture)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Japanese_architecture"
+ },
+ "v3:cpp20 modules compilation dependency graph": null,
+ "v3:c++20 module partitions dependency graph": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/A_sample_Design_Structure_Matrix_%28DSM%29.svg/960px-A_sample_Design_Structure_Matrix_%28DSM%29.svg.png",
+  "alt": "Design structure matrix",
+  "credit": "Wikimedia / Wikipedia (Design structure matrix)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Design_structure_matrix"
+ },
+ "v3:std::pmr monotonic buffer resource layout": null,
+ "v3:ninja build dag incremental compilation": null,
+ "v3:columnar memory layout arrow diagram": null,
+ "v3:cpu cache hierarchy l1 l2 l3 diagram": null,
+ "v3:bitmap index null values representation diagram": null,
+ "v3:columnar record batch layout": null,
+ "v3:unicode box drawing table": null,
+ "v3:vectorized query execution selection vector": null,
+ "v3:columnar database filter evaluation diagram": null,
+ "v3:lazy expression evaluation pipeline": null,
+ "v3:vectorized query execution group by": null,
+ "v3:cpu cache line memory hierarchy diagram": null,
+ "v3:top n selection heap algorithm": null,
+ "v3:sliding window algorithm data stream": null,
+ "v3:columnar batch execution vectorization": null,
+ "v3:cpp20 coroutine backpressure pipeline": null,
+ "v3:streaming data flow control diagram": null,
+ "v3:bounded ring buffer producer consumer": null,
+ "v3:compile time query plan": null,
+ "v3:c++20 concepts constraint tree": null,
+ "v3:relational query execution pipeline": null,
+ "v3:columnar vs row storage layout": null,
+ "v3:cpu cache line prefetching": null,
+ "v3:c++20 modules architecture diagram": null,
+ "v3:software release packaging pipeline": null,
+ "v3:memory sanitizer stack trace diagram": null,
+ "v3:virtual memory tlb page table diagram": null,
+ "v3:translation lookaside buffer address translation": null,
+ "v3:transparent hugepages 2mb page fault": null,
+ "v3:memory mapped file virtual address space": null,
+ "v3:page cache readahead sequential io": null,
+ "v3:windows createfilemapping mapviewoffile diagram": null,
+ "v3:shared memory ipc process": null,
+ "v3:posix shm open mmap diagram": null,
+ "v3:tcp loopback vs shared memory": null,
+ "v3:cpp20 std jthread lifecycle diagram": null,
+ "v3:cooperative cancellation stop token architecture": null,
+ "v3:thread local storage memory layout": null,
+ "v3:mutex mutual exclusion critical section": null,
+ "v3:shared mutex reader writer lock": null,
+ "v3:condition variable wait predicate": null,
+ "v3:cpp20 barrier synchronization parallel threads": null,
+ "v3:futex fast path atomic wait": null,
+ "v3:counting semaphore concurrency limit diagram": null,
+ "v3:context switch overhead cpu thread": null,
+ "v3:promise future concurrency diagram": null,
+ "v3:thread pool worker threads diagram": null,
+ "v3:work stealing thread pool": null,
+ "v3:double ended queue deque": null,
+ "v3:cpu cache hierarchy diagram": null,
+ "v3:priority inversion semaphore diagram": null,
+ "v3:deadlock livelock concurrency cycle": null,
+ "v3:data race multithreading memory": null,
+ "v3:memory mapped file page cache": null,
+ "v3:work stealing thread pool architecture": null,
+ "v3:thread sanitizer data race detection": null,
+ "v3:mesi cache coherence states diagram": null,
+ "v3:cpu store buffer forwarding architecture": null,
+ "v3:hardware invalidate queue interconnect diagram": null,
+ "v3:lock free atomic compare exchange": null,
+ "v3:x86 lock cmpxchg memory barrier": null,
+ "v3:arm load linked store conditional": null,
+ "v3:atomic memory order relaxed cpp": null,
+ "v3:cache coherence multi core diagram": null,
+ "v3:lock free atomic counter throughput": null,
+ "v3:acquire release memory ordering": null,
+ "v3:x86 tso arm64 weak memory": null,
+ "v3:arm64 ldar stlr instruction": null,
+ "v3:memory barrier cpu pipeline diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/USENIX_%2710_Security_Symposium_Proceedings.djvu/page1-960px-USENIX_%2710_Security_Symposium_Proceedings.djvu.jpg",
+  "alt": "USENIX '10 Security Symposium Proceedings",
+  "credit": "Wikimedia Commons (USENIX '10 Security Symposium Proceedings · USENIX Association)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:USENIX_%2710_Security_Symposium_Proceedings.djvu"
+ },
+ "v3:atomic thread fence memory order": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/RISC-V-logo-square.svg/960px-RISC-V-logo-square.svg.png",
+  "alt": "RISC-V",
+  "credit": "Wikimedia / Wikipedia (RISC-V)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/RISC-V"
+ },
+ "v3:cache coherency mesi store buffer": null,
+ "v3:compare and swap loop": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Linearlizable_Process.svg/960px-Linearlizable_Process.svg.png",
+  "alt": "Linearizability",
+  "credit": "Wikimedia / Wikipedia (Linearizability)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Linearizability"
+ },
+ "v3:test and test and set spinlock": null,
+ "v3:cpu pause instruction cache coherence": null,
+ "v3:sequence lock optimistic concurrency diagram": null,
+ "v3:cpu cache coherence mesi protocol": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Non_Coherent.gif/960px-Non_Coherent.gif",
+  "alt": "Cache coherence",
+  "credit": "Wikimedia / Wikipedia (Cache coherence)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Cache_coherence"
+ },
+ "v3:linux kernel vdsl clock synchronization": null,
+ "v3:lock free ring buffer": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/OLEO_type_4_railway_buffer_1.jpg/960px-OLEO_type_4_railway_buffer_1.jpg",
+  "alt": "Buffer (rail transport)",
+  "credit": "Wikimedia / Wikipedia (Buffer (rail transport))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Buffer_(rail_transport)"
+ },
+ "v3:cpu cache line false sharing": null,
+ "v3:circular buffer producer consumer": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Circular_buffer.svg/960px-Circular_buffer.svg.png",
+  "alt": "Circular buffer",
+  "credit": "Wikimedia / Wikipedia (Circular buffer)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Circular_buffer"
+ },
+ "v3:lock free ring buffer cache line padding": null,
+ "v3:atomic compare exchange cas loop diagram": null,
+ "v3:producer consumer queue memory barrier": null,
+ "v3:lock free stack aba problem": null,
+ "v3:hazard pointers memory reclamation diagram": null,
+ "v3:read copy update rcu diagram": null,
+ "v3:cas failure memory order": null,
+ "v3:false sharing cache line": null,
+ "v3:lock free wait free starvation": null,
+ "v3:cache line false sharing": null,
+ "v3:latency percentile histogram": null,
+ "v3:superscalar out of order cpu": null,
+ "v3:register renaming reorder buffer": null,
+ "v3:instruction level parallelism pipeline": null,
+ "v3:hardware stride prefetcher cache": null,
+ "v3:pointer chasing memory latency": null,
+ "v3:mesi cache coherence protocol diagram": null,
+ "v3:cpu cache line memory hierarchy": null,
+ "v3:multicore processor cache ping pong": null,
+ "v3:array of structs memory layout": null,
+ "v3:aosoa tiled array cache lines": null,
+ "v3:memory hierarchy cache bandwidth pyramid": null,
+ "v3:binary search tree array layout": null,
+ "v3:linked list pointer chasing memory": null,
+ "v3:cpu branch predictor pipeline diagram": null,
+ "v3:conditional move cmov cpu execution": null,
+ "v3:branch misprediction pipeline flush diagram": null,
+ "v3:loop interchange memory access pattern matrix": null,
+ "v3:matrix multiplication cache blocking loop tiling": null,
+ "v3:x86 64 assembly instructions vectorization": null,
+ "v3:arm64 neon simd registers pipeline": null,
+ "v3:compiler optimization function inlining diagram": null,
+ "v3:struct of arrays data layout diagram": null,
+ "v3:eytzinger binary search tree array layout": null,
+ "v3:simd vector registers diagram": null,
+ "v3:memory alignment cache line diagram": null,
+ "v3:compiler optimization pipeline diagram": null,
+ "v3:x86 avx2 vector register lanes": null,
+ "v3:arm neon float32x4 simd lanes": null,
+ "v3:fused multiply add fma pipeline": null,
+ "v3:avx2 simd register comparison": null,
+ "v3:movemask popcount bitmask filter": null,
+ "v3:x86 avx2 blendv conditional select": null,
+ "v3:cpu avx2 vector register diagram": null,
+ "v3:bitmask lookup table computer architecture": null,
+ "v3:text parsing pipeline diagram": null,
+ "v3:fma pipeline latency register unrolling": null,
+ "v3:int8 quantization dot product vector search": null,
+ "v3:avx2 fma execution ports cpu diagram": null,
+ "v3:strict aliasing pointer violation diagram": null,
+ "v3:cpu memory alignment simd vector": null,
+ "v3:cpp20 std bit cast layout": null,
+ "v3:fixed point arithmetic representation": null,
+ "v3:cpu instruction pipeline execution": null,
+ "v3:order book matching engine": null,
+ "v3:numa architecture cpu memory diagram": null,
+ "v3:dpdk kernel bypass network packet flow diagram": null,
+ "v3:rdtsc cycle counter hardware timer": null,
+ "v3:tail latency p9999 percentile distribution": null,
+ "v3:logarithmic histogram bucket structure": null,
+ "v3:instruction cache hierarchy diagram": null,
+ "v3:branch predictor pipeline stall": null,
+ "v3:cpu cache hit miss latency": null,
+ "v3:limit order book price time priority": null,
+ "v3:intrusive doubly linked list node layout": null,
+ "v3:cpu cache line sixty four bytes": null,
+ "v3:binary protocol wire layout": null,
+ "v3:big endian little endian byte swap": null,
+ "v3:network packet buffer parsing": null,
+ "v3:pre-trade risk gate diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg/960px-Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
+  "alt": "Bill Gates",
+  "credit": "Wikimedia / Wikipedia (Bill Gates)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_Gates"
+ },
+ "v3:fat-finger price collar trading": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Made20bacon.png",
+  "alt": "Bacon",
+  "credit": "Wikimedia / Wikipedia (Bacon)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Bacon"
+ },
+ "v3:kill-switch trading architecture flowchart": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NatCopper.jpg/960px-NatCopper.jpg",
+  "alt": "Copper",
+  "credit": "Wikimedia / Wikipedia (Copper)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Copper"
+ },
+ "v3:lock free spsc ring buffer": null,
+ "v3:memory mapped file mmap architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shared_memory.svg/960px-Shared_memory.svg.png",
+  "alt": "Shared memory",
+  "credit": "Wikimedia / Wikipedia (Shared memory)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Shared_memory"
+ },
+ "v3:deterministic event sourcing replay log": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/TestingCup-Polish-Championship-in-Software-Testing-Katowice-2016.jpg/960px-TestingCup-Polish-Championship-in-Software-Testing-Katowice-2016.jpg",
+  "alt": "Software testing",
+  "credit": "Wikimedia / Wikipedia (Software testing)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Software_testing"
+ },
+ "v3:top of book order book": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Order_book_depth_chart.gif",
+  "alt": "Order book",
+  "credit": "Wikimedia / Wikipedia (Order book)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Order_book"
+ },
+ "v3:seqlock shared memory concurrency": null,
+ "v3:limit order book depth": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Order_Book%2C_depth_of_market.jpg",
+  "alt": "Order Book, depth of market",
+  "credit": "Wikimedia Commons (Order Book, depth of market · RuppaZakir)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Order_Book,_depth_of_market.jpg"
+ },
+ "v3:hardware performance monitoring unit counters": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Segaliud_Sabah_Segaliud-SESB-PMU-01.jpg/960px-Segaliud_Sabah_Segaliud-SESB-PMU-01.jpg",
+  "alt": "Segaliud Sabah Segaliud-SESB-PMU-01",
+  "credit": "Wikimedia Commons (Segaliud Sabah Segaliud-SESB-PMU-01 · CEphoto, Uwe Aranas)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Segaliud_Sabah_Segaliud-SESB-PMU-01.jpg"
+ },
+ "v3:cpu cache hierarchy l1 l2 l3": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg/960px-Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg.png",
+  "alt": "Cok cekirdekli islemcide onbellek hiyerarsisi tr",
+  "credit": "Wikimedia Commons (Cok cekirdekli islemcide onbellek hiyerarsisi tr · Oğuz Ergin)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg"
+ },
+ "v3:out of order cpu pipeline branch predictor": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pipeline%2C_4_stage.svg/960px-Pipeline%2C_4_stage.svg.png",
+  "alt": "Branch predictor",
+  "credit": "Wikimedia / Wikipedia (Branch predictor)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Branch_predictor"
+ },
+ "v3:limit order book matching engine": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe%2C_1912.djvu/page1-960px-Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe%2C_1912.djvu.jpg",
+  "alt": "Diesel - The Present Status of The Diesel Engine in Europe, 1912",
+  "credit": "Wikimedia Commons (Diesel - The Present Status of The Diesel Engine in Europe, 1912 · Rudolf Diesel (1858–1913))",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe,_1912.djvu"
+ },
+ "v3:fill or kill order execution": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Front_of_Brussels_Stock_Exchange_2023_cropped.jpg/960px-Front_of_Brussels_Stock_Exchange_2023_cropped.jpg",
+  "alt": "Order (exchange)",
+  "credit": "Wikimedia / Wikipedia (Order (exchange))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Order_(exchange)"
+ },
+ "v3:self trade prevention matching engine": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ford_8N.jpg/960px-Ford_8N.jpg",
+  "alt": "Tractor",
+  "credit": "Wikimedia / Wikipedia (Tractor)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Tractor"
+ },
+ "v3:shared nothing architecture diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ambigram_Nothing_written.jpg/960px-Ambigram_Nothing_written.jpg",
+  "alt": "Ambigram Nothing written",
+  "credit": "Wikimedia Commons (Ambigram Nothing written · Basile Morin)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ambigram_Nothing_written.jpg"
+ },
+ "v3:cpu cache hierarchy l1 l2": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Onbellek_erisim_sureleri_Pentium_M_tr.svg/960px-Onbellek_erisim_sureleri_Pentium_M_tr.svg.png",
+  "alt": "Onbellek erisim sureleri Pentium M tr",
+  "credit": "Wikimedia Commons (Onbellek erisim sureleri Pentium M tr · Oğuz Ergin)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Onbellek_erisim_sureleri_Pentium_M_tr.svg"
+ },
+ "v3:single producer single consumer ring": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/960px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
+  "alt": "Michael Jackson",
+  "credit": "Wikimedia / Wikipedia (Michael Jackson)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Michael_Jackson"
+ },
+ "v3:hawkes process point process": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Late_Iron_Age_brooch_of_Hawkes_and_Hull_Group_L_%28FindID_558449%29.jpg/960px-Late_Iron_Age_brooch_of_Hawkes_and_Hull_Group_L_%28FindID_558449%29.jpg",
+  "alt": "Late Iron Age brooch of Hawkes and Hull Group L (FindID 558449)",
+  "credit": "Wikimedia Commons (Late Iron Age brooch of Hawkes and Hull Group L (FindID 558449) · Winchester Museums Service, Katie Hinds, 2013-05-02 12:33:26)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Late_Iron_Age_brooch_of_Hawkes_and_Hull_Group_L_(FindID_558449).jpg"
+ },
+ "v3:poisson arrival distribution queue": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mm1_queue.svg/960px-Mm1_queue.svg.png",
+  "alt": "M/M/1 queue",
+  "credit": "Wikimedia / Wikipedia (M/M/1 queue)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/M/M/1_queue"
+ },
+ "v3:order book burst traffic": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ladys_Book-V13.djvu/page1-960px-Ladys_Book-V13.djvu.jpg",
+  "alt": "Ladys Book-V13",
+  "credit": "Wikimedia Commons (Ladys Book-V13)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ladys_Book-V13.djvu"
+ },
+ "v3:tail latency jitter hotpath": null,
+ "v3:cpu frequency scaling cstate latency": null,
+ "v3:page fault memory allocation stall": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png",
+  "alt": "Operating system",
+  "credit": "Wikimedia / Wikipedia (Operating system)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Operating_system"
+ },
+ "v3:ring buffer circular queue diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ring_buffer_LT.svg/960px-Ring_buffer_LT.svg.png",
+  "alt": "Ring buffer LT",
+  "credit": "Wikimedia Commons (Ring buffer LT · Sven, derivative work: Wagaf-d)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ring_buffer_LT.svg"
+ },
+ "v3:simd vector processing lanes diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/SIMD_paralel_toplama_tr.svg/960px-SIMD_paralel_toplama_tr.svg.png",
+  "alt": "SIMD paralel toplama tr",
+  "credit": "Wikimedia Commons (SIMD paralel toplama tr · Oğuz Ergin . İlk sürüm OpenAI Codex yardımıyla, 12 Eylül 202)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:SIMD_paralel_toplama_tr.svg"
+ },
+ "v3:vwap volume weighted average price chart": null,
+ "v3:spsc queue memory architecture": null,
+ "v3:event sourcing deterministic replay": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Winpdb-1.3.6.png/960px-Winpdb-1.3.6.png",
+  "alt": "Debugger",
+  "credit": "Wikimedia / Wikipedia (Debugger)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Debugger"
+ },
+ "v3:hash chain state verification": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cryptographic_Hash_Function.svg/960px-Cryptographic_Hash_Function.svg.png",
+  "alt": "Cryptographic hash function",
+  "credit": "Wikimedia / Wikipedia (Cryptographic hash function)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+ },
+ "v3:simd vector processing diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/SIMD_paralel_toplama_tr.svg/960px-SIMD_paralel_toplama_tr.svg.png",
+  "alt": "SIMD paralel toplama tr",
+  "credit": "Wikimedia Commons (SIMD paralel toplama tr · Oğuz Ergin . İlk sürüm OpenAI Codex yardımıyla, 12 Eylül 202)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:SIMD_paralel_toplama_tr.svg"
+ },
+ "v3:order book matching engine architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Vitruvius_the_Ten_Books_on_Architecture.djvu/page1-960px-Vitruvius_the_Ten_Books_on_Architecture.djvu.jpg",
+  "alt": "Vitruvius the Ten Books on Architecture",
+  "credit": "Wikimedia Commons (Vitruvius the Ten Books on Architecture · Vitruvius Pollio)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vitruvius_the_Ten_Books_on_Architecture.djvu"
+ },
+ "v3:slab allocator memory pool": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png",
+  "alt": "Memory management",
+  "credit": "Wikimedia / Wikipedia (Memory management)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Memory_management"
+ },
+ "v3:fixed point number representation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Z3_Deutsches_Museum.JPG/960px-Z3_Deutsches_Museum.JPG",
+  "alt": "Floating-point arithmetic",
+  "credit": "Wikimedia / Wikipedia (Floating-point arithmetic)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Floating-point_arithmetic"
+ },
+ "v3:intrusive doubly linked list memory pool": null,
+ "v3:cpu cache line flat hash table": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MC68451_p1160081.jpg/960px-MC68451_p1160081.jpg",
+  "alt": "Memory management unit",
+  "credit": "Wikimedia / Wikipedia (Memory management unit)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Memory_management_unit"
+ },
+ "v3:limit order book matching engine diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe%2C_1912.djvu/page1-960px-Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe%2C_1912.djvu.jpg",
+  "alt": "Diesel - The Present Status of The Diesel Engine in Europe, 1912",
+  "credit": "Wikimedia Commons (Diesel - The Present Status of The Diesel Engine in Europe, 1912 · Rudolf Diesel (1858–1913))",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe,_1912.djvu"
+ },
+ "v3:order execution risk management trading system": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/960px-Flag_of_the_United_States.svg.png",
+  "alt": "Hoa Kỳ",
+  "credit": "Wikimedia / Wikipedia (Hoa Kỳ)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Hoa_K%E1%BB%B3"
+ },
+ "v3:cpu branch prediction pipeline architecture diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/USENIX_%2710_Security_Symposium_Proceedings.djvu/page1-960px-USENIX_%2710_Security_Symposium_Proceedings.djvu.jpg",
+  "alt": "USENIX '10 Security Symposium Proceedings",
+  "credit": "Wikimedia Commons (USENIX '10 Security Symposium Proceedings · USENIX Association)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:USENIX_%2710_Security_Symposium_Proceedings.djvu"
+ },
+ "v3:binary network protocol packet layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Internet_map_1024_-_transparent%2C_inverted.png/960px-Internet_map_1024_-_transparent%2C_inverted.png",
+  "alt": "History of the internet",
+  "credit": "Wikimedia / Wikipedia (History of the internet)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/History_of_the_internet"
+ },
+ "v3:memory alignment endianness buffer": null,
+ "v3:memory mapped file journal": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sony_Memory_Stick_Micro_M2_-_1GB-0423.jpg/960px-Sony_Memory_Stick_Micro_M2_-_1GB-0423.jpg",
+  "alt": "Sony Memory Stick Micro M2 - 1GB-0423",
+  "credit": "Wikimedia Commons (Sony Memory Stick Micro M2 - 1GB-0423 · Raimond Spekking)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sony_Memory_Stick_Micro_M2_-_1GB-0423.jpg"
+ },
+ "v3:seqlock lock free concurrency": null,
+ "v3:simd avx2 neon registers": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SIMD2.svg/960px-SIMD2.svg.png",
+  "alt": "Single instruction, multiple data",
+  "credit": "Wikimedia / Wikipedia (Single instruction, multiple data)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"
+ },
+ "v3:order book market depth": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Order_book_depth_chart.gif",
+  "alt": "Order book depth chart",
+  "credit": "Wikimedia Commons (Order book depth chart · Kjerish)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Order_book_depth_chart.gif"
+ },
+ "v3:cpu numa cores cache architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/HP_Z820_motherboard.jpg/960px-HP_Z820_motherboard.jpg",
+  "alt": "Non-uniform memory access",
+  "credit": "Wikimedia / Wikipedia (Non-uniform memory access)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Non-uniform_memory_access"
+ },
+ "v3:deterministic event sourcing replay": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Winpdb-1.3.6.png/960px-Winpdb-1.3.6.png",
+  "alt": "Debugger",
+  "credit": "Wikimedia / Wikipedia (Debugger)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Debugger"
+ },
+ "v3:memory mapped binary log": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Basilica_Julia_set_with_binary_decomposition.png/960px-Basilica_Julia_set_with_binary_decomposition.png",
+  "alt": "Basilica Julia set with binary decomposition",
+  "credit": "Wikimedia Commons (Basilica Julia set with binary decomposition · Adam majewski)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Basilica_Julia_set_with_binary_decomposition.png"
+ },
+ "v3:lock free ring buffer producer consumer": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/101_Albright_Way.jpg/960px-101_Albright_Way.jpg",
+  "alt": "Netflix, Inc.",
+  "credit": "Wikimedia / Wikipedia (Netflix, Inc.)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Netflix,_Inc."
+ },
+ "v3:glibc malloc heap chunk layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png",
+  "alt": "Memory management",
+  "credit": "Wikimedia / Wikipedia (Memory management)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Memory_management"
+ },
+ "v3:thread race condition synchronization flow": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/IBM_Blue_Gene_P_supercomputer.jpg/960px-IBM_Blue_Gene_P_supercomputer.jpg",
+  "alt": "Parallel computing",
+  "credit": "Wikimedia / Wikipedia (Parallel computing)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Parallel_computing"
+ },
+ "v3:latency percentile histogram distribution": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Greek_uc_psi_icon.svg/960px-Greek_uc_psi_icon.svg.png",
+  "alt": "Psychometrics",
+  "credit": "Wikimedia / Wikipedia (Psychometrics)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Psychometrics"
+ },
+ "v3:rdtsc hardware timestamp counter": null,
+ "v3:simd vectorization cpu pipeline": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SIMD2.svg/960px-SIMD2.svg.png",
+  "alt": "Single instruction, multiple data",
+  "credit": "Wikimedia / Wikipedia (Single instruction, multiple data)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"
+ },
+ "v3:real time embedded systems": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/DHCOM_Computer_On_Module_-_AM35x.jpg/960px-DHCOM_Computer_On_Module_-_AM35x.jpg",
+  "alt": "Embedded system",
+  "credit": "Wikimedia / Wikipedia (Embedded system)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Embedded_system"
+ },
+ "v3:arm cross compilation toolchain diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Red_architecture_small.PNG",
+  "alt": "Red (programming language)",
+  "credit": "Wikimedia / Wikipedia (Red (programming language))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Red_(programming_language)"
+ },
+ "v3:freestanding cpp no exceptions rtti": null,
+ "v3:embedded memory map size analysis": null,
+ "v3:arm cortex m memory map": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/STM32F100C4T6B-HD.jpg/960px-STM32F100C4T6B-HD.jpg",
+  "alt": "ARM Cortex-M",
+  "credit": "Wikimedia / Wikipedia (ARM Cortex-M)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/ARM_Cortex-M"
+ },
+ "v3:gnu ld linker script sections": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pace_University_Pleasantville_Campus_2.JPG/960px-Pace_University_Pleasantville_Campus_2.JPG",
+  "alt": "Pace University Pleasantville Campus 2",
+  "credit": "Wikimedia Commons (Pace University Pleasantville Campus 2 · The original uploader was Ld at English Wikipedia .)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pace_University_Pleasantville_Campus_2.JPG"
+ },
+ "v3:lma vma memory layout diagram": null,
+ "v3:cortex m vector table": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Eye-diagram_no_circles_border.svg/960px-Eye-diagram_no_circles_border.svg.png",
+  "alt": "Eye-diagram no circles border",
+  "credit": "Wikimedia Commons (Eye-diagram no circles border · Chabacano)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eye-diagram_no_circles_border.svg"
+ },
+ "v3:reset handler startup flow": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Smartsheet_Sample_Dashboard.png/960px-Smartsheet_Sample_Dashboard.png",
+  "alt": "Smartsheet",
+  "credit": "Wikimedia / Wikipedia (Smartsheet)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Smartsheet"
+ },
+ "v3:init array static constructors": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Programmierung.Java.GameOfLife.png/960px-Programmierung.Java.GameOfLife.png",
+  "alt": "Java syntax",
+  "credit": "Wikimedia / Wikipedia (Java syntax)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Java_syntax"
+ },
+ "v3:memory mapped io register diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Systema_mundi_Tychonicum_-_secundum_celeberrimorum_astronomorum_Tychonis_de_Brahe_et_Io._Baptistae_Riccioli_S.I._hypotheses_concinnatum_LOC_2013593139.jpg/960px-Systema_mundi_Tychonicum_-_secundum_celeberrimorum_astronomorum_Tychonis_de_Brahe_et_Io._Baptistae_Riccioli_S.I._hypotheses_concinnatum_LOC_2013593139.jpg",
+  "alt": "Systema mundi Tychonicum - secundum celeberrimorum astronomorum Tychonis de Brahe et Io. Baptistae Riccioli S.I. hypotheses concinnatum LOC 2013593139",
+  "credit": "Wikimedia Commons (Systema mundi Tychonicum - secundum celeberrimorum astronomorum Tychonis de Brahe et Io. Baptistae Riccioli S.I. hypotheses concinnatum LOC 2013593139 · Homann, Johann Baptist)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Systema_mundi_Tychonicum_-_secundum_celeberrimorum_astronomorum_Tychonis_de_Brahe_et_Io._Baptistae_Riccioli_S.I._hypotheses_concinnatum_LOC_2013593139.jpg"
+ },
+ "v3:arm load store instruction execution": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AArch64_logo.svg/960px-AArch64_logo.svg.png",
+  "alt": "ARM architecture family",
+  "credit": "Wikimedia / Wikipedia (ARM architecture family)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/ARM_architecture_family"
+ },
+ "v3:read modify write race condition": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Race_condition.svg/960px-Race_condition.svg.png",
+  "alt": "Race condition",
+  "credit": "Wikimedia / Wikipedia (Race condition)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Race_condition"
+ },
+ "v3:memory mapped io register bitfield": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rust_programming_language_black_logo.svg/960px-Rust_programming_language_black_logo.svg.png",
+  "alt": "Rust (programming language)",
+  "credit": "Wikimedia / Wikipedia (Rust (programming language))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+ },
+ "v3:arm cortex m bus architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/STM32F100C4T6B-HD.jpg/960px-STM32F100C4T6B-HD.jpg",
+  "alt": "ARM Cortex-M",
+  "credit": "Wikimedia / Wikipedia (ARM Cortex-M)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/ARM_Cortex-M"
+ },
+ "v3:bitwise shift mask register layout": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/MOS_6502AD_4585_top.jpg",
+  "alt": "MOS Technology 6502",
+  "credit": "Wikimedia / Wikipedia (MOS Technology 6502)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/MOS_Technology_6502"
+ },
+ "v3:microcontroller clock tree pll diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/NXP_ARM_ICs_in_SMD_packages.jpg",
+  "alt": "NXP LPC",
+  "credit": "Wikimedia / Wikipedia (NXP LPC)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/NXP_LPC"
+ },
+ "v3:gpio pin multiplexing alternate function": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Raspberry_Pi_1%2C_Pi_5%2C_Pi_400%2C_Pico_and_Zero_2_%28cropped%29.jpg/960px-Raspberry_Pi_1%2C_Pi_5%2C_Pi_400%2C_Pico_and_Zero_2_%28cropped%29.jpg",
+  "alt": "Raspberry Pi",
+  "credit": "Wikimedia / Wikipedia (Raspberry Pi)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+ },
+ "v3:arm cortex m clock prescaler": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Avr_logo.svg/960px-Avr_logo.svg.png",
+  "alt": "AVR microcontrollers",
+  "credit": "Wikimedia / Wikipedia (AVR microcontrollers)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/AVR_microcontrollers"
+ },
+ "v3:arm cortex nvic interrupt": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/STM32F100C4T6B-HD.jpg/960px-STM32F100C4T6B-HD.jpg",
+  "alt": "ARM Cortex-M",
+  "credit": "Wikimedia / Wikipedia (ARM Cortex-M)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/ARM_Cortex-M"
+ },
+ "v3:nested interrupt preemption priority": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/960px-Tux.svg.png",
+  "alt": "Linux kernel",
+  "credit": "Wikimedia / Wikipedia (Linux kernel)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Linux_kernel"
+ },
+ "v3:interrupt service routine execution": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Trampoline_Mech2.svg/960px-Trampoline_Mech2.svg.png",
+  "alt": "Trampoline Mech2",
+  "credit": "Wikimedia Commons (Trampoline Mech2 · REisemann3937)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Trampoline_Mech2.svg"
+ },
+ "v3:arm cortex-m primask register": null,
+ "v3:circular ring buffer spsc queue": null,
+ "v3:raii critical section lock": null,
+ "v3:dma double buffering diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UART_block_diagram.svg/960px-UART_block_diagram.svg.png",
+  "alt": "Universal asynchronous receiver-transmitter",
+  "credit": "Wikimedia / Wikipedia (Universal asynchronous receiver-transmitter)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter"
+ },
+ "v3:arm cortex m7 dcache coherency": null,
+ "v3:direct memory access controller architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Intel_8237.svg/960px-Intel_8237.svg.png",
+  "alt": "Intel 8237",
+  "credit": "Wikimedia Commons (Intel 8237 · German)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Intel_8237.svg"
+ },
+ "v3:linker script memory sections diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Memory_Unit.svg/960px-Memory_Unit.svg.png",
+  "alt": "Memory Unit",
+  "credit": "Wikimedia Commons (Memory Unit · Whiteknight at English Wikibooks)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Memory_Unit.svg"
+ },
+ "v3:cortex m interrupt vector table": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/STM32F100C4T6B-HD.jpg/960px-STM32F100C4T6B-HD.jpg",
+  "alt": "ARM Cortex-M",
+  "credit": "Wikimedia / Wikipedia (ARM Cortex-M)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/ARM_Cortex-M"
+ },
+ "v3:dma ping pong double buffer": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Comparison_double_triple_buffering.svg/960px-Comparison_double_triple_buffering.svg.png",
+  "alt": "Multiple buffering",
+  "credit": "Wikimedia / Wikipedia (Multiple buffering)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Multiple_buffering"
+ },
+ "v3:cobs packet framing diagram uart": null,
+ "v3:crc16 polynomial bit shift embedded": null,
+ "v3:uart byte stream framing protocol": null,
+ "v3:spi clock polarity phase timing diagram": null,
+ "v3:imu six axis gyroscope accelerometer": null,
+ "v3:nor flash memory spi interface": null,
+ "v3:i2c bus recovery nine clock pulses": null,
+ "v3:i2c open drain sda scl timing diagram": null,
+ "v3:finite state machine fault tolerant protocol": null,
+ "v3:can bus dominant recessive arbitration": null,
+ "v3:can fd frame format brs payload": null,
+ "v3:socketcan virtual can bus architecture": null,
+ "v3:modbus rtu frame timing diagram": null,
+ "v3:modbus holding input registers map": null,
+ "v3:industrial plc scada modbus network": null,
+ "v3:flash memory wear leveling": null,
+ "v3:nor flash sector erase": null,
+ "v3:log structured file system": null,
+ "v3:microcontroller low power modes diagram": null,
+ "v3:tickless idle timer interrupt diagram": null,
+ "v3:window watchdog timer architecture diagram": null,
+ "v3:stack pointer interrupt frame diagram": null,
+ "v3:memory layout stack bss segment": null,
+ "v3:torn 64 bit read 32 bit": null,
+ "v3:embedded microcontroller dma uart spi architecture diagram": null,
+ "v3:can bus controller transceiver network diagram": null,
+ "v3:flash memory wear leveling sectors diagram": null,
+ "v3:rate monotonic scheduling diagram": null,
+ "v3:hard real time jitter": null,
+ "v3:periodic task deadline timeline": null,
+ "v3:freertos static allocation task control block": null,
+ "v3:rtos stack memory layout diagram": null,
+ "v3:embedded static memory map compile time": null,
+ "v3:rtos priority inversion inheritance diagram": null,
+ "v3:freertos queue task notification diagram": null,
+ "v3:semaphore versus mutex real time": null,
+ "v3:active object actor model diagram": null,
+ "v3:hierarchical state machine diagram": null,
+ "v3:event queue state machine": null,
+ "v3:embedded systems memory layout stack heap": null,
+ "v3:static code analysis rule checking": null,
+ "v3:fixed capacity container buffer": null,
+ "v3:fixed point q31 arithmetic": null,
+ "v3:biquad iir digital filter": null,
+ "v3:moving average low pass filter": null,
+ "v3:pid anti windup clamping diagram": null,
+ "v3:cascade pid control loop": null,
+ "v3:dc motor speed control": null,
+ "v3:extended kalman filter sensor fusion": null,
+ "v3:complementary filter accelerometer gyroscope imu": null,
+ "v3:inertial navigation system gps fusion": null,
+ "v3:inverted pendulum control block diagram": null,
+ "v3:cascade pid control loop diagram": null,
+ "v3:kalman filter sensor fusion diagram": null,
+ "v3:dual bank flash bootloader": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/PokemonSilverBoard.jpg/960px-PokemonSilverBoard.jpg",
+  "alt": "Read-only memory",
+  "credit": "Wikimedia / Wikipedia (Read-only memory)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Read-only_memory"
+ },
+ "v3:firmware image header sha256": null,
+ "v3:ota rollback state machine": null,
+ "v3:binary delta patch algorithm diagram": null,
+ "v3:ed25519 digital signature verification flow": null,
+ "v3:lora nb-iot low power network": null,
+ "v3:arm cortex-m exception stack frame": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/USENIX_%2710_Security_Symposium_Proceedings.djvu/page1-960px-USENIX_%2710_Security_Symposium_Proceedings.djvu.jpg",
+  "alt": "USENIX '10 Security Symposium Proceedings",
+  "credit": "Wikimedia Commons (USENIX '10 Security Symposium Proceedings · USENIX Association)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:USENIX_%2710_Security_Symposium_Proceedings.djvu"
+ },
+ "v3:embedded microcontroller memory layout noinit": null,
+ "v3:binary telemetry packet crc framing": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/GPS_Satellite_NASA_art-iif.jpg/960px-GPS_Satellite_NASA_art-iif.jpg",
+  "alt": "GPS signals",
+  "credit": "Wikimedia / Wikipedia (GPS signals)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/GPS_signals"
+ },
+ "v3:ros2 dds publish subscribe architecture": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cart_pushing_rviz_holonomic.jpg",
+  "alt": "Robot Operating System",
+  "credit": "Wikimedia / Wikipedia (Robot Operating System)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Robot_Operating_System"
+ },
+ "v3:lidar camera sensor fusion autonomous robot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Starfire_Optical_Range_-_sodium_laser.jpg/960px-Starfire_Optical_Range_-_sodium_laser.jpg",
+  "alt": "Lidar",
+  "credit": "Wikimedia / Wikipedia (Lidar)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lidar"
+ },
+ "v3:qos reliability best effort queue": null,
+ "v3:ros 2 lifecycle node state machine": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Siemens_Hywind-concept_floating_turbine_assembled_in_the_%C3%85m%C3%B8y_Fjord_near_Stavanger.jpg/960px-Siemens_Hywind-concept_floating_turbine_assembled_in_the_%C3%85m%C3%B8y_Fjord_near_Stavanger.jpg",
+  "alt": "Floating offshore wind",
+  "credit": "Wikimedia / Wikipedia (Floating offshore wind)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Floating_offshore_wind"
+ },
+ "v3:zero copy shared memory message passing": null,
+ "v3:3d lidar point cloud robot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Starfire_Optical_Range_-_sodium_laser.jpg/960px-Starfire_Optical_Range_-_sodium_laser.jpg",
+  "alt": "Lidar",
+  "credit": "Wikimedia / Wikipedia (Lidar)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lidar"
+ },
+ "v3:tf2 transform tree robot frames": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Internet_map_1024_-_transparent%2C_inverted.png/960px-Internet_map_1024_-_transparent%2C_inverted.png",
+  "alt": "List of internet phenomena",
+  "credit": "Wikimedia / Wikipedia (List of internet phenomena)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_internet_phenomena"
+ },
+ "v3:differential drive kinematics wheel velocity": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Engrenage_%C3%A0_vis_creuse_CNAM-IMG_0602.jpg/960px-Engrenage_%C3%A0_vis_creuse_CNAM-IMG_0602.jpg",
+  "alt": "Worm drive",
+  "credit": "Wikimedia / Wikipedia (Worm drive)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Worm_drive"
+ },
+ "v3:trapezoidal velocity profile motion control": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Milky_way_-route_292_shiga_kusatsu_road-_1920x1080.webm/960px-Milky_way_-route_292_shiga_kusatsu_road-_1920x1080.webm.jpg",
+  "alt": "Motion control",
+  "credit": "Wikimedia / Wikipedia (Motion control)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Motion_control"
+ },
+ "v3:occupancy grid a star pathfinding": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Tahoe_North_Shore_from_the_East_Shore.jpg/960px-Tahoe_North_Shore_from_the_East_Shore.jpg",
+  "alt": "Lake Tahoe",
+  "credit": "Wikimedia / Wikipedia (Lake Tahoe)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+ },
+ "v3:pure pursuit controller trajectory tracking": null,
+ "v3:differential drive warehouse amr robot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/AGV_con_carro.jpg/960px-AGV_con_carro.jpg",
+  "alt": "Automated guided vehicle",
+  "credit": "Wikimedia / Wikipedia (Automated guided vehicle)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Automated_guided_vehicle"
+ },
+ "v3:autonomous safety zones diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Zoox_Self_Driving_Car_Brickell%2C_Miami_April_2026.jpg/960px-Zoox_Self_Driving_Car_Brickell%2C_Miami_April_2026.jpg",
+  "alt": "Self-driving car",
+  "credit": "Wikimedia / Wikipedia (Self-driving car)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Self-driving_car"
+ },
+ "v3:dual channel emergency stop circuit": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Smolensk_Nuclear_Power_Plant.jpg/960px-Smolensk_Nuclear_Power_Plant.jpg",
+  "alt": "RBMK",
+  "credit": "Wikimedia / Wikipedia (RBMK)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/RBMK"
+ },
+ "v3:watchdog heartbeat timeout monitor": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Watchdog_timer_IC.jpg",
+  "alt": "Watchdog timer",
+  "credit": "Wikimedia / Wikipedia (Watchdog timer)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Watchdog_timer"
+ },
+ "v3:software in the loop simulation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2.1_Loop_block_diagram_to_simulate.png/960px-2.1_Loop_block_diagram_to_simulate.png",
+  "alt": "2.1 Loop block diagram to simulate",
+  "credit": "Wikimedia Commons (2.1 Loop block diagram to simulate · BORGATO Pierandrea)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2.1_Loop_block_diagram_to_simulate.png"
+ },
+ "v3:hardware in the loop testing": null,
+ "v3:dc motor control loop": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2-coil_10-blade_DC_brushless_motor.jpg/960px-2-coil_10-blade_DC_brushless_motor.jpg",
+  "alt": "Brushless DC electric motor",
+  "credit": "Wikimedia / Wikipedia (Brushless DC electric motor)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Brushless_DC_electric_motor"
+ },
+ "v3:sensor stuck fault signal": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lcd_display_dead_pixel.jpg",
+  "alt": "Defective pixel",
+  "credit": "Wikimedia / Wikipedia (Defective pixel)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Defective_pixel"
+ },
+ "v3:emi glitch spike waveform": null,
+ "v3:can bus fault waveform": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/CAN_Logo.svg/960px-CAN_Logo.svg.png",
+  "alt": "CAN bus",
+  "credit": "Wikimedia / Wikipedia (CAN bus)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/CAN_bus"
+ },
+ "v3:worst case execution time": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+  "alt": "Donald Trump",
+  "credit": "Wikimedia / Wikipedia (Donald Trump)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Donald_Trump"
+ },
+ "v3:embedded elf memory sections": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ludovic_Court%C3%A8s_-_Functional_Package_Management_with_Guix.djvu/page1-960px-Ludovic_Court%C3%A8s_-_Functional_Package_Management_with_Guix.djvu.jpg",
+  "alt": "Ludovic Courtès - Functional Package Management with Guix",
+  "credit": "Wikimedia Commons (Ludovic Courtès - Functional Package Management with Guix · Ludovic Courtès)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ludovic_Court%C3%A8s_-_Functional_Package_Management_with_Guix.djvu"
+ },
+ "v3:link time optimization compiler": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/960px-Python-logo-notext.svg.png",
+  "alt": "Python (ngôn ngữ lập trình)",
+  "credit": "Wikimedia / Wikipedia (Python (ngôn ngữ lập trình))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Python_(ng%C3%B4n_ng%E1%BB%AF_l%E1%BA%ADp_tr%C3%ACnh)"
+ },
+ "v3:binary telemetry log replay diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Apple_Intelligence.png",
+  "alt": "Apple Intelligence",
+  "credit": "Wikimedia / Wikipedia (Apple Intelligence)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Apple_Intelligence"
+ },
+ "v3:deterministic state machine debugging workflow": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/TestingCup-Polish-Championship-in-Software-Testing-Katowice-2016.jpg/960px-TestingCup-Polish-Championship-in-Software-Testing-Katowice-2016.jpg",
+  "alt": "Software testing",
+  "credit": "Wikimedia / Wikipedia (Software testing)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Software_testing"
+ },
+ "v3:embedded black box recorder architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Main_Screen_Estuary_17.6.png/960px-Main_Screen_Estuary_17.6.png",
+  "alt": "Kodi (software)",
+  "credit": "Wikimedia / Wikipedia (Kodi (software))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Kodi_(software)"
+ },
+ "v3:serial uart diagnostic console": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/DEC_MicroVAX_II_CPU_KA630-AA_M7606_%28cropped%29_Microvax_78032_78132.jpg/960px-DEC_MicroVAX_II_CPU_KA630-AA_M7606_%28cropped%29_Microvax_78032_78132.jpg",
+  "alt": "DEC MicroVAX II CPU KA630-AA M7606 (cropped) Microvax 78032 78132",
+  "credit": "Wikimedia Commons (DEC MicroVAX II CPU KA630-AA M7606 (cropped) Microvax 78032 78132 · Phiarc)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:DEC_MicroVAX_II_CPU_KA630-AA_M7606_(cropped)_Microvax_78032_78132.jpg"
+ },
+ "v3:stack watermark rtos task": null,
+ "v3:pid controller tuning loop": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/PID_Compensation_Animated.gif",
+  "alt": "PID Compensation Animated",
+  "credit": "Wikimedia Commons (PID Compensation Animated · Physicsch)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PID_Compensation_Animated.gif"
+ },
+ "v3:uart dma serial communication diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UART_block_diagram.svg/960px-UART_block_diagram.svg.png",
+  "alt": "Universal asynchronous receiver-transmitter",
+  "credit": "Wikimedia / Wikipedia (Universal asynchronous receiver-transmitter)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter"
+ },
+ "v3:cobs byte stuffing framing protocol": null,
+ "v3:ros 2 microcontroller bridge architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Lego_Mindstorms_Sound_Finder.jpg/960px-Lego_Mindstorms_Sound_Finder.jpg",
+  "alt": "Lego Mindstorms",
+  "credit": "Wikimedia / Wikipedia (Lego Mindstorms)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lego_Mindstorms"
+ },
+ "v3:complementary pwm dead time mosfet shoot through": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Optoisolator_Pinout.svg/960px-Optoisolator_Pinout.svg.png",
+  "alt": "Opto-isolator",
+  "credit": "Wikimedia / Wikipedia (Opto-isolator)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Opto-isolator"
+ },
+ "v3:clarke park transform field oriented control diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Paramount_Theatre_Asbury_Park_Convention_Hall_NJ2.jpg/960px-Paramount_Theatre_Asbury_Park_Convention_Hall_NJ2.jpg",
+  "alt": "Asbury Park, New Jersey",
+  "credit": "Wikimedia / Wikipedia (Asbury Park, New Jersey)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Asbury_Park,_New_Jersey"
+ },
+ "v3:space vector pulse width modulation svpwm hexagon": null,
+ "v3:battery management system cell balancing": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Generic_Chinese_3S%2C_4S%2C_6S_BMS_boards_for_lithium_batteries_01.jpg/960px-Generic_Chinese_3S%2C_4S%2C_6S_BMS_boards_for_lithium_batteries_01.jpg",
+  "alt": "Battery balancing",
+  "credit": "Wikimedia / Wikipedia (Battery balancing)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Battery_balancing"
+ },
+ "v3:coulomb counting state of charge": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Battery-Wireless_phone_charger.jpg/960px-Battery-Wireless_phone_charger.jpg",
+  "alt": "State of charge",
+  "credit": "Wikimedia / Wikipedia (State of charge)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/State_of_charge"
+ },
+ "v3:lithium battery thermal protection": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Li_ion_laptop_battery.jpg/960px-Li_ion_laptop_battery.jpg",
+  "alt": "Lithium-ion battery",
+  "credit": "Wikimedia / Wikipedia (Lithium-ion battery)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+ },
+ "v3:power on self test post": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/POST_of_ASUS_P5KPL_on_SyncMaster_740N_20081006.jpg/960px-POST_of_ASUS_P5KPL_on_SyncMaster_740N_20081006.jpg",
+  "alt": "POST of ASUS P5KPL on SyncMaster 740N 20081006",
+  "credit": "Wikimedia Commons (POST of ASUS P5KPL on SyncMaster 740N 20081006 · Macic7~commonswiki)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:POST_of_ASUS_P5KPL_on_SyncMaster_740N_20081006.jpg"
+ },
+ "v3:flash memory crc check embedded": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Flash_memory_cards_size.jpg/960px-Flash_memory_cards_size.jpg",
+  "alt": "Flash memory",
+  "credit": "Wikimedia / Wikipedia (Flash memory)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Flash_memory"
+ },
+ "v3:sensor factory calibration zero offset": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BoschRenningen-pjt.jpg/960px-BoschRenningen-pjt.jpg",
+  "alt": "Bosch (company)",
+  "credit": "Wikimedia / Wikipedia (Bosch (company))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Bosch_(company)"
+ },
+ "v3:embedded firmware watchdog timer diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/DHCOM_Computer_On_Module_-_AM35x.jpg/960px-DHCOM_Computer_On_Module_-_AM35x.jpg",
+  "alt": "Embedded system",
+  "credit": "Wikimedia / Wikipedia (Embedded system)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Embedded_system"
+ },
+ "v3:interrupt service routine microcontroller diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/5_interrupt_isr_timeline.png/960px-5_interrupt_isr_timeline.png",
+  "alt": "5 interrupt isr timeline",
+  "credit": "Wikimedia Commons (5 interrupt isr timeline · claude)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:5_interrupt_isr_timeline.png"
+ },
+ "v3:brownout detector circuit diagram": null,
+ "v3:differential drive robot trajectory plot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/12.LinkingSaddlesIntoACycle.jpg/960px-12.LinkingSaddlesIntoACycle.jpg",
+  "alt": "Heteroclinic channels",
+  "credit": "Wikimedia / Wikipedia (Heteroclinic channels)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Heteroclinic_channels"
+ },
+ "v3:closed loop digital control diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/General_closed_loop_feedback_system-fr.svg/960px-General_closed_loop_feedback_system-fr.svg.png",
+  "alt": "General closed loop feedback system-fr",
+  "credit": "Wikimedia Commons (General closed loop feedback system-fr · General_closed_loop_feedback_system.svg : Mintz l derivative)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:General_closed_loop_feedback_system-fr.svg"
+ },
+ "v3:warehouse autonomous mobile robot map": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Building_Fairs_Brno_2011_%28217%29.jpg/960px-Building_Fairs_Brno_2011_%28217%29.jpg",
+  "alt": "Mobile robot",
+  "credit": "Wikimedia / Wikipedia (Mobile robot)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Mobile_robot"
+ },
+ "v3:autonomous mobile robot warehouse": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ROS2_Robot_Development_and_Simulation_in_a_Robotics_Laboratory.png/960px-ROS2_Robot_Development_and_Simulation_in_a_Robotics_Laboratory.png",
+  "alt": "ROS2 Robot Development and Simulation in a Robotics Laboratory",
+  "credit": "Wikimedia Commons (ROS2 Robot Development and Simulation in a Robotics Laboratory · OpenAI ChatGPT (AI image generation))",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ROS2_Robot_Development_and_Simulation_in_a_Robotics_Laboratory.png"
+ },
+ "v3:real time operating system architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/RTOS_Architecture_1_RU.svg/960px-RTOS_Architecture_1_RU.svg.png",
+  "alt": "RTOS Architecture 1 RU",
+  "credit": "Wikimedia Commons (RTOS Architecture 1 RU · JohnnyBox)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:RTOS_Architecture_1_RU.svg"
+ },
+ "v3:can fd bus topology diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/CAN_Logo.svg/960px-CAN_Logo.svg.png",
+  "alt": "CAN bus",
+  "credit": "Wikimedia / Wikipedia (CAN bus)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/CAN_bus"
+ },
+ "v3:dma memory mapped io architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/MMU_and_IOMMU.svg/960px-MMU_and_IOMMU.svg.png",
+  "alt": "Input–output memory management unit",
+  "credit": "Wikimedia / Wikipedia (Input–output memory management unit)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit"
+ },
+ "v3:embedded controller wheel drive bus": null,
+ "v3:extended kalman filter odometry imu": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Feature_Detection_and_Tracking_by_Mars_Helicopter.png/960px-Feature_Detection_and_Tracking_by_Mars_Helicopter.png",
+  "alt": "Feature Detection and Tracking by Mars Helicopter",
+  "credit": "Wikimedia Commons (Feature Detection and Tracking by Mars Helicopter · NASA/JPL-CalTech)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Feature_Detection_and_Tracking_by_Mars_Helicopter.png"
+ },
+ "v3:differential drive wheel odometry diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Khepera_III_robot.jpg/960px-Khepera_III_robot.jpg",
+  "alt": "Khepera mobile robot",
+  "credit": "Wikimedia / Wikipedia (Khepera mobile robot)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Khepera_mobile_robot"
+ },
+ "v3:inertial measurement unit gyroscope drift": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Apollo_IMU_at_Draper_Hack_the_Moon_exhibit.agr.jpg/960px-Apollo_IMU_at_Draper_Hack_the_Moon_exhibit.agr.jpg",
+  "alt": "Inertial measurement unit",
+  "credit": "Wikimedia / Wikipedia (Inertial measurement unit)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Inertial_measurement_unit"
+ },
+ "v3:differential drive wheel kinematics": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Differential_Drive_Kinematics_of_a_Wheeled_Mobile_Robot.svg/960px-Differential_Drive_Kinematics_of_a_Wheeled_Mobile_Robot.svg.png",
+  "alt": "Differential Drive Kinematics of a Wheeled Mobile Robot",
+  "credit": "Wikimedia Commons (Differential Drive Kinematics of a Wheeled Mobile Robot · Mr.Doctor.No)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Differential_Drive_Kinematics_of_a_Wheeled_Mobile_Robot.svg"
+ },
+ "v3:pid control loop feedback block": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/I_control_loop_blockdiagram.svg/960px-I_control_loop_blockdiagram.svg.png",
+  "alt": "I control loop blockdiagram",
+  "credit": "Wikimedia Commons (I control loop blockdiagram · Geek3)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:I_control_loop_blockdiagram.svg"
+ },
+ "v3:integral windup actuator saturation": null,
+ "v3:2d safety laser scanner": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/VIUscan_handheld_3D_scanner_in_use.jpg/960px-VIUscan_handheld_3D_scanner_in_use.jpg",
+  "alt": "3D scanning",
+  "credit": "Wikimedia / Wikipedia (3D scanning)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/3D_scanning"
+ },
+ "v3:autonomous mobile robot obstacle detection": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Building_Fairs_Brno_2011_%28217%29.jpg/960px-Building_Fairs_Brno_2011_%28217%29.jpg",
+  "alt": "Mobile robot",
+  "credit": "Wikimedia / Wikipedia (Mobile robot)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Mobile_robot"
+ },
+ "v3:safety lidar warning zone": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Starfire_Optical_Range_-_sodium_laser.jpg/960px-Starfire_Optical_Range_-_sodium_laser.jpg",
+  "alt": "Lidar",
+  "credit": "Wikimedia / Wikipedia (Lidar)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lidar"
+ },
+ "v3:a star pathfinding grid diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pathfinding_A_Star.svg/960px-Pathfinding_A_Star.svg.png",
+  "alt": "Pathfinding A Star",
+  "credit": "Wikimedia Commons (Pathfinding A Star · dbenzhuser)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pathfinding_A_Star.svg"
+ },
+ "v3:robot lifecycle state machine diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dampfturbine_Montage01.jpg/960px-Dampfturbine_Montage01.jpg",
+  "alt": "Technology",
+  "credit": "Wikimedia / Wikipedia (Technology)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Technology"
+ },
+ "v3:serial packet framing diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Story_of_the_House_of_Cassell_%28book%29.djvu/page1-960px-The_Story_of_the_House_of_Cassell_%28book%29.djvu.jpg",
+  "alt": "The Story of the House of Cassell (book)",
+  "credit": "Wikimedia Commons (The Story of the House of Cassell (book) · Cassell &amp; Company)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Story_of_the_House_of_Cassell_(book).djvu"
+ },
+ "v3:static memory layout ram flash": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/PokemonSilverBoard.jpg/960px-PokemonSilverBoard.jpg",
+  "alt": "Read-only memory",
+  "credit": "Wikimedia / Wikipedia (Read-only memory)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Read-only_memory"
+ },
+ "v3:embedded system interface block diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/DHCOM_Computer_On_Module_-_AM35x.jpg/960px-DHCOM_Computer_On_Module_-_AM35x.jpg",
+  "alt": "Embedded system",
+  "credit": "Wikimedia / Wikipedia (Embedded system)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Embedded_system"
+ },
+ "v3:real time control loop timing": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/General_Feedback_Loop.svg/960px-General_Feedback_Loop.svg.png",
+  "alt": "Feedback",
+  "credit": "Wikimedia / Wikipedia (Feedback)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Feedback"
+ },
+ "v3:real time operating system scheduling": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Real-time_scheduling_model.svg/960px-Real-time_scheduling_model.svg.png",
+  "alt": "Real-time scheduling model",
+  "credit": "Wikimedia Commons (Real-time scheduling model · RicoRico)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Real-time_scheduling_model.svg"
+ },
+ "v3:microcontroller window watchdog timer architecture": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Watchdog_timer_IC.jpg",
+  "alt": "Watchdog timer",
+  "credit": "Wikimedia / Wikipedia (Watchdog timer)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Watchdog_timer"
+ },
+ "v3:autonomous mobile robot feedback control": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/HONDA_ASIMO.jpg",
+  "alt": "Robot",
+  "credit": "Wikimedia / Wikipedia (Robot)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Robot"
+ },
+ "v3:pure pursuit path tracking robot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Peter_Thiel_by_Gage_Skidmore.jpg/960px-Peter_Thiel_by_Gage_Skidmore.jpg",
+  "alt": "Peter Thiel",
+  "credit": "Wikimedia / Wikipedia (Peter Thiel)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+ },
+ "v3:extended kalman filter mobile robot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Stanley2.JPG/960px-Stanley2.JPG",
+  "alt": "Simultaneous localization and mapping",
+  "credit": "Wikimedia / Wikipedia (Simultaneous localization and mapping)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping"
+ },
+ "v3:closed loop control block diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/General_closed_loop_unity_feedback_system.svg/960px-General_closed_loop_unity_feedback_system.svg.png",
+  "alt": "General closed loop unity feedback system",
+  "credit": "Wikimedia Commons (General closed loop unity feedback system · Mintz l)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:General_closed_loop_unity_feedback_system.svg"
+ },
+ "v3:autonomous warehouse robot path planning": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ROS2_Robot_Development_and_Simulation_in_a_Robotics_Laboratory.png/960px-ROS2_Robot_Development_and_Simulation_in_a_Robotics_Laboratory.png",
+  "alt": "ROS2 Robot Development and Simulation in a Robotics Laboratory",
+  "credit": "Wikimedia Commons (ROS2 Robot Development and Simulation in a Robotics Laboratory · OpenAI ChatGPT (AI image generation))",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ROS2_Robot_Development_and_Simulation_in_a_Robotics_Laboratory.png"
+ },
+ "v3:lidar obstacle avoidance mobile robot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Starfire_Optical_Range_-_sodium_laser.jpg/960px-Starfire_Optical_Range_-_sodium_laser.jpg",
+  "alt": "Lidar",
+  "credit": "Wikimedia / Wikipedia (Lidar)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lidar"
+ },
+ "v3:warehouse agv navigation map": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/AGV_con_carro.jpg/960px-AGV_con_carro.jpg",
+  "alt": "Automated guided vehicle",
+  "credit": "Wikimedia / Wikipedia (Automated guided vehicle)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Automated_guided_vehicle"
+ },
+ "v3:sha256 firmware verification flow": null,
+ "v3:microcontroller flash memory layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Microcontroller_block_diagram_generic%281%29.svg/960px-Microcontroller_block_diagram_generic%281%29.svg.png",
+  "alt": "Microcontroller block diagram generic(1)",
+  "credit": "Wikimedia Commons (Microcontroller block diagram generic(1) · claude ai)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Microcontroller_block_diagram_generic(1).svg"
+ },
+ "v3:flash memory wear leveling diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/USB_flash_drive_aperta.jpg/960px-USB_flash_drive_aperta.jpg",
+  "alt": "USB flash drive aperta",
+  "credit": "Wikimedia Commons (USB flash drive aperta · Luigi Chiesa)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:USB_flash_drive_aperta.jpg"
+ },
+ "v3:embedded diagnostic shell serial console": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/USB_icon.svg/960px-USB_icon.svg.png",
+  "alt": "USB",
+  "credit": "Wikimedia / Wikipedia (USB)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/USB"
+ },
+ "v3:circular ring buffer event logging": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Apple_TV_4K_%283rd_Generation%2C_2022%29_with_Siri_Remote_%28cropped%29.jpg/960px-Apple_TV_4K_%283rd_Generation%2C_2022%29_with_Siri_Remote_%28cropped%29.jpg",
+  "alt": "Apple TV (device)",
+  "credit": "Wikimedia / Wikipedia (Apple TV (device))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Apple_TV_(device)"
+ },
+ "v3:can bus fault injection board": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/DEV-24870-Pro-Micro-RP2350-Scale.jpg/960px-DEV-24870-Pro-Micro-RP2350-Scale.jpg",
+  "alt": "RP2350",
+  "credit": "Wikimedia / Wikipedia (RP2350)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/RP2350"
+ },
+ "v3:battery management system thermal fault": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Generic_Chinese_3S%2C_4S%2C_6S_BMS_boards_for_lithium_batteries_01.jpg/960px-Generic_Chinese_3S%2C_4S%2C_6S_BMS_boards_for_lithium_batteries_01.jpg",
+  "alt": "Battery balancing",
+  "credit": "Wikimedia / Wikipedia (Battery balancing)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Battery_balancing"
+ },
+ "v3:elf binary symbol table structure diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/960px-Tux.svg.png",
+  "alt": "Linux kernel",
+  "credit": "Wikimedia / Wikipedia (Linux kernel)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Linux_kernel"
+ },
+ "v3:static code analysis clang tidy workflow": null,
+ "v3:embedded memory fragmentation heap layout diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marshall_McLuhan.jpg",
+  "alt": "Marshall McLuhan",
+  "credit": "Wikimedia / Wikipedia (Marshall McLuhan)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Marshall_McLuhan"
+ },
+ "v3:jitter distribution histogram latency": null,
+ "v3:embedded system stack architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2021-08-16_-_Peacock_butterfly_%28Aglais_io%29_-_eyespot_on_forewing_-_colourful_scales_-_DSG3404-1_%28magnif._ratio_2.2x%2C_HiRes_focus_stack%29.jpg/960px-2021-08-16_-_Peacock_butterfly_%28Aglais_io%29_-_eyespot_on_forewing_-_colourful_scales_-_DSG3404-1_%28magnif._ratio_2.2x%2C_HiRes_focus_stack%29.jpg",
+  "alt": "2021-08-16 - Peacock butterfly (Aglais io) - eyespot on forewing - colourful scales - DSG3404-1 (magnif. ratio 2.2x, HiRes focus stack)",
+  "credit": "Wikimedia Commons (2021-08-16 - Peacock butterfly (Aglais io) - eyespot on forewing - colourful scales - DSG3404-1 (magnif. ratio 2.2x, HiRes focus stack) · Franz van Duns)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2021-08-16_-_Peacock_butterfly_(Aglais_io)_-_eyespot_on_forewing_-_colourful_scales_-_DSG3404-1_(magnif._ratio_2.2x,_HiRes_focus_stack).jpg"
+ },
+ "v3:microcontroller memory architecture diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2_atmega328p_block_diagram.png/960px-2_atmega328p_block_diagram.png",
+  "alt": "2 atmega328p block diagram",
+  "credit": "Wikimedia Commons (2 atmega328p block diagram · claude)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2_atmega328p_block_diagram.png"
+ },
+ "v3:kalman filter state estimation diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kalman_Polynom_vs_GLS.svg/960px-Kalman_Polynom_vs_GLS.svg.png",
+  "alt": "Kalman Polynom vs GLS",
+  "credit": "Wikimedia Commons (Kalman Polynom vs GLS · Physikinger)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kalman_Polynom_vs_GLS.svg"
+ },
+ "v3:pid controller step response overshoot": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/PID_Compensation_Animated.gif",
+  "alt": "PID Compensation Animated",
+  "credit": "Wikimedia Commons (PID Compensation Animated · Physicsch)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PID_Compensation_Animated.gif"
+ },
+ "v3:robot trajectory tracking error plot": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lorenz_attractor_yb.svg/960px-Lorenz_attractor_yb.svg.png",
+  "alt": "Chaos theory",
+  "credit": "Wikimedia / Wikipedia (Chaos theory)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Chaos_theory"
+ },
+ "v3:embedded systems release workflow": null,
+ "v3:autonomous rover safety architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Perseverance_AutoNav_Avoids_a_Boulder_%28PIA26073%29.jpg/960px-Perseverance_AutoNav_Avoids_a_Boulder_%28PIA26073%29.jpg",
+  "alt": "Perseverance AutoNav Avoids a Boulder (PIA26073)",
+  "credit": "Wikimedia Commons (Perseverance AutoNav Avoids a Boulder (PIA26073) · NASA Jet Propulsion Laboratory / NASA/JPL-Caltech)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Perseverance_AutoNav_Avoids_a_Boulder_(PIA26073).jpg"
+ },
+ "v3:microcontroller embedded architecture diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mcu_architecture_diagram.svg/960px-Mcu_architecture_diagram.svg.png",
+  "alt": "Mcu architecture diagram",
+  "credit": "Wikimedia Commons (Mcu architecture diagram · claude ai)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mcu_architecture_diagram.svg"
+ },
+ "v3:dot product vector projection angle": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Path_surface_intersections_dot_product.svg/960px-Path_surface_intersections_dot_product.svg.png",
+  "alt": "Path surface intersections dot product",
+  "credit": "Wikimedia Commons (Path surface intersections dot product · Math buff)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Path_surface_intersections_dot_product.svg"
+ },
+ "v3:cross product surface normal 3d": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cross_product_vector.svg/960px-Cross_product_vector.svg.png",
+  "alt": "Cross product",
+  "credit": "Wikimedia / Wikipedia (Cross product)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Cross_product"
+ },
+ "v3:right hand rule vector cross": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Right_hand_rule_cross_product.svg/960px-Right_hand_rule_cross_product.svg.png",
+  "alt": "Right hand rule cross product",
+  "credit": "Wikimedia Commons (Right hand rule cross product · Acdx)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Right_hand_rule_cross_product.svg"
+ },
+ "v3:homogeneous coordinates projection diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Axonometric_projection.svg/960px-Axonometric_projection.svg.png",
+  "alt": "Orthographic projection",
+  "credit": "Wikimedia / Wikipedia (Orthographic projection)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+ },
+ "v3:perspective projection frustum ndc": null,
+ "v3:column major matrix memory layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Row_and_column_major_order.svg/960px-Row_and_column_major_order.svg.png",
+  "alt": "Row- and column-major order",
+  "credit": "Wikimedia / Wikipedia (Row- and column-major order)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Row-_and_column-major_order"
+ },
+ "v3:quaternion rotation axis angle diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hypersphere_of_rotations.svg/960px-Hypersphere_of_rotations.svg.png",
+  "alt": "Hypersphere of rotations",
+  "credit": "Wikimedia Commons (Hypersphere of rotations · MathsPoetry)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hypersphere_of_rotations.svg"
+ },
+ "v3:gimbal lock euler angles diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Eulerangles.svg/960px-Eulerangles.svg.png",
+  "alt": "Euler angles",
+  "credit": "Wikimedia / Wikipedia (Euler angles)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Euler_angles"
+ },
+ "v3:slerp spherical linear interpolation quaternions": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Quaternion-slerp.svg/960px-Quaternion-slerp.svg.png",
+  "alt": "Quaternion-slerp",
+  "credit": "Wikimedia Commons (Quaternion-slerp · Eric Lengyel)",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Quaternion-slerp.svg"
+ },
+ "v3:barycentric coordinates triangle rasterization": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Glasses_800_edit.png/960px-Glasses_800_edit.png",
+  "alt": "Rendering (computer graphics)",
+  "credit": "Wikimedia / Wikipedia (Rendering (computer graphics))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)"
+ },
+ "v3:perspective correct texture interpolation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Gouraud_triangle.svg/960px-Gouraud_triangle.svg.png",
+  "alt": "Gouraud shading",
+  "credit": "Wikimedia / Wikipedia (Gouraud shading)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Gouraud_shading"
+ },
+ "v3:z buffer depth test occlusion": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Z_buffer.svg/960px-Z_buffer.svg.png",
+  "alt": "Z-buffering",
+  "credit": "Wikimedia / Wikipedia (Z-buffering)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Z-buffering"
+ },
+ "v3:graphics rendering pipeline stages diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Path_tracing_001.png/960px-Path_tracing_001.png",
+  "alt": "Path tracing",
+  "credit": "Wikimedia / Wikipedia (Path tracing)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Path_tracing"
+ },
+ "v3:vertex buffer index buffer gpu": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Sun_sbus_cgsix_framebuffer.jpg/960px-Sun_sbus_cgsix_framebuffer.jpg",
+  "alt": "Framebuffer",
+  "credit": "Wikimedia / Wikipedia (Framebuffer)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Framebuffer"
+ },
+ "v3:hot reload shader compiler workflow": null,
+ "v3:srgb gamma curve linear lighting": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/SRGB_chromaticity_CIE1931.svg/960px-SRGB_chromaticity_CIE1931.svg.png",
+  "alt": "SRGB",
+  "credit": "Wikimedia / Wikipedia (SRGB)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/SRGB"
+ },
+ "v3:tangent space normal mapping tbn": null,
+ "v3:mipmap anisotropic filtering texture sampling": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Anisotropic_filtering_en.png/960px-Anisotropic_filtering_en.png",
+  "alt": "Anisotropic filtering",
+  "credit": "Wikimedia / Wikipedia (Anisotropic filtering)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Anisotropic_filtering"
+ },
+ "v3:cook torrance microfacet brdf diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BRDF_Diagram.svg/960px-BRDF_Diagram.svg.png",
+  "alt": "Bidirectional reflectance distribution function",
+  "credit": "Wikimedia / Wikipedia (Bidirectional reflectance distribution function)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function"
+ },
+ "v3:ggx normal distribution function roughness": null,
+ "v3:fresnel schlick reflection grazing angle": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BRDF_Diagram.svg/960px-BRDF_Diagram.svg.png",
+  "alt": "Bidirectional reflectance distribution function",
+  "credit": "Wikimedia / Wikipedia (Bidirectional reflectance distribution function)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function"
+ },
+ "v3:pcf shadow mapping diagram": null,
+ "v3:deferred shading g buffer pipeline": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Activemarker2.PNG",
+  "alt": "Shader",
+  "credit": "Wikimedia / Wikipedia (Shader)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Shader"
+ },
+ "v3:hdr tone mapping aces bloom": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Oolite-1.84-screenie1.png/960px-Oolite-1.84-screenie1.png",
+  "alt": "Oolite (video game)",
+  "credit": "Wikimedia / Wikipedia (Oolite (video game))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Oolite_(video_game)"
+ },
+ "v3:vulkan swapchain command buffer queue": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/KInfoCenter_5.23.4_screenshot.png/960px-KInfoCenter_5.23.4_screenshot.png",
+  "alt": "KInfoCenter",
+  "credit": "Wikimedia / Wikipedia (KInfoCenter)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/KInfoCenter"
+ },
+ "v3:gpu compute shader workgroup thread hierarchy": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Generic_block_diagram_of_a_GPU.svg/960px-Generic_block_diagram_of_a_GPU.svg.png",
+  "alt": "RDNA (microarchitecture)",
+  "credit": "Wikimedia / Wikipedia (RDNA (microarchitecture))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/RDNA_(microarchitecture)"
+ },
+ "v3:vulkan synchronization barrier queue device": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Nvidia_CUDA_Logo.jpg",
+  "alt": "CUDA",
+  "credit": "Wikimedia / Wikipedia (CUDA)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/CUDA"
+ },
+ "v3:frustum culling bounding sphere plane": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Opencascadedemo.jpg/960px-Opencascadedemo.jpg",
+  "alt": "Open Cascade Technology",
+  "credit": "Wikimedia / Wikipedia (Open Cascade Technology)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Open_Cascade_Technology"
+ },
+ "v3:gpu instancing indirect draw buffer": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/OpenGL_ES_logo_%28Nov14%29.svg/960px-OpenGL_ES_logo_%28Nov14%29.svg.png",
+  "alt": "OpenGL ES",
+  "credit": "Wikimedia / Wikipedia (OpenGL ES)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/OpenGL_ES"
+ },
+ "v3:renderdoc frame capture shader debug": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/RenderDoc_logo.svg/960px-RenderDoc_logo.svg.png",
+  "alt": "RenderDoc",
+  "credit": "Wikimedia / Wikipedia (RenderDoc)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/RenderDoc"
+ },
+ "v3:quaternion rotation 3d graphics": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Diagonal_rotation.png/960px-Diagonal_rotation.png",
+  "alt": "Diagonal rotation",
+  "credit": "Wikimedia Commons (Diagonal rotation · MathsPoetry)",
+  "license": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Diagonal_rotation.png"
+ },
+ "v3:cook torrance microfacet brdf": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Specular_highlight.jpg",
+  "alt": "Specular highlight",
+  "credit": "Wikimedia / Wikipedia (Specular highlight)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Specular_highlight"
+ },
+ "v3:frustum culling shadow mapping": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Activemarker2.PNG",
+  "alt": "Hidden-surface determination",
+  "credit": "Wikimedia / Wikipedia (Hidden-surface determination)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Hidden-surface_determination"
+ },
+ "v3:fixed timestep physics accumulator": null,
+ "v3:state interpolation rendering loop": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FAE_visualization.jpg",
+  "alt": "Visualization (graphics)",
+  "credit": "Wikimedia / Wikipedia (Visualization (graphics))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Visualization_(graphics)"
+ },
+ "v3:collision tunneling discrete timestep": null,
+ "v3:generational index handle slot map": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Google_datacenter_%282007%29_-_panoramio_-_erwinboogert_%282%29.jpg/960px-Google_datacenter_%282007%29_-_panoramio_-_erwinboogert_%282%29.jpg",
+  "alt": "Google data centers",
+  "credit": "Wikimedia / Wikipedia (Google data centers)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Google_data_centers"
+ },
+ "v3:slot map data structure diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gouda%2C_molen_%27t_Slot_RM16919_foto10_2017-04-30_12.35.jpg/960px-Gouda%2C_molen_%27t_Slot_RM16919_foto10_2017-04-30_12.35.jpg",
+  "alt": "Gouda, molen 't Slot RM16919 foto10 2017-04-30 12.35",
+  "credit": "Wikimedia Commons (Gouda, molen 't Slot RM16919 foto10 2017-04-30 12.35 · Michielverbeek)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gouda,_molen_%27t_Slot_RM16919_foto10_2017-04-30_12.35.jpg"
+ },
+ "v3:bitfield index generation representation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rust_programming_language_black_logo.svg/960px-Rust_programming_language_black_logo.svg.png",
+  "alt": "Rust (programming language)",
+  "credit": "Wikimedia / Wikipedia (Rust (programming language))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+ },
+ "v3:sparse set dense array diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Nvidia_CUDA_Logo.jpg",
+  "alt": "CUDA",
+  "credit": "Wikimedia / Wikipedia (CUDA)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/CUDA"
+ },
+ "v3:cache line spatial locality architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cache%2Cbasic.svg/960px-Cache%2Cbasic.svg.png",
+  "alt": "Cache (computing)",
+  "credit": "Wikimedia / Wikipedia (Cache (computing))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+ },
+ "v3:entity component system composition layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/ECS_Simple_Layout.svg/960px-ECS_Simple_Layout.svg.png",
+  "alt": "Entity component system",
+  "credit": "Wikimedia / Wikipedia (Entity component system)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Entity_component_system"
+ },
+ "v3:scene graph transform hierarchy diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Javafx-layout-classes.svg/960px-Javafx-layout-classes.svg.png",
+  "alt": "Javafx-layout-classes",
+  "credit": "Wikimedia Commons (Javafx-layout-classes · Stkl (redrawn as SVG))",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Javafx-layout-classes.svg"
+ },
+ "v3:skeletal animation bone hierarchy tree": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Animal_diversity_October_2007.jpg/960px-Animal_diversity_October_2007.jpg",
+  "alt": "Phân loại giới Động vật",
+  "credit": "Wikimedia / Wikipedia (Phân loại giới Động vật)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Ph%C3%A2n_lo%E1%BA%A1i_gi%E1%BB%9Bi_%C4%90%E1%BB%99ng_v%E1%BA%ADt"
+ },
+ "v3:topological sort dag directed acyclic graph": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tred-G.svg/960px-Tred-G.svg.png",
+  "alt": "Directed acyclic graph",
+  "credit": "Wikimedia / Wikipedia (Directed acyclic graph)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph"
+ },
+ "v3:dynamic aabb bvh tree": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Quake_Wars_Ray_Traced.ogv/960px-Quake_Wars_Ray_Traced.ogv.jpg",
+  "alt": "Ray tracing hardware",
+  "credit": "Wikimedia / Wikipedia (Ray tracing hardware)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Ray_tracing_hardware"
+ },
+ "v3:spatial hash grid collision": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Blender3D_HiddenTextSoftbody.ogv/500px-Blender3D_HiddenTextSoftbody.ogv.jpg",
+  "alt": "Soft-body dynamics",
+  "credit": "Wikimedia / Wikipedia (Soft-body dynamics)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Soft-body_dynamics"
+ },
+ "v3:ray box slab intersection": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Lift-Slab_Method_Hram_Svetog_Save_Trudbenik.jpg/960px-Lift-Slab_Method_Hram_Svetog_Save_Trudbenik.jpg",
+  "alt": "Lift-Slab Method Hram Svetog Save Trudbenik",
+  "credit": "Wikimedia Commons (Lift-Slab Method Hram Svetog Save Trudbenik · Pavle Cikovac)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lift-Slab_Method_Hram_Svetog_Save_Trudbenik.jpg"
+ },
+ "v3:separating axis theorem collision detection": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/SPDC_figure.png",
+  "alt": "Quantum entanglement",
+  "credit": "Wikimedia / Wikipedia (Quantum entanglement)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Quantum_entanglement"
+ },
+ "v3:gilbert johnson keerthi algorithm polytope": null,
+ "v3:sequential impulse physics constraint solver": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Black_Brant.jpg",
+  "alt": "Multistage rocket",
+  "credit": "Wikimedia / Wikipedia (Multistage rocket)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Multistage_rocket"
+ },
+ "v3:input action mapping abstraction": null,
+ "v3:double buffered event queue": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Comparison_double_triple_buffering.svg/960px-Comparison_double_triple_buffering.svg.png",
+  "alt": "Multiple buffering",
+  "credit": "Wikimedia / Wikipedia (Multiple buffering)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Multiple_buffering"
+ },
+ "v3:lua c api stack": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Obres_complertes_de_Jacinto_Verdaguer_-_Vol._I_%281905%29.djvu/page1-960px-Obres_complertes_de_Jacinto_Verdaguer_-_Vol._I_%281905%29.djvu.jpg",
+  "alt": "Obres complertes de Jacinto Verdaguer - Vol. I (1905)",
+  "credit": "Wikimedia Commons (Obres complertes de Jacinto Verdaguer - Vol. I (1905) · Jacint Verdaguer)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Obres_complertes_de_Jacinto_Verdaguer_-_Vol._I_(1905).djvu"
+ },
+ "v3:unreal engine uobject reflection diagram": null,
+ "v3:unreal engine garbage collection uproperty": null,
+ "v3:unreal engine gameplay ability system": null,
+ "v3:bounding volume hierarchy aabb tree diagram": null,
+ "v3:rigid body physics impulse solver collision diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Force_examples.svg/960px-Force_examples.svg.png",
+  "alt": "Force",
+  "credit": "Wikimedia / Wikipedia (Force)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Force"
+ },
+ "v3:instanced rendering 3d graphics pipeline diagram": null,
+ "v3:qt signals slots sender receiver": null,
+ "v3:qobject parent child ownership tree": null,
+ "v3:meta object compiler code generation": null,
+ "v3:analog pressure gauge dial vector": null,
+ "v3:audio spectrum analyzer bars dark ui": null,
+ "v3:qt hidpi scaling coordinate system": null,
+ "v3:qt model view architecture diagram": null,
+ "v3:virtualized table viewport rendering": null,
+ "v3:qabstractitemmodel tree hierarchy": null,
+ "v3:qstyleditemdelegate custom editor": null,
+ "v3:qsortfilterproxymodel tree filter": null,
+ "v3:qgraphicsscene node graph editor": null,
+ "v3:bezier wire connection diagram": null,
+ "v3:qgraphicsview zoom anchor mouse": null,
+ "v3:multithreading event loop thread affinity": null,
+ "v3:producer consumer pipeline concurrency diagram": null,
+ "v3:atomic cancellation state machine diagram": null,
+ "v3:qt quick scene graph architecture": null,
+ "v3:reactive property binding system diagram": null,
+ "v3:robot cockpit telemetry display interface": null,
+ "v3:command pattern undo stack diagram": null,
+ "v3:dockable window layout workspace ide": null,
+ "v3:qt linguist internationalization translation workflow": null,
+ "v3:qt signal slot context object": null,
+ "v3:qobject destructor signal disconnection diagram": null,
+ "v3:event loop gui thread latency": null,
+ "v3:model view scene graph rendering": null,
+ "v3:worker thread queued signal slot": null,
+ "v3:qopenglwidget framebuffer rendering pipeline": null,
+ "v3:vulkan swapchain window resize architecture": null,
+ "v3:3d viewport orbit zoom camera": null,
+ "v3:perspective projection frustum camera": null,
+ "v3:bounding volume hierarchy ray intersection": null,
+ "v3:stencil buffer outline rendering": null,
+ "v3:3d transform gizmo axes": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Shapr3D_on_iPadOS.jpg/960px-Shapr3D_on_iPadOS.jpg",
+  "alt": "Shapr3D",
+  "credit": "Wikimedia / Wikipedia (Shapr3D)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Shapr3D"
+ },
+ "v3:ray plane intersection geometry": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Schnittpunkt-2g.svg/960px-Schnittpunkt-2g.svg.png",
+  "alt": "Intersection (geometry)",
+  "credit": "Wikimedia / Wikipedia (Intersection (geometry))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Intersection_(geometry)"
+ },
+ "v3:coordinate system axes rotation": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rotation_cartesian_axes_common_axes.svg/960px-Rotation_cartesian_axes_common_axes.svg.png",
+  "alt": "Rotation cartesian axes common axes",
+  "credit": "Wikimedia Commons (Rotation cartesian axes common axes · Maschen)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rotation_cartesian_axes_common_axes.svg"
+ },
+ "v3:component property grid editor ui": null,
+ "v3:entity component system inspector architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/960px-MVC-Process.svg.png",
+  "alt": "Model–view–controller",
+  "credit": "Wikimedia / Wikipedia (Model–view–controller)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller"
+ },
+ "v3:undo command pattern state diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Inkscape_Logo.svg/960px-Inkscape_Logo.svg.png",
+  "alt": "Inkscape",
+  "credit": "Wikimedia / Wikipedia (Inkscape)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Inkscape"
+ },
+ "v3:entity component system uuid mapping": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/960px-Postgresql_elephant.svg.png",
+  "alt": "PostgreSQL",
+  "credit": "Wikimedia / Wikipedia (PostgreSQL)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/PostgreSQL"
+ },
+ "v3:schema version migration pipeline diagram": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Devops.png",
+  "alt": "DevOps",
+  "credit": "Wikimedia / Wikipedia (DevOps)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/DevOps"
+ },
+ "v3:scene graph serialization architecture diagram": null,
+ "v3:entity component system memory layout": null,
+ "v3:game engine world snapshot rollback": null,
+ "v3:step frame debugger simulation loop": null,
+ "v3:minmax binning downsampling waveform": null,
+ "v3:digital oscilloscope multi channel display": null,
+ "v3:circular ring buffer memory diagram": null,
+ "v3:imgui viewport profiler overlay": null,
+ "v3:3d collision wireframe debug draw": null,
+ "v3:frame time graph rendering": null,
+ "v3:prefab instance hierarchy diagram": null,
+ "v3:property override inheritance tree": null,
+ "v3:entity component system archetype": null,
+ "v3:vertex cache optimization mesh gpu": null,
+ "v3:3d mesh normal tangent vector diagram": null,
+ "v3:asynchronous asset pipeline thread pool": null,
+ "v3:ground control station robot telemetry": null,
+ "v3:udp socket packet header diagram": null,
+ "v3:serial uart rs232 frame format": null,
+ "v3:dynamic plugin architecture diagram": null,
+ "v3:c abi binary interface layout": null,
+ "v3:shared library plugin loader flow": null,
+ "v3:qt test gui automated testing": null,
+ "v3:continuous integration pipeline diagram": null,
+ "v3:software quality assurance unit test": null,
+ "v3:dynamic linking shared library diagram": null,
+ "v3:windeployqt macdeployqt qt deployment": null,
+ "v3:linux appimage bundle architecture": null,
+ "v3:qt signal blocker loop prevention": null,
+ "v3:frame budget sixteen milliseconds rendering": null,
+ "v3:gpu memory leak profiling diagram": null,
+ "v3:audio buffer underrun ring buffer": null,
+ "v3:doppler effect sound wave shift": null,
+ "v3:constant power stereo panning curve": null,
+ "v3:skeletal skinning inverse bind matrix": null,
+ "v3:quaternion slerp rotation interpolation": null,
+ "v3:vertex shader skeletal animation": null,
+ "v3:multiple render targets framebuffer": null,
+ "v3:gpu color picking id buffer": null,
+ "v3:physically based rendering pipeline": null,
+ "v3:command palette search overlay": null,
+ "v3:keyboard shortcuts keycap layout": null,
+ "v3:status bar progress indicators": null,
+ "v3:circular buffer bounded memory diagram": null,
+ "v3:model view controller architecture diagram": null,
+ "v3:software terminal console window interface": null,
+ "v3:qfilesystemwatcher assets": null,
+ "v3:viewport drag drop spawn": null,
+ "v3:thumbnail generation pipeline": null,
+ "v3:simulation time scrubbing timeline diagram": null,
+ "v3:keyframe delta snapshot state compression": null,
+ "v3:fixed timestep physics loop simulation": null,
+ "v3:deferred rendering gbuffer mrt diagram": null,
+ "v3:bounding volume hierarchy broadphase collision": null,
+ "v3:qt6 model view architecture diagram": null,
+ "v3:sparse set entity component system": null,
+ "v3:scene graph hierarchy tree structure": null,
+ "v3:binary file format header layout": null,
+ "v3:bounding volume hierarchy collision": null,
+ "v3:rigid body impulse solver": null,
+ "v3:raycast axis aligned bounding box": null,
+ "v3:pbr physically based rendering pipeline diagram": null,
+ "v3:percentage closer filtering shadow map diagram": null,
+ "v3:gpu instancing rendering pipeline diagram": null,
+ "v3:qt docking main window layout": null,
+ "v3:command palette ui search modal": null,
+ "v3:undo redo command pattern stack": null,
+ "v3:model view architecture diagram": null,
+ "v3:scene graph hierarchy tree": null,
+ "v3:property inspector ui layout": null,
+ "v3:3d selection outline highlight rendering": null,
+ "v3:deferred rendering gbuffer mrt channels": null,
+ "v3:3d viewport gizmo axis handle": null,
+ "v3:physics collision impulse vector": null,
+ "v3:circular ring buffer timeline": null,
+ "v3:simulation state snapshot scrubber": null,
+ "v3:real time oscilloscope waveform display": null,
+ "v3:autonomous rover telemetry ground station": null,
+ "v3:rendering pipeline frame time profiler": null,
+ "v3:headless test runner architecture": null,
+ "v3:qt object tree ownership": null,
+ "v3:address sanitizer memory report": null,
+ "v3:cmake cpack build bundle": null,
+ "v3:3d scene shader asset": null,
+ "v3:entity component system architecture": null,
+ "v3:qt model view architecture": null,
+ "v3:three dimensional rendering pipeline": null,
+ "v3:epoll readiness notification diagram": null,
+ "v3:kqueue unified event queue architecture": null,
+ "v3:io uring submission completion ring buffer": null,
+ "v3:c++20 coroutine suspension frame diagram": null,
+ "v3:asio strand executor dispatch flow": null,
+ "v3:tcp server event loop architecture": null,
+ "v3:awaitable or operator": null,
+ "v3:per op cancellation slot diagram": null,
+ "v3:structured concurrency cancellation flow": null,
+ "v3:scatter gather writev io vector diagram": null,
+ "v3:tcp flow control receive window backpressure": null,
+ "v3:network socket buffer queue architecture": null,
+ "v3:flatbuffers zero copy memory layout": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Google_datacenter_%282007%29_-_panoramio_-_erwinboogert_%282%29.jpg/960px-Google_datacenter_%282007%29_-_panoramio_-_erwinboogert_%282%29.jpg",
+  "alt": "Google data centers",
+  "credit": "Wikimedia / Wikipedia (Google data centers)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Google_data_centers"
+ },
+ "v3:binary serialization protocol buffers flatbuffers": null,
+ "v3:buffer overflow bounds checking verifier": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/USENIX_%2708_Security_Symposium_Proceedings.djvu/page1-960px-USENIX_%2708_Security_Symposium_Proceedings.djvu.jpg",
+  "alt": "USENIX '08 Security Symposium Proceedings",
+  "credit": "Wikimedia Commons (USENIX '08 Security Symposium Proceedings · USENIX Association)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:USENIX_%2708_Security_Symposium_Proceedings.djvu"
+ },
+ "v3:grpc bidirectional streaming diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/YouTube_video_player_history.png/960px-YouTube_video_player_history.png",
+  "alt": "History of YouTube",
+  "credit": "Wikimedia / Wikipedia (History of YouTube)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/History_of_YouTube"
+ },
+ "v3:grpc deadline propagation microservices": null,
+ "v3:grpc callback reactor architecture": null,
+ "v3:tls handshake sequence diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Residential_proxy_RTT_detection_Japanese.svg/960px-Residential_proxy_RTT_detection_Japanese.svg.png",
+  "alt": "Residential proxy RTT detection Japanese",
+  "credit": "Wikimedia Commons (Residential proxy RTT detection Japanese · 鈴音雨 (diagram layout and Japanese labels), incorporating icon)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Residential_proxy_RTT_detection_Japanese.svg"
+ },
+ "v3:mutual tls client certificate authentication": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/SSL_with_mutual_authentication.png/960px-SSL_with_mutual_authentication.png",
+  "alt": "SSL with mutual authentication",
+  "credit": "Wikimedia Commons (SSL with mutual authentication · Nicobon)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:SSL_with_mutual_authentication.png"
+ },
+ "v3:websocket http upgrade flow": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/WebSocket_colored_logo.svg/960px-WebSocket_colored_logo.svg.png",
+  "alt": "WebSocket",
+  "credit": "Wikimedia / Wikipedia (WebSocket)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/WebSocket"
+ },
+ "v3:thread per core architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Haswell_Apfelm%C3%A4nnchen_per_Core.png/960px-Haswell_Apfelm%C3%A4nnchen_per_Core.png",
+  "alt": "Haswell Apfelmännchen per Core",
+  "credit": "Wikimedia Commons (Haswell Apfelmännchen per Core · Frank Klemm)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Haswell_Apfelm%C3%A4nnchen_per_Core.png"
+ },
+ "v3:so reuseport socket load balancing": null,
+ "v3:tcp nagle delayed ack": null,
+ "v3:tcp state machine time wait": null,
+ "v3:tcp segment byte stream": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/TCP_close%28%29_-_sequence_diagram.svg/960px-TCP_close%28%29_-_sequence_diagram.svg.png",
+  "alt": "TCP close() - sequence diagram",
+  "credit": "Wikimedia Commons (TCP close() - sequence diagram · Mircea.Vutcovici)",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:TCP_close()_-_sequence_diagram.svg"
+ },
+ "v3:thread per core network architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hyper-threaded_CPU.png/960px-Hyper-threaded_CPU.png",
+  "alt": "Hyper-threading",
+  "credit": "Wikimedia / Wikipedia (Hyper-threading)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Hyper-threading"
+ },
+ "v3:flatbuffers zero copy wire format": null,
+ "v3:tcp backpressure slow consumer queue": null,
+ "v3:cmake build system dependency graph": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ludovic_Court%C3%A8s_-_Functional_Package_Management_with_Guix.djvu/page1-960px-Ludovic_Court%C3%A8s_-_Functional_Package_Management_with_Guix.djvu.jpg",
+  "alt": "Ludovic Courtès - Functional Package Management with Guix",
+  "credit": "Wikimedia Commons (Ludovic Courtès - Functional Package Management with Guix · Ludovic Courtès)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ludovic_Court%C3%A8s_-_Functional_Package_Management_with_Guix.djvu"
+ },
+ "v3:software monorepo architecture diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bazel_logo.svg/960px-Bazel_logo.svg.png",
+  "alt": "Bazel (software)",
+  "credit": "Wikimedia / Wikipedia (Bazel (software))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Bazel_(software)"
+ },
+ "v3:c++ header library dependency": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Apache_NetBeans_Logo.svg/960px-Apache_NetBeans_Logo.svg.png",
+  "alt": "NetBeans",
+  "credit": "Wikimedia / Wikipedia (NetBeans)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/NetBeans"
+ },
+ "v3:vcpkg manifest baseline versioning": null,
+ "v3:conan binary caching architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Atari-800-Computer-FL.jpg/960px-Atari-800-Computer-FL.jpg",
+  "alt": "List of Atari 8-bit computer games",
+  "credit": "Wikimedia / Wikipedia (List of Atari 8-bit computer games)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_Atari_8-bit_computer_games"
+ },
+ "v3:ccache compiler cache workflow": null,
+ "v3:differential testing oracle diagram": null,
+ "v3:software testing pyramid diagram": null,
+ "v3:state machine testing workflow": null,
+ "v3:llvm libfuzzer coverage guided fuzzing": null,
+ "v3:address sanitizer redzone memory layout": null,
+ "v3:binary protocol parser fuzzing corpus": null,
+ "v3:compiler dead code elimination": null,
+ "v3:benchmark variance statistical distribution": null,
+ "v3:cpu cache hierarchy levels": null,
+ "v3:brendan gregg flamegraph svg": null,
+ "v3:linux perf call graph stack": null,
+ "v3:tracy profiler frame timing": null,
+ "v3:stack buffer overflow canary diagram": null,
+ "v3:clang static analyzer pipeline diagram": null,
+ "v3:memory layout stack heap segment diagram": null,
+ "v3:c abi foreign function interface": null,
+ "v3:zero copy numpy memory buffer": null,
+ "v3:rust c++ ffi bridge architecture": null,
+ "v3:asynchronous network event loop diagram": null,
+ "v3:flame graph cpu profiling visualization": null,
+ "v3:fuzzing coverage guided testing workflow": null,
+ "v3:pratt operator precedence parser": null,
+ "v3:linear arena allocator ast": null,
+ "v3:compiler frontend middle end backend": null,
+ "v3:constant folding compiler optimization": null,
+ "v3:register based bytecode virtual machine": null,
+ "v3:abstract syntax tree compiler": null,
+ "v3:clang ast dump nodes": null,
+ "v3:clang astmatchers query tree": null,
+ "v3:clang frontend pipeline diagram": null,
+ "v3:clang ast abstract syntax tree": null,
+ "v3:static code analysis workflow": null,
+ "v3:compiler frontend source code parsing": null,
+ "v3:llvm ir control flow graph": null,
+ "v3:compiler basic block cfg diagram": null,
+ "v3:ssa phi node dataflow graph": null,
+ "v3:llvm orc jit architecture": null,
+ "v3:x86 64 machine code execution": null,
+ "v3:just in time compiler pipeline": null,
+ "v3:write xor execute memory protection": null,
+ "v3:arm64 instruction cache flush jit": null,
+ "v3:data cache instruction cache coherency": null,
+ "v3:just in time compilation architecture": null,
+ "v3:bytecode virtual machine execution": null,
+ "v3:sơ đồ trên minh họa cách mã nguồn hoặc biểu thức được chuyển từ dạng thông dịch/trung gian sang mã thực thi trực tiếp để giảm độ trễ lặp trên tập dữ liệu lớn.": null,
+ "v3:lsm tree compaction architecture diagram": null,
+ "v3:write amplification read amplification storage": null,
+ "v3:nvme flash page block wear": null,
+ "v3:mvcc snapshot isolation": null,
+ "v3:concurrent skip list arena": null,
+ "v3:lsm memtable architecture": null,
+ "v3:prefix key compression sstable": null,
+ "v3:cache line memory block": null,
+ "v3:bloom filter bit array": null,
+ "v3:write ahead log group commit": null,
+ "v3:fsync fdatasync storage latency diagram": null,
+ "v3:crc32c hardware checksum log record": null,
+ "v3:leveled compaction lsm tree": null,
+ "v3:token bucket rate limiter": null,
+ "v3:nvme ssd queue latency": null,
+ "v3:hierarchical navigable small world graph": null,
+ "v3:navigable small world multi layer network": null,
+ "v3:vector similarity graph nearest neighbor": null,
+ "v3:scalar quantization vector embedding diagram": null,
+ "v3:simd vector registers avx2 architecture diagram": null,
+ "v3:two stage retrieval reranking pipeline diagram": null,
+ "v3:roaring bitmap index": null,
+ "v3:hnsw graph search": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Hierarchical_Navigable_Small_World_%28HNSW%29.png/960px-Hierarchical_Navigable_Small_World_%28HNSW%29.png",
+  "alt": "Hierarchical Navigable Small World (HNSW)",
+  "credit": "Wikimedia Commons (Hierarchical Navigable Small World (HNSW) · Rose electric)",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hierarchical_Navigable_Small_World_(HNSW).png"
+ },
+ "v3:filtered vector search diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Fairbanks_20000_bp_climate_diagram.svg/960px-Fairbanks_20000_bp_climate_diagram.svg.png",
+  "alt": "Fairbanks 20000 bp climate diagram",
+  "credit": "Wikimedia Commons (Fairbanks 20000 bp climate diagram · Merikanto)",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fairbanks_20000_bp_climate_diagram.svg"
+ },
+ "v3:raft state machine transitions": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg/960px-Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg.png",
+  "alt": "Raft (algorithm)",
+  "credit": "Wikimedia / Wikipedia (Raft (algorithm))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+ },
+ "v3:randomized election timeout raft": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg/960px-Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg.png",
+  "alt": "Raft (algorithm)",
+  "credit": "Wikimedia / Wikipedia (Raft (algorithm))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+ },
+ "v3:deterministic simulation distributed consensus": {
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Approximation_d%27une_distribution_normale.gif",
+  "alt": "Monte Carlo method",
+  "credit": "Wikimedia / Wikipedia (Monte Carlo method)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Monte_Carlo_method"
+ },
+ "v3:raft log replication leader follower": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg/960px-Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg.png",
+  "alt": "Raft (algorithm)",
+  "credit": "Wikimedia / Wikipedia (Raft (algorithm))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+ },
+ "v3:quorum consensus distributed log state": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg/960px-Raft_Consensus_Algorithm_Mascot_on_transparent_background.svg.png",
+  "alt": "Raft (algorithm)",
+  "credit": "Wikimedia / Wikipedia (Raft (algorithm))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+ },
+ "v3:log compaction snapshot state machine": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/The_Dial_%28Volume_49%29.djvu/page1-960px-The_Dial_%28Volume_49%29.djvu.jpg",
+  "alt": "The Dial (Volume 49)",
+  "credit": "Wikimedia Commons (The Dial (Volume 49))",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Dial_(Volume_49).djvu"
+ },
+ "v3:network partition split brain": null,
+ "v3:distributed consensus state machine": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/960px-Wikipedia-logo-v2.svg.png",
+  "alt": "Wikipedia",
+  "credit": "Wikimedia / Wikipedia (Wikipedia)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://vi.wikipedia.org/wiki/Wikipedia"
+ },
+ "v3:event driven simulation loop": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vhdl_signed_adder_source.svg/960px-Vhdl_signed_adder_source.svg.png",
+  "alt": "VHDL",
+  "credit": "Wikimedia / Wikipedia (VHDL)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/VHDL"
+ },
+ "v3:prometheus text exposition format": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Young_Werther_sits_at_his_writing_desk_as_a_young_boy_brings_Wellcome_V0041580.jpg/960px-Young_Werther_sits_at_his_writing_desk_as_a_young_boy_brings_Wellcome_V0041580.jpg",
+  "alt": "Epistolary novel",
+  "credit": "Wikimedia / Wikipedia (Epistolary novel)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Epistolary_novel"
+ },
+ "v3:asynchronous binary logging architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/960px-Postgresql_elephant.svg.png",
+  "alt": "PostgreSQL",
+  "credit": "Wikimedia / Wikipedia (PostgreSQL)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/PostgreSQL"
+ },
+ "v3:distributed tracing trace id": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Tracing_pattern_sewing.jpg/960px-Tracing_pattern_sewing.jpg",
+  "alt": "Tracing pattern sewing",
+  "credit": "Wikimedia Commons (Tracing pattern sewing · MissMessie)",
+  "license": "CC BY-SA 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tracing_pattern_sewing.jpg"
+ },
+ "v3:silent bit rot crc32c checksum": null,
+ "v3:raft readindex stale leader isolation": null,
+ "v3:lsm tree compaction storm disk": null,
+ "v3:gorilla xor time series compression": null,
+ "v3:delta of delta timestamp encoding": null,
+ "v3:ieee 754 floating point bitwise xor": null,
+ "v3:exponential backoff jitter diagram": null,
+ "v3:raft leader election client routing": null,
+ "v3:connection pool network architecture": null,
+ "v3:token bucket rate limiting": null,
+ "v3:hmac sha256 authentication flow": null,
+ "v3:multi tenant database isolation": null,
+ "v3:immutable sstable backup": null,
+ "v3:filesystem hardlink snap": null,
+ "v3:diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Flagellum_base_diagram-en.svg/960px-Flagellum_base_diagram-en.svg.png",
+  "alt": "Flagellum base diagram-en",
+  "credit": "Wikimedia Commons (Flagellum base diagram-en · LadyofHats)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Flagellum_base_diagram-en.svg"
+ },
+ "v3:hybrid vector kv query": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Attention_mechanism_overview.svg/960px-Attention_mechanism_overview.svg.png",
+  "alt": "Attention (machine learning)",
+  "credit": "Wikimedia / Wikipedia (Attention (machine learning))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+ },
+ "v3:interactive database cli cpp23": null,
+ "v3:query parser ast execution": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Julia_Programming_Language_Logo.svg/960px-Julia_Programming_Language_Logo.svg.png",
+  "alt": "Julia (programming language)",
+  "credit": "Wikimedia / Wikipedia (Julia (programming language))",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Julia_(programming_language)"
+ },
+ "v3:zero copy memory buffer architecture": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mandelbrot_Set_Image_53.png/960px-Mandelbrot_Set_Image_53.png",
+  "alt": "Mandelbrot Set Image 53",
+  "credit": "Wikimedia Commons (Mandelbrot Set Image 53 · Aokoroko)",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_53.png"
+ },
+ "v3:vector database hnsw graph search": null,
+ "v3:python c++ binding architecture diagram": null,
+ "v3:lsm tree storage architecture diagram": null,
+ "v3:raft consensus state machine diagram": null,
+ "v3:hnsw vector index graph diagram": null,
+ "v3:memory arena allocator layout": null,
+ "v3:cmake build system workflow": null,
+ "v3:cpp std expected error handling": null,
+ "v3:write ahead log database diagram": null,
+ "v3:group commit database storage architecture": null,
+ "v3:disk sector torn write recovery": null,
+ "v3:concurrent skip list data structure": null,
+ "v3:mvcc snapshot isolation database": null,
+ "v3:lsm tree memtable flush": null,
+ "v3:lsm tree sstable architecture diagram": null,
+ "v3:bloom filter bit array hashing diagram": null,
+ "v3:memory mapped file mmap architecture diagram": null,
+ "v3:lsm tree leveled compaction": null,
+ "v3:filesystem hard link inode": null,
+ "v3:k way merge min heap": null,
+ "v3:time series xor compression": null,
+ "v3:sliding window stream aggregation": null,
+ "v3:ieee 754 floating point bits": null,
+ "v3:simd vector instructions cpu architecture": null,
+ "v3:scalar quantization vector embeddings": null,
+ "v3:pratt parser expression tree diagram": null,
+ "v3:llvm jit compiler architecture diagram": null,
+ "v3:hnsw vector search graph diagram": null,
+ "v3:binary wire protocol zero copy": null,
+ "v3:flatbuffers table vtable memory layout": null,
+ "v3:network packet verification bounds check": null,
+ "v3:lock free ring buffer queue": null,
+ "v3:thread per core shared nothing network": null,
+ "v3:asynchronous network server backpressure": null,
+ "v3:raft consensus leader election diagram": null,
+ "v3:database snapshot replication state machine": null,
+ "v3:distributed consensus quorum replication architecture": null,
+ "v3:raft consensus leader election": null,
+ "v3:distributed database client routing": null,
+ "v3:prometheus metrics scraping architecture": null,
+ "v3:distributed database monitoring architecture": null,
+ "v3:zero copy buffer protocol": null,
+ "v3:lsm tree compaction levels": null,
+ "v3:lsm tree compaction": null,
+ "v3:snapshot isolation mvcc": null,
+ "v3:hnsw vector search": null,
+ "v3:raft consensus network partition diagram": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lipid_raft_organisation_scheme.svg/960px-Lipid_raft_organisation_scheme.svg.png",
+  "alt": "Lipid raft",
+  "credit": "Wikimedia / Wikipedia (Lipid raft)",
+  "license": "CC-BY-SA / Wikimedia",
+  "source_url": "https://en.wikipedia.org/wiki/Lipid_raft"
+ },
+ "v3:distributed systems linearizability timeline diagram": null,
+ "v3:network split brain fault tolerance": {
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Islam_and_the_Psychology_of_Mussulmans.djvu/page1-960px-Islam_and_the_Psychology_of_Mussulmans.djvu.jpg",
+  "alt": "Islam and the Psychology of Mussulmans",
+  "credit": "Wikimedia Commons (Islam and the Psychology of Mussulmans · Andre Servier)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Islam_and_the_Psychology_of_Mussulmans.djvu"
+ },
+ "v3:coverage guided fuzzing loop": null,
+ "v3:address sanitizer shadow memory": null,
+ "v3:log structured merge sstable": null,
+ "v3:flame graph cpu profiling": null,
+ "v3:approximate nearest neighbor search": null,
+ "v3:latency throughput benchmark chart": null,
+ "v3:clang abstract syntax tree checker": null,
+ "v3:distributed database cluster architecture diagram": null,
+ "v3:reproducible software release packaging pipeline": null,
+ "v3:distributed database architecture diagram": null,
+ "v3:compiler ast pipeline diagram": null
+}

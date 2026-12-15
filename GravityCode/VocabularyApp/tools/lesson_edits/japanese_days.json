@@ -1,0 +1,2006 @@
+{
+ "4": {
+  "words": [
+   [
+    "いらっしゃいませ",
+    "いらっしゃいませ",
+    "irasshaimase",
+    "Cụm chào",
+    "Kính chào quý khách",
+    "いらっしゃいませ。ご注文はお決まりですか。",
+    "Xin chào quý khách. Quý khách đã chọn món chưa ạ?"
+   ],
+   [
+    "料金表",
+    "りょうきんひょう",
+    "ryōkinhyō",
+    "Danh từ",
+    "bảng giá dịch vụ",
+    "料金表はこちらです。",
+    "Bảng giá ở đây ạ."
+   ],
+   [
+    "ええ",
+    "ええ",
+    "ē",
+    "Thán từ",
+    "vâng, đúng vậy",
+    "ええ、それでお願いします。",
+    "Vâng, cho tôi lấy cái đó."
+   ],
+   [
+    "アイス",
+    "アイス",
+    "aisu",
+    "Danh từ",
+    "kem lạnh",
+    "抹茶のアイスをください。",
+    "Cho tôi kem trà xanh."
+   ],
+   [
+    "色",
+    "いろ",
+    "iro",
+    "Danh từ",
+    "màu sắc",
+    "どの色が好きですか。",
+    "Bạn thích màu nào?"
+   ],
+   [
+    "牛乳",
+    "ぎゅうにゅう",
+    "gyūnyū",
+    "Danh từ",
+    "sữa bò",
+    "このアイスに牛乳は入っていますか。",
+    "Kem này có sữa bò không?"
+   ],
+   [
+    "絵",
+    "え",
+    "e",
+    "Danh từ",
+    "tranh, hình vẽ",
+    "この箱に花の絵があります。",
+    "Trên chiếc hộp này có hình bông hoa."
+   ],
+   [
+    "朝",
+    "あさ",
+    "asa",
+    "Danh từ",
+    "buổi sáng",
+    "朝は九時に店が開きます。",
+    "Buổi sáng cửa hàng mở lúc chín giờ."
+   ],
+   [
+    "家",
+    "いえ",
+    "ie",
+    "Danh từ",
+    "nhà",
+    "家で食べます。",
+    "Tôi sẽ ăn ở nhà."
+   ],
+   [
+    "お菓子",
+    "おかし",
+    "okashi",
+    "Danh từ",
+    "bánh kẹo",
+    "このお菓子はいくらですか。",
+    "Gói bánh kẹo này giá bao nhiêu?"
+   ],
+   [
+    "一つ",
+    "ひとつ",
+    "hitotsu",
+    "Từ chỉ số lượng",
+    "một cái, một phần",
+    "アイスを一つお願いします。",
+    "Cho tôi một phần kem."
+   ],
+   [
+    "いい",
+    "いい",
+    "ii",
+    "Tính từ",
+    "tốt, được",
+    "この色がいいです。",
+    "Tôi chọn màu này."
+   ]
+  ],
+  "patterns": [
+   [
+    "～をください",
+    "Cho tôi …",
+    "Đặt món muốn mua trước を.",
+    "アイスを一つください。",
+    "Cho tôi một phần kem."
+   ],
+   [
+    "～はいくらですか",
+    "… giá bao nhiêu?",
+    "Đưa món đồ làm chủ đề với は.",
+    "このお菓子はいくらですか。",
+    "Gói bánh kẹo này giá bao nhiêu?"
+   ],
+   [
+    "～は入っていますか",
+    "Có … bên trong không?",
+    "Hỏi về thành phần của món ăn.",
+    "牛乳は入っていますか。",
+    "Có sữa bò trong đó không?"
+   ],
+   [
+    "～でお願いします",
+    "Cho tôi chọn …",
+    "Dùng で sau lựa chọn khi trả lời nhân viên.",
+    "カップでお願いします。",
+    "Cho tôi lấy kem trong cốc."
+   ]
+  ],
+  "common": [
+   [
+    "いらっしゃいませ。",
+    "Kính chào quý khách.",
+    "Nhân viên đón khách."
+   ],
+   [
+    "抹茶のアイスを一つください。",
+    "Cho tôi một phần kem trà xanh.",
+    "Khách gọi món."
+   ],
+   [
+    "牛乳は入っていますか。",
+    "Trong đó có sữa bò không?",
+    "Khách hỏi về thành phần."
+   ],
+   [
+    "家で食べます。",
+    "Tôi sẽ ăn ở nhà.",
+    "Khách giải thích vì sao muốn lấy mang về."
+   ],
+   [
+    "これでお願いします。",
+    "Cho tôi lấy cái này.",
+    "Khách chỉ vào món đã chọn."
+   ]
+  ],
+  "grammar": [
+   [
+    "Đánh dấu món muốn mua bằng を",
+    "Trong アイスを一つください, を đứng sau món cần mua. 一つ cho biết số lượng.",
+    "アイスを一つください。",
+    "Cho tôi một phần kem."
+   ],
+   [
+    "Hỏi giá bằng は và いくら",
+    "Đặt は sau món hàng. いくらですか là cách hỏi giá lịch sự.",
+    "このお菓子はいくらですか。",
+    "Gói bánh kẹo này giá bao nhiêu?"
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Điền trợ từ trong アイス＿一つください。",
+    [
+     "を",
+     "に",
+     "で"
+    ],
+    0,
+    "アイス là đối tượng của lời yêu cầu."
+   ],
+   [
+    "Muốn hỏi giá bánh kẹo, chọn câu nào?",
+    [
+     "このお菓子はどこですか。",
+     "このお菓子はいくらですか。",
+     "このお菓子は何色ですか。"
+    ],
+    1,
+    "いくら hỏi về giá."
+   ],
+   [
+    "Muốn mua đúng một phần kem, dùng từ nào?",
+    [
+     "一人",
+     "一時",
+     "一つ"
+    ],
+    2,
+    "一つ đếm một món hoặc một phần."
+   ]
+  ],
+  "scene": "Hỏi thành phần khi mua kem",
+  "turns": [
+   [
+    "いらっしゃいませ。",
+    "Kính chào quý khách."
+   ],
+   [
+    "このアイスに牛乳は入っていますか。",
+    "Kem này có sữa bò không ạ?"
+   ],
+   [
+    "ええ、入っています。",
+    "Vâng, trong kem có sữa bò ạ."
+   ],
+   [
+    "では、抹茶のアイスを一つください。",
+    "Vậy cho tôi một phần kem trà xanh."
+   ],
+   [
+    "カップでよろしいですか。",
+    "Quý khách lấy kem trong cốc được chứ ạ?"
+   ],
+   [
+    "はい、お願いします。",
+    "Vâng, cho tôi lấy trong cốc."
+   ]
+  ]
+ },
+ "8": {
+  "use_guided_dialogue": true,
+  "words": [
+   [
+    "天気",
+    "てんき",
+    "tenki",
+    "Danh từ",
+    "thời tiết",
+    "明日の天気はどうですか。",
+    "Thời tiết ngày mai thế nào?"
+   ],
+   [
+    "雨",
+    "あめ",
+    "ame",
+    "Danh từ",
+    "mưa",
+    "外は雨です。",
+    "Ngoài trời đang mưa."
+   ],
+   [
+    "雲",
+    "くも",
+    "kumo",
+    "Danh từ",
+    "mây",
+    "空に黒い雲が見えます。",
+    "Trên trời có những đám mây đen."
+   ],
+   [
+    "風",
+    "かぜ",
+    "kaze",
+    "Danh từ",
+    "gió",
+    "今日は風が強いですね。",
+    "Hôm nay gió mạnh nhỉ."
+   ],
+   [
+    "雪",
+    "ゆき",
+    "yuki",
+    "Danh từ",
+    "tuyết",
+    "昨夜、雪が降りました。",
+    "Tối qua tuyết đã rơi."
+   ],
+   [
+    "太陽",
+    "たいよう",
+    "taiyō",
+    "Danh từ",
+    "mặt trời",
+    "雲の間から太陽が見えます。",
+    "Có thể thấy mặt trời qua kẽ mây."
+   ],
+   [
+    "暖かい",
+    "あたたかい",
+    "atatakai",
+    "Tính từ đuôi い",
+    "ấm áp",
+    "春は暖かいです。",
+    "Mùa xuân trời ấm."
+   ],
+   [
+    "冷たい",
+    "つめたい",
+    "tsumetai",
+    "Tính từ đuôi い",
+    "lạnh khi chạm vào",
+    "この水は冷たいです。",
+    "Nước này lạnh."
+   ],
+   [
+    "暑い",
+    "あつい",
+    "atsui",
+    "Tính từ đuôi い",
+    "nóng bức",
+    "夏はとても暑いです。",
+    "Mùa hè trời rất nóng."
+   ],
+   [
+    "寒い",
+    "さむい",
+    "samui",
+    "Tính từ đuôi い",
+    "lạnh khi nói về thời tiết",
+    "外は寒いですよ。",
+    "Ngoài trời lạnh đấy."
+   ],
+   [
+    "霧",
+    "きり",
+    "kiri",
+    "Danh từ",
+    "sương mù",
+    "今朝は霧が出ています。",
+    "Sáng nay có sương mù."
+   ],
+   [
+    "雷",
+    "かみなり",
+    "kaminari",
+    "Danh từ",
+    "sấm sét",
+    "遠くで雷が鳴っています。",
+    "Đằng xa có tiếng sấm."
+   ]
+  ],
+  "patterns": [
+   [
+    "～が強いです",
+    "… mạnh",
+    "Dùng với gió hoặc mưa.",
+    "風が強いです。",
+    "Gió mạnh."
+   ],
+   [
+    "～も～も",
+    "cả … lẫn …",
+    "Lặp も sau hai danh từ.",
+    "雨も風も強いです。",
+    "Cả mưa lẫn gió đều mạnh."
+   ],
+   [
+    "～ませんか",
+    "rủ người khác làm gì",
+    "Dùng sau thân động từ dạng ます.",
+    "一緒に帰りませんか。",
+    "Mình cùng về nhé?"
+   ],
+   [
+    "～ています",
+    "đang …",
+    "Dùng thể て với います để mô tả hiện tượng đang xảy ra.",
+    "雨が降っています。",
+    "Trời đang mưa."
+   ]
+  ],
+  "common": [
+   [
+    "傘を持っていますか。",
+    "Bạn có mang ô không?",
+    "Hỏi trước khi ra ngoài."
+   ],
+   [
+    "駅まで一緒に行きましょう。",
+    "Mình cùng đi đến ga nhé.",
+    "Rủ bạn đi cùng."
+   ],
+   [
+    "助かります。",
+    "May quá, cảm ơn bạn.",
+    "Đáp lại lời giúp đỡ."
+   ],
+   [
+    "天気予報を見ましょう。",
+    "Mình xem dự báo thời tiết nhé.",
+    "Chuẩn bị đi ra ngoài."
+   ],
+   [
+    "風が強くなってきました。",
+    "Gió bắt đầu mạnh lên rồi.",
+    "Nhận xét sự thay đổi của thời tiết."
+   ]
+  ],
+  "grammar": [
+   [
+    "Trời lạnh và đồ vật lạnh",
+    "寒い nói về cái lạnh của thời tiết. 冷たい diễn tả cảm giác khi chạm vào vật.",
+    "外は寒いですが、このお茶は温かいです。",
+    "Ngoài trời lạnh nhưng trà này ấm."
+   ],
+   [
+    "Lời rủ với ませんか",
+    "Đổi đuôi ます thành ませんか để rủ một cách lịch sự.",
+    "駅まで歩きませんか。",
+    "Mình đi bộ đến ga nhé?"
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Điền từ để nói nước lạnh. この水は＿です。",
+    [
+     "寒い",
+     "冷たい",
+     "暑い"
+    ],
+    1,
+    "冷たい chỉ cảm giác khi chạm hoặc uống."
+   ],
+   [
+    "Bạn muốn rủ một người cùng về. Chọn câu phù hợp.",
+    [
+     "帰りました。",
+     "一緒に帰りませんか。",
+     "帰りませんでした。"
+    ],
+    1,
+    "ませんか ở đây là một lời rủ."
+   ],
+   [
+    "Điền từ để diễn tả trời mùa hè nóng bức. 夏はとても＿です。",
+    [
+     "冷たい",
+     "寒い",
+     "暑い"
+    ],
+    2,
+    "暑い diễn tả không khí nóng bức."
+   ]
+  ]
+ },
+ "9": {
+  "use_guided_dialogue": true,
+  "words": [
+   [
+    "学校",
+    "がっこう",
+    "gakkō",
+    "Danh từ",
+    "trường học",
+    "学校まで歩きます。",
+    "Tôi đi bộ đến trường."
+   ],
+   [
+    "先生",
+    "せんせい",
+    "sensei",
+    "Danh từ",
+    "giáo viên",
+    "先生に質問しました。",
+    "Tôi đã hỏi giáo viên một câu."
+   ],
+   [
+    "学生",
+    "がくせい",
+    "gakusei",
+    "Danh từ",
+    "học sinh, sinh viên",
+    "私は大学の学生です。",
+    "Tôi là sinh viên đại học."
+   ],
+   [
+    "教科書",
+    "きょうかしょ",
+    "kyōkasho",
+    "Danh từ",
+    "sách giáo khoa",
+    "教科書を開いてください。",
+    "Hãy mở sách giáo khoa."
+   ],
+   [
+    "鉛筆",
+    "えんぴつ",
+    "enpitsu",
+    "Danh từ",
+    "bút chì",
+    "鉛筆で名前を書きます。",
+    "Tôi viết tên bằng bút chì."
+   ],
+   [
+    "勉強",
+    "べんきょう",
+    "benkyō",
+    "Danh từ, động từ する",
+    "việc học, học tập",
+    "毎日、日本語を勉強します。",
+    "Tôi học tiếng Nhật mỗi ngày."
+   ],
+   [
+    "試験",
+    "しけん",
+    "shiken",
+    "Danh từ",
+    "kỳ thi",
+    "来週、試験があります。",
+    "Tuần tới có kỳ thi."
+   ],
+   [
+    "時間",
+    "じかん",
+    "jikan",
+    "Danh từ",
+    "thời gian",
+    "読む時間がありますか。",
+    "Bạn có thời gian đọc không?"
+   ],
+   [
+    "教室",
+    "きょうしつ",
+    "kyōshitsu",
+    "Danh từ",
+    "phòng học",
+    "教室に机が十あります。",
+    "Trong lớp có mười cái bàn."
+   ],
+   [
+    "宿題",
+    "しゅくだい",
+    "shukudai",
+    "Danh từ",
+    "bài tập về nhà",
+    "宿題はもう終わりました。",
+    "Tôi đã làm xong bài tập về nhà."
+   ],
+   [
+    "かばん",
+    "かばん",
+    "kaban",
+    "Danh từ",
+    "cặp sách, túi xách",
+    "かばんに本を入れます。",
+    "Tôi bỏ sách vào cặp."
+   ],
+   [
+    "読む",
+    "よむ",
+    "yomu",
+    "Động từ",
+    "đọc",
+    "このページを読みましょう。",
+    "Mình đọc trang này nhé."
+   ]
+  ],
+  "patterns": [
+   [
+    "～を見せてください",
+    "xin cho xem …",
+    "を đánh dấu vật muốn xem.",
+    "教科書を見せてください。",
+    "Cho tôi xem sách giáo khoa với."
+   ],
+   [
+    "何ページですか",
+    "trang mấy?",
+    "Hỏi số trang đang học.",
+    "今、何ページですか。",
+    "Bây giờ học trang mấy?"
+   ],
+   [
+    "～で書きます",
+    "viết bằng …",
+    "で đánh dấu dụng cụ.",
+    "鉛筆で書きます。",
+    "Tôi viết bằng bút chì."
+   ],
+   [
+    "～を忘れました",
+    "quên mang …",
+    "Dùng を với đồ vật bị quên.",
+    "鉛筆を忘れました。",
+    "Tôi quên mang bút chì."
+   ]
+  ],
+  "common": [
+   [
+    "一緒に見よう。",
+    "Mình xem chung nhé.",
+    "Chia sẻ sách với bạn cùng lớp."
+   ],
+   [
+    "十二ページを開いてください。",
+    "Hãy mở trang mười hai.",
+    "Chỉ trang cần đọc."
+   ],
+   [
+    "先生に聞きましょう。",
+    "Mình hỏi giáo viên nhé.",
+    "Cùng tìm lời giải đáp."
+   ],
+   [
+    "もう一度読んでください。",
+    "Xin hãy đọc lại một lần nữa.",
+    "Nhờ người khác nhắc lại."
+   ],
+   [
+    "少し待ってくれる？",
+    "Chờ mình một chút được không?",
+    "Nhờ bạn đợi mình tìm sách."
+   ]
+  ],
+  "grammar": [
+   [
+    "Lời yêu cầu với てください",
+    "Dùng thể て của động từ trước ください. 開く (ひらく) khi mở sách có dạng 開いて.",
+    "教科書を開いてください。",
+    "Xin hãy mở sách giáo khoa."
+   ],
+   [
+    "Nơi diễn ra hành động với で",
+    "Thêm で sau địa điểm thực hiện việc học hay đọc.",
+    "教室で勉強します。",
+    "Tôi học trong phòng học."
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Chọn câu yêu cầu bạn mở sách.",
+    [
+     "教科書を開いてください。",
+     "教科書を閉じてください。",
+     "教科書を返してください。"
+    ],
+    0,
+    "開く là mở, 閉じる là đóng, 返す là trả lại."
+   ],
+   [
+    "Điền trợ từ chỉ nơi diễn ra hành động. 教室＿勉強します。",
+    [
+     "を",
+     "で",
+     "の"
+    ],
+    1,
+    "で chỉ địa điểm học."
+   ],
+   [
+    "Bạn muốn hỏi đang học trang nào. Bạn nói gì?",
+    [
+     "何人ですか。",
+     "何時ですか。",
+     "何ページですか。"
+    ],
+    2,
+    "ページ là trang sách."
+   ]
+  ]
+ },
+ "10": {
+  "words": [
+   [
+    "パソコン",
+    "パソコン",
+    "pasokon",
+    "Danh từ",
+    "máy tính cá nhân",
+    "パソコンでメールを書きます。",
+    "Tôi viết email trên máy tính."
+   ],
+   [
+    "スマホ",
+    "スマホ",
+    "sumaho",
+    "Danh từ",
+    "điện thoại thông minh",
+    "スマホで地図を見ます。",
+    "Tôi xem bản đồ trên điện thoại."
+   ],
+   [
+    "インターネット",
+    "インターネット",
+    "intānetto",
+    "Danh từ",
+    "Internet",
+    "インターネットにつながりました。",
+    "Đã kết nối được Internet."
+   ],
+   [
+    "ファクス",
+    "ファクス",
+    "fakusu",
+    "Danh từ",
+    "máy fax, bản fax",
+    "申込書をファクスで送ります。",
+    "Tôi gửi đơn đăng ký bằng fax."
+   ],
+   [
+    "メール",
+    "メール",
+    "mēru",
+    "Danh từ",
+    "thư điện tử",
+    "メールを一通送りました。",
+    "Tôi đã gửi một email."
+   ],
+   [
+    "アプリ",
+    "アプリ",
+    "apuri",
+    "Danh từ",
+    "ứng dụng",
+    "このアプリを開いてください。",
+    "Hãy mở ứng dụng này."
+   ],
+   [
+    "ゲーム",
+    "ゲーム",
+    "gēmu",
+    "Danh từ",
+    "trò chơi",
+    "弟とゲームをします。",
+    "Tôi chơi trò chơi với em trai."
+   ],
+   [
+    "画面",
+    "がめん",
+    "gamen",
+    "Danh từ",
+    "màn hình",
+    "画面に数字が出ました。",
+    "Một con số đã hiện trên màn hình."
+   ],
+   [
+    "パスワード",
+    "パスワード",
+    "pasuwādo",
+    "Danh từ",
+    "mật khẩu",
+    "パスワードを入力します。",
+    "Tôi nhập mật khẩu."
+   ],
+   [
+    "ビデオカメラ",
+    "ビデオカメラ",
+    "bideo kamera",
+    "Danh từ",
+    "máy quay video",
+    "ビデオカメラで撮りました。",
+    "Tôi đã quay bằng máy quay video."
+   ],
+   [
+    "ウェブサイト",
+    "ウェブサイト",
+    "webusaito",
+    "Danh từ",
+    "trang web",
+    "店のウェブサイトを見ました。",
+    "Tôi đã xem trang web của cửa hàng."
+   ],
+   [
+    "迷惑メール",
+    "めいわくメール",
+    "meiwaku mēru",
+    "Danh từ",
+    "thư rác",
+    "迷惑メールを削除しました。",
+    "Tôi đã xóa thư rác."
+   ]
+  ],
+  "patterns": [
+   [
+    "～でメールを送ります",
+    "Gửi email bằng …",
+    "で đánh dấu thiết bị sử dụng.",
+    "パソコンでメールを送ります。",
+    "Tôi gửi email bằng máy tính."
+   ],
+   [
+    "～を開いてください",
+    "Hãy mở …",
+    "Dùng khi hướng dẫn thao tác.",
+    "地図のアプリを開いてください。",
+    "Hãy mở ứng dụng bản đồ."
+   ],
+   [
+    "～に書いてあります",
+    "… được ghi ở …",
+    "に chỉ nơi có thông tin đã được ghi sẵn.",
+    "パスワードはカードに書いてあります。",
+    "Mật khẩu được ghi trên thẻ."
+   ],
+   [
+    "～につながりました",
+    "Đã kết nối với …",
+    "につながる diễn đạt kết nối thành công.",
+    "スマホがインターネットにつながりました。",
+    "Điện thoại đã kết nối được Internet."
+   ]
+  ],
+  "common": [
+   [
+    "ここでワイファイは使えますか。",
+    "Ở đây dùng được Wi-Fi không ạ?",
+    "Khách hỏi nhân viên quán."
+   ],
+   [
+    "パスワードを教えてください。",
+    "Cho tôi xin mật khẩu.",
+    "Hỏi cách đăng nhập."
+   ],
+   [
+    "このアプリを開いてください。",
+    "Hãy mở ứng dụng này.",
+    "Hướng dẫn trên điện thoại."
+   ],
+   [
+    "画面を見せてください。",
+    "Cho tôi xem màn hình.",
+    "Nhân viên hỗ trợ khách."
+   ],
+   [
+    "メールが届きました。",
+    "Tôi đã nhận được email.",
+    "Xác nhận với người gửi."
+   ]
+  ],
+  "grammar": [
+   [
+    "Dùng で để chỉ thiết bị",
+    "Đặt で sau thiết bị dùng để thực hiện hành động.",
+    "スマホでメールを読みます。",
+    "Tôi đọc email trên điện thoại."
+   ],
+   [
+    "Dùng を khi hướng dẫn thao tác",
+    "Đặt を sau đối tượng, rồi dùng động từ dạng て và ください để yêu cầu lịch sự.",
+    "アプリを開いてください。",
+    "Hãy mở ứng dụng."
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Điền trợ từ chỉ công cụ trong スマホ＿メールを読みます。",
+    [
+     "に",
+     "で",
+     "は"
+    ],
+    1,
+    "で đánh dấu thiết bị được sử dụng."
+   ],
+   [
+    "Điền trợ từ trong アプリ＿開いてください。",
+    [
+     "を",
+     "で",
+     "に"
+    ],
+    0,
+    "アプリ là đối tượng của hành động mở."
+   ],
+   [
+    "Bạn cần xem màn hình của khách. Câu nào phù hợp?",
+    [
+     "画面です。",
+     "画面が暗いです。",
+     "画面を見せてください。"
+    ],
+    2,
+    "見せてください là lời yêu cầu cho xem."
+   ]
+  ],
+  "scene": "Kết nối điện thoại ở quán cà phê",
+  "turns": [
+   [
+    "スマホでインターネットを使いたいんですが。",
+    "Tôi muốn dùng Internet trên điện thoại."
+   ],
+   [
+    "どうぞ。パスワードはこのカードに書いてあります。",
+    "Được ạ. Mật khẩu được ghi trên tấm thẻ này."
+   ],
+   [
+    "最後の文字は何ですか。",
+    "Ký tự cuối là gì ạ?"
+   ],
+   [
+    "数字のゼロです。",
+    "Là số không ạ."
+   ],
+   [
+    "あ、つながりました。メールも届きました。",
+    "À, kết nối được rồi. Tôi cũng nhận được email rồi."
+   ],
+   [
+    "よかったです。",
+    "Tốt quá ạ."
+   ]
+  ]
+ },
+ "15": {
+  "use_guided_dialogue": true,
+  "words": [
+   [
+    "運動",
+    "うんどう",
+    "undō",
+    "Danh từ, động từ する",
+    "vận động, tập thể dục",
+    "毎朝、公園で運動します。",
+    "Sáng nào tôi cũng tập thể dục ở công viên."
+   ],
+   [
+    "野球",
+    "やきゅう",
+    "yakyū",
+    "Danh từ",
+    "bóng chày",
+    "野球の試合を見ました。",
+    "Tôi đã xem một trận bóng chày."
+   ],
+   [
+    "サッカー",
+    "サッカー",
+    "sakkā",
+    "Danh từ",
+    "bóng đá",
+    "友達とサッカーをします。",
+    "Tôi chơi bóng đá với bạn."
+   ],
+   [
+    "水泳",
+    "すいえい",
+    "suiei",
+    "Danh từ",
+    "môn bơi lội",
+    "水泳の授業は何時からですか。",
+    "Giờ học bơi bắt đầu lúc mấy giờ?"
+   ],
+   [
+    "テニス",
+    "テニス",
+    "tenisu",
+    "Danh từ",
+    "quần vợt",
+    "土曜日にテニスをします。",
+    "Tôi chơi quần vợt vào thứ Bảy."
+   ],
+   [
+    "バスケットボール",
+    "バスケットボール",
+    "basukettobōru",
+    "Danh từ",
+    "bóng rổ",
+    "体育館でバスケットボールをします。",
+    "Chúng tôi chơi bóng rổ trong nhà thi đấu."
+   ],
+   [
+    "マラソン",
+    "マラソン",
+    "marason",
+    "Danh từ",
+    "môn chạy marathon",
+    "来月、マラソンに出ます。",
+    "Tháng sau tôi tham gia cuộc thi marathon."
+   ],
+   [
+    "体操",
+    "たいそう",
+    "taisō",
+    "Danh từ",
+    "bài thể dục, môn thể dục",
+    "泳ぐ前に体操をします。",
+    "Tôi tập thể dục trước khi bơi."
+   ],
+   [
+    "ゴルフ",
+    "ゴルフ",
+    "gorufu",
+    "Danh từ",
+    "môn gôn",
+    "父はゴルフが好きです。",
+    "Bố tôi thích chơi gôn."
+   ],
+   [
+    "球技",
+    "きゅうぎ",
+    "kyūgi",
+    "Danh từ",
+    "môn thể thao dùng bóng",
+    "どんな球技が好きですか。",
+    "Bạn thích môn thể thao dùng bóng nào?"
+   ],
+   [
+    "選手",
+    "せんしゅ",
+    "senshu",
+    "Danh từ",
+    "vận động viên",
+    "姉は水泳の選手です。",
+    "Chị tôi là vận động viên bơi lội."
+   ],
+   [
+    "試合",
+    "しあい",
+    "shiai",
+    "Danh từ",
+    "trận đấu",
+    "明日はテニスの試合です。",
+    "Ngày mai có trận quần vợt."
+   ]
+  ],
+  "patterns": [
+   [
+    "～は必要ですか",
+    "có cần … không?",
+    "Hỏi về dụng cụ hoặc điều kiện.",
+    "水泳帽は必要ですか。",
+    "Có cần mũ bơi không?"
+   ],
+   [
+    "～を借りられますか",
+    "tôi có thể mượn … không?",
+    "借りられる là dạng khả năng của 借りる.",
+    "帽子を借りられますか。",
+    "Tôi có thể mượn mũ không?"
+   ],
+   [
+    "どこに返せばいいですか",
+    "nên trả ở đâu?",
+    "Hỏi nơi trả đồ đã mượn.",
+    "タオルはどこに返せばいいですか。",
+    "Tôi nên trả khăn ở đâu?"
+   ],
+   [
+    "～前に",
+    "trước khi …",
+    "Dùng động từ ở dạng từ điển trước 前に.",
+    "泳ぐ前に帽子をかぶります。",
+    "Tôi đội mũ trước khi bơi."
+   ]
+  ],
+  "common": [
+   [
+    "初めてなんですが。",
+    "Đây là lần đầu tôi đến.",
+    "Mở lời ở quầy lễ tân."
+   ],
+   [
+    "この帽子をどうぞ。",
+    "Mời bạn dùng chiếc mũ này.",
+    "Đưa dụng cụ cho người học."
+   ],
+   [
+    "受付に返してください。",
+    "Xin hãy trả ở quầy lễ tân.",
+    "Hướng dẫn sau buổi tập."
+   ],
+   [
+    "タオルは持っています。",
+    "Tôi có mang theo khăn.",
+    "Nói về đồ dùng đã chuẩn bị."
+   ],
+   [
+    "水泳の授業は何時からですか。",
+    "Giờ học bơi bắt đầu lúc mấy giờ?",
+    "Hỏi lịch tại quầy."
+   ]
+  ],
+  "grammar": [
+   [
+    "Hỏi về khả năng mượn đồ",
+    "Với 借りる, dùng 借りられますか khi hỏi mình có thể mượn không.",
+    "水泳帽を借りられますか。",
+    "Tôi có thể mượn mũ bơi không?"
+   ],
+   [
+    "Xin hướng dẫn với ばいいですか",
+    "Đặt động từ ở dạng điều kiện trước いいですか để hỏi nên làm gì.",
+    "どこで着替えればいいですか。",
+    "Tôi nên thay đồ ở đâu?"
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Bạn muốn mượn mũ. Chọn câu phù hợp.",
+    [
+     "帽子を返しました。",
+     "帽子を借りられますか。",
+     "帽子を買いました。"
+    ],
+    1,
+    "借りる là mượn."
+   ],
+   [
+    "Hỏi nơi trả mũ. Điền từ còn thiếu. 帽子は＿返せばいいですか。",
+    [
+     "いつも",
+     "どこに",
+     "いくつ"
+    ],
+    1,
+    "どこに hỏi nơi trả đồ."
+   ],
+   [
+    "Điền dạng đúng trước 前に. ＿前に体操をします。",
+    [
+     "泳ぐ",
+     "泳いで",
+     "泳ぎました"
+    ],
+    0,
+    "Trước 前に dùng dạng từ điển."
+   ]
+  ]
+ },
+ "16": {
+  "use_guided_dialogue": true,
+  "words": [
+   [
+    "あっかんべー",
+    "あっかんべー",
+    "akkanbē",
+    "Danh từ, thán từ",
+    "điệu kéo mí mắt và thè lưỡi trêu người khác",
+    "弟があっかんべーをしています。",
+    "Em trai tôi đang kéo mí mắt và thè lưỡi trêu."
+   ],
+   [
+    "写真",
+    "しゃしん",
+    "shashin",
+    "Danh từ",
+    "ảnh chụp",
+    "この写真を見てください。",
+    "Hãy xem tấm ảnh này."
+   ],
+   [
+    "顔",
+    "かお",
+    "kao",
+    "Danh từ",
+    "khuôn mặt",
+    "弟が変な顔をしています。",
+    "Em trai tôi đang làm mặt ngộ nghĩnh."
+   ],
+   [
+    "笑う",
+    "わらう",
+    "warau",
+    "Động từ",
+    "cười",
+    "みんなで笑いました。",
+    "Cả nhà cùng cười."
+   ],
+   [
+    "撮る",
+    "とる",
+    "toru",
+    "Động từ",
+    "chụp ảnh, quay phim",
+    "庭で写真を撮りました。",
+    "Chúng tôi đã chụp ảnh trong vườn."
+   ],
+   [
+    "送る",
+    "おくる",
+    "okuru",
+    "Động từ",
+    "gửi",
+    "祖母に写真を送ります。",
+    "Tôi gửi ảnh cho bà."
+   ],
+   [
+    "一枚",
+    "いちまい",
+    "ichimai",
+    "Cụm đếm",
+    "một tấm, một tờ",
+    "写真を一枚選びます。",
+    "Tôi chọn một tấm ảnh."
+   ],
+   [
+    "一緒に",
+    "いっしょに",
+    "issho ni",
+    "Trạng từ",
+    "cùng nhau",
+    "一緒に写真を撮りませんか。",
+    "Mình chụp ảnh cùng nhau nhé?"
+   ],
+   [
+    "ちょっと",
+    "ちょっと",
+    "chotto",
+    "Trạng từ",
+    "một chút",
+    "ちょっと待ってください。",
+    "Vui lòng đợi một chút."
+   ],
+   [
+    "にっこり",
+    "にっこり",
+    "nikkori",
+    "Trạng từ",
+    "mỉm cười tươi",
+    "カメラを見ると、弟はにっこり笑いました。",
+    "Khi nhìn vào máy ảnh, em trai tôi mỉm cười tươi."
+   ]
+  ],
+  "patterns": [
+   [
+    "～ている",
+    "đang …",
+    "Mô tả hành động trong ảnh bằng thể て và いる.",
+    "弟が笑っています。",
+    "Em trai tôi đang cười."
+   ],
+   [
+    "～ほうはどう？",
+    "còn cái … thì sao?",
+    "Dùng khi đưa ra một lựa chọn để so sánh.",
+    "みんなが笑っているほうはどう？",
+    "Tấm mà mọi người đều cười thì sao?"
+   ],
+   [
+    "もう一枚",
+    "thêm một tấm",
+    "枚 là lượng từ cho vật mỏng, phẳng như ảnh.",
+    "もう一枚撮りましょう。",
+    "Mình chụp thêm một tấm nhé."
+   ],
+   [
+    "～に写真を送る",
+    "gửi ảnh cho …",
+    "に đánh dấu người nhận.",
+    "友達に写真を送ります。",
+    "Tôi gửi ảnh cho bạn."
+   ]
+  ],
+  "common": [
+   [
+    "この写真、見て。",
+    "Xem tấm ảnh này đi.",
+    "Cho bạn xem ảnh."
+   ],
+   [
+    "どれを送ろうか。",
+    "Mình nên gửi tấm nào nhỉ?",
+    "Cùng chọn ảnh."
+   ],
+   [
+    "いい顔だね。",
+    "Vẻ mặt trông thật đẹp nhỉ.",
+    "Nhận xét về ảnh."
+   ],
+   [
+    "もう一枚撮ろうか。",
+    "Mình chụp thêm một tấm nhé?",
+    "Đề nghị chụp lại."
+   ],
+   [
+    "カメラを見てください。",
+    "Xin nhìn vào máy ảnh.",
+    "Nhắc mọi người trước khi chụp."
+   ]
+  ],
+  "grammar": [
+   [
+    "Âm ngắt っ",
+    "Trong 一緒 (いっしょ) và ちょっと, chữ っ nhỏ biểu thị một nhịp giữ trước phụ âm tiếp theo.",
+    "ちょっと、一緒に来て。",
+    "Này, đi cùng mình một chút nhé."
+   ],
+   [
+    "Đếm ảnh bằng 枚",
+    "Đặt số trước 枚 để nói số tấm ảnh.",
+    "写真を二枚送りました。",
+    "Tôi đã gửi hai tấm ảnh."
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Điền lượng từ khi đếm ảnh. 写真を一＿撮ります。",
+    [
+     "人",
+     "本",
+     "枚"
+    ],
+    2,
+    "枚 dùng để đếm vật mỏng, phẳng như ảnh."
+   ],
+   [
+    "Từ nào có âm ngắt っ?",
+    [
+     "かお",
+     "ちょっと",
+     "しゃしん"
+    ],
+    1,
+    "Chữ nhỏ っ đứng trước と trong ちょっと."
+   ],
+   [
+    "Điền trợ từ chỉ người nhận. 祖母＿写真を送ります。",
+    [
+     "を",
+     "が",
+     "に"
+    ],
+    2,
+    "に đánh dấu người nhận ảnh."
+   ]
+  ]
+ },
+ "22": {
+  "use_guided_dialogue": true,
+  "words": [
+   [
+    "父",
+    "ちち",
+    "chichi",
+    "Danh từ",
+    "bố của mình",
+    "父は料理が好きです。",
+    "Bố tôi thích nấu ăn."
+   ],
+   [
+    "母",
+    "はは",
+    "haha",
+    "Danh từ",
+    "mẹ của mình",
+    "母は本を読んでいます。",
+    "Mẹ tôi đang đọc sách."
+   ],
+   [
+    "兄",
+    "あに",
+    "ani",
+    "Danh từ",
+    "anh trai của mình",
+    "兄は学生です。",
+    "Anh trai tôi là sinh viên."
+   ],
+   [
+    "姉",
+    "あね",
+    "ane",
+    "Danh từ",
+    "chị gái của mình",
+    "姉と映画を見ました。",
+    "Tôi đã xem phim cùng chị gái."
+   ],
+   [
+    "弟",
+    "おとうと",
+    "otōto",
+    "Danh từ",
+    "em trai",
+    "弟が一人います。",
+    "Tôi có một em trai."
+   ],
+   [
+    "妹",
+    "いもうと",
+    "imōto",
+    "Danh từ",
+    "em gái",
+    "妹は歌が上手です。",
+    "Em gái tôi hát hay."
+   ],
+   [
+    "祖父",
+    "そふ",
+    "sofu",
+    "Danh từ",
+    "ông của mình",
+    "祖父は毎朝散歩します。",
+    "Ông tôi đi dạo mỗi sáng."
+   ],
+   [
+    "祖母",
+    "そぼ",
+    "sobo",
+    "Danh từ",
+    "bà của mình",
+    "祖母に電話しました。",
+    "Tôi đã gọi điện cho bà."
+   ],
+   [
+    "夫",
+    "おっと",
+    "otto",
+    "Danh từ",
+    "chồng của mình",
+    "夫は会社に勤めています。",
+    "Chồng tôi làm việc ở một công ty."
+   ],
+   [
+    "妻",
+    "つま",
+    "tsuma",
+    "Danh từ",
+    "vợ của mình",
+    "妻は今、買い物に行っています。",
+    "Vợ tôi đang đi mua sắm."
+   ],
+   [
+    "息子",
+    "むすこ",
+    "musuko",
+    "Danh từ",
+    "con trai",
+    "息子はサッカーが好きです。",
+    "Con trai tôi thích bóng đá."
+   ],
+   [
+    "娘",
+    "むすめ",
+    "musume",
+    "Danh từ",
+    "con gái",
+    "娘は学校に行きました。",
+    "Con gái tôi đã đi học."
+   ]
+  ],
+  "patterns": [
+   [
+    "～ているところ",
+    "đang lúc …",
+    "Dùng để nói việc đang diễn ra tại thời điểm trong ảnh.",
+    "父が料理しているところです。",
+    "Đây là lúc bố tôi đang nấu ăn."
+   ],
+   [
+    "～が得意です",
+    "giỏi …",
+    "Nêu việc một người làm tốt.",
+    "母は料理が得意です。",
+    "Mẹ tôi nấu ăn giỏi."
+   ],
+   [
+    "～も～も",
+    "cả … và …",
+    "Thêm も sau mỗi người cùng có đặc điểm đang nói.",
+    "母も私もカレーが好きです。",
+    "Cả mẹ và tôi đều thích cà ri."
+   ],
+   [
+    "～と一緒に",
+    "cùng với …",
+    "Thêm と sau người cùng thực hiện hành động.",
+    "姉と一緒に料理します。",
+    "Tôi nấu ăn cùng chị gái."
+   ]
+  ],
+  "common": [
+   [
+    "こちらは父です。",
+    "Đây là bố tôi.",
+    "Giới thiệu bố với người ngoài."
+   ],
+   [
+    "お父さんは何が得意ですか。",
+    "Bố bạn giỏi việc gì?",
+    "Hỏi về bố người đối diện."
+   ],
+   [
+    "いつか食べてみたいです。",
+    "Tôi muốn ăn thử một lần.",
+    "Đáp lại khi nghe kể về món ăn."
+   ],
+   [
+    "妹が一人います。",
+    "Tôi có một em gái.",
+    "Nói về gia đình mình."
+   ],
+   [
+    "日曜日はいつも父が作ります。",
+    "Chủ nhật lúc nào bố tôi cũng nấu.",
+    "Kể về thói quen trong gia đình."
+   ]
+  ],
+  "grammar": [
+   [
+    "父 và お父さん",
+    "Khi giới thiệu bố mình với người ngoài, dùng 父. Khi hỏi về bố của người đối diện, có thể dùng お父さん.",
+    "父は医者です。お父さんはどんなお仕事ですか。",
+    "Bố tôi là bác sĩ. Bố bạn làm nghề gì?"
+   ],
+   [
+    "Làm thử với てみる",
+    "Đặt みる sau thể て. Dạng てみたい diễn tả mong muốn làm thử.",
+    "父のカレーを食べてみたいです。",
+    "Tôi muốn ăn thử món cà ri của bố."
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Bạn giới thiệu bố mình với khách. Chọn cách nói phù hợp.",
+    [
+     "こちらは父です。",
+     "こちらは母です。",
+     "こちらは弟です。"
+    ],
+    0,
+    "父 chỉ bố của người nói khi giới thiệu với người ngoài."
+   ],
+   [
+    "Điền phần còn thiếu để nói muốn ăn thử. 食べて＿です。",
+    [
+     "おきます",
+     "みたい",
+     "います"
+    ],
+    1,
+    "てみたい diễn tả muốn làm thử."
+   ],
+   [
+    "Bạn hỏi một người bạn về bố của bạn ấy. Chọn cách gọi thông dụng.",
+    [
+     "兄",
+     "母",
+     "お父さん"
+    ],
+    2,
+    "お父さん là cách gọi phù hợp khi hỏi về bố của người đối diện."
+   ]
+  ]
+ },
+ "24": {
+  "words": [
+   [
+    "かばん",
+    "かばん",
+    "kaban",
+    "Danh từ",
+    "túi xách, cặp",
+    "かばんの中に財布があります。",
+    "Trong túi có ví."
+   ],
+   [
+    "靴",
+    "くつ",
+    "kutsu",
+    "Danh từ",
+    "giày",
+    "この靴を履いてみてもいいですか。",
+    "Tôi thử đôi giày này được không?"
+   ],
+   [
+    "服",
+    "ふく",
+    "fuku",
+    "Danh từ",
+    "quần áo",
+    "旅行用の服を買います。",
+    "Tôi mua quần áo cho chuyến đi."
+   ],
+   [
+    "財布",
+    "さいふ",
+    "saifu",
+    "Danh từ",
+    "ví tiền",
+    "財布を忘れました。",
+    "Tôi quên ví rồi."
+   ],
+   [
+    "カード",
+    "カード",
+    "kādo",
+    "Danh từ",
+    "thẻ thanh toán",
+    "カードで払えますか。",
+    "Tôi trả bằng thẻ được không?"
+   ],
+   [
+    "現金",
+    "げんきん",
+    "genkin",
+    "Danh từ",
+    "tiền mặt",
+    "現金で払います。",
+    "Tôi trả bằng tiền mặt."
+   ],
+   [
+    "値段",
+    "ねだん",
+    "nedan",
+    "Danh từ",
+    "giá cả",
+    "この靴の値段を教えてください。",
+    "Cho tôi biết giá đôi giày này với."
+   ],
+   [
+    "レジ",
+    "レジ",
+    "reji",
+    "Danh từ",
+    "quầy tính tiền",
+    "レジでお金を払います。",
+    "Tôi trả tiền ở quầy."
+   ],
+   [
+    "袋",
+    "ふくろ",
+    "fukuro",
+    "Danh từ",
+    "túi đựng hàng",
+    "袋は一枚で大丈夫です。",
+    "Một túi đựng là đủ rồi."
+   ],
+   [
+    "商品",
+    "しょうひん",
+    "shōhin",
+    "Danh từ",
+    "sản phẩm, hàng hóa",
+    "この商品はセール中です。",
+    "Sản phẩm này đang được giảm giá."
+   ],
+   [
+    "売り場",
+    "うりば",
+    "uriba",
+    "Danh từ",
+    "quầy bán hàng",
+    "靴の売り場は二階です。",
+    "Quầy giày ở tầng hai."
+   ],
+   [
+    "店員",
+    "てんいん",
+    "ten'in",
+    "Danh từ",
+    "nhân viên cửa hàng",
+    "店員に値段を聞きました。",
+    "Tôi đã hỏi nhân viên giá tiền."
+   ]
+  ],
+  "patterns": [
+   [
+    "～の売り場はどこですか",
+    "Quầy bán … ở đâu?",
+    "Đặt mặt hàng trước の売り場.",
+    "靴の売り場はどこですか。",
+    "Quầy giày ở đâu?"
+   ],
+   [
+    "～てもいいですか",
+    "Tôi … được không?",
+    "Xin phép với động từ dạng て.",
+    "この靴を履いてみてもいいですか。",
+    "Tôi thử đôi giày này được không?"
+   ],
+   [
+    "～で払います",
+    "Thanh toán bằng …",
+    "で chỉ phương thức thanh toán.",
+    "現金で払います。",
+    "Tôi trả bằng tiền mặt."
+   ],
+   [
+    "～に聞きます",
+    "Hỏi …",
+    "に đứng sau người được hỏi.",
+    "店員に値段を聞きます。",
+    "Tôi hỏi nhân viên giá tiền."
+   ]
+  ],
+  "common": [
+   [
+    "この靴をお願いします。",
+    "Cho tôi lấy đôi giày này.",
+    "Khi đã chọn mua giày."
+   ],
+   [
+    "カードで払えますか。",
+    "Tôi trả bằng thẻ được không?",
+    "Hỏi ở quầy tính tiền."
+   ],
+   [
+    "財布が見つかりません。",
+    "Tôi tìm chưa thấy ví.",
+    "Khi chuẩn bị thanh toán."
+   ],
+   [
+    "袋は要りません。",
+    "Tôi không cần túi đựng.",
+    "Khách đã mang túi."
+   ],
+   [
+    "レジはあちらです。",
+    "Quầy tính tiền ở đằng kia.",
+    "Nhân viên chỉ hướng cho khách."
+   ]
+  ],
+  "grammar": [
+   [
+    "Chỉ phương thức thanh toán bằng で",
+    "Đặt で sau 現金 hoặc カード.",
+    "カードで払います。",
+    "Tôi thanh toán bằng thẻ."
+   ],
+   [
+    "Dùng の để gọi tên quầy hàng",
+    "Tên hàng + の + 売り場 chỉ quầy bán mặt hàng đó.",
+    "靴の売り場はあちらです。",
+    "Quầy giày ở đằng kia."
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Điền trợ từ trong カード＿払います。",
+    [
+     "に",
+     "で",
+     "を"
+    ],
+    1,
+    "で chỉ phương thức thanh toán."
+   ],
+   [
+    "Quầy giày trong tiếng Nhật là gì?",
+    [
+     "靴の売り場",
+     "靴に売り場",
+     "靴を売り場"
+    ],
+    0,
+    "の nối mặt hàng với quầy bán."
+   ],
+   [
+    "Muốn thử giày, bạn nói gì?",
+    [
+     "靴はあちらです。",
+     "靴の値段です。",
+     "この靴を履いてみてもいいですか。"
+    ],
+    2,
+    "～てもいいですか dùng để xin phép."
+   ]
+  ],
+  "scene": "Hỏi giá và thanh toán ở quầy giày",
+  "turns": [
+   [
+    "すみません、この靴の値段を教えてください。",
+    "Xin cho tôi hỏi đôi giày này giá bao nhiêu."
+   ],
+   [
+    "四千円です。",
+    "Bốn nghìn yên ạ."
+   ],
+   [
+    "じゃあ、これをお願いします。カードで払えますか。",
+    "Vậy tôi lấy đôi này. Tôi trả bằng thẻ được không?"
+   ],
+   [
+    "はい。レジはこちらです。",
+    "Được ạ. Quầy tính tiền ở đây."
+   ],
+   [
+    "あ、財布はかばんの中です。少し待ってください。",
+    "À, ví của tôi ở trong túi. Xin chờ một chút."
+   ],
+   [
+    "はい、どうぞ。",
+    "Vâng, chị cứ thong thả."
+   ]
+  ]
+ },
+ "25": {
+  "use_guided_dialogue": true,
+  "words": [
+   [
+    "食べる",
+    "たべる",
+    "taberu",
+    "Động từ",
+    "ăn",
+    "朝ご飯を食べます。",
+    "Tôi ăn sáng."
+   ],
+   [
+    "飲む",
+    "のむ",
+    "nomu",
+    "Động từ",
+    "uống",
+    "食事の後でお茶を飲みます。",
+    "Tôi uống trà sau bữa ăn."
+   ],
+   [
+    "水",
+    "みず",
+    "mizu",
+    "Danh từ",
+    "nước",
+    "のどが渇いたので、水を飲みます。",
+    "Vì khát nên tôi uống nước."
+   ],
+   [
+    "お茶",
+    "おちゃ",
+    "ocha",
+    "Danh từ",
+    "trà",
+    "熱いお茶を一杯ください。",
+    "Cho tôi một tách trà nóng."
+   ],
+   [
+    "ご飯",
+    "ごはん",
+    "gohan",
+    "Danh từ",
+    "cơm, bữa ăn",
+    "ご飯は少なめでお願いします。",
+    "Cho tôi ít cơm một chút."
+   ],
+   [
+    "パン",
+    "パン",
+    "pan",
+    "Danh từ",
+    "bánh mì",
+    "朝はパンを食べます。",
+    "Buổi sáng tôi ăn bánh mì."
+   ],
+   [
+    "肉",
+    "にく",
+    "niku",
+    "Danh từ",
+    "thịt",
+    "この料理に肉は入っていますか。",
+    "Món này có thịt không?"
+   ],
+   [
+    "魚",
+    "さかな",
+    "sakana",
+    "Danh từ",
+    "cá",
+    "今日の魚は何ですか。",
+    "Cá hôm nay là cá gì?"
+   ],
+   [
+    "りんご",
+    "りんご",
+    "ringo",
+    "Danh từ",
+    "táo",
+    "りんごを一つ買いました。",
+    "Tôi đã mua một quả táo."
+   ],
+   [
+    "卵",
+    "たまご",
+    "tamago",
+    "Danh từ",
+    "trứng",
+    "卵を二つ使います。",
+    "Tôi dùng hai quả trứng."
+   ],
+   [
+    "野菜",
+    "やさい",
+    "yasai",
+    "Danh từ",
+    "rau củ",
+    "このスープは野菜がたっぷりです。",
+    "Món súp này có rất nhiều rau củ."
+   ],
+   [
+    "果物",
+    "くだもの",
+    "kudamono",
+    "Danh từ",
+    "trái cây",
+    "果物の中ではバナナが一番好きです。",
+    "Trong các loại trái cây, tôi thích chuối nhất."
+   ]
+  ],
+  "patterns": [
+   [
+    "～を一つお願いします",
+    "cho tôi một phần …",
+    "Cách gọi món lịch sự.",
+    "魚の定食を一つお願いします。",
+    "Cho tôi một suất cơm cá."
+   ],
+   [
+    "～でいいですか",
+    "… như vậy có được không?",
+    "Hỏi xác nhận lựa chọn.",
+    "ご飯は普通でいいですか。",
+    "Lấy phần cơm bình thường được không?"
+   ],
+   [
+    "～にします",
+    "tôi chọn …",
+    "Dùng khi quyết định món hoặc đồ uống.",
+    "飲み物はお茶にします。",
+    "Đồ uống thì tôi chọn trà."
+   ],
+   [
+    "～の後で",
+    "sau …",
+    "Đặt danh từ trước の後で.",
+    "食事の後で水を飲みます。",
+    "Tôi uống nước sau bữa ăn."
+   ]
+  ],
+  "common": [
+   [
+    "少なめでお願いします。",
+    "Cho tôi ít một chút.",
+    "Chọn lượng cơm."
+   ],
+   [
+    "冷たい水をお願いします。",
+    "Cho tôi nước lạnh.",
+    "Gọi đồ uống."
+   ],
+   [
+    "お水を先にお持ちします。",
+    "Tôi sẽ mang nước ra trước.",
+    "Nhân viên phục vụ đáp lời."
+   ],
+   [
+    "今日の定食は何ですか。",
+    "Suất ăn hôm nay gồm món gì?",
+    "Hỏi trước khi gọi món."
+   ],
+   [
+    "お茶のおかわりをお願いします。",
+    "Cho tôi xin thêm trà.",
+    "Nhờ nhân viên rót thêm."
+   ]
+  ],
+  "grammar": [
+   [
+    "Ít hơn một chút với 少なめ",
+    "Khi nói về khẩu phần, 少なめ chỉ lượng ít hơn mức thông thường.",
+    "ご飯は少なめでお願いします。",
+    "Cho tôi ít cơm một chút."
+   ],
+   [
+    "Chọn món với にする",
+    "Dùng danh từ chỉ món trước にします để thông báo lựa chọn.",
+    "今日は焼き魚にします。",
+    "Hôm nay tôi chọn cá nướng."
+   ]
+  ],
+  "grammar_quiz": [
+   [
+    "Bạn muốn ít cơm. Chọn cách nói đúng.",
+    [
+     "大盛りでお願いします。",
+     "少なめでお願いします。",
+     "おかわりをお願いします。"
+    ],
+    1,
+    "少なめ xin một khẩu phần ít hơn bình thường."
+   ],
+   [
+    "Điền trợ từ khi chọn đồ uống. お茶＿します。",
+    [
+     "が",
+     "を",
+     "に"
+    ],
+    2,
+    "にします diễn tả quyết định chọn trà."
+   ],
+   [
+    "Hỏi khách có đồng ý với khẩu phần thông thường. Chọn câu phù hợp.",
+    [
+     "ご飯は普通でいいですか。",
+     "ご飯を食べました。",
+     "ご飯はどこですか。"
+    ],
+    0,
+    "でいいですか xác nhận lựa chọn với khách."
+   ]
+  ]
+ }
+}

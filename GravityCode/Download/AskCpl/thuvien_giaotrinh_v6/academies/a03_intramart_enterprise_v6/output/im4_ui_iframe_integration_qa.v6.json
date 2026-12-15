@@ -1,0 +1,2370 @@
+{
+  "schema_version": 6,
+  "course": {
+    "course_id": "im4_ui_iframe_integration_qa",
+    "title": "Khóa 4: Giao Diện UI/CSJS, Đa Tầng iframe & CSP, Xuất Biểu Mẫu Excel/PDF Chuẩn Nhật, SSO/ERP & Kiểm Thử Playwright",
+    "domain": "intra-mart UI/CSJS, Multi-Iframe DOM & CSP, Japanese PDF/Excel Forms (IM-PDFDesigner/POI), SAML/OIDC SSO, ERP Sync & Playwright QA",
+    "archetype": "software_it",
+    "category": "ui_integration_qa",
+    "prerequisites_courses": [
+      "im1_arch_setup_security_master",
+      "im2_script_java_frameworks",
+      "im3_workflow_forma_bis_logic"
+    ],
+    "minutes_per_day": 60,
+    "summary": "Chinh phục các yêu cầu kỹ thuật khắt khe nhất về trải nghiệm người dùng, biểu mẫu in ấn và tích hợp hệ thống trong dự án doanh nghiệp Nhật Bản: thiết kế màn hình chuẩn `IM-UI` / `CSJS` hỗ trợ bộ gõ `IME`, điều khiển DOM đa tầng `iframe` tuân thủ `CSP`, kết xuất chứng từ `Chohyo PDF` có ô dấu `Hanko` (`IM-PDFDesigner`, font `JIS2004`) và sổ kê `Apache POI SXSSF`, tích hợp đăng nhập một lần `SSO` (`SAML 2.0` / `OIDC`), đồng bộ hai chiều với `ERP` và tự động hóa kiểm thử kèm xuất bằng chứng nghiệm thu bằng `Playwright`.",
+    "learning_outcomes": [
+      "Xây dựng màn hình nghiệp vụ chuẩn IM-UI/CSJS và thành phần Vue hiện đại, làm chủ giao tiếp đa khung iframe và chính sách bảo mật CSP.",
+      "Thiết kế và kết xuất chứng từ PDF chuẩn Nhật (Chohyo, Hanko, JIS2004) cùng báo cáo Excel/CSV dung lượng lớn không tràn bộ nhớ.",
+      "Tích hợp xác thực tập trung SSO (SAML 2.0 / OIDC / LDAP) và đồng bộ dữ liệu hai chiều chịu lỗi với hệ thống ERP bên ngoài.",
+      "Viết bộ kiểm thử tự động đầu-cuối bằng Playwright xuyên qua nhiều tầng iframe và tự động sinh hồ sơ bằng chứng nghiệm thu (Evidence)."
+    ],
+    "hardware_notes": [
+      "Thực hành trọn vẹn trên máy cá nhân với Docker (iAP + Keycloak SSO + Mock ERP) và Node.js + Playwright."
+    ],
+    "prerequisites": [],
+    "total_days": 34
+  },
+  "domain_profile": {
+    "title": "Khóa 4: Giao Diện UI/CSJS, Đa Tầng iframe & CSP, Xuất Biểu Mẫu Excel/PDF Chuẩn Nhật, SSO/ERP & Kiểm Thử Playwright",
+    "domain": "intra-mart UI/CSJS, Multi-Iframe DOM & CSP, Japanese PDF/Excel Forms (IM-PDFDesigner/POI), SAML/OIDC SSO, ERP Sync & Playwright QA",
+    "archetype": "software_it",
+    "total_days": 34,
+    "persona": "Chuyên gia Sư phạm & Thực chiến — Khóa 4: Giao Diện UI/CSJS, Đa Tầng iframe & CSP, Xuất Biểu Mẫu Excel/PDF Chuẩn Nhật, SSO/ERP & Kiểm Thử Playwright"
+  },
+  "coverage": [
+    {
+      "area": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+      "required": true
+    },
+    {
+      "area": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+      "required": true
+    },
+    {
+      "area": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+      "required": true
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+      "chapter_num": 1,
+      "title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+      "goal": "Nắm vững hệ thống thư viện giao diện phía khách của intra-mart, kỹ thuật điều khiển cửa sổ hộp thoại lồng nhiều khung iframe và tuân thủ nghiêm ngặt chính sách bảo mật trình duyệt.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "im4_u01_imui_csjs_japanese_ux",
+          "title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+          "goal": "Xây dựng giao diện nhập liệu mật độ thông tin cao, điều hướng nhanh bằng phím Enter/Tab đúng thói quen nhân viên văn phòng Nhật Bản.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái chuẩn của nền tảng.",
+            "Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì đổ mã HTML trang đăng nhập vào hộp thoại.",
+            "Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như bảng tính.",
+            "Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toàn độ rộng sang nửa độ rộng.",
+            "Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích khi nâng cấp phiên bản nền tảng.",
+            "Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàng không cần rời tay khỏi phím.",
+            "Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo mật và đa ngôn ngữ của intra-mart.",
+            "Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi tham chiếu chéo hoặc rò rỉ bộ nhớ.",
+            "Loại bỏ toàn bộ đoạn mã `eval` hoặc sự kiện viết thẳng trong thẻ HTML (`onclick=`) để giao diện hoạt động trơn tru dưới tiêu chuẩn bảo mật ngân hàng.",
+            "Tổng hợp bộ quy chuẩn xây dựng tầng giao diện người dùng mượt mà, chuẩn phong cách doanh nghiệp Nhật Bản."
+          ],
+          "days": [
+            {
+              "day": 1,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_ui_guidelines_imui_system",
+              "title": "Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)",
+              "topic": "Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái chuẩn của nền tảng.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 2: Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn (Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì đổ mã HTML trang đăn)",
+              "core_concepts": [
+                "imui_design_system",
+                "screen_design_v72",
+                "japanese_erp_ux"
+              ],
+              "concrete_example": "Bộ khung giao diện mẫu tuân thủ quy chuẩn thiết kế hãng `imui_standard_screen_kit`",
+              "concrete_project": "Bộ khung giao diện mẫu tuân thủ quy chuẩn thiết kế hãng `imui_standard_screen_kit`",
+              "deliverable": "Bộ khung giao diện mẫu tuân thủ quy chuẩn thiết kế hãng `imui_standard_screen_kit`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ khung giao diện mẫu tuân thủ quy chuẩn thiết kế hãng `imui_standard_screen_kit`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng t"
+              ],
+              "details": [
+                "Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái chuẩn của nền tảng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ khung giao diện mẫu tuân thủ quy chuẩn thiết kế hãng `imui_standard_screen_kit`"
+              ],
+              "keywords": [
+                "imui_design_system",
+                "screen_design_v72",
+                "japanese_erp_ux"
+              ],
+              "prerequisites": [],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)",
+                "queries": [
+                  "imui_design_system screen_design_v72 japanese_erp_ux diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 2,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_csjs_ajax_imjson_client",
+              "title": "Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn",
+              "topic": "Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì đổ mã HTML trang đăng nhập vào hộp thoại.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c"
+              ],
+              "next_day_preview": "Day 3: Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng (Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như bảng tính.)",
+              "core_concepts": [
+                "csjs_ajax_wrapper",
+                "session_expired_json",
+                "imui_loading_mask"
+              ],
+              "concrete_example": "Thư viện gọi Ajax an toàn phiên đăng nhập `im_csjs_ajax_client.js`",
+              "concrete_project": "Thư viện gọi Ajax an toàn phiên đăng nhập `im_csjs_ajax_client.js`",
+              "deliverable": "Thư viện gọi Ajax an toàn phiên đăng nhập `im_csjs_ajax_client.js`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thư viện gọi Ajax an toàn phiên đăng nhập `im_csjs_ajax_client.js`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt tha"
+              ],
+              "details": [
+                "Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì đổ mã HTML trang đăng nhập vào hộp thoại.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thư viện gọi Ajax an toàn phiên đăng nhập `im_csjs_ajax_client.js`"
+              ],
+              "keywords": [
+                "csjs_ajax_wrapper",
+                "session_expired_json",
+                "imui_loading_mask"
+              ],
+              "prerequisites": [
+                "im4_ui_guidelines_imui_system"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn",
+                "queries": [
+                  "csjs_ajax_wrapper session_expired_json imui_loading_mask diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 3,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_jqgrid_editable_data_table",
+              "title": "Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng",
+              "topic": "Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như bảng tính.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì "
+              ],
+              "next_day_preview": "Day 4: Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện (Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toàn độ rộng sang nửa đ)",
+              "core_concepts": [
+                "imui_list_table",
+                "frozen_columns_grid",
+                "inline_row_editing"
+              ],
+              "concrete_example": "Màn hình lưới kế hoạch cung ứng sửa nhanh tại chỗ `imui_frozen_grid_screen`",
+              "concrete_project": "Màn hình lưới kế hoạch cung ứng sửa nhanh tại chỗ `imui_frozen_grid_screen`",
+              "deliverable": "Màn hình lưới kế hoạch cung ứng sửa nhanh tại chỗ `imui_frozen_grid_screen`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Màn hình lưới kế hoạch cung ứng sửa nhanh tại chỗ `imui_frozen_grid_screen`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh"
+              ],
+              "details": [
+                "Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như bảng tính.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Màn hình lưới kế hoạch cung ứng sửa nhanh tại chỗ `imui_frozen_grid_screen`"
+              ],
+              "keywords": [
+                "imui_list_table",
+                "frozen_columns_grid",
+                "inline_row_editing"
+              ],
+              "prerequisites": [
+                "im4_csjs_ajax_imjson_client"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng",
+                "queries": [
+                  "imui_list_table frozen_columns_grid inline_row_editing diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 4,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_japanese_ime_furigana_zenkaku",
+              "title": "Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện",
+              "topic": "Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toàn độ rộng sang nửa độ rộng.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b"
+              ],
+              "next_day_preview": "Day 5: Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi (Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích khi nâng cấp phiên bả)",
+              "core_concepts": [
+                "japanese_ime_events",
+                "zenkaku_hankaku",
+                "furigana_katakana"
+              ],
+              "concrete_example": "Bộ tiện ích chuẩn hóa bộ gõ Nhật–Việt phía trình duyệt `ime_zenkaku_normalizer.js`",
+              "concrete_project": "Bộ tiện ích chuẩn hóa bộ gõ Nhật–Việt phía trình duyệt `ime_zenkaku_normalizer.js`",
+              "deliverable": "Bộ tiện ích chuẩn hóa bộ gõ Nhật–Việt phía trình duyệt `ime_zenkaku_normalizer.js`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ tiện ích chuẩn hóa bộ gõ Nhật–Việt phía trình duyệt `ime_zenkaku_normalizer.js`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ s"
+              ],
+              "details": [
+                "Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toàn độ rộng sang nửa độ rộng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ tiện ích chuẩn hóa bộ gõ Nhật–Việt phía trình duyệt `ime_zenkaku_normalizer.js`"
+              ],
+              "keywords": [
+                "japanese_ime_events",
+                "zenkaku_hankaku",
+                "furigana_katakana"
+              ],
+              "prerequisites": [
+                "im4_jqgrid_editable_data_table"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện",
+                "queries": [
+                  "japanese_ime_events zenkaku_hankaku furigana_katakana diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 5,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_stylesheet_theme_branding",
+              "title": "Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi",
+              "topic": "Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích khi nâng cấp phiên bản nền tảng.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b",
+                "Day 4 (Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện): Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toà"
+              ],
+              "next_day_preview": "Day 6: Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2` (Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàng không cần rời tay )",
+              "core_concepts": [
+                "im_stylesheet_spec",
+                "custom_brand_theme",
+                "print_media_css"
+              ],
+              "concrete_example": "Gói chủ đề giao diện thương hiệu doanh nghiệp `corporate_imui_theme.css`",
+              "concrete_project": "Gói chủ đề giao diện thương hiệu doanh nghiệp `corporate_imui_theme.css`",
+              "deliverable": "Gói chủ đề giao diện thương hiệu doanh nghiệp `corporate_imui_theme.css`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Gói chủ đề giao diện thương hiệu doanh nghiệp `corporate_imui_theme.css`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương th"
+              ],
+              "details": [
+                "Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích khi nâng cấp phiên bản nền tảng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Gói chủ đề giao diện thương hiệu doanh nghiệp `corporate_imui_theme.css`"
+              ],
+              "keywords": [
+                "im_stylesheet_spec",
+                "custom_brand_theme",
+                "print_media_css"
+              ],
+              "prerequisites": [
+                "im4_japanese_ime_furigana_zenkaku"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi",
+                "queries": [
+                  "im_stylesheet_spec custom_brand_theme print_media_css diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 6,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_tree_dialog_keyboard_nav",
+              "title": "Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`",
+              "topic": "Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàng không cần rời tay khỏi phím.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b",
+                "Day 4 (Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện): Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toà",
+                "Day 5 (Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi): Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích k"
+              ],
+              "next_day_preview": "Day 7: Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền (Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo mật và đa ngôn ngữ c)",
+              "core_concepts": [
+                "imui_tree_picker",
+                "master_lookup_modal",
+                "keyboard_tab_order"
+              ],
+              "concrete_example": "Màn hình nhập chứng từ điều khiển hoàn toàn bằng bàn phím `keyboard_first_voucher_ui`",
+              "concrete_project": "Màn hình nhập chứng từ điều khiển hoàn toàn bằng bàn phím `keyboard_first_voucher_ui`",
+              "deliverable": "Màn hình nhập chứng từ điều khiển hoàn toàn bằng bàn phím `keyboard_first_voucher_ui`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Màn hình nhập chứng từ điều khiển hoàn toàn bằng bàn phím `keyboard_first_voucher_ui`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khác"
+              ],
+              "details": [
+                "Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàng không cần rời tay khỏi phím.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Màn hình nhập chứng từ điều khiển hoàn toàn bằng bàn phím `keyboard_first_voucher_ui`"
+              ],
+              "keywords": [
+                "imui_tree_picker",
+                "master_lookup_modal",
+                "keyboard_tab_order"
+              ],
+              "prerequisites": [
+                "im4_stylesheet_theme_branding"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`",
+                "queries": [
+                  "imui_tree_picker master_lookup_modal keyboard_tab_order diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 7,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_modern_vue_spa_portlet_iap",
+              "title": "Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền",
+              "topic": "Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo mật và đa ngôn ngữ của intra-mart.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b",
+                "Day 4 (Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện): Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toà",
+                "Day 5 (Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi): Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích k",
+                "Day 6 (Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`): Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàn"
+              ],
+              "next_day_preview": "Day 8: Giải Phẫu Kiến Trúc Đa Tầng `iframe` Trong Cổng `Portal` & Hộp Thoại `IM-Workflow`: Giao Tiếp Xuyên Khung An Toàn Qua `postMessage` Có Kiểm Tra Nguồn (Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi tham chiếu chéo hoặc rò )",
+              "core_concepts": [
+                "vue3_on_iap",
+                "spa_island_intramart",
+                "typescript_csjs_build"
+              ],
+              "concrete_example": "Mô-đun bảng phân bổ nguồn lực kéo thả viết bằng `Vue 3` trên `iAP` `iap_vue_resource_board`",
+              "concrete_project": "Mô-đun bảng phân bổ nguồn lực kéo thả viết bằng `Vue 3` trên `iAP` `iap_vue_resource_board`",
+              "deliverable": "Mô-đun bảng phân bổ nguồn lực kéo thả viết bằng `Vue 3` trên `iAP` `iap_vue_resource_board`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Mô-đun bảng phân bổ nguồn lực kéo thả viết bằng `Vue 3` trên `iAP` `iap_vue_resource_board`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên"
+              ],
+              "details": [
+                "Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo mật và đa ngôn ngữ của intra-mart.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Mô-đun bảng phân bổ nguồn lực kéo thả viết bằng `Vue 3` trên `iAP` `iap_vue_resource_board`"
+              ],
+              "keywords": [
+                "vue3_on_iap",
+                "spa_island_intramart",
+                "typescript_csjs_build"
+              ],
+              "prerequisites": [
+                "im4_tree_dialog_keyboard_nav"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền",
+                "queries": [
+                  "vue3_on_iap spa_island_intramart typescript_csjs_build diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 8,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_nested_iframe_modal_bridge",
+              "title": "Giải Phẫu Kiến Trúc Đa Tầng `iframe` Trong Cổng `Portal` & Hộp Thoại `IM-Workflow`: Giao Tiếp Xuyên Khung An Toàn Qua `postMessage` Có Kiểm Tra Nguồn",
+              "topic": "Giải Phẫu Kiến Trúc Đa Tầng `iframe` Trong Cổng `Portal` & Hộp Thoại `IM-Workflow`: Giao Tiếp Xuyên Khung An Toàn Qua `postMessage` Có Kiểm Tra Nguồn",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi tham chiếu chéo hoặc rò rỉ bộ nhớ.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b",
+                "Day 4 (Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện): Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toà",
+                "Day 5 (Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi): Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích k",
+                "Day 6 (Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`): Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàn",
+                "Day 7 (Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền): Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo "
+              ],
+              "next_day_preview": "Day 9: Tuân Thủ Chính Sách `Content-Security-Policy (CSP)` Nghiêm Ngặt & Gỡ Bẫy Mất Trạng Thái Khi Đóng/Mở Lại Khung `iframe` Hộp Thoại Ký Duyệt (Loại bỏ toàn bộ đoạn mã `eval` hoặc sự kiện viết thẳng trong thẻ HTML (`onclick=`) để giao diện hoạt động trơn tru dưới )",
+              "core_concepts": [
+                "nested_iframe_dom",
+                "safe_postmessage_im",
+                "workflow_modal_frame"
+              ],
+              "concrete_example": "Bộ điều phối thông điệp xuyên đa khung `iframe` an toàn `im_iframe_bus_bridge.js`",
+              "concrete_project": "Bộ điều phối thông điệp xuyên đa khung `iframe` an toàn `im_iframe_bus_bridge.js`",
+              "deliverable": "Bộ điều phối thông điệp xuyên đa khung `iframe` an toàn `im_iframe_bus_bridge.js`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ điều phối thông điệp xuyên đa khung `iframe` an toàn `im_iframe_bus_bridge.js`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi"
+              ],
+              "details": [
+                "Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi tham chiếu chéo hoặc rò rỉ bộ nhớ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ điều phối thông điệp xuyên đa khung `iframe` an toàn `im_iframe_bus_bridge.js`"
+              ],
+              "keywords": [
+                "nested_iframe_dom",
+                "safe_postmessage_im",
+                "workflow_modal_frame"
+              ],
+              "prerequisites": [
+                "im4_modern_vue_spa_portlet_iap"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Giải Phẫu Kiến Trúc Đa Tầng `iframe` Trong Cổng `Portal` & Hộp Thoại `IM-Workflow`: Giao Tiếp Xuyên Khung An Toàn Qua `postMessage` Có Kiểm Tra Nguồn",
+                "queries": [
+                  "nested_iframe_dom safe_postmessage_im workflow_modal_frame diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 9,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_csp_nonce_dom_pitfalls",
+              "title": "Tuân Thủ Chính Sách `Content-Security-Policy (CSP)` Nghiêm Ngặt & Gỡ Bẫy Mất Trạng Thái Khi Đóng/Mở Lại Khung `iframe` Hộp Thoại Ký Duyệt",
+              "topic": "Tuân Thủ Chính Sách `Content-Security-Policy (CSP)` Nghiêm Ngặt & Gỡ Bẫy Mất Trạng Thái Khi Đóng/Mở Lại Khung `iframe` Hộp Thoại Ký Duyệt",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Loại bỏ toàn bộ đoạn mã `eval` hoặc sự kiện viết thẳng trong thẻ HTML (`onclick=`) để giao diện hoạt động trơn tru dưới tiêu chuẩn bảo mật ngân hàng.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b",
+                "Day 4 (Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện): Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toà",
+                "Day 5 (Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi): Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích k",
+                "Day 6 (Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`): Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàn",
+                "Day 7 (Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền): Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo ",
+                "Day 8 (Giải Phẫu Kiến Trúc Đa Tầng `iframe` Trong Cổng `Portal` & Hộp Thoại `IM-Workflow`: Giao Tiếp Xuyên Khung An Toàn Qua `postMessage` Có Kiểm Tra Nguồn): Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi tham"
+              ],
+              "next_day_preview": "Day 10: Ôn Tập Tích Lũy Chương 1: Kiểm Chứng Giao Diện `IM-UI`, Lưới `ListTable`, Bộ Gõ `IME`, Đa Tầng `iframe` & Tương Thích CSP (Tổng hợp bộ quy chuẩn xây dựng tầng giao diện người dùng mượt mà, chuẩn phong cách doanh nghiệp Nhật Bản.)",
+              "core_concepts": [
+                "intramart_csp_nonce",
+                "inline_script_removal",
+                "iframe_memory_cleanup"
+              ],
+              "concrete_example": "Công cụ rà soát & bộ mẫu giao diện sạch lỗi `CSP` `im_csp_clean_ui_pack`",
+              "concrete_project": "Công cụ rà soát & bộ mẫu giao diện sạch lỗi `CSP` `im_csp_clean_ui_pack`",
+              "deliverable": "Công cụ rà soát & bộ mẫu giao diện sạch lỗi `CSP` `im_csp_clean_ui_pack`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Công cụ rà soát & bộ mẫu giao diện sạch lỗi `CSP` `im_csp_clean_ui_pack`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Loại bỏ toàn bộ đoạn mã `eval` hoặc sự kiện viết thẳng trong thẻ HTML (`onclick=`) để giao diện"
+              ],
+              "details": [
+                "Loại bỏ toàn bộ đoạn mã `eval` hoặc sự kiện viết thẳng trong thẻ HTML (`onclick=`) để giao diện hoạt động trơn tru dưới tiêu chuẩn bảo mật ngân hàng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Công cụ rà soát & bộ mẫu giao diện sạch lỗi `CSP` `im_csp_clean_ui_pack`"
+              ],
+              "keywords": [
+                "intramart_csp_nonce",
+                "inline_script_removal",
+                "iframe_memory_cleanup"
+              ],
+              "prerequisites": [
+                "im4_nested_iframe_modal_bridge"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tuân Thủ Chính Sách `Content-Security-Policy (CSP)` Nghiêm Ngặt & Gỡ Bẫy Mất Trạng Thái Khi Đóng/Mở Lại Khung `iframe` Hộp Thoại Ký Duyệt",
+                "queries": [
+                  "intramart_csp_nonce inline_script_removal iframe_memory_cleanup diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 10,
+              "chapter_id": "im4_ch01_ui_csjs_iframe_csp",
+              "chapter_title": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "unit_id": "im4_u01_imui_csjs_japanese_ux",
+              "unit_title": "Quy chuẩn 画面デザインガイドライン (Ver.7.2) vs Thư viện IM-UI / Vue (iAP), Lập trình CSJS Ajax JSON, Lưới jqGrid/ListTable & Bộ gõ tiếng Nhật IME",
+              "topic_id": "im4_ch01_review",
+              "title": "Ôn Tập Tích Lũy Chương 1: Kiểm Chứng Giao Diện `IM-UI`, Lưới `ListTable`, Bộ Gõ `IME`, Đa Tầng `iframe` & Tương Thích CSP",
+              "topic": "Ôn Tập Tích Lũy Chương 1: Kiểm Chứng Giao Diện `IM-UI`, Lưới `ListTable`, Bộ Gõ `IME`, Đa Tầng `iframe` & Tương Thích CSP",
+              "phase": "Chương 1: Thiết Kế Giao Diện Chuẩn Nhật (`UI Guidelines` / `IM-UI` / `CSJS`), Xử Lý DOM Đa Tầng `iframe` & Chính Sách `CSP`",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tổng hợp bộ quy chuẩn xây dựng tầng giao diện người dùng mượt mà, chuẩn phong cách doanh nghiệp Nhật Bản.",
+              "already_covered_in_unit": [
+                "Day 1 (Quy Chuẩn Thiết Kế Màn Hình Doanh Nghiệp Nhật (`画面デザインガイドライン` `Ver.7.2` ↔ Hệ Thống Thẻ `imui` & Bảng Màu Chủ Đề Trên `iAP`)): Áp dụng đúng bố cục vùng tìm kiếm, thanh nút tác vụ cố định, nhãn bắt buộc và thông báo trạng thái c",
+                "Day 2 (Lập Trình `Client-Side JS (CSJS)` Gọi Dịch Vụ Bất Đồng Bộ: Đính Kèm Tự Động Mã Chống `CSRF`, Khóa Màn Hình Chờ & Xử Lý Lỗi Phiên Hết Hạn): Viết lớp bọc gọi Ajax chuẩn phát hiện ngay khi phiên đăng nhập hết hạn để chuyển hướng mượt thay vì ",
+                "Day 3 (Xây Dựng Lưới Dữ Liệu Tốc Độ Cao Với `imuiListTable` / `jqGrid`: Sắp Xếp Phía Máy Chủ, Cố Định Cột Đầu (`Frozen Columns`) & Sửa Trực Tiếp Trên Dòng): Hiển thị mượt bảng kế hoạch vật tư 50 cột có thanh cuộn ngang ổn định và phím tắt nhảy ô nhanh như b",
+                "Day 4 (Xử Lý Đặc Thù Nhập Liệu Tiếng Nhật: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend`), Chuyển Đổi `Zenkaku` ↔ `Hankaku` & Kiểm Tra Katakana / Mã Bưu Điện): Tránh lỗi kích hoạt tìm kiếm sớm khi người dùng đang gõ dở chữ Kanji và tự động chuẩn hóa chữ số toà",
+                "Day 5 (Tùy Biến Bảng Kiểu Giao Diện (`画面デザインスタイルシート仕様書` & `iAP Theme`): Đồng Bộ Màu Thương Hiệu Tập Đoàn Không Ghi Đè Hỏng Lớp Cốt Lõi): Tạo gói giao diện thương hiệu riêng có độ tương phản cao, hỗ trợ in ấn gọn gàng mà vẫn tương thích k",
+                "Day 6 (Tích Hợp Cây Phân Cấp `imuiTree`, Hộp Thoại Tra Cứu Danh Mục Đa Chọn & Điều Hướng Toàn Màn Hình Bằng Phím Tắt `Enter / Tab / F2`): Tăng tốc độ nhập chứng từ cho kế toán viên bằng luồng bàn phím liền mạch mở hộp tra cứu mã khách hàn",
+                "Day 7 (Tích Hợp Thành Phần Giao Diện Hiện Đại (`Vue 3` / `TypeScript`) Vào Bên Trong Trang `iAP` Qua `REST API` Giữ Nguyên Khung Điều Hướng & Quyền): Nhúng bảng điều khiển tương tác hiện đại vào cổng doanh nghiệp mà vẫn thừa hưởng trọn vẹn phiên bảo ",
+                "Day 8 (Giải Phẫu Kiến Trúc Đa Tầng `iframe` Trong Cổng `Portal` & Hộp Thoại `IM-Workflow`: Giao Tiếp Xuyên Khung An Toàn Qua `postMessage` Có Kiểm Tra Nguồn): Truyền kết quả chọn danh mục từ hộp thoại con tầng thứ 3 về màn hình đơn cha mà không vướng lỗi tham",
+                "Day 9 (Tuân Thủ Chính Sách `Content-Security-Policy (CSP)` Nghiêm Ngặt & Gỡ Bẫy Mất Trạng Thái Khi Đóng/Mở Lại Khung `iframe` Hộp Thoại Ký Duyệt): Loại bỏ toàn bộ đoạn mã `eval` hoặc sự kiện viết thẳng trong thẻ HTML (`onclick=`) để giao diện hoạt"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "review",
+                "imui_csjs",
+                "nested_iframes",
+                "csp_compliance"
+              ],
+              "concrete_example": "Gói thư viện giao diện chuẩn hóa sẵn sàng cho dự án `ch01_im_frontend_core`",
+              "concrete_project": "Gói thư viện giao diện chuẩn hóa sẵn sàng cho dự án `ch01_im_frontend_core`",
+              "deliverable": "Gói thư viện giao diện chuẩn hóa sẵn sàng cho dự án `ch01_im_frontend_core`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Gói thư viện giao diện chuẩn hóa sẵn sàng cho dự án `ch01_im_frontend_core`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tổng hợp bộ quy chuẩn xây dựng tầng giao diện người dùng mượt mà, chuẩn phong cách doanh nghiệp"
+              ],
+              "details": [
+                "Tổng hợp bộ quy chuẩn xây dựng tầng giao diện người dùng mượt mà, chuẩn phong cách doanh nghiệp Nhật Bản.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Gói thư viện giao diện chuẩn hóa sẵn sàng cho dự án `ch01_im_frontend_core`"
+              ],
+              "keywords": [
+                "review",
+                "imui_csjs",
+                "nested_iframes",
+                "csp_compliance"
+              ],
+              "prerequisites": [
+                "im4_csp_nonce_dom_pitfalls"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Tích Lũy Chương 1: Kiểm Chứng Giao Diện `IM-UI`, Lưới `ListTable`, Bộ Gõ `IME`, Đa Tầng `iframe` & Tương Thích CSP",
+                "queries": [
+                  "review imui_csjs nested_iframes diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+      "chapter_num": 2,
+      "title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+      "goal": "Làm chủ nghệ thuật xuất bản chứng từ in ấn khắt khe của doanh nghiệp Nhật: căn khít từng milimet khung kẻ ô, con dấu Hanko, phông chữ Kanji nhúng sẵn và tệp Excel hàng vạn dòng.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "im4_u02_impdf_apache_poi_charts",
+          "title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+          "goal": "Tạo ra các tệp báo giá, đơn đặt hàng, phiếu lương PDF và sổ kê Excel không bao giờ lệch khung, lỗi phông hay gây tràn RAM máy chủ.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng cuối trang và con dấu điện tử.",
+            "Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji hiếm và dấu tiếng Việt.",
+            "Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn trên hệ thống.",
+            "Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dưới 30MB RAM.",
+            "Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không làm hỏng định dạng gốc.",
+            "Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa và nạp lại trong một lần.",
+            "Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truyền tệp CSV giữa hệ thống Nhật.",
+            "Chuyển yêu cầu xuất báo cáo lớn sang hàng đợi nền, hiển thị tiến độ phần trăm và gửi thông báo tải tệp ngay khi hoàn tất.",
+            "Tổng hợp trọn bộ giải pháp xuất bản báo cáo và chứng từ đạt độ chính xác tuyệt đối của dự án Nhật Bản."
+          ],
+          "days": [
+            {
+              "day": 11,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_pdfdesigner_japanese_chohyo",
+              "title": "Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`",
+              "topic": "Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng cuối trang và con dấu điện tử.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 12: Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa (Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji hiếm và dấu tiếng Việ)",
+              "core_concepts": [
+                "im_pdfdesigner",
+                "japanese_chohyo_form",
+                "page_break_subtotals"
+              ],
+              "concrete_example": "Bộ phôi chứng từ mua sắm chuẩn Nhật Bản `chohyo_purchase_order_pdf`",
+              "concrete_project": "Bộ phôi chứng từ mua sắm chuẩn Nhật Bản `chohyo_purchase_order_pdf`",
+              "deliverable": "Bộ phôi chứng từ mua sắm chuẩn Nhật Bản `chohyo_purchase_order_pdf`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ phôi chứng từ mua sắm chuẩn Nhật Bản `chohyo_purchase_order_pdf`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng c"
+              ],
+              "details": [
+                "Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng cuối trang và con dấu điện tử.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ phôi chứng từ mua sắm chuẩn Nhật Bản `chohyo_purchase_order_pdf`"
+              ],
+              "keywords": [
+                "im_pdfdesigner",
+                "japanese_chohyo_form",
+                "page_break_subtotals"
+              ],
+              "prerequisites": [
+                "im4_ch01_review"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`",
+                "queries": [
+                  "im_pdfdesigner japanese_chohyo_form page_break_subtotals diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 12,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_pdf_font_jis2004_signature",
+              "title": "Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa",
+              "topic": "Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji hiếm và dấu tiếng Việt.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c"
+              ],
+              "next_day_preview": "Day 13: Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục (Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn trên hệ thống.)",
+              "core_concepts": [
+                "cjk_font_embedding",
+                "pdf_tamper_seal",
+                "jis2004_pdf_render"
+              ],
+              "concrete_example": "Dịch vụ kết xuất chứng từ PDF đa ngôn ngữ có kiểm tra toàn vẹn `MultilangPdfExportService.java`",
+              "concrete_project": "Dịch vụ kết xuất chứng từ PDF đa ngôn ngữ có kiểm tra toàn vẹn `MultilangPdfExportService.java`",
+              "deliverable": "Dịch vụ kết xuất chứng từ PDF đa ngôn ngữ có kiểm tra toàn vẹn `MultilangPdfExportService.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Dịch vụ kết xuất chứng từ PDF đa ngôn ngữ có kiểm tra toàn vẹn `MultilangPdfExportService.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Ka"
+              ],
+              "details": [
+                "Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji hiếm và dấu tiếng Việt.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Dịch vụ kết xuất chứng từ PDF đa ngôn ngữ có kiểm tra toàn vẹn `MultilangPdfExportService.java`"
+              ],
+              "keywords": [
+                "cjk_font_embedding",
+                "pdf_tamper_seal",
+                "jis2004_pdf_render"
+              ],
+              "prerequisites": [
+                "im4_pdfdesigner_japanese_chohyo"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa",
+                "queries": [
+                  "cjk_font_embedding pdf_tamper_seal jis2004_pdf_render diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 13,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_pdf_qrcode_barcode_batch_merge",
+              "title": "Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục",
+              "topic": "Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn trên hệ thống.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h"
+              ],
+              "next_day_preview": "Day 14: Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫ (Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dưới 30MB RAM.)",
+              "core_concepts": [
+                "chohyo_qrcode_stamp",
+                "batch_pdf_concat",
+                "warehouse_slip_pdf"
+              ],
+              "concrete_example": "Mô-đun in gộp phiếu xuất kho kèm mã `QR` định danh `QrBatchPdfMerger.java`",
+              "concrete_project": "Mô-đun in gộp phiếu xuất kho kèm mã `QR` định danh `QrBatchPdfMerger.java`",
+              "deliverable": "Mô-đun in gộp phiếu xuất kho kèm mã `QR` định danh `QrBatchPdfMerger.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Mô-đun in gộp phiếu xuất kho kèm mã `QR` định danh `QrBatchPdfMerger.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đ"
+              ],
+              "details": [
+                "Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn trên hệ thống.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Mô-đun in gộp phiếu xuất kho kèm mã `QR` định danh `QrBatchPdfMerger.java`"
+              ],
+              "keywords": [
+                "chohyo_qrcode_stamp",
+                "batch_pdf_concat",
+                "warehouse_slip_pdf"
+              ],
+              "prerequisites": [
+                "im4_pdf_font_jis2004_signature"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục",
+                "queries": [
+                  "chohyo_qrcode_stamp batch_pdf_concat warehouse_slip_pdf diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 14,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_apache_poi_sxssf_streaming",
+              "title": "Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫",
+              "topic": "Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dưới 30MB RAM.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h",
+                "Day 13 (Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục): Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn tr"
+              ],
+              "next_day_preview": "Day 15: Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức (Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không làm hỏng định dạng gố)",
+              "core_concepts": [
+                "apache_poi_sxssf",
+                "low_memory_xlsx",
+                "currency_cell_styles"
+              ],
+              "concrete_example": "Bộ xuất sổ cái kế toán tốc độ cao bằng `SXSSFWorkbook` `StreamingExcelExporter.java`",
+              "concrete_project": "Bộ xuất sổ cái kế toán tốc độ cao bằng `SXSSFWorkbook` `StreamingExcelExporter.java`",
+              "deliverable": "Bộ xuất sổ cái kế toán tốc độ cao bằng `SXSSFWorkbook` `StreamingExcelExporter.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ xuất sổ cái kế toán tốc độ cao bằng `SXSSFWorkbook` `StreamingExcelExporter.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tố"
+              ],
+              "details": [
+                "Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dưới 30MB RAM.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ xuất sổ cái kế toán tốc độ cao bằng `SXSSFWorkbook` `StreamingExcelExporter.java`"
+              ],
+              "keywords": [
+                "apache_poi_sxssf",
+                "low_memory_xlsx",
+                "currency_cell_styles"
+              ],
+              "prerequisites": [
+                "im4_pdf_qrcode_barcode_batch_merge"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫",
+                "queries": [
+                  "apache_poi_sxssf low_memory_xlsx currency_cell_styles diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 15,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_excel_template_fill_formulas",
+              "title": "Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức",
+              "topic": "Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không làm hỏng định dạng gốc.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h",
+                "Day 13 (Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục): Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn tr",
+                "Day 14 (Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫): Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dướ"
+              ],
+              "next_day_preview": "Day 16: Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô (Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa và nạp lại trong một)",
+              "core_concepts": [
+                "poi_template_fill",
+                "formula_recalculation",
+                "print_area_preserve"
+              ],
+              "concrete_example": "Mô-đun trộn dữ liệu vào mẫu báo cáo quản trị `TemplateWorkbookFiller.java`",
+              "concrete_project": "Mô-đun trộn dữ liệu vào mẫu báo cáo quản trị `TemplateWorkbookFiller.java`",
+              "deliverable": "Mô-đun trộn dữ liệu vào mẫu báo cáo quản trị `TemplateWorkbookFiller.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Mô-đun trộn dữ liệu vào mẫu báo cáo quản trị `TemplateWorkbookFiller.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà kh"
+              ],
+              "details": [
+                "Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không làm hỏng định dạng gốc.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Mô-đun trộn dữ liệu vào mẫu báo cáo quản trị `TemplateWorkbookFiller.java`"
+              ],
+              "keywords": [
+                "poi_template_fill",
+                "formula_recalculation",
+                "print_area_preserve"
+              ],
+              "prerequisites": [
+                "im4_apache_poi_sxssf_streaming"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức",
+                "queries": [
+                  "poi_template_fill formula_recalculation print_area_preserve diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 16,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_excel_upload_strict_validator",
+              "title": "Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô",
+              "topic": "Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa và nạp lại trong một lần.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h",
+                "Day 13 (Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục): Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn tr",
+                "Day 14 (Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫): Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dướ",
+                "Day 15 (Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức): Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không l"
+              ],
+              "next_day_preview": "Day 17: Xuất/Nhập Tệp `CSV` Tương Thích Kép (`Windows-31J / MS932` Cho Phần Mềm Kế Toán Nhật & `UTF-8 BOM` Cho Excel Quốc Tế) Kèm `Graph Module` (Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truyền tệp CSV giữa hệ thống )",
+              "core_concepts": [
+                "excel_import_validation",
+                "cell_error_annotation",
+                "bulk_upload_feedback"
+              ],
+              "concrete_example": "Bộ kiểm tra và chú thích lỗi tệp nhập liệu `ExcelImportRowValidator.java`",
+              "concrete_project": "Bộ kiểm tra và chú thích lỗi tệp nhập liệu `ExcelImportRowValidator.java`",
+              "deliverable": "Bộ kiểm tra và chú thích lỗi tệp nhập liệu `ExcelImportRowValidator.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ kiểm tra và chú thích lỗi tệp nhập liệu `ExcelImportRowValidator.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng"
+              ],
+              "details": [
+                "Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa và nạp lại trong một lần.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ kiểm tra và chú thích lỗi tệp nhập liệu `ExcelImportRowValidator.java`"
+              ],
+              "keywords": [
+                "excel_import_validation",
+                "cell_error_annotation",
+                "bulk_upload_feedback"
+              ],
+              "prerequisites": [
+                "im4_excel_template_fill_formulas"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô",
+                "queries": [
+                  "excel_import_validation cell_error_annotation bulk_upload_feedback diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 17,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_csv_shiftjis_utf8bom_graph",
+              "title": "Xuất/Nhập Tệp `CSV` Tương Thích Kép (`Windows-31J / MS932` Cho Phần Mềm Kế Toán Nhật & `UTF-8 BOM` Cho Excel Quốc Tế) Kèm `Graph Module`",
+              "topic": "Xuất/Nhập Tệp `CSV` Tương Thích Kép (`Windows-31J / MS932` Cho Phần Mềm Kế Toán Nhật & `UTF-8 BOM` Cho Excel Quốc Tế) Kèm `Graph Module`",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truyền tệp CSV giữa hệ thống Nhật.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h",
+                "Day 13 (Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục): Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn tr",
+                "Day 14 (Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫): Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dướ",
+                "Day 15 (Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức): Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không l",
+                "Day 16 (Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô): Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa "
+              ],
+              "next_day_preview": "Day 18: Kiến Trúc Kết Xuất Báo Cáo Nặng Bất Đồng Bộ Qua `JobScheduler` + `PublicStorage`: Chống Đứt Kết Nối `HTTP Timeout` Khi Xuất Hàng Nghìn Trang (Chuyển yêu cầu xuất báo cáo lớn sang hàng đợi nền, hiển thị tiến độ phần trăm và gửi thông báo tải tệp ngay khi hoàn tất)",
+              "core_concepts": [
+                "ms932_wave_dash_fix",
+                "utf8_bom_excel",
+                "im_graph_module"
+              ],
+              "concrete_example": "Bộ chuyển đổi mã hóa CSV chống lỗi sóng ký tự `ms932_utf8bom_csv_codec.java`",
+              "concrete_project": "Bộ chuyển đổi mã hóa CSV chống lỗi sóng ký tự `ms932_utf8bom_csv_codec.java`",
+              "deliverable": "Bộ chuyển đổi mã hóa CSV chống lỗi sóng ký tự `ms932_utf8bom_csv_codec.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ chuyển đổi mã hóa CSV chống lỗi sóng ký tự `ms932_utf8bom_csv_codec.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truy"
+              ],
+              "details": [
+                "Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truyền tệp CSV giữa hệ thống Nhật.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ chuyển đổi mã hóa CSV chống lỗi sóng ký tự `ms932_utf8bom_csv_codec.java`"
+              ],
+              "keywords": [
+                "ms932_wave_dash_fix",
+                "utf8_bom_excel",
+                "im_graph_module"
+              ],
+              "prerequisites": [
+                "im4_excel_upload_strict_validator"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xuất/Nhập Tệp `CSV` Tương Thích Kép (`Windows-31J / MS932` Cho Phần Mềm Kế Toán Nhật & `UTF-8 BOM` Cho Excel Quốc Tế) Kèm `Graph Module`",
+                "queries": [
+                  "ms932_wave_dash_fix utf8_bom_excel im_graph_module diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 18,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_async_report_download_queue",
+              "title": "Kiến Trúc Kết Xuất Báo Cáo Nặng Bất Đồng Bộ Qua `JobScheduler` + `PublicStorage`: Chống Đứt Kết Nối `HTTP Timeout` Khi Xuất Hàng Nghìn Trang",
+              "topic": "Kiến Trúc Kết Xuất Báo Cáo Nặng Bất Đồng Bộ Qua `JobScheduler` + `PublicStorage`: Chống Đứt Kết Nối `HTTP Timeout` Khi Xuất Hàng Nghìn Trang",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Chuyển yêu cầu xuất báo cáo lớn sang hàng đợi nền, hiển thị tiến độ phần trăm và gửi thông báo tải tệp ngay khi hoàn tất.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h",
+                "Day 13 (Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục): Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn tr",
+                "Day 14 (Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫): Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dướ",
+                "Day 15 (Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức): Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không l",
+                "Day 16 (Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô): Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa ",
+                "Day 17 (Xuất/Nhập Tệp `CSV` Tương Thích Kép (`Windows-31J / MS932` Cho Phần Mềm Kế Toán Nhật & `UTF-8 BOM` Cho Excel Quốc Tế) Kèm `Graph Module`): Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truyền tệ"
+              ],
+              "next_day_preview": "Day 19: Ôn Tập Tích Lũy Chương 2: Kiểm Chứng Biểu Mẫu `Chohyo PDF`, `POI SXSSF`, Xử Lý Ký Tự `MS932 / JIS2004` & Hàng Đợi Báo Cáo Lớn (Tổng hợp trọn bộ giải pháp xuất bản báo cáo và chứng từ đạt độ chính xác tuyệt đối của dự án Nhật Bản.)",
+              "core_concepts": [
+                "async_report_queue",
+                "http_timeout_avoidance",
+                "batch_pdf_archive"
+              ],
+              "concrete_example": "Phân hệ xếp hàng kết xuất chứng từ lô lớn `AsyncReportCenterService.java`",
+              "concrete_project": "Phân hệ xếp hàng kết xuất chứng từ lô lớn `AsyncReportCenterService.java`",
+              "deliverable": "Phân hệ xếp hàng kết xuất chứng từ lô lớn `AsyncReportCenterService.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Phân hệ xếp hàng kết xuất chứng từ lô lớn `AsyncReportCenterService.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chuyển yêu cầu xuất báo cáo lớn sang hàng đợi nền, hiển thị tiến độ phần trăm và gửi thông báo"
+              ],
+              "details": [
+                "Chuyển yêu cầu xuất báo cáo lớn sang hàng đợi nền, hiển thị tiến độ phần trăm và gửi thông báo tải tệp ngay khi hoàn tất.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Phân hệ xếp hàng kết xuất chứng từ lô lớn `AsyncReportCenterService.java`"
+              ],
+              "keywords": [
+                "async_report_queue",
+                "http_timeout_avoidance",
+                "batch_pdf_archive"
+              ],
+              "prerequisites": [
+                "im4_csv_shiftjis_utf8bom_graph"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Kiến Trúc Kết Xuất Báo Cáo Nặng Bất Đồng Bộ Qua `JobScheduler` + `PublicStorage`: Chống Đứt Kết Nối `HTTP Timeout` Khi Xuất Hàng Nghìn Trang",
+                "queries": [
+                  "async_report_queue http_timeout_avoidance batch_pdf_archive diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 19,
+              "chapter_id": "im4_ch02_pdf_excel_japanese_forms",
+              "chapter_title": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "unit_id": "im4_u02_impdf_apache_poi_charts",
+              "unit_title": "Thiết kế phôi chứng từ với IM-PDFDesigner / Jasper, Nhúng font IPAex/Noto Kanji JIS2004, Xuất Excel lớn bằng Apache POI SXSSF & Module biểu đồ",
+              "topic_id": "im4_ch02_review",
+              "title": "Ôn Tập Tích Lũy Chương 2: Kiểm Chứng Biểu Mẫu `Chohyo PDF`, `POI SXSSF`, Xử Lý Ký Tự `MS932 / JIS2004` & Hàng Đợi Báo Cáo Lớn",
+              "topic": "Ôn Tập Tích Lũy Chương 2: Kiểm Chứng Biểu Mẫu `Chohyo PDF`, `POI SXSSF`, Xử Lý Ký Tự `MS932 / JIS2004` & Hàng Đợi Báo Cáo Lớn",
+              "phase": "Chương 2: Kết Xuất Chứng Từ Chuẩn Nhật `PDF` / `Excel` / `Biểu Đồ` (`IM-PDFDesigner`, `Apache POI`, `Graph Module` & `Shift-JIS / UTF-8`)",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tổng hợp trọn bộ giải pháp xuất bản báo cáo và chứng từ đạt độ chính xác tuyệt đối của dự án Nhật Bản.",
+              "already_covered_in_unit": [
+                "Day 11 (Thiết Kế Biểu Mẫu Chứng Từ Chuẩn Nhật (`帳票` `Chohyo`) Với `IM-PDFDesigner`: Lưới Ô Kẻ Sẵn, Ngắt Trang Tự Động Khi Dài Dòng & Ô Đóng Dấu `Hanko`): Xây dựng phôi Đơn đặt hàng (`注文書`) và Giấy đề nghị thanh toán có đầu trang lặp lại, dòng tổng cộng c",
+                "Day 12 (Nhúng Phông Chữ Tiếng Nhật – Tiếng Việt (`IPAex` / `Noto Sans CJK`) Hỗ Trợ `JIS2004` Vào Tệp `PDF` & Đóng Dấu Bảo Vệ Chống Chỉnh Sửa): Đảm bảo tệp PDF mở trên mọi máy tính hoặc máy in văn phòng đều hiển thị nguyên vẹn tên người Kanji h",
+                "Day 13 (Sinh Mã `QR Code / Barcode` Tra Cứu Hồ Sơ Trên Phiếu Giao Hàng `PDF` & Gộp Hàng Loạt Nhiều Chứng Từ Thành Một Tệp In Liên Tục): Gắn mã vạch định danh lô hàng ngay góc phiếu xuất kho để bộ phận kho quét đối chiếu nhanh với đơn tr",
+                "Day 14 (Kết Xuất Sổ Kê `Excel` (`.xlsx`) Hàng Trăm Nghìn Dòng Không Tràn Bộ Nhớ `Heap` Bằng `Apache POI SXSSF` Kèm Định Dạng Tiền Tệ ¥ / ₫): Sử dụng cửa sổ ghi luồng 200 dòng trong bộ nhớ để xuất báo cáo chi tiết cả năm tài chính chỉ tốn dướ",
+                "Day 15 (Điền Dữ Liệu Vào Khuôn Mẫu `Excel` Có Sẵn Của Phòng Kế Toán: Giữ Nguyên Biểu Đồ, Vùng In `Print Area`, Ô Gộp & Kích Hoạt Tính Lại Công Thức): Đổ số liệu thực tế từ cơ sở dữ liệu vào đúng các vùng đặt tên trên tệp mẫu của khách hàng mà không l",
+                "Day 16 (Xây Dựng Đường Ống Nhập Liệu Hàng Loạt Từ Tệp `Excel` Người Dùng Tải Lên: Kiểm Tra Cột Bắt Buộc, Kiểu Số/Ngày & Xuất Tệp Báo Lỗi Tô Đỏ Từng Ô): Trả về ngay bản sao tệp Excel có ghi chú lỗi cụ thể cạnh từng dòng không hợp lệ giúp người dùng sửa ",
+                "Day 17 (Xuất/Nhập Tệp `CSV` Tương Thích Kép (`Windows-31J / MS932` Cho Phần Mềm Kế Toán Nhật & `UTF-8 BOM` Cho Excel Quốc Tế) Kèm `Graph Module`): Xử lý chính xác ký tự gạch ngang sóng (`～` `U+301C` vs `U+FF5E`) hay gây lỗi kinh điển khi truyền tệ",
+                "Day 18 (Kiến Trúc Kết Xuất Báo Cáo Nặng Bất Đồng Bộ Qua `JobScheduler` + `PublicStorage`: Chống Đứt Kết Nối `HTTP Timeout` Khi Xuất Hàng Nghìn Trang): Chuyển yêu cầu xuất báo cáo lớn sang hàng đợi nền, hiển thị tiến độ phần trăm và gửi thông báo tải t"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "review",
+                "im_pdfdesigner",
+                "apache_poi_sxssf",
+                "ms932_encoding"
+              ],
+              "concrete_example": "Thư viện xuất chứng từ PDF/Excel/CSV chuẩn doanh nghiệp `ch02_chohyo_export_suite`",
+              "concrete_project": "Thư viện xuất chứng từ PDF/Excel/CSV chuẩn doanh nghiệp `ch02_chohyo_export_suite`",
+              "deliverable": "Thư viện xuất chứng từ PDF/Excel/CSV chuẩn doanh nghiệp `ch02_chohyo_export_suite`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thư viện xuất chứng từ PDF/Excel/CSV chuẩn doanh nghiệp `ch02_chohyo_export_suite`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tổng hợp trọn bộ giải pháp xuất bản báo cáo và chứng từ đạt độ chính xác tuyệt đối của dự án Nh"
+              ],
+              "details": [
+                "Tổng hợp trọn bộ giải pháp xuất bản báo cáo và chứng từ đạt độ chính xác tuyệt đối của dự án Nhật Bản.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thư viện xuất chứng từ PDF/Excel/CSV chuẩn doanh nghiệp `ch02_chohyo_export_suite`"
+              ],
+              "keywords": [
+                "review",
+                "im_pdfdesigner",
+                "apache_poi_sxssf",
+                "ms932_encoding"
+              ],
+              "prerequisites": [
+                "im4_async_report_download_queue"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Tích Lũy Chương 2: Kiểm Chứng Biểu Mẫu `Chohyo PDF`, `POI SXSSF`, Xử Lý Ký Tự `MS932 / JIS2004` & Hàng Đợi Báo Cáo Lớn",
+                "queries": [
+                  "review im_pdfdesigner apache_poi_sxssf diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+      "chapter_num": 3,
+      "title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+      "goal": "Đặt intra-mart vào trung tâm hệ sinh thái công nghệ thông tin của tập đoàn: kết nối định danh tập trung, đồng bộ ERP hai chiều và tự động hóa kiểm thử hồi quy đa khung.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "im4_u03_sso_erp_integration",
+          "title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+          "goal": "Thiết lập luồng đăng nhập doanh nghiệp liền mạch và cầu nối trao đổi dữ liệu tin cậy với các hệ thống hoạch định nguồn lực bên ngoài.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của intra-mart không cần nhập lại mật khẩu.",
+            "Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết thúc an toàn.",
+            "Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart cũng bị vô hiệu hóa đồng bộ.",
+            "Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/thanh toán về hiển thị trên hồ sơ.",
+            "Giúp lãnh đạo nhận thông báo có đơn khẩn ngay trên ứng dụng trò chuyện nội bộ kèm liên kết xác thực mở thẳng màn hình duyệt.",
+            "Áp dụng ngắt mạch tạm thời khi hệ thống đối tác ngưng phản hồi và cung cấp màn hình cho quản trị viên bấm gửi lại các bản tin lỗi."
+          ],
+          "days": [
+            {
+              "day": 20,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u03_sso_erp_integration",
+              "unit_title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+              "topic_id": "im4_sso_saml_oidc_keycloak",
+              "title": "Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ",
+              "topic": "Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của intra-mart không cần nhập lại mật khẩu.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 21: Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ (Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết thúc an toàn.)",
+              "core_concepts": [
+                "iap_saml2_sso",
+                "oidc_entra_keycloak",
+                "auto_login_plugin"
+              ],
+              "concrete_example": "Cấu hình liên kết định danh `OIDC/SAML` chạy thử với `Keycloak` Docker `iap_sso_keycloak_lab`",
+              "concrete_project": "Cấu hình liên kết định danh `OIDC/SAML` chạy thử với `Keycloak` Docker `iap_sso_keycloak_lab`",
+              "deliverable": "Cấu hình liên kết định danh `OIDC/SAML` chạy thử với `Keycloak` Docker `iap_sso_keycloak_lab`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Cấu hình liên kết định danh `OIDC/SAML` chạy thử với `Keycloak` Docker `iap_sso_keycloak_lab`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant"
+              ],
+              "details": [
+                "Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của intra-mart không cần nhập lại mật khẩu.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Cấu hình liên kết định danh `OIDC/SAML` chạy thử với `Keycloak` Docker `iap_sso_keycloak_lab`"
+              ],
+              "keywords": [
+                "iap_saml2_sso",
+                "oidc_entra_keycloak",
+                "auto_login_plugin"
+              ],
+              "prerequisites": [
+                "im4_ch02_review"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ",
+                "queries": [
+                  "iap_saml2_sso oidc_entra_keycloak auto_login_plugin diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 21,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u03_sso_erp_integration",
+              "unit_title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+              "topic_id": "im4_sso_slo_token_relay_api",
+              "title": "Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ",
+              "topic": "Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết thúc an toàn.",
+              "already_covered_in_unit": [
+                "Day 20 (Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ): Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của"
+              ],
+              "next_day_preview": "Day 22: Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa (Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart cũng bị vô hiệu hóa đ)",
+              "core_concepts": [
+                "single_logout_slo",
+                "oauth2_token_relay",
+                "federated_session_im"
+              ],
+              "concrete_example": "Bộ lọc đồng bộ đăng xuất và chuyển tiếp thẻ xác thực `SloTokenRelayFilter.java`",
+              "concrete_project": "Bộ lọc đồng bộ đăng xuất và chuyển tiếp thẻ xác thực `SloTokenRelayFilter.java`",
+              "deliverable": "Bộ lọc đồng bộ đăng xuất và chuyển tiếp thẻ xác thực `SloTokenRelayFilter.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ lọc đồng bộ đăng xuất và chuyển tiếp thẻ xác thực `SloTokenRelayFilter.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng"
+              ],
+              "details": [
+                "Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết thúc an toàn.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ lọc đồng bộ đăng xuất và chuyển tiếp thẻ xác thực `SloTokenRelayFilter.java`"
+              ],
+              "keywords": [
+                "single_logout_slo",
+                "oauth2_token_relay",
+                "federated_session_im"
+              ],
+              "prerequisites": [
+                "im4_sso_saml_oidc_keycloak"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ",
+                "queries": [
+                  "single_logout_slo oauth2_token_relay federated_session_im diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 22,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u03_sso_erp_integration",
+              "unit_title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+              "topic_id": "im4_ldap_ad_user_sync_job",
+              "title": "Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa",
+              "topic": "Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart cũng bị vô hiệu hóa đồng bộ.",
+              "already_covered_in_unit": [
+                "Day 20 (Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ): Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của",
+                "Day 21 (Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ): Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết t"
+              ],
+              "next_day_preview": "Day 23: Thiết Kế Cầu Nối Liên Thông Hai Chiều Giữa `intra-mart` Và Hệ Thống `ERP` (`SAP` / Kế Toán): Khóa Chống Gửi Trùng `Idempotency Key` & Đối Soát (Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/thanh toán về hiển thị trên)",
+              "core_concepts": [
+                "ldap_ad_sync",
+                "account_disable_sync",
+                "identity_lifecycle_im"
+              ],
+              "concrete_example": "Tác vụ đồng bộ danh bạ `LDAP` sang `Common Master` `LdapCommonMasterSyncJob.java`",
+              "concrete_project": "Tác vụ đồng bộ danh bạ `LDAP` sang `Common Master` `LdapCommonMasterSyncJob.java`",
+              "deliverable": "Tác vụ đồng bộ danh bạ `LDAP` sang `Common Master` `LdapCommonMasterSyncJob.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Tác vụ đồng bộ danh bạ `LDAP` sang `Common Master` `LdapCommonMasterSyncJob.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-m"
+              ],
+              "details": [
+                "Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart cũng bị vô hiệu hóa đồng bộ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Tác vụ đồng bộ danh bạ `LDAP` sang `Common Master` `LdapCommonMasterSyncJob.java`"
+              ],
+              "keywords": [
+                "ldap_ad_sync",
+                "account_disable_sync",
+                "identity_lifecycle_im"
+              ],
+              "prerequisites": [
+                "im4_sso_slo_token_relay_api"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa",
+                "queries": [
+                  "ldap_ad_sync account_disable_sync identity_lifecycle_im diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 23,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u03_sso_erp_integration",
+              "unit_title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+              "topic_id": "im4_erp_sap_rest_idempotent_bridge",
+              "title": "Thiết Kế Cầu Nối Liên Thông Hai Chiều Giữa `intra-mart` Và Hệ Thống `ERP` (`SAP` / Kế Toán): Khóa Chống Gửi Trùng `Idempotency Key` & Đối Soát",
+              "topic": "Thiết Kế Cầu Nối Liên Thông Hai Chiều Giữa `intra-mart` Và Hệ Thống `ERP` (`SAP` / Kế Toán): Khóa Chống Gửi Trùng `Idempotency Key` & Đối Soát",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/thanh toán về hiển thị trên hồ sơ.",
+              "already_covered_in_unit": [
+                "Day 20 (Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ): Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của",
+                "Day 21 (Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ): Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết t",
+                "Day 22 (Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa): Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart c"
+              ],
+              "next_day_preview": "Day 24: Xác Thực Chữ Ký `HMAC-SHA256` Cho `Webhook` Nhận Về & Đẩy Thẻ Thông Báo Phê Duyệt Tương Tác Sang `Microsoft Teams / Slack / Chatwork` (Giúp lãnh đạo nhận thông báo có đơn khẩn ngay trên ứng dụng trò chuyện nội bộ kèm liên kết xác thực mở thẳng màn hình du)",
+              "core_concepts": [
+                "erp_sap_integration",
+                "idempotency_key_rest",
+                "status_callback_webhook"
+              ],
+              "concrete_example": "Mô-đun tích hợp hai chiều ERP có cơ chế thử lại an toàn `ErpBidirectionalConnector.java`",
+              "concrete_project": "Mô-đun tích hợp hai chiều ERP có cơ chế thử lại an toàn `ErpBidirectionalConnector.java`",
+              "deliverable": "Mô-đun tích hợp hai chiều ERP có cơ chế thử lại an toàn `ErpBidirectionalConnector.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Mô-đun tích hợp hai chiều ERP có cơ chế thử lại an toàn `ErpBidirectionalConnector.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/th"
+              ],
+              "details": [
+                "Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/thanh toán về hiển thị trên hồ sơ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Mô-đun tích hợp hai chiều ERP có cơ chế thử lại an toàn `ErpBidirectionalConnector.java`"
+              ],
+              "keywords": [
+                "erp_sap_integration",
+                "idempotency_key_rest",
+                "status_callback_webhook"
+              ],
+              "prerequisites": [
+                "im4_ldap_ad_user_sync_job"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Thiết Kế Cầu Nối Liên Thông Hai Chiều Giữa `intra-mart` Và Hệ Thống `ERP` (`SAP` / Kế Toán): Khóa Chống Gửi Trùng `Idempotency Key` & Đối Soát",
+                "queries": [
+                  "erp_sap_integration idempotency_key_rest status_callback_webhook diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 24,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u03_sso_erp_integration",
+              "unit_title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+              "topic_id": "im4_webhook_hmac_teams_slack_bot",
+              "title": "Xác Thực Chữ Ký `HMAC-SHA256` Cho `Webhook` Nhận Về & Đẩy Thẻ Thông Báo Phê Duyệt Tương Tác Sang `Microsoft Teams / Slack / Chatwork`",
+              "topic": "Xác Thực Chữ Ký `HMAC-SHA256` Cho `Webhook` Nhận Về & Đẩy Thẻ Thông Báo Phê Duyệt Tương Tác Sang `Microsoft Teams / Slack / Chatwork`",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Giúp lãnh đạo nhận thông báo có đơn khẩn ngay trên ứng dụng trò chuyện nội bộ kèm liên kết xác thực mở thẳng màn hình duyệt.",
+              "already_covered_in_unit": [
+                "Day 20 (Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ): Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của",
+                "Day 21 (Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ): Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết t",
+                "Day 22 (Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa): Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart c",
+                "Day 23 (Thiết Kế Cầu Nối Liên Thông Hai Chiều Giữa `intra-mart` Và Hệ Thống `ERP` (`SAP` / Kế Toán): Khóa Chống Gửi Trùng `Idempotency Key` & Đối Soát): Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/thanh t"
+              ],
+              "next_day_preview": "Day 25: Gỡ Bẫy Tích Hợp Hệ Thống Ngoài: Treo Luồng Web Khi Đích `ERP` Bảo Trì, Lệch Múi Giờ Chuỗi `ISO-8601` & Quản Lý Hàng Đợi Thư Chết (`DLQ`) (Áp dụng ngắt mạch tạm thời khi hệ thống đối tác ngưng phản hồi và cung cấp màn hình cho quản trị viên bấm gửi lại các bả)",
+              "core_concepts": [
+                "hmac_webhook_verify",
+                "teams_chatwork_notify",
+                "enterprise_chatops"
+              ],
+              "concrete_example": "Dịch vụ gửi thông báo `Teams/Chatwork` & cổng nhận `Webhook` có chữ ký `ChatopsWebhookService.java`",
+              "concrete_project": "Dịch vụ gửi thông báo `Teams/Chatwork` & cổng nhận `Webhook` có chữ ký `ChatopsWebhookService.java`",
+              "deliverable": "Dịch vụ gửi thông báo `Teams/Chatwork` & cổng nhận `Webhook` có chữ ký `ChatopsWebhookService.java`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Dịch vụ gửi thông báo `Teams/Chatwork` & cổng nhận `Webhook` có chữ ký `ChatopsWebhookService.java`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Giúp lãnh đạo nhận thông báo có đơn khẩn ngay trên ứng dụng trò chuyện nội bộ kèm liên kết xác"
+              ],
+              "details": [
+                "Giúp lãnh đạo nhận thông báo có đơn khẩn ngay trên ứng dụng trò chuyện nội bộ kèm liên kết xác thực mở thẳng màn hình duyệt.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Dịch vụ gửi thông báo `Teams/Chatwork` & cổng nhận `Webhook` có chữ ký `ChatopsWebhookService.java`"
+              ],
+              "keywords": [
+                "hmac_webhook_verify",
+                "teams_chatwork_notify",
+                "enterprise_chatops"
+              ],
+              "prerequisites": [
+                "im4_erp_sap_rest_idempotent_bridge"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xác Thực Chữ Ký `HMAC-SHA256` Cho `Webhook` Nhận Về & Đẩy Thẻ Thông Báo Phê Duyệt Tương Tác Sang `Microsoft Teams / Slack / Chatwork`",
+                "queries": [
+                  "hmac_webhook_verify teams_chatwork_notify enterprise_chatops diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 25,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u03_sso_erp_integration",
+              "unit_title": "Cấu hình SSO SAML 2.0 / OpenID Connect (Entra ID / Keycloak), Plugin xác thực tùy chỉnh, Đồng bộ dữ liệu ERP (SAP / REST / MQ) & Xử lý lỗi tích hợp",
+              "topic_id": "im4_integration_circuit_dlq_pitfalls",
+              "title": "Gỡ Bẫy Tích Hợp Hệ Thống Ngoài: Treo Luồng Web Khi Đích `ERP` Bảo Trì, Lệch Múi Giờ Chuỗi `ISO-8601` & Quản Lý Hàng Đợi Thư Chết (`DLQ`)",
+              "topic": "Gỡ Bẫy Tích Hợp Hệ Thống Ngoài: Treo Luồng Web Khi Đích `ERP` Bảo Trì, Lệch Múi Giờ Chuỗi `ISO-8601` & Quản Lý Hàng Đợi Thư Chết (`DLQ`)",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Áp dụng ngắt mạch tạm thời khi hệ thống đối tác ngưng phản hồi và cung cấp màn hình cho quản trị viên bấm gửi lại các bản tin lỗi.",
+              "already_covered_in_unit": [
+                "Day 20 (Tích Hợp Đăng Nhập Một Lần `SSO` Chuẩn `SAML 2.0` & `OpenID Connect (OIDC)` Giữa `iAP` Với Microsoft Entra ID / Keycloak Cục Bộ): Cấu hình ánh xạ định danh người dùng từ nhà cung cấp danh tính trung tâm sang tài khoản `Tenant` của",
+                "Day 21 (Xử Lý Đăng Xuất Đồng Bộ (`Single Logout — SLO`) & Chuyển Tiếp Mã Xác Thực `OAuth2 Bearer Token` Khi Gọi Sang Các Vi Dịch Vụ Nội Bộ): Đảm bảo khi người dùng bấm thoát trên cổng chính thì phiên làm việc ở mọi phân hệ vệ tinh cũng kết t",
+                "Day 22 (Đồng Bộ Tự Động Danh Bạ Nhân Sự Từ `Active Directory / LDAP` Vào `Application Common Master` Kèm Kiểm Soát Tài Khoản Khóa): Đảm bảo ngay khi bộ phận IT thu hồi tài khoản miền trên AD thì quyền đăng nhập vào cổng intra-mart c",
+                "Day 23 (Thiết Kế Cầu Nối Liên Thông Hai Chiều Giữa `intra-mart` Và Hệ Thống `ERP` (`SAP` / Kế Toán): Khóa Chống Gửi Trùng `Idempotency Key` & Đối Soát): Đẩy đơn mua hàng đã duyệt sang ERP tạo chứng từ chính thức và nhận ngược trạng thái nhập kho/thanh t",
+                "Day 24 (Xác Thực Chữ Ký `HMAC-SHA256` Cho `Webhook` Nhận Về & Đẩy Thẻ Thông Báo Phê Duyệt Tương Tác Sang `Microsoft Teams / Slack / Chatwork`): Giúp lãnh đạo nhận thông báo có đơn khẩn ngay trên ứng dụng trò chuyện nội bộ kèm liên kết xác thực "
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "circuit_breaker_im",
+                "dead_letter_replay",
+                "timezone_iso8601_fix"
+              ],
+              "concrete_example": "Bảng điều khiển giám sát & phát lại bản tin tích hợp lỗi `IntegrationDlqConsole`",
+              "concrete_project": "Bảng điều khiển giám sát & phát lại bản tin tích hợp lỗi `IntegrationDlqConsole`",
+              "deliverable": "Bảng điều khiển giám sát & phát lại bản tin tích hợp lỗi `IntegrationDlqConsole`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng điều khiển giám sát & phát lại bản tin tích hợp lỗi `IntegrationDlqConsole`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Áp dụng ngắt mạch tạm thời khi hệ thống đối tác ngưng phản hồi và cung cấp màn hình cho quản tr"
+              ],
+              "details": [
+                "Áp dụng ngắt mạch tạm thời khi hệ thống đối tác ngưng phản hồi và cung cấp màn hình cho quản trị viên bấm gửi lại các bản tin lỗi.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng điều khiển giám sát & phát lại bản tin tích hợp lỗi `IntegrationDlqConsole`"
+              ],
+              "keywords": [
+                "circuit_breaker_im",
+                "dead_letter_replay",
+                "timezone_iso8601_fix"
+              ],
+              "prerequisites": [
+                "im4_webhook_hmac_teams_slack_bot"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Gỡ Bẫy Tích Hợp Hệ Thống Ngoài: Treo Luồng Web Khi Đích `ERP` Bảo Trì, Lệch Múi Giờ Chuỗi `ISO-8601` & Quản Lý Hàng Đợi Thư Chết (`DLQ`)",
+                "queries": [
+                  "circuit_breaker_im dead_letter_replay timezone_iso8601_fix diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        },
+        {
+          "unit_id": "im4_u04_playwright_qa_capstone",
+          "title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+          "goal": "Tự động hóa khâu tốn công sức nhất trong các dự án Nhật Bản (tạo bằng chứng kiểm thử Evidence Excel/Ảnh chụp màn hình xuyên nhiều bước duyệt).",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe` động mà không dùng lệnh ngủ cứng.",
+            "Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt và tự điền vào tệp biên bản nghiệm thu.",
+            "Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì phải mở mắt kiểm tra thủ công từng trang.",
+            "Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy song song nhiều luồng.",
+            "Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo chất lượng tự động.",
+            "Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và lưới cố định cột.",
+            "Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi tiết không nghẽn bộ nhớ.",
+            "Đảm bảo mọi xác nhận giao hàng đều đồng bộ chính xác sang ERP kể cả khi mạng chập chờn hoặc dịch vụ đích tạm dừng bảo trì.",
+            "Chạy tự động trọn vẹn luồng đăng nhập SSO → tạo đơn → duyệt đa cấp → đồng bộ ERP → tải PDF kiểm tra nội dung văn bản và xuất biên bản nghiệm thu."
+          ],
+          "days": [
+            {
+              "day": 26,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_playwright_multi_iframe_locator",
+              "title": "Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định",
+              "topic": "Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe` động mà không dùng lệnh ngủ cứng.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 27: Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật (Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt và tự điền vào tệp bi)",
+              "core_concepts": [
+                "playwright_framelocator",
+                "intramart_e2e_pom",
+                "stable_grid_wait"
+              ],
+              "concrete_example": "Bộ khung Page Object điều khiển đa khung `iframe` `im_playwright_frame_pom.ts`",
+              "concrete_project": "Bộ khung Page Object điều khiển đa khung `iframe` `im_playwright_frame_pom.ts`",
+              "deliverable": "Bộ khung Page Object điều khiển đa khung `iframe` `im_playwright_frame_pom.ts`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ khung Page Object điều khiển đa khung `iframe` `im_playwright_frame_pom.ts`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `if"
+              ],
+              "details": [
+                "Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe` động mà không dùng lệnh ngủ cứng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ khung Page Object điều khiển đa khung `iframe` `im_playwright_frame_pom.ts`"
+              ],
+              "keywords": [
+                "playwright_framelocator",
+                "intramart_e2e_pom",
+                "stable_grid_wait"
+              ],
+              "prerequisites": [
+                "im4_integration_circuit_dlq_pitfalls"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định",
+                "queries": [
+                  "playwright_framelocator intramart_e2e_pom stable_grid_wait diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 27,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_playwright_multi_role_evidence",
+              "title": "Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật",
+              "topic": "Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt và tự điền vào tệp biên bản nghiệm thu.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`"
+              ],
+              "next_day_preview": "Day 28: Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp (Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì phải mở mắt kiểm tr)",
+              "core_concepts": [
+                "multi_role_storagestate",
+                "japanese_test_evidence",
+                "automated_uat_pack"
+              ],
+              "concrete_example": "Công cụ chạy kiểm thử đa vai trò & sinh báo cáo bằng chứng `im_evidence_generator.ts`",
+              "concrete_project": "Công cụ chạy kiểm thử đa vai trò & sinh báo cáo bằng chứng `im_evidence_generator.ts`",
+              "deliverable": "Công cụ chạy kiểm thử đa vai trò & sinh báo cáo bằng chứng `im_evidence_generator.ts`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Công cụ chạy kiểm thử đa vai trò & sinh báo cáo bằng chứng `im_evidence_generator.ts`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước du"
+              ],
+              "details": [
+                "Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt và tự điền vào tệp biên bản nghiệm thu.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Công cụ chạy kiểm thử đa vai trò & sinh báo cáo bằng chứng `im_evidence_generator.ts`"
+              ],
+              "keywords": [
+                "multi_role_storagestate",
+                "japanese_test_evidence",
+                "automated_uat_pack"
+              ],
+              "prerequisites": [
+                "im4_playwright_multi_iframe_locator"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật",
+                "queries": [
+                  "multi_role_storagestate japanese_test_evidence automated_uat_pack diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 28,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_playwright_visual_pdf_assert",
+              "title": "Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp",
+              "topic": "Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì phải mở mắt kiểm tra thủ công từng trang.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v"
+              ],
+              "next_day_preview": "Day 29: Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy (Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy song song nhiều luồ)",
+              "core_concepts": [
+                "pdf_layout_assertion",
+                "visual_diff_snapshot",
+                "download_stream_test"
+              ],
+              "concrete_example": "Mô-đun kiểm chứng tự động nội dung PDF/Excel tải xuống `playwright_chohyo_verifier.ts`",
+              "concrete_project": "Mô-đun kiểm chứng tự động nội dung PDF/Excel tải xuống `playwright_chohyo_verifier.ts`",
+              "deliverable": "Mô-đun kiểm chứng tự động nội dung PDF/Excel tải xuống `playwright_chohyo_verifier.ts`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Mô-đun kiểm chứng tự động nội dung PDF/Excel tải xuống `playwright_chohyo_verifier.ts`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động th"
+              ],
+              "details": [
+                "Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì phải mở mắt kiểm tra thủ công từng trang.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Mô-đun kiểm chứng tự động nội dung PDF/Excel tải xuống `playwright_chohyo_verifier.ts`"
+              ],
+              "keywords": [
+                "pdf_layout_assertion",
+                "visual_diff_snapshot",
+                "download_stream_test"
+              ],
+              "prerequisites": [
+                "im4_playwright_multi_role_evidence"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp",
+                "queries": [
+                  "pdf_layout_assertion visual_diff_snapshot download_stream_test diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 29,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_playwright_flaky_iframe_pitfalls",
+              "title": "Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy",
+              "topic": "Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy song song nhiều luồng.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v",
+                "Day 28 (Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp): Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì"
+              ],
+              "next_day_preview": "Day 30: Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright` (Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo chất lượng tự động.)",
+              "core_concepts": [
+                "flaky_test_elimination",
+                "parallel_seed_isolation",
+                "network_idle_sync"
+              ],
+              "concrete_example": "Bộ quy tắc khử lỗi chập chờn và cô lập dữ liệu kiểm thử `playwright_zero_flake_harness.ts`",
+              "concrete_project": "Bộ quy tắc khử lỗi chập chờn và cô lập dữ liệu kiểm thử `playwright_zero_flake_harness.ts`",
+              "deliverable": "Bộ quy tắc khử lỗi chập chờn và cô lập dữ liệu kiểm thử `playwright_zero_flake_harness.ts`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ quy tắc khử lỗi chập chờn và cô lập dữ liệu kiểm thử `playwright_zero_flake_harness.ts`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử"
+              ],
+              "details": [
+                "Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy song song nhiều luồng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ quy tắc khử lỗi chập chờn và cô lập dữ liệu kiểm thử `playwright_zero_flake_harness.ts`"
+              ],
+              "keywords": [
+                "flaky_test_elimination",
+                "parallel_seed_isolation",
+                "network_idle_sync"
+              ],
+              "prerequisites": [
+                "im4_playwright_visual_pdf_assert"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy",
+                "queries": [
+                  "flaky_test_elimination parallel_seed_isolation network_idle_sync diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 30,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_ch03_review",
+              "title": "Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`",
+              "topic": "Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo chất lượng tự động.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v",
+                "Day 28 (Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp): Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì",
+                "Day 29 (Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy): Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy"
+              ],
+              "next_day_preview": "Day 31: Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO` (Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và lưới cố định cột.)",
+              "core_concepts": [
+                "review",
+                "sso_saml_oidc",
+                "erp_connector",
+                "playwright_e2e"
+              ],
+              "concrete_example": "Danh mục kiểm định tích hợp & chất lượng giao diện `ch03_integration_qa_gate.md`",
+              "concrete_project": "Danh mục kiểm định tích hợp & chất lượng giao diện `ch03_integration_qa_gate.md`",
+              "deliverable": "Danh mục kiểm định tích hợp & chất lượng giao diện `ch03_integration_qa_gate.md`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Danh mục kiểm định tích hợp & chất lượng giao diện `ch03_integration_qa_gate.md`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đả"
+              ],
+              "details": [
+                "Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo chất lượng tự động.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Danh mục kiểm định tích hợp & chất lượng giao diện `ch03_integration_qa_gate.md`"
+              ],
+              "keywords": [
+                "review",
+                "sso_saml_oidc",
+                "erp_connector",
+                "playwright_e2e"
+              ],
+              "prerequisites": [
+                "im4_playwright_flaky_iframe_pitfalls"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`",
+                "queries": [
+                  "review sso_saml_oidc erp_connector diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 31,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_cap_d1_sso_vendor_portal_ui",
+              "title": "Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO`",
+              "topic": "Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO`",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và lưới cố định cột.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v",
+                "Day 28 (Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp): Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì",
+                "Day 29 (Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy): Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy",
+                "Day 30 (Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`): Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo"
+              ],
+              "next_day_preview": "Day 32: Capstone Khóa 4 (Ngày 2/4): Xây Dựng Động Cơ Xuất Đơn Đặt Hàng `PDF` Có Khung Dấu `Hanko` (`JIS2004`) & Sổ Đối Chiếu `Excel SXSSF` (Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi tiết không nghẽn bộ nhớ.)",
+              "core_concepts": [
+                "oidc_portal_login",
+                "csp_compliant_imui",
+                "delivery_schedule_grid"
+              ],
+              "concrete_example": "Phân hệ giao diện cổng đơn hàng tích hợp `SSO` `cap4_sso_order_portal`",
+              "concrete_project": "Phân hệ giao diện cổng đơn hàng tích hợp `SSO` `cap4_sso_order_portal`",
+              "deliverable": "Phân hệ giao diện cổng đơn hàng tích hợp `SSO` `cap4_sso_order_portal`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Phân hệ giao diện cổng đơn hàng tích hợp `SSO` `cap4_sso_order_portal`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việ"
+              ],
+              "details": [
+                "Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và lưới cố định cột.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Phân hệ giao diện cổng đơn hàng tích hợp `SSO` `cap4_sso_order_portal`"
+              ],
+              "keywords": [
+                "oidc_portal_login",
+                "csp_compliant_imui",
+                "delivery_schedule_grid"
+              ],
+              "prerequisites": [
+                "im4_ch03_review"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO`",
+                "queries": [
+                  "oidc_portal_login csp_compliant_imui delivery_schedule_grid diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 32,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_cap_d2_chohyo_pdf_excel_engine",
+              "title": "Capstone Khóa 4 (Ngày 2/4): Xây Dựng Động Cơ Xuất Đơn Đặt Hàng `PDF` Có Khung Dấu `Hanko` (`JIS2004`) & Sổ Đối Chiếu `Excel SXSSF`",
+              "topic": "Capstone Khóa 4 (Ngày 2/4): Xây Dựng Động Cơ Xuất Đơn Đặt Hàng `PDF` Có Khung Dấu `Hanko` (`JIS2004`) & Sổ Đối Chiếu `Excel SXSSF`",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi tiết không nghẽn bộ nhớ.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v",
+                "Day 28 (Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp): Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì",
+                "Day 29 (Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy): Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy",
+                "Day 30 (Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`): Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo",
+                "Day 31 (Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO`): Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và "
+              ],
+              "next_day_preview": "Day 33: Capstone Khóa 4 (Ngày 3/4): Kết Nối Đồng Bộ Đơn Hàng Hai Chiều Với Máy Chủ `ERP` Giả Lập Có Khóa `Idempotency` & Màn Hình Cứu Hộ `DLQ` (Đảm bảo mọi xác nhận giao hàng đều đồng bộ chính xác sang ERP kể cả khi mạng chập chờn hoặc dịch vụ đích tạm dừng bảo tr)",
+              "core_concepts": [
+                "purchase_order_pdf",
+                "hanko_stamp_render",
+                "sxssf_reconcile_book"
+              ],
+              "concrete_example": "Mô-đun xuất bản chứng từ đặt hàng PDF & sổ kê Excel `cap4_order_chohyo_exporter`",
+              "concrete_project": "Mô-đun xuất bản chứng từ đặt hàng PDF & sổ kê Excel `cap4_order_chohyo_exporter`",
+              "deliverable": "Mô-đun xuất bản chứng từ đặt hàng PDF & sổ kê Excel `cap4_order_chohyo_exporter`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Mô-đun xuất bản chứng từ đặt hàng PDF & sổ kê Excel `cap4_order_chohyo_exporter`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi ti"
+              ],
+              "details": [
+                "Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi tiết không nghẽn bộ nhớ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Mô-đun xuất bản chứng từ đặt hàng PDF & sổ kê Excel `cap4_order_chohyo_exporter`"
+              ],
+              "keywords": [
+                "purchase_order_pdf",
+                "hanko_stamp_render",
+                "sxssf_reconcile_book"
+              ],
+              "prerequisites": [
+                "im4_cap_d1_sso_vendor_portal_ui"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 4 (Ngày 2/4): Xây Dựng Động Cơ Xuất Đơn Đặt Hàng `PDF` Có Khung Dấu `Hanko` (`JIS2004`) & Sổ Đối Chiếu `Excel SXSSF`",
+                "queries": [
+                  "purchase_order_pdf hanko_stamp_render sxssf_reconcile_book diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 33,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_cap_d3_erp_webhook_dlq_sync",
+              "title": "Capstone Khóa 4 (Ngày 3/4): Kết Nối Đồng Bộ Đơn Hàng Hai Chiều Với Máy Chủ `ERP` Giả Lập Có Khóa `Idempotency` & Màn Hình Cứu Hộ `DLQ`",
+              "topic": "Capstone Khóa 4 (Ngày 3/4): Kết Nối Đồng Bộ Đơn Hàng Hai Chiều Với Máy Chủ `ERP` Giả Lập Có Khóa `Idempotency` & Màn Hình Cứu Hộ `DLQ`",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Đảm bảo mọi xác nhận giao hàng đều đồng bộ chính xác sang ERP kể cả khi mạng chập chờn hoặc dịch vụ đích tạm dừng bảo trì.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v",
+                "Day 28 (Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp): Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì",
+                "Day 29 (Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy): Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy",
+                "Day 30 (Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`): Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo",
+                "Day 31 (Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO`): Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và ",
+                "Day 32 (Capstone Khóa 4 (Ngày 2/4): Xây Dựng Động Cơ Xuất Đơn Đặt Hàng `PDF` Có Khung Dấu `Hanko` (`JIS2004`) & Sổ Đối Chiếu `Excel SXSSF`): Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi tiết kh"
+              ],
+              "next_day_preview": "Day 34: Capstone Khóa 4 (Ngày 4/4): Chiến Dịch Kiểm Thử Đầu-Cuối Bằng `Playwright` Xuyên Đa `iframe`, Kiểm Tra Tệp `PDF/Excel` Xuất Ra & Xuất Hồ Sơ Nghiệm Thu (Chạy tự động trọn vẹn luồng đăng nhập SSO → tạo đơn → duyệt đa cấp → đồng bộ ERP → tải PDF kiểm tra nội dung văn bản và )",
+              "core_concepts": [
+                "erp_sync_connector",
+                "dlq_retry_screen",
+                "idempotent_order_push"
+              ],
+              "concrete_example": "Cầu nối đồng bộ ERP chịu lỗi kèm màn hình quản trị `DLQ` `cap4_resilient_erp_bridge`",
+              "concrete_project": "Cầu nối đồng bộ ERP chịu lỗi kèm màn hình quản trị `DLQ` `cap4_resilient_erp_bridge`",
+              "deliverable": "Cầu nối đồng bộ ERP chịu lỗi kèm màn hình quản trị `DLQ` `cap4_resilient_erp_bridge`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Cầu nối đồng bộ ERP chịu lỗi kèm màn hình quản trị `DLQ` `cap4_resilient_erp_bridge`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đảm bảo mọi xác nhận giao hàng đều đồng bộ chính xác sang ERP kể cả khi mạng chập chờn hoặc dịc"
+              ],
+              "details": [
+                "Đảm bảo mọi xác nhận giao hàng đều đồng bộ chính xác sang ERP kể cả khi mạng chập chờn hoặc dịch vụ đích tạm dừng bảo trì.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Cầu nối đồng bộ ERP chịu lỗi kèm màn hình quản trị `DLQ` `cap4_resilient_erp_bridge`"
+              ],
+              "keywords": [
+                "erp_sync_connector",
+                "dlq_retry_screen",
+                "idempotent_order_push"
+              ],
+              "prerequisites": [
+                "im4_cap_d2_chohyo_pdf_excel_engine"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 4 (Ngày 3/4): Kết Nối Đồng Bộ Đơn Hàng Hai Chiều Với Máy Chủ `ERP` Giả Lập Có Khóa `Idempotency` & Màn Hình Cứu Hộ `DLQ`",
+                "queries": [
+                  "erp_sync_connector dlq_retry_screen idempotent_order_push diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 34,
+              "chapter_id": "im4_ch03_sso_erp_playwright_capstone",
+              "chapter_title": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "unit_id": "im4_u04_playwright_qa_capstone",
+              "unit_title": "Kiểm thử tự động E2E trên cổng đa iframe bằng Playwright, Giả lập luồng duyệt đa vai trò, Chụp bằng chứng kiểm thử & Đồ án Cuối Khóa 4",
+              "topic_id": "im4_cap_d4_playwright_full_evidence",
+              "title": "Capstone Khóa 4 (Ngày 4/4): Chiến Dịch Kiểm Thử Đầu-Cuối Bằng `Playwright` Xuyên Đa `iframe`, Kiểm Tra Tệp `PDF/Excel` Xuất Ra & Xuất Hồ Sơ Nghiệm Thu",
+              "topic": "Capstone Khóa 4 (Ngày 4/4): Chiến Dịch Kiểm Thử Đầu-Cuối Bằng `Playwright` Xuyên Đa `iframe`, Kiểm Tra Tệp `PDF/Excel` Xuất Ra & Xuất Hồ Sơ Nghiệm Thu",
+              "phase": "Chương 3: Tích Hợp Đăng Nhập Một Lần `SSO` (`SAML 2.0` / `OIDC`), Liên Thông `ERP` Ngoài, Kiểm Thử Tự Động `Playwright` & Đồ Án Khóa 4",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 5,
+              "in_scope": "Chạy tự động trọn vẹn luồng đăng nhập SSO → tạo đơn → duyệt đa cấp → đồng bộ ERP → tải PDF kiểm tra nội dung văn bản và xuất biên bản nghiệm thu.",
+              "already_covered_in_unit": [
+                "Day 26 (Viết Kịch Bản Kiểm Thử Tự Động `Playwright` Cho `intra-mart`: Định Vị Chuẩn Xác Phần Tử Xuyên Nhiều Tầng `frameLocator` & Chờ Bảng `jqGrid` Ổn Định): Xử lý mượt các hộp thoại chọn tổ chức và cửa sổ xác nhận ký duyệt mở lồng trong nhiều khung `iframe`",
+                "Day 27 (Tự Động Hóa Kiểm Thử Đa Vai Trò (Người Nộp → Trưởng Phòng → Giám Đốc) & Tự Xuất Tệp Bằng Chứng Kiểm Thử (`Test Evidence`) Chuẩn Dự Án Nhật): Chuyển đổi phiên đăng nhập tức thì bằng `storageState`, chụp ảnh toàn màn hình tại từng bước duyệt v",
+                "Day 28 (Kiểm Chứng Tự Động Bố Cục Tệp `Chohyo PDF` / `Excel` Tải Về & So Sánh Ảnh Chụp Giao Diện (`Visual Regression`) Chống Vỡ Khung Khi Nâng Cấp): Đọc trực tiếp nội dung văn bản, tọa độ khung dấu trong tệp PDF xuất ra bằng kịch bản tự động thay vì",
+                "Day 29 (Gỡ Bẫy Kiểm Thử Chập Chờn (`Flaky Tests`) Trên `intra-mart`: Đua Thời Gian Khi Hộp Thoại Ký Duyệt Đóng & Dọn Dẹp Dữ Liệu Giữa Các Lượt Chạy): Thiết lập cơ chế chờ phản hồi mạng hoàn tất cùng hạt giống dữ liệu độc lập cho từng ca kiểm thử chạy",
+                "Day 30 (Ôn Tập Tích Lũy Chương 3 & Toàn Khóa 4: Kiểm Chứng `SSO`, Cầu Nối `ERP`, Xuất Chứng Từ `PDF/Excel` & Kiểm Thử `Playwright`): Hệ thống hóa trọn bộ kỹ năng tích hợp giao diện, báo cáo in ấn, bảo mật đăng nhập một lần và đảm bảo",
+                "Day 31 (Capstone Khóa 4 (Ngày 1/4): Dựng Giao Diện Cổng Giao Tiếp Đơn Đặt Hàng Chuẩn `IM-UI` Tương Thích `CSP` & Tích Hợp Đăng Nhập `OIDC SSO`): Xây dựng màn hình tra cứu và xác nhận lịch giao hàng hỗ trợ đầy đủ bộ gõ tiếng Nhật – tiếng Việt và ",
+                "Day 32 (Capstone Khóa 4 (Ngày 2/4): Xây Dựng Động Cơ Xuất Đơn Đặt Hàng `PDF` Có Khung Dấu `Hanko` (`JIS2004`) & Sổ Đối Chiếu `Excel SXSSF`): Kết xuất chứng từ đặt hàng song ngữ chuẩn in ấn A4 và xuất bảng kê đối chiếu 50.000 dòng chi tiết kh",
+                "Day 33 (Capstone Khóa 4 (Ngày 3/4): Kết Nối Đồng Bộ Đơn Hàng Hai Chiều Với Máy Chủ `ERP` Giả Lập Có Khóa `Idempotency` & Màn Hình Cứu Hộ `DLQ`): Đảm bảo mọi xác nhận giao hàng đều đồng bộ chính xác sang ERP kể cả khi mạng chập chờn hoặc dịch vụ "
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "e2e_pdf_verification",
+                "iframe_approval_bot",
+                "uat_evidence_bundle"
+              ],
+              "concrete_example": "Bộ kiểm thử tự động và hồ sơ bằng chứng nghiệm thu `cap4_portal_qa_certified_v1`",
+              "concrete_project": "Bộ kiểm thử tự động và hồ sơ bằng chứng nghiệm thu `cap4_portal_qa_certified_v1`",
+              "deliverable": "Bộ kiểm thử tự động và hồ sơ bằng chứng nghiệm thu `cap4_portal_qa_certified_v1`",
+              "materials": [
+                "Máy tính cá nhân (8–16GB RAM)",
+                "Trình soạn thảo mã & trình biên dịch/runtime chuẩn"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ kiểm thử tự động và hồ sơ bằng chứng nghiệm thu `cap4_portal_qa_certified_v1`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chạy tự động trọn vẹn luồng đăng nhập SSO → tạo đơn → duyệt đa cấp → đồng bộ ERP → tải PDF kiểm"
+              ],
+              "details": [
+                "Chạy tự động trọn vẹn luồng đăng nhập SSO → tạo đơn → duyệt đa cấp → đồng bộ ERP → tải PDF kiểm tra nội dung văn bản và xuất biên bản nghiệm thu.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ kiểm thử tự động và hồ sơ bằng chứng nghiệm thu `cap4_portal_qa_certified_v1`"
+              ],
+              "keywords": [
+                "e2e_pdf_verification",
+                "iframe_approval_bot",
+                "uat_evidence_bundle"
+              ],
+              "prerequisites": [
+                "im4_cap_d3_erp_webhook_dlq_sync"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 4 (Ngày 4/4): Chiến Dịch Kiểm Thử Đầu-Cuối Bằng `Playwright` Xuyên Đa `iframe`, Kiểm Tra Tệp `PDF/Excel` Xuất Ra & Xuất Hồ Sơ Nghiệm Thu",
+                "queries": [
+                  "e2e_pdf_verification iframe_approval_bot uat_evidence_bundle diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

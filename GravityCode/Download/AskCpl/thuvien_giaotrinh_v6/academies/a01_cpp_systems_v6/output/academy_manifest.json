@@ -1,0 +1,311 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a01_cpp_systems_v6",
+  "academy_title": "Học Viện C++20/23/26 & Lập Trình Hệ Thống Toàn Diện",
+  "archetype": "software_it",
+  "legacy_sources": [
+    "roadmap_cpp test.md (3350d)"
+  ],
+  "rationale": "Chuyển đổi và nâng cấp toàn diện lộ trình `roadmap_cpp test.md` (3.350 ngày không dấu lặp `Phan 1/25..25/25`) thành Học viện Kỹ nghệ C++ hiện đại 6 Khóa học liên thông tiếng Việt có dấu chuẩn xác 100%, 0% trùng lặp: từ bản đồ bộ nhớ Stack/Heap, `RAII` & `ASan/GDB`, tiến lên `C++20/23/26` (`Concepts`, `std::pmr`, `Ranges`, `Coroutines`, `Modules`, `std::expected`, `std::mdspan`), lập trình hệ thống `Lock-Free` + `SIMD` + khớp lệnh `HFT`, vi điều khiển `Bare-Metal / FreeRTOS / MISRA`, đồ họa `Vulkan / ECS / Unreal / Qt 6`, đến mạng `Boost.Asio`, `libFuzzer`, `Clang AST / LLVM JIT` và Đại Đồ Án `ChronosDB`.",
+  "latest_trends": [
+    "C++20/23/26 Standards: Concepts, Ranges/Views, Stackless Coroutines, Modules, std::expected, std::mdspan, std::print, Deducing this & P2300 std::execution",
+    "Zero-Overhead & Low-Latency Engineering: std::pmr Monotonic Arenas, Lock-Free SPSC/MPMC RingBuffers, SoA Cache Locality & AVX2/NEON SIMD",
+    "Safety-Critical & Embedded Firmware: Freestanding C++, Type-Safe MMIO Templates, Static FreeRTOS, MISRA C++:2023 & Dual-Bank OTA",
+    "Modern Tooling & Verification: CMake Presets, vcpkg/Conan 2, ASan/TSan/UBSan, Coverage-Guided LLVM libFuzzer, Google Benchmark, Clang AST & LLVM ORC JIT"
+  ],
+  "hardware_or_legal_notes": [
+    "Thực hành mượt trên máy tính cá nhân thông thường (RAM 8–16GB) với GCC 14+, Clang 18+ hoặc MSVC 2022+.",
+    "Phần Lập trình nhúng hỗ trợ chạy hoàn toàn trên bộ mô phỏng QEMU / Renode / POSIX RTOS hoặc nạp lên mạch STM32 / ESP32 thật tùy chọn."
+  ],
+  "total_courses": 6,
+  "total_days": 396,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "cpp_complete_396d",
+    "title": "Học Viện C++20/23/26 & Lập Trình Hệ Thống Toàn Diện",
+    "total_days": 396,
+    "chapters": 12,
+    "modules": 6,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 11,
+        "2": 70,
+        "3": 95,
+        "4": 165,
+        "5": 55
+      },
+      "lesson_type_distribution": {
+        "concept": 65,
+        "worked_example": 66,
+        "lab_practice": 112,
+        "pitfalls_debug": 57,
+        "review": 27,
+        "capstone": 69
+      },
+      "beginner_l1_l2_pct": 20.5,
+      "hands_on_pct": 59.3
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "cpp_complete_396d.v6.json",
+    "markdown_md": "cpp_complete_396d.md",
+    "toc_md": "cpp_complete_396d.toc.md",
+    "audit_md": "cpp_complete_396d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "cpp1_foundation_memory",
+      "title": "Khóa 1: Kiến Trúc Máy Tính, Chuỗi Biên Dịch, Bộ Nhớ Stack–Heap, RAII, Smart Pointers & Tự Cài Đặt Cấu Trúc Dữ Liệu Hệ Thống",
+      "archetype": "software_it",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 11,
+          "2": 46,
+          "3": 4,
+          "4": 7,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 12,
+          "lab_practice": 22,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 83.8,
+        "hands_on_pct": 64.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cpp1_foundation_memory.v6.json",
+      "markdown_md": "cpp1_foundation_memory.md",
+      "toc_md": "cpp1_foundation_memory.toc.md",
+      "audit_md": "cpp1_foundation_memory.audit.md"
+    },
+    {
+      "course_id": "cpp2_modern_stl_cpp26",
+      "title": "Khóa 2: Templates, Concepts, Siêu Lập Trình Biên Dịch, STL PMR, Ranges, Coroutines, Modules & Tinh Hoa C++20/23/26",
+      "archetype": "software_it",
+      "category": "core",
+      "prerequisites_courses": [
+        "cpp1_foundation_memory"
+      ],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 20,
+          "3": 21,
+          "4": 25,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 12,
+          "lab_practice": 20,
+          "pitfalls_debug": 9,
+          "review": 5,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 29.4,
+        "hands_on_pct": 60.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cpp2_modern_stl_cpp26.v6.json",
+      "markdown_md": "cpp2_modern_stl_cpp26.md",
+      "toc_md": "cpp2_modern_stl_cpp26.toc.md",
+      "audit_md": "cpp2_modern_stl_cpp26.audit.md"
+    },
+    {
+      "course_id": "cpp3_systems_concurrency_hft",
+      "title": "Khóa 3: Lập Trình Hệ Điều Hành, C++ Memory Model, Lock-Free, Thiết Kế Cache/SIMD & Động Cơ Khớp Lệnh HFT Độ Trễ Thấp",
+      "archetype": "software_it",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "cpp1_foundation_memory",
+        "cpp2_modern_stl_cpp26"
+      ],
+      "total_days": 66,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 1,
+          "3": 19,
+          "4": 32,
+          "5": 14
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 11,
+          "lab_practice": 19,
+          "pitfalls_debug": 11,
+          "review": 4,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 1.5,
+        "hands_on_pct": 62.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cpp3_systems_concurrency_hft.v6.json",
+      "markdown_md": "cpp3_systems_concurrency_hft.md",
+      "toc_md": "cpp3_systems_concurrency_hft.toc.md",
+      "audit_md": "cpp3_systems_concurrency_hft.audit.md"
+    },
+    {
+      "course_id": "cpp4_embedded_rtos_robotics",
+      "title": "Khóa 4: Lập Trình Nhúng Bare-Metal C++, Thanh Ghi MMIO/DMA, FreeRTOS, MISRA C++ & Điều Khiển Robot Tự Hành (ROS 2)",
+      "archetype": "software_it",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "cpp1_foundation_memory",
+        "cpp2_modern_stl_cpp26"
+      ],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 1,
+          "3": 20,
+          "4": 39,
+          "5": 4
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 18,
+          "pitfalls_debug": 9,
+          "review": 5,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 1.6,
+        "hands_on_pct": 59.4
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cpp4_embedded_rtos_robotics.v6.json",
+      "markdown_md": "cpp4_embedded_rtos_robotics.md",
+      "toc_md": "cpp4_embedded_rtos_robotics.toc.md",
+      "audit_md": "cpp4_embedded_rtos_robotics.audit.md"
+    },
+    {
+      "course_id": "cpp5_graphics_game_qt6",
+      "title": "Khóa 5: Toán Đồ Họa 3D, OpenGL/Vulkan PBR, Kiến Trúc Game Engine ECS + Vật Lý, Unreal C++ & Phần Mềm Máy Trạm Qt 6",
+      "archetype": "software_it",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "cpp1_foundation_memory",
+        "cpp2_modern_stl_cpp26"
+      ],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 2,
+          "3": 24,
+          "4": 34,
+          "5": 4
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 18,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 3.1,
+        "hands_on_pct": 59.4
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cpp5_graphics_game_qt6.v6.json",
+      "markdown_md": "cpp5_graphics_game_qt6.md",
+      "toc_md": "cpp5_graphics_game_qt6.toc.md",
+      "audit_md": "cpp5_graphics_game_qt6.audit.md"
+    },
+    {
+      "course_id": "cpp6_network_tooling_llvm_capstone",
+      "title": "Khóa 6: Mạng Bất Đồng Bộ Asio/io_uring/gRPC, CMake/vcpkg/Conan 2, Fuzzing, Trình Biên Dịch Clang/LLVM & Đại Đồ Án ChronosDB",
+      "archetype": "software_it",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "cpp2_modern_stl_cpp26",
+        "cpp3_systems_concurrency_hft"
+      ],
+      "total_days": 66,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 7,
+          "4": 28,
+          "5": 31
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 9,
+          "lab_practice": 15,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 19
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 50.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cpp6_network_tooling_llvm_capstone.v6.json",
+      "markdown_md": "cpp6_network_tooling_llvm_capstone.md",
+      "toc_md": "cpp6_network_tooling_llvm_capstone.toc.md",
+      "audit_md": "cpp6_network_tooling_llvm_capstone.audit.md"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a09_japanese_mastery_v6",
+  "academy_title": "Học Viện Tiếng Nhật Toàn Diện (Từ Kana & Tokyo Pitch Accent Đến JLPT N1, Kính Ngữ BJT, IT BrSE & Biên Phiên Dịch)",
+  "archetype": "research_humanities_lang",
+  "legacy_sources": [
+    "roadmap_japanese_2500_v2.md (2500d)",
+    "roadmap_japanese_1000.md (1000d)"
+  ],
+  "rationale": "Nâng cấp toàn diện hai lộ trình cũ `roadmap_japanese_2500_v2.md` & `roadmap_japanese_1000.md` (vốn nhân bản khuôn mẫu 7 ngày lặp đi lặp lại) thành Học viện Tiếng Nhật Thực chiến 5 Khóa học liên thông (348 ngày nguyên tử, 0% trùng lặp): từ chuẩn hóa nhịp `Mora` + `Tokyo Pitch Accent` + chiết tự Kanji `N5–N4`, vượt tường trung cấp `N3` (ma trận điều kiện, văn nói rút gọn `〜ちゃう`, 45 bẫy False Friends Hán–Việt), làm chủ 5 nhánh `Kính ngữ doanh nghiệp (BJT J1)` & toàn bộ vòng đời `Kỹ sư Cầu nối IT BrSE` (`基本/詳細設計, Q&Aシート, UAT, なぜなぜ分析`), chinh phục `2.136 Thường dụng Hán tự` + đại trường văn `評論文 JLPT N1`, đến Biên phiên dịch Pháp lý – Sản xuất `5S/現場` – Quy đổi số `万・億 ↔ Triệu・Tỷ` tức thì.",
+  "latest_trends": [
+    "Ngữ âm học chuẩn Tokyo ngay từ sơ cấp: Nhịp phách Mora, vô thanh hóa nguyên âm và 4 mô hình cao độ Tokyo Pitch Accent",
+    "Tiếng Nhật Doanh nghiệp & Kỹ sư Cầu nối CNTT (Senior BrSE) 2026: Kính ngữ tương đối ウチ・ソト, viết Q&Aシート sắc bén, thiết kế BD/DD, báo cáo なぜなぜ分析 & DX/AI",
+    "Đột phá 2.136 Thường dụng Hán tự & JLPT N1: Học qua họ thanh phù đồng âm, giải phẫu cấu trúc nhị nguyên 評論文, đọc Sách trắng & viết 小論文",
+    "Biên phiên dịch chuyên gia Nhật–Việt: Đảo trục câu SOV ↔ SVO 0% mùi dịch máy, khôi phục chủ ngữ ẩn, tốc ký Kanji+Rozan & đổi số 万・億 trong 0.5 giây"
+  ],
+  "hardware_or_legal_notes": [
+    "Tối ưu 100% cho tự học offline kết hợp luyện Pitch Accent, chiết tự Kanji và ôn tập ngắt quãng SM-2 trong AskCpl Offline Studio.",
+    "Các bài hợp đồng 甲・乙, hóa đơn インボイス制度 và báo cáo tài chính đối chiếu chuẩn mực J-GAAP, IFRS và Thông tư 200 hiệu lực 2025–2026."
+  ],
+  "total_courses": 5,
+  "total_days": 348,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "japanese_complete_348d",
+    "title": "Học Viện Tiếng Nhật Toàn Diện (Từ Kana & Tokyo Pitch Accent Đến JLPT N1, Kính Ngữ BJT, IT BrSE & Biên Phiên Dịch)",
+    "total_days": 348,
+    "chapters": 10,
+    "modules": 5,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 15,
+        "2": 76,
+        "3": 96,
+        "4": 115,
+        "5": 46
+      },
+      "lesson_type_distribution": {
+        "concept": 58,
+        "worked_example": 56,
+        "lab_practice": 96,
+        "pitfalls_debug": 50,
+        "review": 25,
+        "capstone": 63
+      },
+      "beginner_l1_l2_pct": 26.1,
+      "hands_on_pct": 58.0
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "japanese_complete_348d.v6.json",
+    "markdown_md": "japanese_complete_348d.md",
+    "toc_md": "japanese_complete_348d.toc.md",
+    "audit_md": "japanese_complete_348d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "jp1_kana_pitch_radicals_n5_n4",
+      "title": "Khóa 1: Ngữ Âm Mora & Tokyo Pitch Accent, Chiết Tự Bộ Thủ Kanji & Nền Tảng Giao Tiếp Toàn Diện (JLPT N5–N4+)",
+      "archetype": "research_humanities_lang",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 72,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 15,
+          "2": 57,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 13,
+          "lab_practice": 22,
+          "pitfalls_debug": 8,
+          "review": 5,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 100.0,
+        "hands_on_pct": 59.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "jp1_kana_pitch_radicals_n5_n4.v6.json",
+      "markdown_md": "jp1_kana_pitch_radicals_n5_n4.md",
+      "toc_md": "jp1_kana_pitch_radicals_n5_n4.toc.md",
+      "audit_md": "jp1_kana_pitch_radicals_n5_n4.audit.md"
+    },
+    {
+      "course_id": "jp2_n3_intermediate_kanji_immersion",
+      "title": "Khóa 2: Cầu Nối Trung Cấp JLPT N3 — Hệ Từ Ghép Jukugo, Bẫy Hán–Việt, Văn Nói Rút Gọn & Đọc–Nghe Tốc Độ Thực",
+      "archetype": "research_humanities_lang",
+      "category": "core",
+      "prerequisites_courses": [
+        "jp1_kana_pitch_radicals_n5_n4"
+      ],
+      "total_days": 70,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 14,
+          "3": 56,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 10,
+          "lab_practice": 20,
+          "pitfalls_debug": 12,
+          "review": 5,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 20.0,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "jp2_n3_intermediate_kanji_immersion.v6.json",
+      "markdown_md": "jp2_n3_intermediate_kanji_immersion.md",
+      "toc_md": "jp2_n3_intermediate_kanji_immersion.toc.md",
+      "audit_md": "jp2_n3_intermediate_kanji_immersion.audit.md"
+    },
+    {
+      "course_id": "jp3_keigo_business_it_brse",
+      "title": "Khóa 3: Kính Ngữ Thương Mại Chuẩn Tập Đoàn Nhật (BJT J1), Văn Hóa 報・連・相 & Tiếng Nhật Kỹ Sư Cầu Nối (IT BrSE)",
+      "archetype": "research_humanities_lang",
+      "category": "professional",
+      "prerequisites_courses": [
+        "jp2_n3_intermediate_kanji_immersion"
+      ],
+      "total_days": 72,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 5,
+          "3": 25,
+          "4": 42,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 12,
+          "lab_practice": 21,
+          "pitfalls_debug": 9,
+          "review": 6,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 6.9,
+        "hands_on_pct": 58.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "jp3_keigo_business_it_brse.v6.json",
+      "markdown_md": "jp3_keigo_business_it_brse.md",
+      "toc_md": "jp3_keigo_business_it_brse.toc.md",
+      "audit_md": "jp3_keigo_business_it_brse.audit.md"
+    },
+    {
+      "course_id": "jp4_n2_n1_advanced_discourse_nuance",
+      "title": "Khóa 4: Tiếng Nhật Thượng Cấp & Học Thuật JLPT N2–N1, 2.136 Thường Dụng Hán Tự, Thành Ngữ 四字熟語 & Nghị Luận Sâu",
+      "archetype": "research_humanities_lang",
+      "category": "advanced",
+      "prerequisites_courses": [
+        "jp3_keigo_business_it_brse"
+      ],
+      "total_days": 70,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 11,
+          "4": 39,
+          "5": 20
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 11,
+          "lab_practice": 20,
+          "pitfalls_debug": 11,
+          "review": 5,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "jp4_n2_n1_advanced_discourse_nuance.v6.json",
+      "markdown_md": "jp4_n2_n1_advanced_discourse_nuance.md",
+      "toc_md": "jp4_n2_n1_advanced_discourse_nuance.toc.md",
+      "audit_md": "jp4_n2_n1_advanced_discourse_nuance.audit.md"
+    },
+    {
+      "course_id": "jp5_translation_interpretation_capstone",
+      "title": "Khóa 5: Nghệ Thuật Biên Phiên Dịch Chuyên Gia Nhật–Việt (Pháp Lý, Tài Chính, Sản Xuất, CNTT) & Tổng Capstone Toàn Học Viện",
+      "archetype": "research_humanities_lang",
+      "category": "capstone_mastery",
+      "prerequisites_courses": [
+        "jp4_n2_n1_advanced_discourse_nuance"
+      ],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 4,
+          "4": 34,
+          "5": 26
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 10,
+          "lab_practice": 13,
+          "pitfalls_debug": 10,
+          "review": 4,
+          "capstone": 19
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 51.6
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "jp5_translation_interpretation_capstone.v6.json",
+      "markdown_md": "jp5_translation_interpretation_capstone.md",
+      "toc_md": "jp5_translation_interpretation_capstone.toc.md",
+      "audit_md": "jp5_translation_interpretation_capstone.audit.md"
+    }
+  ]
+}

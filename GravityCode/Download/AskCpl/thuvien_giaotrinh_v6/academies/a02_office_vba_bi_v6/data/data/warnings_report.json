@@ -1,0 +1,326 @@
+{
+  "summary": {
+    "course_title": "Học Viện Tự Động Hóa Office, Power Query/BI, Excel VBA & Access ERP Doanh Nghiệp",
+    "archetype": "software_it",
+    "archetype_label": "Lập trình, Dữ liệu & Hệ thống CNTT",
+    "total_chapters": 18,
+    "total_units": 36,
+    "total_days": 295,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "health_score": 100,
+    "pass_gate": true,
+    "by_code": {},
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 17,
+        "2": 62,
+        "3": 110,
+        "4": 95,
+        "5": 11
+      },
+      "lesson_type_distribution": {
+        "concept": 38,
+        "worked_example": 52,
+        "lab_practice": 83,
+        "pitfalls_debug": 47,
+        "review": 24,
+        "capstone": 51
+      },
+      "beginner_l1_l2_pct": 26.8,
+      "hands_on_pct": 61.7
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "off1_ch01_spreadsheet_foundation_text_date",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Tư Duy Thiết Kế Bảng Tính Chuẩn Hóa, Tham Chiếu Cấu Trúc `Excel Table` & Xử Lý Chuỗi – Ngày Giờ Hiện Đại",
+      "unit_count": 2,
+      "day_count": 14,
+      "day_range": [
+        1,
+        14
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off1_ch02_lookup_dynamic_arrays_lambda",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Thống Kê Đa Điều Kiện, Tra Cứu Hiện Đại (`XLOOKUP` / `INDEX-MATCH`) & Cuộc Cách Mạng Mảng Động (`FILTER`, `LET`, `LAMBDA`, `REDUCE`)",
+      "unit_count": 2,
+      "day_count": 14,
+      "day_range": [
+        15,
+        28
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off1_ch03_validation_pivot_dashboard_ux",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Kiểm Soát Nhập Liệu `Data Validation`, Tô Màu Logic `Conditional Formatting`, `PivotTable` Chuyên Sâu & `Dashboard` Quản Trị",
+      "unit_count": 2,
+      "day_count": 9,
+      "day_range": [
+        29,
+        37
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off1_ch04_financial_modeling_capstone",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Mô Hình Tài Chính & Dòng Tiền Doanh Nghiệp Chuẩn `TT200 / IFRS 2025–2026`, Phân Tích Kịch Bản `Solver` & Đồ Án Khóa 1",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        38,
+        50
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off2_ch01_power_query_etl_foundations",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Tư Duy Đường Ống `ETL` Với `Power Query` — Cấu Trúc `let...in`, Gom Tệp Thư Mục, `Merge / Append` & Chuẩn Hóa Bảng Ma Trận `Unpivot`",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        51,
+        63
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off2_ch02_m_language_api_query_folding",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Lập Trình Ngôn Ngữ `M` Chuyên Sâu — Tham Số Động, `Custom Functions`, `try...otherwise`, `REST API / JSON` & Tối Ưu `Query Folding`",
+      "unit_count": 2,
+      "day_count": 11,
+      "day_range": [
+        64,
+        74
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off2_ch03_star_schema_dax_fundamentals",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Kiến Trúc Mô Hình Dữ Liệu `Star Schema` (`VertiPaq`) & Ngôn Ngữ `Power Pivot DAX` Từ Gốc Bản Chất Ngữ Cảnh",
+      "unit_count": 2,
+      "day_count": 11,
+      "day_range": [
+        75,
+        85
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off2_ch04_time_intelligence_cube_bi_capstone",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: `DAX Time Intelligence`, Phân Tích `Cohort / Pareto`, Báo Cáo Tự Do Với `Cube Functions`, `Dataflows` & Đồ Án Khóa 2",
+      "unit_count": 2,
+      "day_count": 11,
+      "day_range": [
+        86,
+        96
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off3_ch01_vbe_object_model_variant_arrays",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Môi Trường `VBE`, Ngôn Ngữ `VBA` Chuẩn Sạch, Mô Hình Đối Tượng `Excel` Không Dùng `.Select` & Mảng `2D Variant Array` Tốc Độ Ánh Sáng",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        97,
+        109
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off3_ch02_errors_dictionary_fso_oop_classes",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Kiến Trúc Bẫy Lỗi Tập Trung, Cấu Trúc `Scripting.Dictionary` / `RegExp`, Hệ Thống Tệp `UTF-8` & Lập Trình Hướng Đối Tượng `Class Modules`",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        110,
+        122
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off3_ch03_userforms_multiapp_office_automation",
+      "chapter_num": 11,
+      "chapter_title": "Chương 11: Thiết Kế Giao Diện `UserForm` Đa Tầng Chuyên Nghiệp & Tự Động Hóa Liên Ứng Dụng (`Word` / `Outlook` / `PowerPoint` / `PDF`)",
+      "unit_count": 2,
+      "day_count": 12,
+      "day_range": [
+        123,
+        134
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off3_ch04_rest_api_winapi64_xlam_addin_capstone",
+      "chapter_num": 12,
+      "chapter_title": "Chương 12: Giao Tiếp `REST API / JSON`, `Windows API PtrSafe` 64-Bit, Đóng Gói `Add-in .xlam` Kèm Thanh `Ribbon XML` & Đồ Án Khóa 3",
+      "unit_count": 2,
+      "day_count": 15,
+      "day_range": [
+        135,
+        149
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off4_ch01_relational_3nf_access_sql_mastery",
+      "chapter_num": 13,
+      "chapter_title": "Chương 13: Thiết Kế Lược Đồ Quan Hệ Chuẩn `3NF`, Toàn Vẹn Tham Chiếu & Truy Vấn `Access Jet/ACE SQL` Chuyên Sâu",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        150,
+        166
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off4_ch02_forms_reports_dao_transactions_lan_capstone",
+      "chapter_num": 14,
+      "chapter_title": "Chương 14: Thiết Kế `Form / Subform` Tốc Độ Bàn Phím, `Report` Chứng Từ In Ấn, Lập Trình `DAO` Giao Dịch Nguyên Tử, Kiến Trúc `FE/BE Mạng LAN (.laccdb)` & Capstone (33 ngày)",
+      "unit_count": 2,
+      "day_count": 33,
+      "day_range": [
+        167,
+        199
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off5_ch01_sqlserver_upsizing_odbc_tsql_engine",
+      "chapter_num": 15,
+      "chapter_title": "Chương 15: Kiến Trúc Lai `Access / Excel + SQL Server`, Di Trú Dữ Liệu Sạch Không Lỗi `#Deleted`, Kết Nối `DSN-Less ODBC` & Đẩy Tải `T-SQL Views / Pass-Through / Stored Procedures`",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        200,
+        216
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off5_ch02_security_postgresql_bulk_pitr_capstone",
+      "chapter_num": 16,
+      "chapter_title": "Chương 16: Bảo Mật Phân Quyền Mức Dòng (`RLS`), Mở Rộng Sang `PostgreSQL` Không Giới Hạn, Đồng Bộ Lô Lớn Từ `Excel`, Phục Hồi Điểm Thời Gian (`PITR`) & Capstone (29 ngày)",
+      "unit_count": 2,
+      "day_count": 29,
+      "day_range": [
+        217,
+        245
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off6_ch01_officescripts_powerautomate_python_excel_bridge",
+      "chapter_num": 17,
+      "chapter_title": "Chương 17: Tự Động Hóa Đám Mây Với `Office Scripts (TypeScript) + Power Automate` & Khoa Học Dữ Liệu Hai Chiều Với `Python in Excel / Polars / openpyxl`",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        246,
+        258
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "off6_ch02_officejs_ai_vietqr_einvoice_erp_capstone",
+      "chapter_num": 18,
+      "chapter_title": "Chương 18: Phát Triển `Office.js` Web Add-ins, Trợ Lý `AI / Local LLM` Bảo Mật, Chuẩn `VietQR EMVCo`, Bóc Tách `XML` Hóa Đơn Điện Tử & Đại Đồ Án `OmniOffice Mini-ERP` (37 ngày)",
+      "unit_count": 2,
+      "day_count": 37,
+      "day_range": [
+        259,
+        295
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    }
+  ],
+  "warnings": []
+}

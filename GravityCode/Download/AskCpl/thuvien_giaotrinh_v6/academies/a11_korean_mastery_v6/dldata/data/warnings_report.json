@@ -1,0 +1,246 @@
+{
+  "summary": {
+    "course_title": "Học Viện Tiếng Hàn Toàn Diện (Từ Hangul & 9 Biến Âm Batchim Đến TOPIK 6, Doanh Nghiệp FDI/Bán Dẫn/IT & Biên Phiên Dịch)",
+    "archetype": "research_humanities_lang",
+    "archetype_label": "Ngoại ngữ, Lịch sử, Nghiên cứu & Bách khoa",
+    "total_chapters": 10,
+    "total_units": 20,
+    "total_days": 346,
+    "errors": 0,
+    "warnings": 3,
+    "infos": 0,
+    "health_score": 100,
+    "pass_gate": true,
+    "by_code": {
+      "W_JURISDICTION_DATE": 3
+    },
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 21,
+        "2": 63,
+        "3": 96,
+        "4": 108,
+        "5": 58
+      },
+      "lesson_type_distribution": {
+        "concept": 55,
+        "worked_example": 59,
+        "lab_practice": 89,
+        "pitfalls_debug": 56,
+        "review": 23,
+        "capstone": 64
+      },
+      "beginner_l1_l2_pct": 24.3,
+      "hands_on_pct": 59.0
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "ko1_ch01_hangul_phonetics_batchim_assimilation",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Triết Lý Cấu Tạo `훈민정음 (Hangul)`, Đối Lập Phụ Âm `Thường – Căng – Bật Hơi`, `7 Âm Cuối Đại Diện Batchim` & Trọn Bộ `9 Quy Tắc Biến Âm Bắt Buộc`",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        1,
+        18
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko1_ch02_sov_particles_7irregulars_topik1_capstone",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Trợ Từ Song Hình `SOV`, Hai Hệ Số Đếm, Đuôi Câu `해요체 / 합쇼체`, `7 Bất Quy Tắc Động–Tính Từ` & Chinh Phục `TOPIK I (Cấp 1–2)` + Capstone (54 ngày)",
+      "unit_count": 2,
+      "day_count": 54,
+      "day_range": [
+        19,
+        72
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko2_ch01_honorifics_modifiers_indirect_speech_topik3",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Hệ Thống Kính Ngữ & 7 Cấp Bậc Câu (`경어법`), Mệnh Đề Định Ngữ (`관형사형`), Trích Dẫn Gián Tiếp Rút Gọn & Ngữ Pháp Trung Cấp `TOPIK 3–4`",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        73,
+        90
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko2_ch02_hanja_cognates_korean_society_topik4_capstone",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Đột Phá `60% Từ Vựng Hán–Hàn (한자어)` Qua Quy Luật Âm Hán–Việt, Văn Hóa Xã Hội Hàn Quốc Đương Đại & Chinh Phục `TOPIK 4` + Capstone (52 ngày)",
+      "unit_count": 2,
+      "day_count": 52,
+      "day_range": [
+        91,
+        142
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko3_ch01_korean_corporate_fdi_approval_docs",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Văn Hóa Tổ Chức Tập Đoàn Hàn Quốc (`재벌 / FDI`), Hệ Thống Chức Danh `직급`, Phê Duyệt Điện Tử `기안서・품의서`, Email & Đàm Phán B2B",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        143,
+        159
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ko3_ch02_manufacturing_semiconductor_it_career_capstone",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Tiếng Hàn Hiện Trường Sản Xuất Công Nghệ Cao (Bán Dẫn, Điện Tử, Khuôn Mẫu, `QA/QC`), Kỹ Nghệ Phần Mềm `IT` & Chinh Phục Tuyển Dụng Tập Đoàn Hàn + Capstone (53 ngày)",
+      "unit_count": 2,
+      "day_count": 53,
+      "day_range": [
+        160,
+        212
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ko4_ch01_topik5_6_grammar_idioms_proverbs_symbolism",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Ngữ Pháp Văn Viết Thượng Cấp `TOPIK 5–6`, Quán Dụng Ngữ `관용어`, Tục Ngữ `속담 / 사자성어` & Biểu Tượng Âm Thanh `의성어・의태어`",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        213,
+        230
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko4_ch02_topik_writing_q53_54_media_debate_capstone",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: Chinh Phục Đỉnh Cao `TOPIK II 쓰기` (Câu 53 Biểu Đồ 300 Chữ & Câu 54 Đại Luận Văn 700 Chữ), Đọc–Nghe Xã Luận `KBS / Kinh Tế–Pháp Luật` & Capstone TOPIK 6 (52 ngày)",
+      "unit_count": 2,
+      "day_count": 52,
+      "day_range": [
+        231,
+        282
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko5_ch01_professional_ko_vi_translation_localization",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Kỹ Nghệ Biên Dịch Hàn ↔ Việt Chuyên Nghiệp — Đảo Trục `SOV ↔ SVO`, Hợp Đồng `갑・을`, Báo Cáo `K-IFRS (2025–2026)`, Bán Dẫn & Bản Địa Hóa `K-Content / Software`",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        283,
+        299
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ko5_ch02_interpreting_man_eok_shopfloor_capstone",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Nghệ Thuật Phiên Dịch Thực Chiến Hàn ↔ Việt (Quy Đổi `만・억・조` Won–VND–USD Trong 0.5 Giây, Tốc Ký, Hiện Trường Nhà Máy, Họp Cấp Cao) & Tổng Capstone Toàn Học Viện (47 ngày)",
+      "unit_count": 2,
+      "day_count": 47,
+      "day_range": [
+        300,
+        346
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ko3_ch01_korean_corporate_fdi_approval_docs",
+      "chapter_title": "Chương 5: Văn Hóa Tổ Chức Tập Đoàn Hàn Quốc (`재벌 / FDI`), Hệ Thống Chức Danh `직급`, Phê Duyệt Điện Tử `기안서・품의서`, Email & Đàm Phán B2B",
+      "unit_id": "ko3_u01_corporate_hierarchy_emails_electronic_approval",
+      "day": 143,
+      "day_title": "Cấu Trúc Tổ Chức & Chức Danh Tập Đoàn Hàn Quốc (`회장, 대표이사/사장, 부사장, 전무, 상무, 이사 [임원 Cấp Điều Hành] — 부장, 차장, 과장, 대리, 주임, 사원` + Xu Hướng Gọi `~프로님 / ~매니저님` Hiện Đại)",
+      "message": "Day 143 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ko3_ch02_manufacturing_semiconductor_it_career_capstone",
+      "chapter_title": "Chương 6: Tiếng Hàn Hiện Trường Sản Xuất Công Nghệ Cao (Bán Dẫn, Điện Tử, Khuôn Mẫu, `QA/QC`), Kỹ Nghệ Phần Mềm `IT` & Chinh Phục Tuyển Dụng Tập Đoàn Hàn + Capstone (53 ngày)",
+      "unit_id": "ko3_u04_korean_it_software_specs_fdi_career_capstone",
+      "day": 209,
+      "day_title": "Capstone Khóa 3 (Ngày 8/11): Hoàn Thiện Bộ `입사지원서 (이력서 + 자기소개서 4 Câu Có 소제목 Sắc Bén)` Cá Nhân Hóa Đạt Chuẩn Ứng Tuyển Tập Đoàn Hàng Đầu Hàn Quốc",
+      "message": "Day 209 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ko5_ch02_interpreting_man_eok_shopfloor_capstone",
+      "chapter_title": "Chương 10: Nghệ Thuật Phiên Dịch Thực Chiến Hàn ↔ Việt (Quy Đổi `만・억・조` Won–VND–USD Trong 0.5 Giây, Tốc Ký, Hiện Trường Nhà Máy, Họp Cấp Cao) & Tổng Capstone Toàn Học Viện (47 ngày)",
+      "unit_id": "ko5_u04_bilingual_specialist_drills_and_grand_capstone",
+      "day": 315,
+      "day_title": "Thực Chiến Song Ngữ 7: Hòa Giải & Phiên Dịch Bàn Tròn Khi Phát Sinh Tranh Chấp Tiến Độ Với Nhà Cung Ứng Hoặc Điều Hòa Quan Hệ Lao Động Trong Doanh Nghiệp FDI",
+      "message": "Day 315 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    }
+  ]
+}

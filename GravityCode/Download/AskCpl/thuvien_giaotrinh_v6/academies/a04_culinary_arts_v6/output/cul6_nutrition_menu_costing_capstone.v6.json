@@ -1,0 +1,1160 @@
+{
+  "schema_version": 6,
+  "course": {
+    "course_id": "cul6_nutrition_menu_costing_capstone",
+    "title": "Khóa 6: Dinh Dưỡng Ẩm Thực, Meal-Prep Cấp Đông Khoa Học, Tính Giá Vốn Food Cost & Đại Đồ Án Tiệc 9 Món",
+    "domain": "Culinary Nutrition, Nutrient Retention, HACCP Meal-Prep, Butcher's Yield Test, Standardized Recipes, Food Costing, Menu Engineering & Tasting Menu",
+    "archetype": "engineering_diy",
+    "category": "frontier",
+    "prerequisites_courses": [
+      "cul1_food_science_knife_heat",
+      "cul2_vietnamese_savory_heritage",
+      "cul5_western_artisan_patisserie"
+    ],
+    "minutes_per_day": 60,
+    "summary": "Hoàn thiện mảnh ghép của người đầu bếp toàn diện: nấu ăn bảo toàn tối đa vitamin, giảm muối thông minh nhờ Umami, hệ thống Meal-Prep trữ đông khoa học không mùi tủ lạnh, đo tỷ lệ hao hụt sơ chế EP/AP, tính Food Cost – Menu Engineering và thực hiện Đại Đồ Án đại tiệc 9 món Việt – Á – Âu.",
+    "learning_outcomes": [
+      "Áp dụng đúng phương pháp gia nhiệt giữ trọn vitamin, giảm 40% muối mà vẫn đậm vị và chế biến an toàn cho trẻ nhỏ, người lớn tuổi.",
+      "Tổ chức quy trình Meal-Prep làm nguội nhanh và bảo quản cấp đông giữ nguyên cấu trúc tươi ngon cả tuần.",
+      "Thực hiện bài đo Butcher's Yield Test, lập thẻ công thức chuẩn và tính chính xác tỷ lệ Food Cost %.",
+      "Lập lịch điều phối ngược giờ ra món và tự tay hoàn thành thực đơn đại tiệc thưởng thức 9 món chuẩn mực."
+    ],
+    "hardware_notes": [
+      "Thực hành hoàn toàn với thiết bị bếp gia đình, cân điện tử và bảng tính quản lý công thức."
+    ],
+    "prerequisites": [],
+    "total_days": 16
+  },
+  "domain_profile": {
+    "title": "Khóa 6: Dinh Dưỡng Ẩm Thực, Meal-Prep Cấp Đông Khoa Học, Tính Giá Vốn Food Cost & Đại Đồ Án Tiệc 9 Món",
+    "domain": "Culinary Nutrition, Nutrient Retention, HACCP Meal-Prep, Butcher's Yield Test, Standardized Recipes, Food Costing, Menu Engineering & Tasting Menu",
+    "archetype": "engineering_diy",
+    "total_days": 16,
+    "persona": "Chuyên gia Sư phạm & Thực chiến — Khóa 6: Dinh Dưỡng Ẩm Thực, Meal-Prep Cấp Đông Khoa Học, Tính Giá Vốn Food Cost & Đại Đồ Án Tiệc 9 Món"
+  },
+  "coverage": [
+    {
+      "area": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+      "required": true
+    },
+    {
+      "area": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+      "required": true
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "cul6_ch01_culinary_nutrition_mealprep_preservation",
+      "chapter_num": 1,
+      "title": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+      "goal": "Nấu ngon đi đôi với nuôi dưỡng cơ thể bền vững: giữ trọn vi chất khi gia nhiệt, thiết kế mâm cơm theo từng lứa tuổi và chuẩn bị thực phẩm cả tuần vẫn tươi mới.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "cul6_u01_nutrient_retention_lifecycle_menus",
+          "title": "Kỹ thuật nấu bảo toàn vi chất, thực đơn ít muối – kiểm soát đường huyết `GI` & Chế biến cho trẻ nhỏ – người cao tuổi – người tập luyện",
+          "goal": "Biến kiến thức dinh dưỡng khô khan thành những mâm cơm gia đình đậm đà hương vị tự nhiên mà không lạm dụng đường tinh luyện hay muối.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme tạo Allicin có lợi, và xào cà chua chín với chút dầu giúp tăng hấp thu Lycopene gấp 4 lần.",
+            "Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh bột thành Tinh bột kháng (Resistant Starch) nuôi lợi khuẩn đường ruột.",
+            "Cảnh báo an toàn: tránh mật ong cho trẻ dưới 12 tháng tuổi do nguy cơ bào tử Clostridium botulinum và cắt dọc bốn quả nho/cà chua bi tránh hóc đường thở.",
+            "Phân loại nhóm món cấp đông càng thấm ngon (món hầm, cà ri, thịt viên, cốt sốt) với nhóm rau lá phải sơ chế ráo nước lót giấy thấm giữ tươi giòn 6 ngày ở 2°C."
+          ],
+          "days": [
+            {
+              "day": 1,
+              "chapter_id": "cul6_ch01_culinary_nutrition_mealprep_preservation",
+              "chapter_title": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "unit_id": "cul6_u01_nutrient_retention_lifecycle_menus",
+              "unit_title": "Kỹ thuật nấu bảo toàn vi chất, thực đơn ít muối – kiểm soát đường huyết `GI` & Chế biến cho trẻ nhỏ – người cao tuổi – người tập luyện",
+              "topic_id": "cul6_vitamin_retention_cooking_methods",
+              "title": "Khoa Học Giữ Trọn Vi Chất Khi Chế Biến: Bảo Vệ Vitamin Tan Trong Nước (`B, C` Hấp Ngắn Thay Vì Luộc Ngập Nước) & Hấp Thu Nhóm Tan Trong Dầu (`A, D, E, K`)",
+              "topic": "Khoa Học Giữ Trọn Vi Chất Khi Chế Biến: Bảo Vệ Vitamin Tan Trong Nước (`B, C` Hấp Ngắn Thay Vì Luộc Ngập Nước) & Hấp Thu Nhóm Tan Trong Dầu (`A, D, E, K`)",
+              "phase": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme tạo Allicin có lợi, và xào cà chua chín với chút dầu giúp tăng hấp thu Lycopene gấp 4 lần.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 2: Giảm `40% Natri` Mà Món Ăn Vẫn Đậm Đà Nhờ Cộng Hưởng `Umami + Axit Tự Nhiên + Thảo Mộc Thơm` & Kỹ Thuật Hạ Chỉ Số Đường Huyết `GI` Của Cơm Tinh Bột (Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh bột thành Tinh bột kháng )",
+              "core_concepts": [
+                "nutrient_retention_steaming",
+                "allicin_garlic_10min_rule",
+                "fat_soluble_vitamins"
+              ],
+              "concrete_example": "Thực hiện mâm cơm 4 món tối ưu hóa bảo toàn hoạt chất sinh học tự nhiên không nêm bột ngọt công nghiệp",
+              "concrete_project": "Thực hiện mâm cơm 4 món tối ưu hóa bảo toàn hoạt chất sinh học tự nhiên không nêm bột ngọt công nghiệp",
+              "deliverable": "Thực hiện mâm cơm 4 món tối ưu hóa bảo toàn hoạt chất sinh học tự nhiên không nêm bột ngọt công nghiệp",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện mâm cơm 4 món tối ưu hóa bảo toàn hoạt chất sinh học tự nhiên không nêm bột ngọt công nghiệp",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme"
+              ],
+              "details": [
+                "Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme tạo Allicin có lợi, và xào cà chua chín với chút dầu giúp tăng hấp thu Lycopene gấp 4 lần.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện mâm cơm 4 món tối ưu hóa bảo toàn hoạt chất sinh học tự nhiên không nêm bột ngọt công nghiệp"
+              ],
+              "keywords": [
+                "nutrient_retention_steaming",
+                "allicin_garlic_10min_rule",
+                "fat_soluble_vitamins"
+              ],
+              "prerequisites": [],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Khoa Học Giữ Trọn Vi Chất Khi Chế Biến: Bảo Vệ Vitamin Tan Trong Nước (`B, C` Hấp Ngắn Thay Vì Luộc Ngập Nước) & Hấp Thu Nhóm Tan Trong Dầu (`A, D, E, K`)",
+                "queries": [
+                  "nutrient_retention_steaming allicin_garlic_10min_rule fat_soluble_vitamins diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 2,
+              "chapter_id": "cul6_ch01_culinary_nutrition_mealprep_preservation",
+              "chapter_title": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "unit_id": "cul6_u01_nutrient_retention_lifecycle_menus",
+              "unit_title": "Kỹ thuật nấu bảo toàn vi chất, thực đơn ít muối – kiểm soát đường huyết `GI` & Chế biến cho trẻ nhỏ – người cao tuổi – người tập luyện",
+              "topic_id": "cul6_low_sodium_umami_low_gi_swaps",
+              "title": "Giảm `40% Natri` Mà Món Ăn Vẫn Đậm Đà Nhờ Cộng Hưởng `Umami + Axit Tự Nhiên + Thảo Mộc Thơm` & Kỹ Thuật Hạ Chỉ Số Đường Huyết `GI` Của Cơm Tinh Bột",
+              "topic": "Giảm `40% Natri` Mà Món Ăn Vẫn Đậm Đà Nhờ Cộng Hưởng `Umami + Axit Tự Nhiên + Thảo Mộc Thơm` & Kỹ Thuật Hạ Chỉ Số Đường Huyết `GI` Của Cơm Tinh Bột",
+              "phase": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh bột thành Tinh bột kháng (Resistant Starch) nuôi lợi khuẩn đường ruột.",
+              "already_covered_in_unit": [
+                "Day 1 (Khoa Học Giữ Trọn Vi Chất Khi Chế Biến: Bảo Vệ Vitamin Tan Trong Nước (`B, C` Hấp Ngắn Thay Vì Luộc Ngập Nước) & Hấp Thu Nhóm Tan Trong Dầu (`A, D, E, K`)): Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme tạo A"
+              ],
+              "next_day_preview": "Day 3: Thiết Kế Cấu Trúc Món Ăn Giàu Mật Độ Dinh Dưỡng Cho Trẻ Ăn Dặm (Không Nêm Mặn Dưới 1 Tuổi, Cắt Dài Chống Hóc) & Người Cao Tuổi Dễ Nhai Nuốt (Cảnh báo an toàn: tránh mật ong cho trẻ dưới 12 tháng tuổi do nguy cơ bào tử Clostridium botulinum và cắt dọc bốn quả nh)",
+              "core_concepts": [
+                "umami_salt_reduction",
+                "resistant_starch_cooling",
+                "low_glycemic_cooking"
+              ],
+              "concrete_example": "Chế biến thực đơn 3 bữa giàu chất xơ hòa tan, tinh bột kháng và đạm nạc thân thiện tim mạch (lưu ý tham khảo dinh dưỡng lành mạnh, không thay thế phác đồ bác sĩ)",
+              "concrete_project": "Chế biến thực đơn 3 bữa giàu chất xơ hòa tan, tinh bột kháng và đạm nạc thân thiện tim mạch (lưu ý tham khảo dinh dưỡng lành mạnh, không thay thế phác đồ bác sĩ)",
+              "deliverable": "Chế biến thực đơn 3 bữa giàu chất xơ hòa tan, tinh bột kháng và đạm nạc thân thiện tim mạch (lưu ý tham khảo dinh dưỡng lành mạnh, không thay thế phác đồ bác sĩ)",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chế biến thực đơn 3 bữa giàu chất xơ hòa tan, tinh bột kháng và đạm nạc thân thiện tim mạch (lưu ý tham khảo dinh dưỡng lành mạnh, không thay thế phác đồ bác sĩ)",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh"
+              ],
+              "details": [
+                "Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh bột thành Tinh bột kháng (Resistant Starch) nuôi lợi khuẩn đường ruột.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chế biến thực đơn 3 bữa giàu chất xơ hòa tan, tinh bột kháng và đạm nạc thân thiện tim mạch (lưu ý tham khảo dinh dưỡng lành mạnh, không thay thế phác đồ bác sĩ)"
+              ],
+              "keywords": [
+                "umami_salt_reduction",
+                "resistant_starch_cooling",
+                "low_glycemic_cooking"
+              ],
+              "prerequisites": [
+                "cul6_vitamin_retention_cooking_methods"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Giảm `40% Natri` Mà Món Ăn Vẫn Đậm Đà Nhờ Cộng Hưởng `Umami + Axit Tự Nhiên + Thảo Mộc Thơm` & Kỹ Thuật Hạ Chỉ Số Đường Huyết `GI` Của Cơm Tinh Bột",
+                "queries": [
+                  "umami_salt_reduction resistant_starch_cooling low_glycemic_cooking diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 3,
+              "chapter_id": "cul6_ch01_culinary_nutrition_mealprep_preservation",
+              "chapter_title": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "unit_id": "cul6_u01_nutrient_retention_lifecycle_menus",
+              "unit_title": "Kỹ thuật nấu bảo toàn vi chất, thực đơn ít muối – kiểm soát đường huyết `GI` & Chế biến cho trẻ nhỏ – người cao tuổi – người tập luyện",
+              "topic_id": "cul6_toddler_elderly_texture_nutrition",
+              "title": "Thiết Kế Cấu Trúc Món Ăn Giàu Mật Độ Dinh Dưỡng Cho Trẻ Ăn Dặm (Không Nêm Mặn Dưới 1 Tuổi, Cắt Dài Chống Hóc) & Người Cao Tuổi Dễ Nhai Nuốt",
+              "topic": "Thiết Kế Cấu Trúc Món Ăn Giàu Mật Độ Dinh Dưỡng Cho Trẻ Ăn Dặm (Không Nêm Mặn Dưới 1 Tuổi, Cắt Dài Chống Hóc) & Người Cao Tuổi Dễ Nhai Nuốt",
+              "phase": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Cảnh báo an toàn: tránh mật ong cho trẻ dưới 12 tháng tuổi do nguy cơ bào tử Clostridium botulinum và cắt dọc bốn quả nho/cà chua bi tránh hóc đường thở.",
+              "already_covered_in_unit": [
+                "Day 1 (Khoa Học Giữ Trọn Vi Chất Khi Chế Biến: Bảo Vệ Vitamin Tan Trong Nước (`B, C` Hấp Ngắn Thay Vì Luộc Ngập Nước) & Hấp Thu Nhóm Tan Trong Dầu (`A, D, E, K`)): Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme tạo A",
+                "Day 2 (Giảm `40% Natri` Mà Món Ăn Vẫn Đậm Đà Nhờ Cộng Hưởng `Umami + Axit Tự Nhiên + Thảo Mộc Thơm` & Kỹ Thuật Hạ Chỉ Số Đường Huyết `GI` Của Cơm Tinh Bột): Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh bột t"
+              ],
+              "next_day_preview": "Day 4: Hệ Thống `Meal-Prep` Thông Minh 2 Giờ Cuối Tuần Cho 5 Ngày Bận Rộn: Làm Nguội Nhanh Qua Vùng Nguy Hiểm, Hút Chân Không & Cấp Đông Không Cháy Lạnh (Phân loại nhóm món cấp đông càng thấm ngon (món hầm, cà ri, thịt viên, cốt sốt) với nhóm rau lá phải sơ chế ráo nước lót)",
+              "core_concepts": [
+                "infant_botulism_honey_warning",
+                "choking_hazard_food_cuts",
+                "nutrient_dense_soft_meals"
+              ],
+              "concrete_example": "Thực hiện bộ thực đơn mềm giàu sắt–kẽm–canxi tự nhiên từ cá hồi, thịt bò băm hầm rau củ và cháo hạt sen ninh nhừ",
+              "concrete_project": "Thực hiện bộ thực đơn mềm giàu sắt–kẽm–canxi tự nhiên từ cá hồi, thịt bò băm hầm rau củ và cháo hạt sen ninh nhừ",
+              "deliverable": "Thực hiện bộ thực đơn mềm giàu sắt–kẽm–canxi tự nhiên từ cá hồi, thịt bò băm hầm rau củ và cháo hạt sen ninh nhừ",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện bộ thực đơn mềm giàu sắt–kẽm–canxi tự nhiên từ cá hồi, thịt bò băm hầm rau củ và cháo hạt sen ninh nhừ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Cảnh báo an toàn: tránh mật ong cho trẻ dưới 12 tháng tuổi do nguy cơ bào tử Clostridium botuli"
+              ],
+              "details": [
+                "Cảnh báo an toàn: tránh mật ong cho trẻ dưới 12 tháng tuổi do nguy cơ bào tử Clostridium botulinum và cắt dọc bốn quả nho/cà chua bi tránh hóc đường thở.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện bộ thực đơn mềm giàu sắt–kẽm–canxi tự nhiên từ cá hồi, thịt bò băm hầm rau củ và cháo hạt sen ninh nhừ"
+              ],
+              "keywords": [
+                "infant_botulism_honey_warning",
+                "choking_hazard_food_cuts",
+                "nutrient_dense_soft_meals"
+              ],
+              "prerequisites": [
+                "cul6_low_sodium_umami_low_gi_swaps"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Thiết Kế Cấu Trúc Món Ăn Giàu Mật Độ Dinh Dưỡng Cho Trẻ Ăn Dặm (Không Nêm Mặn Dưới 1 Tuổi, Cắt Dài Chống Hóc) & Người Cao Tuổi Dễ Nhai Nuốt",
+                "queries": [
+                  "infant_botulism_honey_warning choking_hazard_food_cuts nutrient_dense_soft_meals diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 4,
+              "chapter_id": "cul6_ch01_culinary_nutrition_mealprep_preservation",
+              "chapter_title": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "unit_id": "cul6_u01_nutrient_retention_lifecycle_menus",
+              "unit_title": "Kỹ thuật nấu bảo toàn vi chất, thực đơn ít muối – kiểm soát đường huyết `GI` & Chế biến cho trẻ nhỏ – người cao tuổi – người tập luyện",
+              "topic_id": "cul6_batch_mealprep_blast_chill_reheat",
+              "title": "Hệ Thống `Meal-Prep` Thông Minh 2 Giờ Cuối Tuần Cho 5 Ngày Bận Rộn: Làm Nguội Nhanh Qua Vùng Nguy Hiểm, Hút Chân Không & Cấp Đông Không Cháy Lạnh",
+              "topic": "Hệ Thống `Meal-Prep` Thông Minh 2 Giờ Cuối Tuần Cho 5 Ngày Bận Rộn: Làm Nguội Nhanh Qua Vùng Nguy Hiểm, Hút Chân Không & Cấp Đông Không Cháy Lạnh",
+              "phase": "Chương 1: Dinh Dưỡng Ẩm Thực Theo Vòng Đời, Chế Biến Bảo Toàn Vitamin & Hệ Thống `Meal-Prep` Cấp Đông Khoa Học",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Phân loại nhóm món cấp đông càng thấm ngon (món hầm, cà ri, thịt viên, cốt sốt) với nhóm rau lá phải sơ chế ráo nước lót giấy thấm giữ tươi giòn 6 ngày ở 2°C.",
+              "already_covered_in_unit": [
+                "Day 1 (Khoa Học Giữ Trọn Vi Chất Khi Chế Biến: Bảo Vệ Vitamin Tan Trong Nước (`B, C` Hấp Ngắn Thay Vì Luộc Ngập Nước) & Hấp Thu Nhóm Tan Trong Dầu (`A, D, E, K`)): Tại sao băm tỏi rồi để nghỉ 10 phút ngoài không khí trước khi phi giúp kích hoạt tối đa enzyme tạo A",
+                "Day 2 (Giảm `40% Natri` Mà Món Ăn Vẫn Đậm Đà Nhờ Cộng Hưởng `Umami + Axit Tự Nhiên + Thảo Mộc Thơm` & Kỹ Thuật Hạ Chỉ Số Đường Huyết `GI` Của Cơm Tinh Bột): Làm nguội cơm trắng/khoai tây trong tủ mát 12 giờ rồi hâm nóng lại để chuyển hóa một phần tinh bột t",
+                "Day 3 (Thiết Kế Cấu Trúc Món Ăn Giàu Mật Độ Dinh Dưỡng Cho Trẻ Ăn Dặm (Không Nêm Mặn Dưới 1 Tuổi, Cắt Dài Chống Hóc) & Người Cao Tuổi Dễ Nhai Nuốt): Cảnh báo an toàn: tránh mật ong cho trẻ dưới 12 tháng tuổi do nguy cơ bào tử Clostridium botulinum v"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "safe_cooling_two_hour_rule",
+                "freezer_burn_prevention",
+                "modular_component_mealprep"
+              ],
+              "concrete_example": "Sơ chế, chia khay nhãn ngày tháng và đóng gói hoàn chỉnh 15 hộp bữa ăn chuẩn vị mà khi hâm nóng không bị mùi tủ lạnh (Warmed-over Flavor)",
+              "concrete_project": "Sơ chế, chia khay nhãn ngày tháng và đóng gói hoàn chỉnh 15 hộp bữa ăn chuẩn vị mà khi hâm nóng không bị mùi tủ lạnh (Warmed-over Flavor)",
+              "deliverable": "Sơ chế, chia khay nhãn ngày tháng và đóng gói hoàn chỉnh 15 hộp bữa ăn chuẩn vị mà khi hâm nóng không bị mùi tủ lạnh (Warmed-over Flavor)",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Sơ chế, chia khay nhãn ngày tháng và đóng gói hoàn chỉnh 15 hộp bữa ăn chuẩn vị mà khi hâm nóng không bị mùi tủ lạnh (Warmed-over Flavor)",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Phân loại nhóm món cấp đông càng thấm ngon (món hầm, cà ri, thịt viên, cốt sốt) với nhóm rau lá"
+              ],
+              "details": [
+                "Phân loại nhóm món cấp đông càng thấm ngon (món hầm, cà ri, thịt viên, cốt sốt) với nhóm rau lá phải sơ chế ráo nước lót giấy thấm giữ tươi giòn 6 ngày ở 2°C.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Sơ chế, chia khay nhãn ngày tháng và đóng gói hoàn chỉnh 15 hộp bữa ăn chuẩn vị mà khi hâm nóng không bị mùi tủ lạnh (Warmed-over Flavor)"
+              ],
+              "keywords": [
+                "safe_cooling_two_hour_rule",
+                "freezer_burn_prevention",
+                "modular_component_mealprep"
+              ],
+              "prerequisites": [
+                "cul6_toddler_elderly_texture_nutrition"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Hệ Thống `Meal-Prep` Thông Minh 2 Giờ Cuối Tuần Cho 5 Ngày Bận Rộn: Làm Nguội Nhanh Qua Vùng Nguy Hiểm, Hút Chân Không & Cấp Đông Không Cháy Lạnh",
+                "queries": [
+                  "safe_cooling_two_hour_rule freezer_burn_prevention modular_component_mealprep diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+      "chapter_num": 2,
+      "title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+      "goal": "Làm chủ bài toán kinh tế sống còn của bếp nhà hàng – bếp trung tâm và tổ chức thực hiện trọn vẹn đại tiệc nhiều món ra đúng nhịp nóng hổi.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "cul6_u02_yield_test_foodcost_menu_workflow",
+          "title": "Đo tỷ lệ hao hụt sơ chế `Butcher's Yield Test`, Lập thẻ công thức chuẩn `Standardized Recipe`, Tính `Food Cost %` & Điều phối `Mise en Place` giờ cao điểm",
+          "goal": "Hiểu vì sao nhiều quán nấu rất ngon vẫn lỗ nặng do tính giá vốn theo giá mua thô thay vì giá thành phẩm sau lọc xương – gọt vỏ – hao ngót nhiệt.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) thì giá vốn 1kg phi-lê thực chất là 333.333đ chứ không phải 160.000đ.",
+            "Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để tối ưu hóa cấu trúc thực đơn và kiểm soát thất thoát kho.",
+            "Lập lịch lùi phút từ lúc đặt đĩa lên bàn để món súp đang bốc khói, miếng Steak vừa nghỉ đủ 5 phút ấm mọng và món tráng miệng lạnh đông chuẩn cấu trúc.",
+            "Tổng hợp toàn bộ tư duy tổ chức khoa học của một Bếp trưởng điều hành chuyên nghiệp."
+          ],
+          "days": [
+            {
+              "day": 5,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u02_yield_test_foodcost_menu_workflow",
+              "unit_title": "Đo tỷ lệ hao hụt sơ chế `Butcher's Yield Test`, Lập thẻ công thức chuẩn `Standardized Recipe`, Tính `Food Cost %` & Điều phối `Mise en Place` giờ cao điểm",
+              "topic_id": "cul6_butchers_yield_ap_vs_ep_cost",
+              "title": "Bài Đo Thực Nghiệm Hao Hụt Sơ Chế (`As-Purchased AP` vs `Edible Portion EP`): Tính Đúng Giá Vốn Thực Tế Sau Lọc Da Xương & Hao Ngót Khi Nướng/Hầm",
+              "topic": "Bài Đo Thực Nghiệm Hao Hụt Sơ Chế (`As-Purchased AP` vs `Edible Portion EP`): Tính Đúng Giá Vốn Thực Tế Sau Lọc Da Xương & Hao Ngót Khi Nướng/Hầm",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) thì giá vốn 1kg phi-lê thực chất là 333.333đ chứ không phải 160.000đ.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 6: Thiết Kế Thẻ Công Thức Chuẩn Hóa (`Standardized Recipe Card`), Định Giá Thực Đơn `Food Cost 28%–33%` & Ma Trận `Menu Engineering (Stars, Plowhorses, Puzzles, Dogs)` (Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để tối ưu hóa cấu trúc thực )",
+              "core_concepts": [
+                "ap_vs_ep_yield_test",
+                "cooking_shrinkage_loss",
+                "true_portion_costing"
+              ],
+              "concrete_example": "Thực hiện cân đo Butcher's Test thực tế trên 3 nhóm nguyên liệu (cá nguyên con, thăn bò, rau ăn lá) và lập bảng hệ số quy đổi giá thực",
+              "concrete_project": "Thực hiện cân đo Butcher's Test thực tế trên 3 nhóm nguyên liệu (cá nguyên con, thăn bò, rau ăn lá) và lập bảng hệ số quy đổi giá thực",
+              "deliverable": "Thực hiện cân đo Butcher's Test thực tế trên 3 nhóm nguyên liệu (cá nguyên con, thăn bò, rau ăn lá) và lập bảng hệ số quy đổi giá thực",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện cân đo Butcher's Test thực tế trên 3 nhóm nguyên liệu (cá nguyên con, thăn bò, rau ăn lá) và lập bảng hệ số quy đổi giá thực",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) th"
+              ],
+              "details": [
+                "Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) thì giá vốn 1kg phi-lê thực chất là 333.333đ chứ không phải 160.000đ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện cân đo Butcher's Test thực tế trên 3 nhóm nguyên liệu (cá nguyên con, thăn bò, rau ăn lá) và lập bảng hệ số quy đổi giá thực"
+              ],
+              "keywords": [
+                "ap_vs_ep_yield_test",
+                "cooking_shrinkage_loss",
+                "true_portion_costing"
+              ],
+              "prerequisites": [
+                "cul6_batch_mealprep_blast_chill_reheat"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Bài Đo Thực Nghiệm Hao Hụt Sơ Chế (`As-Purchased AP` vs `Edible Portion EP`): Tính Đúng Giá Vốn Thực Tế Sau Lọc Da Xương & Hao Ngót Khi Nướng/Hầm",
+                "queries": [
+                  "ap_vs_ep_yield_test cooking_shrinkage_loss true_portion_costing diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 6,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u02_yield_test_foodcost_menu_workflow",
+              "unit_title": "Đo tỷ lệ hao hụt sơ chế `Butcher's Yield Test`, Lập thẻ công thức chuẩn `Standardized Recipe`, Tính `Food Cost %` & Điều phối `Mise en Place` giờ cao điểm",
+              "topic_id": "cul6_standardized_recipe_menu_engineering",
+              "title": "Thiết Kế Thẻ Công Thức Chuẩn Hóa (`Standardized Recipe Card`), Định Giá Thực Đơn `Food Cost 28%–33%` & Ma Trận `Menu Engineering (Stars, Plowhorses, Puzzles, Dogs)`",
+              "topic": "Thiết Kế Thẻ Công Thức Chuẩn Hóa (`Standardized Recipe Card`), Định Giá Thực Đơn `Food Cost 28%–33%` & Ma Trận `Menu Engineering (Stars, Plowhorses, Puzzles, Dogs)`",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để tối ưu hóa cấu trúc thực đơn và kiểm soát thất thoát kho.",
+              "already_covered_in_unit": [
+                "Day 5 (Bài Đo Thực Nghiệm Hao Hụt Sơ Chế (`As-Purchased AP` vs `Edible Portion EP`): Tính Đúng Giá Vốn Thực Tế Sau Lọc Da Xương & Hao Ngót Khi Nướng/Hầm): Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) thì giá"
+              ],
+              "next_day_preview": "Day 7: Nghệ Thuật Sắp Xếp Trạm Bếp `Mise en Place`, Nguyên Tắc Trình Bày Đĩa Hiện Đại (Độ Cao, Tương Phản Kết Cấu, Màu Sắc) & Biểu Đồ Ngược Giờ Ra Món (`Backwards Timing`) (Lập lịch lùi phút từ lúc đặt đĩa lên bàn để món súp đang bốc khói, miếng Steak vừa nghỉ đủ 5 phút ấm mọng và món tráng m)",
+              "core_concepts": [
+                "standardized_recipe_card",
+                "food_cost_percentage",
+                "menu_engineering_matrix"
+              ],
+              "concrete_example": "Bộ thẻ công thức chuẩn 10 món kèm bảng tính tự động cập nhật tỷ lệ giá vốn khi giá chợ biến động",
+              "concrete_project": "Bộ thẻ công thức chuẩn 10 món kèm bảng tính tự động cập nhật tỷ lệ giá vốn khi giá chợ biến động",
+              "deliverable": "Bộ thẻ công thức chuẩn 10 món kèm bảng tính tự động cập nhật tỷ lệ giá vốn khi giá chợ biến động",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ thẻ công thức chuẩn 10 món kèm bảng tính tự động cập nhật tỷ lệ giá vốn khi giá chợ biến động",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để"
+              ],
+              "details": [
+                "Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để tối ưu hóa cấu trúc thực đơn và kiểm soát thất thoát kho.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ thẻ công thức chuẩn 10 món kèm bảng tính tự động cập nhật tỷ lệ giá vốn khi giá chợ biến động"
+              ],
+              "keywords": [
+                "standardized_recipe_card",
+                "food_cost_percentage",
+                "menu_engineering_matrix"
+              ],
+              "prerequisites": [
+                "cul6_butchers_yield_ap_vs_ep_cost"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Thiết Kế Thẻ Công Thức Chuẩn Hóa (`Standardized Recipe Card`), Định Giá Thực Đơn `Food Cost 28%–33%` & Ma Trận `Menu Engineering (Stars, Plowhorses, Puzzles, Dogs)`",
+                "queries": [
+                  "standardized_recipe_card food_cost_percentage menu_engineering_matrix diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 7,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u02_yield_test_foodcost_menu_workflow",
+              "unit_title": "Đo tỷ lệ hao hụt sơ chế `Butcher's Yield Test`, Lập thẻ công thức chuẩn `Standardized Recipe`, Tính `Food Cost %` & Điều phối `Mise en Place` giờ cao điểm",
+              "topic_id": "cul6_mise_en_place_plating_timing_flow",
+              "title": "Nghệ Thuật Sắp Xếp Trạm Bếp `Mise en Place`, Nguyên Tắc Trình Bày Đĩa Hiện Đại (Độ Cao, Tương Phản Kết Cấu, Màu Sắc) & Biểu Đồ Ngược Giờ Ra Món (`Backwards Timing`)",
+              "topic": "Nghệ Thuật Sắp Xếp Trạm Bếp `Mise en Place`, Nguyên Tắc Trình Bày Đĩa Hiện Đại (Độ Cao, Tương Phản Kết Cấu, Màu Sắc) & Biểu Đồ Ngược Giờ Ra Món (`Backwards Timing`)",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Lập lịch lùi phút từ lúc đặt đĩa lên bàn để món súp đang bốc khói, miếng Steak vừa nghỉ đủ 5 phút ấm mọng và món tráng miệng lạnh đông chuẩn cấu trúc.",
+              "already_covered_in_unit": [
+                "Day 5 (Bài Đo Thực Nghiệm Hao Hụt Sơ Chế (`As-Purchased AP` vs `Edible Portion EP`): Tính Đúng Giá Vốn Thực Tế Sau Lọc Da Xương & Hao Ngót Khi Nướng/Hầm): Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) thì giá",
+                "Day 6 (Thiết Kế Thẻ Công Thức Chuẩn Hóa (`Standardized Recipe Card`), Định Giá Thực Đơn `Food Cost 28%–33%` & Ma Trận `Menu Engineering (Stars, Plowhorses, Puzzles, Dogs)`): Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để tối ư"
+              ],
+              "next_day_preview": "Day 8: Ôn Tập Khóa 6: Kiểm Chứng An Toàn Trữ Lạnh, Bảo Toàn Dinh Dưỡng, Tỷ Lệ Hao Hụt `EP/AP` & Lịch Điều Phối Ra Món (Tổng hợp toàn bộ tư duy tổ chức khoa học của một Bếp trưởng điều hành chuyên nghiệp.)",
+              "core_concepts": [
+                "mise_en_place_station",
+                "modern_plating_geometry",
+                "backwards_service_timing"
+              ],
+              "concrete_example": "Sơ đồ điều phối thời gian ngược cho bữa tiệc 6 người ăn 5 món chỉ do 1 đầu bếp đứng bếp thực hiện ung dung",
+              "concrete_project": "Sơ đồ điều phối thời gian ngược cho bữa tiệc 6 người ăn 5 món chỉ do 1 đầu bếp đứng bếp thực hiện ung dung",
+              "deliverable": "Sơ đồ điều phối thời gian ngược cho bữa tiệc 6 người ăn 5 món chỉ do 1 đầu bếp đứng bếp thực hiện ung dung",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Sơ đồ điều phối thời gian ngược cho bữa tiệc 6 người ăn 5 món chỉ do 1 đầu bếp đứng bếp thực hiện ung dung",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Lập lịch lùi phút từ lúc đặt đĩa lên bàn để món súp đang bốc khói, miếng Steak vừa nghỉ đủ 5 ph"
+              ],
+              "details": [
+                "Lập lịch lùi phút từ lúc đặt đĩa lên bàn để món súp đang bốc khói, miếng Steak vừa nghỉ đủ 5 phút ấm mọng và món tráng miệng lạnh đông chuẩn cấu trúc.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Sơ đồ điều phối thời gian ngược cho bữa tiệc 6 người ăn 5 món chỉ do 1 đầu bếp đứng bếp thực hiện ung dung"
+              ],
+              "keywords": [
+                "mise_en_place_station",
+                "modern_plating_geometry",
+                "backwards_service_timing"
+              ],
+              "prerequisites": [
+                "cul6_standardized_recipe_menu_engineering"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Nghệ Thuật Sắp Xếp Trạm Bếp `Mise en Place`, Nguyên Tắc Trình Bày Đĩa Hiện Đại (Độ Cao, Tương Phản Kết Cấu, Màu Sắc) & Biểu Đồ Ngược Giờ Ra Món (`Backwards Timing`)",
+                "queries": [
+                  "mise_en_place_station modern_plating_geometry backwards_service_timing diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 8,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u02_yield_test_foodcost_menu_workflow",
+              "unit_title": "Đo tỷ lệ hao hụt sơ chế `Butcher's Yield Test`, Lập thẻ công thức chuẩn `Standardized Recipe`, Tính `Food Cost %` & Điều phối `Mise en Place` giờ cao điểm",
+              "topic_id": "cul6_ch02_review",
+              "title": "Ôn Tập Khóa 6: Kiểm Chứng An Toàn Trữ Lạnh, Bảo Toàn Dinh Dưỡng, Tỷ Lệ Hao Hụt `EP/AP` & Lịch Điều Phối Ra Món",
+              "topic": "Ôn Tập Khóa 6: Kiểm Chứng An Toàn Trữ Lạnh, Bảo Toàn Dinh Dưỡng, Tỷ Lệ Hao Hụt `EP/AP` & Lịch Điều Phối Ra Món",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tổng hợp toàn bộ tư duy tổ chức khoa học của một Bếp trưởng điều hành chuyên nghiệp.",
+              "already_covered_in_unit": [
+                "Day 5 (Bài Đo Thực Nghiệm Hao Hụt Sơ Chế (`As-Purchased AP` vs `Edible Portion EP`): Tính Đúng Giá Vốn Thực Tế Sau Lọc Da Xương & Hao Ngót Khi Nướng/Hầm): Ví dụ thực tế: mua 1kg cá chẽm nguyên con 160.000đ, lọc phi-lê sạch còn 480g (`Yield = 48%`) thì giá",
+                "Day 6 (Thiết Kế Thẻ Công Thức Chuẩn Hóa (`Standardized Recipe Card`), Định Giá Thực Đơn `Food Cost 28%–33%` & Ma Trận `Menu Engineering (Stars, Plowhorses, Puzzles, Dogs)`): Phân loại món ăn theo hai trục Độ phổ biến và Lợi nhuận gộp tuyệt đối (Contribution Margin) để tối ư",
+                "Day 7 (Nghệ Thuật Sắp Xếp Trạm Bếp `Mise en Place`, Nguyên Tắc Trình Bày Đĩa Hiện Đại (Độ Cao, Tương Phản Kết Cấu, Màu Sắc) & Biểu Đồ Ngược Giờ Ra Món (`Backwards Timing`)): Lập lịch lùi phút từ lúc đặt đĩa lên bàn để món súp đang bốc khói, miếng Steak vừa nghỉ đủ 5 phút ấm"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "review",
+                "yield_food_cost",
+                "mealprep_haccp",
+                "service_timing"
+              ],
+              "concrete_example": "Hồ sơ kế hoạch thực đơn tuần gia đình kết hợp bảng dự toán chi phí tiệc 10 khách chính xác từng nghìn đồng",
+              "concrete_project": "Hồ sơ kế hoạch thực đơn tuần gia đình kết hợp bảng dự toán chi phí tiệc 10 khách chính xác từng nghìn đồng",
+              "deliverable": "Hồ sơ kế hoạch thực đơn tuần gia đình kết hợp bảng dự toán chi phí tiệc 10 khách chính xác từng nghìn đồng",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hồ sơ kế hoạch thực đơn tuần gia đình kết hợp bảng dự toán chi phí tiệc 10 khách chính xác từng nghìn đồng",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tổng hợp toàn bộ tư duy tổ chức khoa học của một Bếp trưởng điều hành chuyên nghiệp."
+              ],
+              "details": [
+                "Tổng hợp toàn bộ tư duy tổ chức khoa học của một Bếp trưởng điều hành chuyên nghiệp.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hồ sơ kế hoạch thực đơn tuần gia đình kết hợp bảng dự toán chi phí tiệc 10 khách chính xác từng nghìn đồng"
+              ],
+              "keywords": [
+                "review",
+                "yield_food_cost",
+                "mealprep_haccp",
+                "service_timing"
+              ],
+              "prerequisites": [
+                "cul6_mise_en_place_plating_timing_flow"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Khóa 6: Kiểm Chứng An Toàn Trữ Lạnh, Bảo Toàn Dinh Dưỡng, Tỷ Lệ Hao Hụt `EP/AP` & Lịch Điều Phối Ra Món",
+                "queries": [
+                  "review yield_food_cost mealprep_haccp diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        },
+        {
+          "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+          "title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+          "goal": "Hợp nhất toàn bộ tinh hoa 6 khóa học từ khoa học thực phẩm, kỹ thuật dao/lửa, quốc hồn món Việt, tinh hoa Á – Âu đến bánh Pháp trong một thực đơn đẳng cấp.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và kết thúc bằng vị ngọt thanh mát làm sạch vòm miệng.",
+            "Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn toàn chủ động.",
+            "Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình bày mở màn đầy màu sắc.",
+            "Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương vị tự nhiên.",
+            "Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dưới mọng trắng mềm mại.",
+            "Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba chiều sang trọng trên đĩa nóng.",
+            "Tôn vinh bản sắc ẩm thực Việt bằng kỹ thuật kiểm soát nhiệt hiện đại: nước dùng trong ngọt xương tự nhiên, gia vị rang thơm và rau thơm tươi mát.",
+            "Khép lại đại tiệc bằng món tráng miệng hội tụ đủ 4 kết cấu (mềm mịn, giòn xốp, chua tươi, bóng mượt) và đối chiếu Food Cost thực tế sát dự toán dưới 2%."
+          ],
+          "days": [
+            {
+              "day": 9,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d1_concept_costing_prep_plan",
+              "title": "Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ",
+              "topic": "Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và kết thúc bằng vị ngọt thanh mát làm sạch vòm miệng.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 10: Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough` (Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn toàn chủ động.)",
+              "core_concepts": [
+                "capstone",
+                "tasting_menu_arc",
+                "prep_schedule_48h"
+              ],
+              "concrete_example": "Hồ sơ thực đơn, danh sách đi chợ phân nhóm nhiệt độ bảo quản và lịch sơ chế chi tiết theo giờ",
+              "concrete_project": "Hồ sơ thực đơn, danh sách đi chợ phân nhóm nhiệt độ bảo quản và lịch sơ chế chi tiết theo giờ",
+              "deliverable": "Hồ sơ thực đơn, danh sách đi chợ phân nhóm nhiệt độ bảo quản và lịch sơ chế chi tiết theo giờ",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hồ sơ thực đơn, danh sách đi chợ phân nhóm nhiệt độ bảo quản và lịch sơ chế chi tiết theo giờ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ"
+              ],
+              "details": [
+                "Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và kết thúc bằng vị ngọt thanh mát làm sạch vòm miệng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hồ sơ thực đơn, danh sách đi chợ phân nhóm nhiệt độ bảo quản và lịch sơ chế chi tiết theo giờ"
+              ],
+              "keywords": [
+                "capstone",
+                "tasting_menu_arc",
+                "prep_schedule_48h"
+              ],
+              "prerequisites": [
+                "cul6_ch02_review"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ",
+                "queries": [
+                  "capstone tasting_menu_arc prep_schedule_48h diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 10,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d2_stocks_tares_sourdough_starter",
+              "title": "Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`",
+              "topic": "Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn toàn chủ động.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k"
+              ],
+              "next_day_preview": "Day 11: Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực (Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình bày mở màn đầy màu s)",
+              "core_concepts": [
+                "capstone",
+                "foundation_stocks_sauces",
+                "cold_retard_dough"
+              ],
+              "concrete_example": "Bộ cốt nước dùng, sốt nền cô đặc, dầu thảo mộc xanh và khối bột bánh mì ủ lạnh sẵn sàng trong tủ mát",
+              "concrete_project": "Bộ cốt nước dùng, sốt nền cô đặc, dầu thảo mộc xanh và khối bột bánh mì ủ lạnh sẵn sàng trong tủ mát",
+              "deliverable": "Bộ cốt nước dùng, sốt nền cô đặc, dầu thảo mộc xanh và khối bột bánh mì ủ lạnh sẵn sàng trong tủ mát",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bộ cốt nước dùng, sốt nền cô đặc, dầu thảo mộc xanh và khối bột bánh mì ủ lạnh sẵn sàng trong tủ mát",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc h"
+              ],
+              "details": [
+                "Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn toàn chủ động.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bộ cốt nước dùng, sốt nền cô đặc, dầu thảo mộc xanh và khối bột bánh mì ủ lạnh sẵn sàng trong tủ mát"
+              ],
+              "keywords": [
+                "capstone",
+                "foundation_stocks_sauces",
+                "cold_retard_dough"
+              ],
+              "prerequisites": [
+                "cul6_cap_d1_concept_costing_prep_plan"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`",
+                "queries": [
+                  "capstone foundation_stocks_sauces cold_retard_dough diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 11,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d3_cold_appetizers_knife_precision",
+              "title": "Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực",
+              "topic": "Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình bày mở màn đầy màu sắc.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k",
+                "Day 10 (Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`): Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn t"
+              ],
+              "next_day_preview": "Day 12: Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò (Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương vị tự nhiên.)",
+              "core_concepts": [
+                "capstone",
+                "amuse_bouche_appetizer",
+                "five_flavor_salad"
+              ],
+              "concrete_example": "Hoàn thiện 2 món khai vị đầu tiệc cân bằng độ giòn, hương thảo mộc Việt và vị chua dịu kích thích vị giác",
+              "concrete_project": "Hoàn thiện 2 món khai vị đầu tiệc cân bằng độ giòn, hương thảo mộc Việt và vị chua dịu kích thích vị giác",
+              "deliverable": "Hoàn thiện 2 món khai vị đầu tiệc cân bằng độ giòn, hương thảo mộc Việt và vị chua dịu kích thích vị giác",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện 2 món khai vị đầu tiệc cân bằng độ giòn, hương thảo mộc Việt và vị chua dịu kích thích vị giác",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và t"
+              ],
+              "details": [
+                "Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình bày mở màn đầy màu sắc.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện 2 món khai vị đầu tiệc cân bằng độ giòn, hương thảo mộc Việt và vị chua dịu kích thích vị giác"
+              ],
+              "keywords": [
+                "capstone",
+                "amuse_bouche_appetizer",
+                "five_flavor_salad"
+              ],
+              "prerequisites": [
+                "cul6_cap_d2_stocks_tares_sourdough_starter"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực",
+                "queries": [
+                  "capstone amuse_bouche_appetizer five_flavor_salad diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 12,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d4_consomme_broth_soup_course",
+              "title": "Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò",
+              "topic": "Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương vị tự nhiên.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k",
+                "Day 10 (Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`): Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn t",
+                "Day 11 (Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực): Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình "
+              ],
+              "next_day_preview": "Day 13: Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong (Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dưới mọng trắng mềm mại)",
+              "core_concepts": [
+                "capstone",
+                "crystal_clear_soup",
+                "fresh_baked_sourdough"
+              ],
+              "concrete_example": "Hoàn thiện món súp nóng và rổ bánh mì nghệ nhân kèm bơ đánh bông muối biển thảo mộc",
+              "concrete_project": "Hoàn thiện món súp nóng và rổ bánh mì nghệ nhân kèm bơ đánh bông muối biển thảo mộc",
+              "deliverable": "Hoàn thiện món súp nóng và rổ bánh mì nghệ nhân kèm bơ đánh bông muối biển thảo mộc",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện món súp nóng và rổ bánh mì nghệ nhân kèm bơ đánh bông muối biển thảo mộc",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng h"
+              ],
+              "details": [
+                "Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương vị tự nhiên.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện món súp nóng và rổ bánh mì nghệ nhân kèm bơ đánh bông muối biển thảo mộc"
+              ],
+              "keywords": [
+                "capstone",
+                "crystal_clear_soup",
+                "fresh_baked_sourdough"
+              ],
+              "prerequisites": [
+                "cul6_cap_d3_cold_appetizers_knife_precision"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò",
+                "queries": [
+                  "capstone crystal_clear_soup fresh_baked_sourdough diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 13,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d5_asian_umami_seafood_course",
+              "title": "Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong",
+              "topic": "Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dưới mọng trắng mềm mại.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k",
+                "Day 10 (Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`): Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn t",
+                "Day 11 (Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực): Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình ",
+                "Day 12 (Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò): Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương "
+              ],
+              "next_day_preview": "Day 14: Đại Đồ Án (Ngày 6/8): Món Chính Đinh Của Bữa Tiệc — Thăn Bò / Ức Vịt `Reverse Sear` Tâm Hồng `54°C` Sốt `Demi-Glace` Rượu Vang & Khoai Tây Nghiền Mịn (Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba chiều sang trọng trên đĩ)",
+              "core_concepts": [
+                "capstone",
+                "crispy_skin_seafood",
+                "east_west_umami_bridge"
+              ],
+              "concrete_example": "Hoàn thiện đĩa hải sản giao thoa Á – Âu kèm bọt sốt chanh vàng nhẹ thanh",
+              "concrete_project": "Hoàn thiện đĩa hải sản giao thoa Á – Âu kèm bọt sốt chanh vàng nhẹ thanh",
+              "deliverable": "Hoàn thiện đĩa hải sản giao thoa Á – Âu kèm bọt sốt chanh vàng nhẹ thanh",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện đĩa hải sản giao thoa Á – Âu kèm bọt sốt chanh vàng nhẹ thanh",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bê"
+              ],
+              "details": [
+                "Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dưới mọng trắng mềm mại.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện đĩa hải sản giao thoa Á – Âu kèm bọt sốt chanh vàng nhẹ thanh"
+              ],
+              "keywords": [
+                "capstone",
+                "crispy_skin_seafood",
+                "east_west_umami_bridge"
+              ],
+              "prerequisites": [
+                "cul6_cap_d4_consomme_broth_soup_course"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong",
+                "queries": [
+                  "capstone crispy_skin_seafood east_west_umami_bridge diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 14,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d6_signature_meat_main_course",
+              "title": "Đại Đồ Án (Ngày 6/8): Món Chính Đinh Của Bữa Tiệc — Thăn Bò / Ức Vịt `Reverse Sear` Tâm Hồng `54°C` Sốt `Demi-Glace` Rượu Vang & Khoai Tây Nghiền Mịn",
+              "topic": "Đại Đồ Án (Ngày 6/8): Món Chính Đinh Của Bữa Tiệc — Thăn Bò / Ức Vịt `Reverse Sear` Tâm Hồng `54°C` Sốt `Demi-Glace` Rượu Vang & Khoai Tây Nghiền Mịn",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 5,
+              "in_scope": "Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba chiều sang trọng trên đĩa nóng.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k",
+                "Day 10 (Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`): Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn t",
+                "Day 11 (Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực): Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình ",
+                "Day 12 (Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò): Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương ",
+                "Day 13 (Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong): Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dướ"
+              ],
+              "next_day_preview": "Day 15: Đại Đồ Án (Ngày 7/8): Điểm Nhấn Quốc Hồn Việt Nam — Phiên Bản Tinh Tuyển Món Nước / Món Kho Truyền Thống Ninh Chuẩn Khoa Học (Tôn vinh bản sắc ẩm thực Việt bằng kỹ thuật kiểm soát nhiệt hiện đại: nước dùng trong ngọt xương tự nhiên, gia vị rang t)",
+              "core_concepts": [
+                "capstone",
+                "signature_steak_main",
+                "fine_dining_plating"
+              ],
+              "concrete_example": "Hoàn thiện đĩa món chính đạm đỏ đạt chuẩn nhà hàng Fine-Dining từ độ chín đến nhiệt độ phục vụ",
+              "concrete_project": "Hoàn thiện đĩa món chính đạm đỏ đạt chuẩn nhà hàng Fine-Dining từ độ chín đến nhiệt độ phục vụ",
+              "deliverable": "Hoàn thiện đĩa món chính đạm đỏ đạt chuẩn nhà hàng Fine-Dining từ độ chín đến nhiệt độ phục vụ",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện đĩa món chính đạm đỏ đạt chuẩn nhà hàng Fine-Dining từ độ chín đến nhiệt độ phục vụ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba"
+              ],
+              "details": [
+                "Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba chiều sang trọng trên đĩa nóng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện đĩa món chính đạm đỏ đạt chuẩn nhà hàng Fine-Dining từ độ chín đến nhiệt độ phục vụ"
+              ],
+              "keywords": [
+                "capstone",
+                "signature_steak_main",
+                "fine_dining_plating"
+              ],
+              "prerequisites": [
+                "cul6_cap_d5_asian_umami_seafood_course"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 6/8): Món Chính Đinh Của Bữa Tiệc — Thăn Bò / Ức Vịt `Reverse Sear` Tâm Hồng `54°C` Sốt `Demi-Glace` Rượu Vang & Khoai Tây Nghiền Mịn",
+                "queries": [
+                  "capstone signature_steak_main fine_dining_plating diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 15,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d7_vietnamese_heritage_highlight",
+              "title": "Đại Đồ Án (Ngày 7/8): Điểm Nhấn Quốc Hồn Việt Nam — Phiên Bản Tinh Tuyển Món Nước / Món Kho Truyền Thống Ninh Chuẩn Khoa Học",
+              "topic": "Đại Đồ Án (Ngày 7/8): Điểm Nhấn Quốc Hồn Việt Nam — Phiên Bản Tinh Tuyển Món Nước / Món Kho Truyền Thống Ninh Chuẩn Khoa Học",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Tôn vinh bản sắc ẩm thực Việt bằng kỹ thuật kiểm soát nhiệt hiện đại: nước dùng trong ngọt xương tự nhiên, gia vị rang thơm và rau thơm tươi mát.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k",
+                "Day 10 (Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`): Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn t",
+                "Day 11 (Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực): Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình ",
+                "Day 12 (Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò): Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương ",
+                "Day 13 (Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong): Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dướ",
+                "Day 14 (Đại Đồ Án (Ngày 6/8): Món Chính Đinh Của Bữa Tiệc — Thăn Bò / Ức Vịt `Reverse Sear` Tâm Hồng `54°C` Sốt `Demi-Glace` Rượu Vang & Khoai Tây Nghiền Mịn): Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba chiề"
+              ],
+              "next_day_preview": "Day 16: Đại Đồ Án (Ngày 8/8): Tráng Miệng `Patisserie` Đa Kết Cấu (`Choux / Mousse / Chocolate`), Pha Chế Cà Phê Đặc Sản & Tổng Kết Kiểm Toán Giá Vốn Thực Tế (Khép lại đại tiệc bằng món tráng miệng hội tụ đủ 4 kết cấu (mềm mịn, giòn xốp, chua tươi, bóng mượt) và đối chiếu Food C)",
+              "core_concepts": [
+                "capstone",
+                "vietnamese_culinary_crown",
+                "clean_bone_broth"
+              ],
+              "concrete_example": "Hoàn thiện khẩu phần tinh tuyển ẩm thực truyền thống Việt Nam ấm áp cuối chặng mặn",
+              "concrete_project": "Hoàn thiện khẩu phần tinh tuyển ẩm thực truyền thống Việt Nam ấm áp cuối chặng mặn",
+              "deliverable": "Hoàn thiện khẩu phần tinh tuyển ẩm thực truyền thống Việt Nam ấm áp cuối chặng mặn",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện khẩu phần tinh tuyển ẩm thực truyền thống Việt Nam ấm áp cuối chặng mặn",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tôn vinh bản sắc ẩm thực Việt bằng kỹ thuật kiểm soát nhiệt hiện đại: nước dùng trong ngọt xươn"
+              ],
+              "details": [
+                "Tôn vinh bản sắc ẩm thực Việt bằng kỹ thuật kiểm soát nhiệt hiện đại: nước dùng trong ngọt xương tự nhiên, gia vị rang thơm và rau thơm tươi mát.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện khẩu phần tinh tuyển ẩm thực truyền thống Việt Nam ấm áp cuối chặng mặn"
+              ],
+              "keywords": [
+                "capstone",
+                "vietnamese_culinary_crown",
+                "clean_bone_broth"
+              ],
+              "prerequisites": [
+                "cul6_cap_d6_signature_meat_main_course"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 7/8): Điểm Nhấn Quốc Hồn Việt Nam — Phiên Bản Tinh Tuyển Món Nước / Món Kho Truyền Thống Ninh Chuẩn Khoa Học",
+                "queries": [
+                  "capstone vietnamese_culinary_crown clean_bone_broth diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 16,
+              "chapter_id": "cul6_ch02_kitchen_management_costing_mega_capstone",
+              "chapter_title": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "unit_id": "cul6_u03_culinary_academy_mega_capstone",
+              "unit_title": "Đại Đồ Án Tốt Nghiệp Đại Học Viện Ẩm Thực (8 Ngày): Thiết Kế, Định Giá & Trực Tiếp Chế Biến Đại Tiệc Giao Thoa Việt – Á – Âu 9 Món `Heritage Tasting Menu`",
+              "topic_id": "cul6_cap_d8_patisserie_finale_audit",
+              "title": "Đại Đồ Án (Ngày 8/8): Tráng Miệng `Patisserie` Đa Kết Cấu (`Choux / Mousse / Chocolate`), Pha Chế Cà Phê Đặc Sản & Tổng Kết Kiểm Toán Giá Vốn Thực Tế",
+              "topic": "Đại Đồ Án (Ngày 8/8): Tráng Miệng `Patisserie` Đa Kết Cấu (`Choux / Mousse / Chocolate`), Pha Chế Cà Phê Đặc Sản & Tổng Kết Kiểm Toán Giá Vốn Thực Tế",
+              "phase": "Chương 2: Định Lượng Công Thức Chuẩn (`Yield %`), Tính Giá Vốn `Food Cost`, Vận Hành Bếp Một Chiều & Đại Đồ Án Tiệc 9 Món",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 5,
+              "in_scope": "Khép lại đại tiệc bằng món tráng miệng hội tụ đủ 4 kết cấu (mềm mịn, giòn xốp, chua tươi, bóng mượt) và đối chiếu Food Cost thực tế sát dự toán dưới 2%.",
+              "already_covered_in_unit": [
+                "Day 9 (Đại Đồ Án (Ngày 1/8): Thiết Kế Thực Đơn Thưởng Thức 9 Món (`Tasting Menu`), Cân Bằng Đường Cong Vị Giác, Tính `Food Cost` & Lịch Sơ Chế 48 Giờ): Phối hợp nhịp nhàng từ món mở vị chua thanh giòn mát, tăng dần độ đậm Umami đến đỉnh cao đạm đỏ và k",
+                "Day 10 (Đại Đồ Án (Ngày 2/8): Giai Đoạn Nền Tảng Trước 24 Giờ — Ninh Nước Dùng Trong & Sốt `Demi-Glace`, Muối Đồ Chua Nhanh & Nhào Ủ Lạnh Bánh Mì `Sourdough`): Hoàn tất toàn bộ các cấu phần cần thời gian chiết xuất dài và lên men chậm để ngày chính tiệc hoàn t",
+                "Day 11 (Đại Đồ Án (Ngày 3/8): Khai Vị Lạnh & Món Cuốn Tinh Xảo — Gỏi Hải Sản Bưởi Hồng Nước Mắm Cân Bằng Ngũ Vị & Cuốn Khai Vị Cắt Dao Chuẩn Mực): Thể hiện độ sắc nét của kỹ thuật dao thái sợi đều tăm tắp, xử lý hải sản săn giòn ngọt lịm và trình ",
+                "Day 12 (Đại Đồ Án (Ngày 4/8): Món Súp Tinh Khiết — Nước Dùng Thanh Trong Như Hổ Phách Hoặc Súp Nấm Kem Nhũ Hóa Kèm Bánh Mì `Sourdough` Mới Ra Lò): Nướng ổ bánh mì Sourdough nở bung tai giòn rụm phục vụ nóng cùng chén súp trong vắt thơm nồng hương ",
+                "Day 13 (Đại Đồ Án (Ngày 5/8): Món Chuyển Tiếp Châu Á — Phi-Lê Cá Da Giòn Rụm Trên Nền Cơm `Risotto / Dashi` Kết Hợp Kỹ Thuật Áp Chảo Không Cong): Chứng minh kỹ thuật kiểm soát chảo nóng giữ lớp da cá giòn tan như bánh quy trong khi thớ cá bên dướ",
+                "Day 14 (Đại Đồ Án (Ngày 6/8): Món Chính Đinh Của Bữa Tiệc — Thăn Bò / Ức Vịt `Reverse Sear` Tâm Hồng `54°C` Sốt `Demi-Glace` Rượu Vang & Khoai Tây Nghiền Mịn): Kiểm soát chuẩn xác nhiệt độ nghỉ của thịt, độ bóng gương của sốt cô đặc và bố cục trình bày ba chiề",
+                "Day 15 (Đại Đồ Án (Ngày 7/8): Điểm Nhấn Quốc Hồn Việt Nam — Phiên Bản Tinh Tuyển Món Nước / Món Kho Truyền Thống Ninh Chuẩn Khoa Học): Tôn vinh bản sắc ẩm thực Việt bằng kỹ thuật kiểm soát nhiệt hiện đại: nước dùng trong ngọt xương tự "
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "capstone",
+                "multi_texture_dessert",
+                "full_banquet_audit"
+              ],
+              "concrete_example": "Hoàn thành trọn vẹn thực đơn 9 món kèm sổ hồ sơ công thức chuẩn hóa và báo cáo giá vốn nghiệm thu",
+              "concrete_project": "Hoàn thành trọn vẹn thực đơn 9 món kèm sổ hồ sơ công thức chuẩn hóa và báo cáo giá vốn nghiệm thu",
+              "deliverable": "Hoàn thành trọn vẹn thực đơn 9 món kèm sổ hồ sơ công thức chuẩn hóa và báo cáo giá vốn nghiệm thu",
+              "materials": [
+                "Cân điện tử nhà bếp, hộp thủy tinh chia ngăn bảo quản chân không/cấp đông, nhiệt kế kiểm tra tủ mát (<4°C) & tủ đông (-18°C)",
+                "Bảng tính định lượng công thức chuẩn (Yield %, Food Cost %, Menu Engineering Matrix) & sơ đồ bố trí dây chuyền bếp một chiều"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thành trọn vẹn thực đơn 9 món kèm sổ hồ sơ công thức chuẩn hóa và báo cáo giá vốn nghiệm thu",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Khép lại đại tiệc bằng món tráng miệng hội tụ đủ 4 kết cấu (mềm mịn, giòn xốp, chua tươi, bóng"
+              ],
+              "details": [
+                "Khép lại đại tiệc bằng món tráng miệng hội tụ đủ 4 kết cấu (mềm mịn, giòn xốp, chua tươi, bóng mượt) và đối chiếu Food Cost thực tế sát dự toán dưới 2%.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thành trọn vẹn thực đơn 9 món kèm sổ hồ sơ công thức chuẩn hóa và báo cáo giá vốn nghiệm thu"
+              ],
+              "keywords": [
+                "capstone",
+                "multi_texture_dessert",
+                "full_banquet_audit"
+              ],
+              "prerequisites": [
+                "cul6_cap_d7_vietnamese_heritage_highlight"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đại Đồ Án (Ngày 8/8): Tráng Miệng `Patisserie` Đa Kết Cấu (`Choux / Mousse / Chocolate`), Pha Chế Cà Phê Đặc Sản & Tổng Kết Kiểm Toán Giá Vốn Thực Tế",
+                "queries": [
+                  "capstone multi_texture_dessert full_banquet_audit diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

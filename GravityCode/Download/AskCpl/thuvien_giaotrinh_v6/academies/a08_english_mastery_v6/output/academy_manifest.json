@@ -1,0 +1,267 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a08_english_mastery_v6",
+  "academy_title": "Học Viện Tiếng Anh Toàn Diện (Từ Ngữ Âm IPA & Connected Speech Đến C1–C2, Tiếng Anh Công Nghệ, IELTS 8.0+ & Biên Phiên Dịch)",
+  "archetype": "research_humanities_lang",
+  "legacy_sources": [
+    "roadmap_english_2500_v2.md (2500d)",
+    "roadmap_english_2500.md (2500d)"
+  ],
+  "rationale": "Chuyển đổi triệt để hai lộ trình cũ `roadmap_english_2500_v2.md` & `roadmap_english_2500.md` (vốn nhân bản cơ học vòng lặp 7 ngày × 12 chủ đề) thành Học viện Tiếng Anh Thực chiến 5 Khóa học liên thông (346 ngày nguyên tử, 0% trùng lặp khuôn mẫu): khởi đầu bằng Giải phẫu khẩu hình `44 âm IPA` + nối âm `Connected Speech` & giao tiếp `A1–A2+`, tiến lên kiến trúc câu phức & `Phrasal Verbs` nhận thức `B1–B2+`, đi sâu vào Tiếng Anh Điều hành – Đàm phán Harvard & Kỹ nghệ Phần mềm (`Agile, Code Review, RFC/ADR, Post-Mortem`), chinh phục văn phong học thuật `C1–C2 / IELTS 8.0+` & Hùng biện Aristotle, và khép lại bằng Biên phiên dịch Pháp lý – Tài chính – Cabin Anh ↔ Việt.",
+  "latest_trends": [
+    "Ngữ âm học thực nghiệm cho người Việt: Triệt tiêu hóa thạch âm cuối, làm chủ Schwa /ə/, Flap T và Connected Speech giải mã tốc độ bản xứ",
+    "Tiếng Anh Kỹ nghệ Phần mềm & Lãnh đạo Toàn cầu 2026: Email BLUF, Diplomatic Code Review, viết kiến trúc RFC/ADR, Blameless Post-Mortem & phỏng vấn lương quốc tế",
+    "Tư duy học thuật C1–C2 thực chất (0% văn mẫu học vẹt): Nominalization, Epistemic Hedging, Shell Nouns, phản biện ngụy biện Steelmanning & IELTS 8.0+",
+    "Biên phiên dịch chuyên gia thời đại AI: Khử sạch bệnh Translationese, dịch hợp đồng MSA/IFRS 2025–2026, bản địa hóa L10n, hậu biên tập MTPE & tốc ký Rozan"
+  ],
+  "hardware_or_legal_notes": [
+    "Tối ưu 100% cho tự học và tra cứu offline kết hợp luyện ghi âm đối chiếu IPA và thẻ ôn tập ngắt quãng SM-2 trong AskCpl Offline Studio.",
+    "Các bài dịch hợp đồng thương mại và báo cáo tài chính đối chiếu thông lệ quốc tế, chuẩn mực IFRS và Thông tư 200 hiệu lực 2025–2026."
+  ],
+  "total_courses": 5,
+  "total_days": 346,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "english_complete_346d",
+    "title": "Học Viện Tiếng Anh Toàn Diện (Từ Ngữ Âm IPA & Connected Speech Đến C1–C2, Tiếng Anh Công Nghệ, IELTS 8.0+ & Biên Phiên Dịch)",
+    "total_days": 346,
+    "chapters": 10,
+    "modules": 5,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 29,
+        "2": 78,
+        "3": 109,
+        "4": 100,
+        "5": 30
+      },
+      "lesson_type_distribution": {
+        "concept": 57,
+        "worked_example": 58,
+        "lab_practice": 98,
+        "pitfalls_debug": 47,
+        "review": 24,
+        "capstone": 62
+      },
+      "beginner_l1_l2_pct": 30.9,
+      "hands_on_pct": 58.7
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "english_complete_346d.v6.json",
+    "markdown_md": "english_complete_346d.md",
+    "toc_md": "english_complete_346d.toc.md",
+    "audit_md": "english_complete_346d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "en1_ipa_connected_speech_a1_a2",
+      "title": "Khóa 1: Ngữ Âm Học IPA 44 Âm, Nối Âm Connected Speech & Phản Xạ Giao Tiếp Nền Tảng (CEFR A1–A2+)",
+      "archetype": "research_humanities_lang",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 72,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 29,
+          "2": 43,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 12,
+          "lab_practice": 22,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 100.0,
+        "hands_on_pct": 61.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "en1_ipa_connected_speech_a1_a2.v6.json",
+      "markdown_md": "en1_ipa_connected_speech_a1_a2.md",
+      "toc_md": "en1_ipa_connected_speech_a1_a2.toc.md",
+      "audit_md": "en1_ipa_connected_speech_a1_a2.audit.md"
+    },
+    {
+      "course_id": "en2_b1_b2_fluency_grammar_discourse",
+      "title": "Khóa 2: Kiến Trúc Ngữ Pháp Phức Hợp, Hệ Sinh Thái Phrasal Verbs/Collocations & Giao Tiếp Độc Lập Vững Vàng (CEFR B1–B2+)",
+      "archetype": "research_humanities_lang",
+      "category": "core",
+      "prerequisites_courses": [
+        "en1_ipa_connected_speech_a1_a2"
+      ],
+      "total_days": 70,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 26,
+          "3": 44,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 12,
+          "lab_practice": 21,
+          "pitfalls_debug": 9,
+          "review": 5,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 37.1,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "en2_b1_b2_fluency_grammar_discourse.v6.json",
+      "markdown_md": "en2_b1_b2_fluency_grammar_discourse.md",
+      "toc_md": "en2_b1_b2_fluency_grammar_discourse.toc.md",
+      "audit_md": "en2_b1_b2_fluency_grammar_discourse.audit.md"
+    },
+    {
+      "course_id": "en3_business_tech_software_english",
+      "title": "Khóa 3: Tiếng Anh Thương Mại Cấp Điều Hành, Kỹ Nghệ Phần Mềm Quốc Tế, Đàm Phán & Sự Nghiệp Toàn Cầu",
+      "archetype": "research_humanities_lang",
+      "category": "professional",
+      "prerequisites_courses": [
+        "en2_b1_b2_fluency_grammar_discourse"
+      ],
+      "total_days": 70,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 9,
+          "3": 42,
+          "4": 19,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 12,
+          "lab_practice": 20,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 12.9,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "en3_business_tech_software_english.v6.json",
+      "markdown_md": "en3_business_tech_software_english.md",
+      "toc_md": "en3_business_tech_software_english.toc.md",
+      "audit_md": "en3_business_tech_software_english.audit.md"
+    },
+    {
+      "course_id": "en4_academic_c1_c2_ielts_rhetoric",
+      "title": "Khóa 4: Tiếng Anh Học Thuật Đỉnh Cao CEFR C1–C2, Chiến Lược IELTS 8.0+ & Nghệ Thuật Hùng Biện Sân Khấu",
+      "archetype": "research_humanities_lang",
+      "category": "advanced",
+      "prerequisites_courses": [
+        "en3_business_tech_software_english"
+      ],
+      "total_days": 70,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 12,
+          "4": 47,
+          "5": 11
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 12,
+          "lab_practice": 22,
+          "pitfalls_debug": 9,
+          "review": 5,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 61.4
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "en4_academic_c1_c2_ielts_rhetoric.v6.json",
+      "markdown_md": "en4_academic_c1_c2_ielts_rhetoric.md",
+      "toc_md": "en4_academic_c1_c2_ielts_rhetoric.toc.md",
+      "audit_md": "en4_academic_c1_c2_ielts_rhetoric.audit.md"
+    },
+    {
+      "course_id": "en5_translation_executive_capstone",
+      "title": "Khóa 5: Nghệ Thuật Biên Phiên Dịch Chuyên Gia Anh–Việt (Pháp Lý, Tài Chính, Công Nghệ) & Tổng Capstone C2 Toàn Học Viện",
+      "archetype": "research_humanities_lang",
+      "category": "capstone_mastery",
+      "prerequisites_courses": [
+        "en4_academic_c1_c2_ielts_rhetoric"
+      ],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 11,
+          "4": 34,
+          "5": 19
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 10,
+          "lab_practice": 13,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 19
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 50.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "en5_translation_executive_capstone.v6.json",
+      "markdown_md": "en5_translation_executive_capstone.md",
+      "toc_md": "en5_translation_executive_capstone.toc.md",
+      "audit_md": "en5_translation_executive_capstone.audit.md"
+    }
+  ]
+}

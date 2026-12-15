@@ -1,0 +1,465 @@
+{
+  "summary": {
+    "course_title": "Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch)",
+    "archetype": "business_management",
+    "archetype_label": "Kinh doanh, Marketing, Bán hàng & Quản trị",
+    "total_chapters": 19,
+    "total_units": 53,
+    "total_days": 345,
+    "errors": 0,
+    "warnings": 8,
+    "infos": 0,
+    "health_score": 99,
+    "pass_gate": true,
+    "by_code": {
+      "W_JURISDICTION_DATE": 8
+    },
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 15,
+        "2": 75,
+        "3": 97,
+        "4": 122,
+        "5": 36
+      },
+      "lesson_type_distribution": {
+        "concept": 60,
+        "worked_example": 60,
+        "lab_practice": 109,
+        "pitfalls_debug": 52,
+        "review": 23,
+        "capstone": 41
+      },
+      "beginner_l1_l2_pct": 26.1,
+      "hands_on_pct": 64.1
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "zh1_ch01_pinyin_sandhi",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Ngữ Âm Pinyin Bắc Kinh Chuẩn & Khắc Phục Điểm Mù Phát Âm Người Việt",
+      "unit_count": 3,
+      "day_count": 16,
+      "day_range": [
+        1,
+        16
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh1_ch02_radicals_etymology",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Quy Tắc Bút Thuận, Chiết Tự Bộ Thủ Cốt Lõi & Đối Chiếu Giản Thể – Phồn Thể",
+      "unit_count": 3,
+      "day_count": 16,
+      "day_range": [
+        17,
+        32
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh1_ch03_sentence_order_hsk1_2",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Trật Tự Câu Tiếng Trung, Hệ Đếm Vạn – Ức, Lượng Từ & Giao Tiếp Đời Sống HSK 1–2",
+      "unit_count": 3,
+      "day_count": 16,
+      "day_range": [
+        33,
+        48
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh1_ch04_complements_aspect_hsk3",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Hệ Thống 5 Nhánh Bổ Ngữ, Ba Chữ `的/地/得` & Trợ Từ Động Thái `了/着/过`",
+      "unit_count": 3,
+      "day_count": 18,
+      "day_range": [
+        49,
+        66
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh1_ch05_ba_bei_capstone_hsk3",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Câu Xử Lý `把`, Câu Bị Động `被`, Liên Kết Mệnh Đề & Đồ Án Tốt Nghiệp HSK 3",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        67,
+        81
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh2_ch01_complex_conjunctions",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Liên Từ Phức Hợp Nhượng Bộ – Điều Kiện – Tăng Tiến & Khung Giới Từ HSK 4–5",
+      "unit_count": 3,
+      "day_count": 16,
+      "day_range": [
+        82,
+        97
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh2_ch02_synonyms_sino_vietnamese",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Phẫu Thuật Từ Cận Nghĩa & Phá Bẫy Từ Đồng Hình Hán-Việt Lệch Nghĩa",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        98,
+        112
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh2_ch03_chengyu_idioms",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: Kho Thành Ngữ 4 Chữ (`成语`) Cốt Lõi, Điển Tích & Phòng Khám Bắt Lỗi Sắc Thái",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        113,
+        127
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh2_ch04_digital_china_taiwan",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Đời Sống Số Hiện Đại, Ngôn Ngữ Mạng & Đối Chiếu Đại Lục – Đài Loan (`HSKK 中级`)",
+      "unit_count": 3,
+      "day_count": 14,
+      "day_range": [
+        128,
+        141
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh2_ch05_journalism_essay_hsk5",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Kỹ Thuật Đọc Nhanh Báo Chí, Viết Luận 500 Chữ & Đồ Án Tốt Nghiệp HSK 5",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        142,
+        156
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh3_ch01_etiquette_sourcing_oem",
+      "chapter_num": 11,
+      "chapter_title": "Chương 11: Nghi Thức Thương Vụ, Thư Tín WeChat/Email & Thẩm Định Nguồn Hàng Nhà Máy `OEM/ODM`",
+      "unit_count": 3,
+      "day_count": 16,
+      "day_range": [
+        157,
+        172
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "zh3_ch02_negotiation_incoterms_payment",
+      "chapter_num": 12,
+      "chapter_title": "Chương 12: Đàm Phán Giá Vốn, `MOQ`, Điều Kiện `Incoterms 2020` & Thanh Toán Quốc Tế `T/T – L/C`",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        173,
+        187
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh3_ch03_qc_logistics_customs",
+      "chapter_num": 13,
+      "chapter_title": "Chương 13: Kiểm Định Chất Lượng `QC/AQL`, Logistics Đa Phương Thức & Thủ Tục Hải Quan `C/O Form E`",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        188,
+        202
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh3_ch04_cross_border_ecom_scm",
+      "chapter_num": 14,
+      "chapter_title": "Chương 14: Thương Mại Điện Tử Xuyên Biên Giới (`跨境电商`), Livestream & Quản Trị Chuỗi Cung Ứng Số",
+      "unit_count": 3,
+      "day_count": 14,
+      "day_range": [
+        203,
+        216
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh3_ch05_high_tech_mandarin_capstone",
+      "chapter_num": 15,
+      "chapter_title": "Chương 15: Tiếng Trung Công Nghệ Cao (AI, Phần Mềm, Bán Dẫn `SMT`, Xe Điện) & Đồ Án Thương Vụ Toàn Trình",
+      "unit_count": 3,
+      "day_count": 15,
+      "day_range": [
+        217,
+        231
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh4_ch01_wenyan_idioms_synonyms_bingju",
+      "chapter_num": 16,
+      "chapter_title": "Chương 16: Tinh Hoa Văn Ngôn Sống Trong Tiếng Trung Hiện Đại (`书面语`), Điển Cố – Tục Ngữ – Yết Hậu Ngữ, Cận Nghĩa `HSK 6–9` & Giải Phẫu 6 Nhóm Câu Bệnh `病句`",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        232,
+        249
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh4_ch02_macro_reading_suoxie_hsk7_9_capstone",
+      "chapter_num": 17,
+      "chapter_title": "Chương 17: Đọc Phê Phán Báo Cáo Vĩ Mô, Nghe Tọa Đàm Đa Giọng, Kỹ Nghệ Viết Tóm Tắt `HSK 6 缩写` & Tiểu Luận Phản Biện Khung Mới `HSK 7–9` + Capstone (40 ngày)",
+      "unit_count": 2,
+      "day_count": 40,
+      "day_range": [
+        250,
+        289
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh5_ch01_professional_zh_vi_translation_industries",
+      "chapter_num": 18,
+      "chapter_title": "Chương 18: Kỹ Nghệ Biên Dịch Trung ↔ Việt Chuyên Nghiệp — Tháo Gỡ Định Ngữ Đa Tầng Trước `的`, Hợp Đồng `甲乙`, Tài Chính `CAS/TT200 (2025–2026)` & Hồ Sơ Kỹ Thuật Nhà Máy",
+      "unit_count": 2,
+      "day_count": 16,
+      "day_range": [
+        290,
+        305
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "zh5_ch02_interpreting_wan_yi_factory_vip_capstone",
+      "chapter_num": 19,
+      "chapter_title": "Chương 19: Nghệ Thuật Phiên Dịch Thực Chiến Trung ↔ Việt (Phản Xạ `0.5 Giây` Đổi Số `万・亿 ↔ Triệu・Tỷ`, Tốc Ký, Hiện Trường `设备调试 / 验厂`, Đàm Phán Cấp Cao) & Đại Đồ Án Toàn Học Viện (40 ngày)",
+      "unit_count": 2,
+      "day_count": 40,
+      "day_range": [
+        306,
+        345
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh1_ch03_sentence_order_hsk1_2",
+      "chapter_title": "Chương 3: Trật Tự Câu Tiếng Trung, Hệ Đếm Vạn – Ức, Lượng Từ & Giao Tiếp Đời Sống HSK 1–2",
+      "unit_id": "zh1_u09_modals_separable_existential",
+      "day": 45,
+      "day_title": "Động từ ly hợp (`离合词`: `见面, 帮忙, 结婚, 洗澡, 睡觉, 聊天, 请假`) — Khắc phục lỗi ghép tân ngữ trực tiếp",
+      "message": "Day 45 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh2_ch01_complex_conjunctions",
+      "chapter_title": "Chương 6: Liên Từ Phức Hợp Nhượng Bộ – Điều Kiện – Tăng Tiến & Khung Giới Từ HSK 4–5",
+      "unit_id": "zh2_u03_progressive_preference_causal_links",
+      "day": 95,
+      "day_title": "Phân biệt 3 giới từ mở đầu chủ đề hay nhầm nhất: `对于 — 关于 — 至于`",
+      "message": "Day 95 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh2_ch02_synonyms_sino_vietnamese",
+      "chapter_title": "Chương 7: Phẫu Thuật Từ Cận Nghĩa & Phá Bẫy Từ Đồng Hình Hán-Việt Lệch Nghĩa",
+      "unit_id": "zh2_u04_sino_vietnamese_false_friends",
+      "day": 100,
+      "day_title": "Bẫy Hán-Việt Xã hội & Văn viết: `风流, 牺牲, 处分, 宣传, 热闹, 紧张, 感动 vs 感冒, 合同`",
+      "message": "Day 100 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh2_ch03_chengyu_idioms",
+      "chapter_title": "Chương 8: Kho Thành Ngữ 4 Chữ (`成语`) Cốt Lõi, Điển Tích & Phòng Khám Bắt Lỗi Sắc Thái",
+      "unit_id": "zh2_u08_chengyu_work_effort_teamwork",
+      "day": 118,
+      "day_title": "Nhóm Thành ngữ Kiên trì & Nỗ lực: `坚持不懈, 半途而废, 全力以赴, 废寝忘食, 精益求精`",
+      "message": "Day 118 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh2_ch04_digital_china_taiwan",
+      "chapter_title": "Chương 9: Đời Sống Số Hiện Đại, Ngôn Ngữ Mạng & Đối Chiếu Đại Lục – Đài Loan (`HSKK 中级`)",
+      "unit_id": "zh2_u10_china_superapp_digital_life",
+      "day": 131,
+      "day_title": "Từ vựng Đời sống Công sở hiện đại: `打卡, 加班, 复盘, 痛点, 闭环, 跳槽, 副业, 性价比`",
+      "message": "Day 131 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh2_ch05_journalism_essay_hsk5",
+      "chapter_title": "Chương 10: Kỹ Thuật Đọc Nhanh Báo Chí, Viết Luận 500 Chữ & Đồ Án Tốt Nghiệp HSK 5",
+      "unit_id": "zh2_u13_speed_reading_journalism_cloze",
+      "day": 143,
+      "day_title": "Chiến thuật Sắp xếp Câu & Đoạn văn (`排列顺序`): Bắt cặp Liên từ, Đại từ chỉ thị `这/其` & Trật tự Thời gian",
+      "message": "Day 143 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh3_ch01_etiquette_sourcing_oem",
+      "chapter_title": "Chương 11: Nghi Thức Thương Vụ, Thư Tín WeChat/Email & Thẩm Định Nguồn Hàng Nhà Máy `OEM/ODM`",
+      "unit_id": "zh3_u01_business_etiquette_hierarchy",
+      "day": 157,
+      "day_title": "Hệ thống Chức danh Doanh nghiệp (`董事长, 总经理, 总监, 厂长, 跟单员`) & Quy tắc xưng hô `Họ + Chức vụ`",
+      "message": "Day 157 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "zh5_ch02_interpreting_wan_yi_factory_vip_capstone",
+      "chapter_title": "Chương 19: Nghệ Thuật Phiên Dịch Thực Chiến Trung ↔ Việt (Phản Xạ `0.5 Giây` Đổi Số `万・亿 ↔ Triệu・Tỷ`, Tốc Ký, Hiện Trường `设备调试 / 验厂`, Đàm Phán Cấp Cao) & Đại Đồ Án Toàn Học Viện (40 ngày)",
+      "unit_id": "zh5_u04_bilingual_executive_drills_and_mega_capstone",
+      "day": 342,
+      "day_title": "Đại Đồ Án Học Viện (Ngày 13/16): Hợp Nhất & Xuất Bản 'Kho Từ Điển Chuyên Gia Cá Nhân `2.000 Cụm Văn Ngôn, Ngoại Thương OEM, Nhà Máy Đại Lục/Đài Loan, Pháp Lý & Thành Ngữ HSK 9`' Trên `SM-2`",
+      "message": "Day 342 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    }
+  ]
+}

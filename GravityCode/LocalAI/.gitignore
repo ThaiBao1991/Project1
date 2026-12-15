@@ -1,0 +1,6 @@
+# Ignore portable binaries and runtime logs inside LocalAI
+OCCT/*.exe
+*.log
+.strata_runtime_state.json
+__pycache__/
+*.pyc

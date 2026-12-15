@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "Project1",
+			"path": ".."
+		},
+		{
+			"name": "JobDetail",
+			"path": "../../Project2/JobDetail"
+		},
+		{
+			"name": "SharedAIHub",
+			"path": "../../SharedAIHub"
+		}
+	],
+	"settings": {}
+}

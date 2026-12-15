@@ -1,0 +1,160 @@
+# =============================================================================
+# VÍ DỤ CẢNH ĐÃ QUA VALIDATE — sc_01 (Thánh Gióng: mẹ gọi con về ăn cơm, tick 5)
+# Chạy:  python -X utf8 tools/kich_ban/validate_script.py docs/kich_ban/sc_01.yaml
+# =============================================================================
+scene_id: "sc_01"
+scene_index: 1
+scene_tier: "TIER_S"
+setting_key: "rice_paddy_field"
+speaker_role: "FemaleNPC"
+speaker_name: "Bà Đỗ"
+narration_text: ""
+subtitle_text: ""
+visual_prompt: "Late afternoon golden light over the Phu Dong rice paddy; a young mother walks along the dike calling her child home."
+characters_present: ["giong", "me_giong"]
+camera_motion: "static"
+vfx_effects: ["embers"]
+sfx_cues: ["rice_paddy_breeze"]
+bgm_mood: "xianxia_epic"
+target_duration_sec: 12.0
+measured_audio_sec: 0.0
+visual_source_tier: ""
+visual_asset_path: ""
+image_prompt_en: "Ancient Vietnamese rice paddy at golden hour, mother and small boy on the dike, cinematic 24fps"
+video_prompt_en: "Gentle breeze through rice plants; mother waves from the dike while the boy runs toward her, natural warm light"
+timeline_tick: 5
+is_flashback: false
+flashback_target_tick: null
+location_epoch_id: ""
+active_speakers: ["me_giong", "giong"]
+cast_presence: ["me_giong", "giong"]
+
+dialogue_turns:
+  - turn_index: 0
+    speaker_id: "me_giong"
+    speaker_name: "Bà Đỗ"
+    speaker_role: "FemaleNPC"
+    text: "Đi đâu mà về muộn thế, con?"
+    voice_profile_id: "bac_me_giong_tre"
+    emotion_tag: "gentle"
+    pause_after_ms: 300
+    speaking_in_reality: true
+  - turn_index: 1
+    speaker_id: "giong"
+    speaker_name: "Gióng"
+    speaker_role: "MaleLead"
+    text: "Con đi xem hội làng với các bạn, mẹ."
+    voice_profile_id: "bac_giong_au_tho"
+    emotion_tag: "joyful"
+    pause_after_ms: 260
+    speaking_in_reality: true
+
+camera_setups:
+  - setup_id: "SETUP_A_CU"
+    sub_zone_id: "dike_path"
+    focal_mm: 50
+    support_mode: "tripod_locked"
+    shot_scale: "CU"
+    primary_char_id: "me_giong"
+    visible_char_ids: ["me_giong"]
+    framing_prompt_en: "Close-up of the young mother standing on the rice dike, calling out"
+    anchor_keyframe_path: ""
+    current_anchor_keyframe_path: ""
+    state_tag: ""
+    camera_motion_style: ""
+  - setup_id: "SETUP_B_CU"
+    sub_zone_id: "dike_path"
+    focal_mm: 50
+    support_mode: "tripod_locked"
+    shot_scale: "CU"
+    primary_char_id: "giong"
+    visible_char_ids: ["giong"]
+    framing_prompt_en: "Close-up of the small boy listening, still holding a bamboo pole"
+    anchor_keyframe_path: ""
+    current_anchor_keyframe_path: ""
+    state_tag: ""
+    camera_motion_style: ""
+  - setup_id: "SETUP_C_MS"
+    sub_zone_id: "dike_path"
+    focal_mm: 35
+    support_mode: "tripod_locked"
+    shot_scale: "MS"
+    primary_char_id: "me_giong"
+    visible_char_ids: ["me_giong", "giong"]
+    framing_prompt_en: "Medium wide shot of mother and boy facing each other on the dike"
+    anchor_keyframe_path: ""
+    current_anchor_keyframe_path: ""
+    state_tag: ""
+    camera_motion_style: ""
+
+shots:
+  - shot_id: "sc_01_shot_01"
+    scene_id: "sc_01"
+    shot_index: 1
+    shot_type: "dialogue_speaking"
+    duration_sec: 4.0
+    audio_slice_start: 0.0
+    audio_slice_end: 4.0
+    setup_id: "SETUP_A_CU"
+    sub_zone_id: "dike_path"
+    speaker_id: "me_giong"
+    speaker_name: "Bà Đỗ"
+    speaker_role: "FemaleNPC"
+    dialogue_text: "Đi đâu mà về muộn thế, con?"
+    blocking_mode: "closeup_lipsync"
+    spoken_in_flow_prompt: true
+    characters_present: ["me_giong"]
+    camera_prompt: "Locked-off close-up, gentle push-in of the mother"
+    actor_motion_prompt: "She lowers her hand and smiles softly"
+    environment_motion_prompt: "Rice plants sway in the warm breeze"
+    setting_key: "rice_paddy_field"
+  - shot_id: "sc_01_shot_02"
+    scene_id: "sc_01"
+    shot_index: 2
+    shot_type: "dialogue_speaking"
+    duration_sec: 3.0
+    audio_slice_start: 4.0
+    audio_slice_end: 7.0
+    setup_id: "SETUP_B_CU"
+    sub_zone_id: "dike_path"
+    speaker_id: "me_giong"
+    speaker_name: "Bà Đỗ"
+    speaker_role: "FemaleNPC"
+    dialogue_text: "Đi đâu mà về muộn thế, con?"
+    blocking_mode: "listener_reaction"
+    spoken_in_flow_prompt: false
+    characters_present: ["giong"]
+    camera_prompt: "Locked-off close-up of the boy listening"
+    actor_motion_prompt: "He ducks his head slightly and grins"
+    environment_motion_prompt: "Bamboo pole rests on his shoulder"
+    setting_key: "rice_paddy_field"
+  - shot_id: "sc_01_shot_03"
+    scene_id: "sc_01"
+    shot_index: 3
+    shot_type: "dialogue_speaking"
+    duration_sec: 4.0
+    audio_slice_start: 7.0
+    audio_slice_end: 11.0
+    setup_id: "SETUP_B_CU"
+    sub_zone_id: "dike_path"
+    speaker_id: "giong"
+    speaker_name: "Gióng"
+    speaker_role: "MaleLead"
+    dialogue_text: "Con đi xem hội làng với các bạn, mẹ."
+    blocking_mode: "closeup_lipsync"
+    spoken_in_flow_prompt: true
+    characters_present: ["giong"]
+    camera_prompt: "Locked-off close-up of the boy answering"
+    actor_motion_prompt: "He looks up, eyes bright, and answers proudly"
+    environment_motion_prompt: "Warm backlight flickers through the rice"
+    setting_key: "rice_paddy_field"
+
+acting_beats: []
+battlefield_alive_roster: []
+battlefield_fallen_roster: []
+battlefield_detached_roster: []
+persisted_voice_states: {}
+persisted_age_stages: {}
+character_wardrobe_overrides: {}
+floorplan: null
+sub_zones: []

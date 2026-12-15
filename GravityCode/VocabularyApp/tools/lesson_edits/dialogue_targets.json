@@ -1,0 +1,577 @@
+{
+  "en01": [
+    {
+      "turn": 1,
+      "word": "cat"
+    }
+  ],
+  "en02": [
+    {
+      "turn": 1,
+      "word": "bed"
+    },
+    {
+      "turn": 3,
+      "word": "red"
+    }
+  ],
+  "en03": [
+    {
+      "turn": 1,
+      "word": "ship"
+    },
+    {
+      "turn": 2,
+      "word": "sheep"
+    }
+  ],
+  "en04": [
+    {
+      "turn": 1,
+      "word": "pen"
+    },
+    {
+      "turn": 4,
+      "word": "big"
+    }
+  ],
+  "en05": [
+    {
+      "turn": 1,
+      "word": "Voice"
+    },
+    {
+      "turn": 2,
+      "word": "Think"
+    }
+  ],
+  "en06": [
+    {
+      "turn": 1,
+      "word": "Walk"
+    },
+    {
+      "turn": 3,
+      "word": "Yellow"
+    },
+    {
+      "turn": 5,
+      "word": "Would"
+    }
+  ],
+  "en07": [
+    {
+      "turn": 1,
+      "word": "play"
+    },
+    {
+      "turn": 2,
+      "word": "watch"
+    },
+    {
+      "turn": 4,
+      "word": "laugh",
+      "surface": "laughed"
+    }
+  ],
+  "en08": [
+    {
+      "turn": 3,
+      "word": "Syllable",
+      "surface": "syllables"
+    },
+    {
+      "turn": 5,
+      "word": "Stress"
+    },
+    {
+      "turn": 6,
+      "word": "Dictionary"
+    }
+  ],
+  "en09": [
+    {
+      "turn": 1,
+      "word": "bus"
+    },
+    {
+      "turn": 2,
+      "word": "name"
+    }
+  ],
+  "en10": [
+    {
+      "turn": 1,
+      "word": "Present"
+    },
+    {
+      "turn": 2,
+      "word": "Beautiful"
+    }
+  ],
+  "en11": [
+    {
+      "turn": 1,
+      "word": "want to"
+    },
+    {
+      "turn": 2,
+      "word": "going to"
+    }
+  ],
+  "en12": [
+    {
+      "turn": 1,
+      "word": "Train"
+    },
+    {
+      "turn": 5,
+      "word": "Flight"
+    }
+  ],
+  "en13": [
+    {
+      "turn": 1,
+      "word": "Cliché"
+    }
+  ],
+  "en14": [
+    {
+      "turn": 1,
+      "word": "ASAP"
+    }
+  ],
+  "en15": [
+    {
+      "turn": 2,
+      "word": "résumé"
+    },
+    {
+      "turn": 3,
+      "word": "café"
+    }
+  ],
+  "en16": [
+    {
+      "turn": 1,
+      "word": "Hold on"
+    }
+  ],
+  "en17": [
+    {
+      "turn": 4,
+      "word": "apostrophe"
+    }
+  ],
+  "en18": [
+    {
+      "turn": 1,
+      "word": "At sign"
+    },
+    {
+      "turn": 4,
+      "word": "Backspace"
+    }
+  ],
+  "en19": [
+    {
+      "turn": 1,
+      "word": "sheep"
+    },
+    {
+      "turn": 2,
+      "word": "ship"
+    }
+  ],
+  "en20": [
+    {
+      "turn": 2,
+      "word": "plus"
+    },
+    {
+      "turn": 6,
+      "word": "ten"
+    }
+  ],
+  "en21": [
+    {
+      "turn": 2,
+      "word": "Spell"
+    }
+  ],
+  "en22": [
+    {
+      "turn": 2,
+      "word": "They"
+    },
+    {
+      "turn": 4,
+      "word": "She"
+    },
+    {
+      "turn": 5,
+      "word": "He"
+    }
+  ],
+  "en23": [
+    {
+      "turn": 1,
+      "word": "Sorry"
+    },
+    {
+      "turn": 4,
+      "word": "Thanks"
+    },
+    {
+      "turn": 5,
+      "word": "Welcome"
+    }
+  ],
+  "en24": [
+    {
+      "turn": 2,
+      "word": "afternoon"
+    },
+    {
+      "turn": 3,
+      "word": "o'clock"
+    },
+    {
+      "turn": 4,
+      "word": "half"
+    }
+  ],
+  "en25": [
+    {
+      "turn": 1,
+      "word": "blue"
+    },
+    {
+      "turn": 1,
+      "word": "circle"
+    },
+    {
+      "turn": 4,
+      "word": "red"
+    },
+    {
+      "turn": 4,
+      "word": "square"
+    }
+  ],
+  "en26": [
+    {
+      "turn": 5,
+      "word": "parents"
+    }
+  ],
+  "en27": [
+    {
+      "turn": 3,
+      "word": "quarter"
+    }
+  ],
+  "en28": [
+    {
+      "turn": 1,
+      "word": "backpack"
+    },
+    {
+      "turn": 3,
+      "word": "keys"
+    },
+    {
+      "turn": 3,
+      "word": "charger"
+    }
+  ],
+  "en29": [
+    {
+      "turn": 1,
+      "word": "box"
+    },
+    {
+      "turn": 2,
+      "word": "glass",
+      "surface": "glasses"
+    }
+  ],
+  "en30": [
+    {
+      "turn": 1,
+      "word": "school"
+    },
+    {
+      "turn": 4,
+      "word": "chef"
+    },
+    {
+      "turn": 4,
+      "word": "restaurant"
+    }
+  ],
+  "ja01": [
+    {
+      "turn": 1,
+      "word": "おはよう"
+    },
+    {
+      "turn": 5,
+      "word": "ありがとう"
+    }
+  ],
+  "ja02": [
+    {
+      "turn": 3,
+      "word": "お母さん"
+    }
+  ],
+  "ja03": [
+    {
+      "turn": 1,
+      "word": "写真家"
+    }
+  ],
+  "ja04": [
+    {
+      "turn": 1,
+      "word": "アイス"
+    },
+    {
+      "turn": 1,
+      "word": "一つ"
+    }
+  ],
+  "ja05": [
+    {
+      "turn": 1,
+      "word": "お茶"
+    },
+    {
+      "turn": 2,
+      "word": "水"
+    },
+    {
+      "turn": 5,
+      "word": "ご飯"
+    }
+  ],
+  "ja06": [
+    {
+      "turn": 1,
+      "word": "駅"
+    },
+    {
+      "turn": 2,
+      "word": "地図"
+    }
+  ],
+  "ja07": [
+    {
+      "turn": 2,
+      "word": "熱"
+    }
+  ],
+  "ja08": [
+    {
+      "turn": 1,
+      "word": "雨"
+    },
+    {
+      "turn": 1,
+      "word": "風"
+    }
+  ],
+  "ja09": [
+    {
+      "turn": 1,
+      "word": "教科書"
+    },
+    {
+      "turn": 6,
+      "word": "先生"
+    }
+  ],
+  "ja10": [
+    {
+      "turn": 2,
+      "word": "パスワード"
+    },
+    {
+      "turn": 5,
+      "word": "スマホ"
+    }
+  ],
+  "ja11": [
+    {
+      "turn": 2,
+      "word": "リサイクル"
+    }
+  ],
+  "ja12": [
+    {
+      "turn": 1,
+      "word": "桜"
+    },
+    {
+      "turn": 2,
+      "word": "抹茶"
+    }
+  ],
+  "ja13": [
+    {
+      "turn": 2,
+      "word": "時代"
+    }
+  ],
+  "ja14": [
+    {
+      "turn": 4,
+      "word": "画家"
+    }
+  ],
+  "ja15": [
+    {
+      "turn": 1,
+      "word": "水泳"
+    }
+  ],
+  "ja16": [
+    {
+      "turn": 2,
+      "word": "あっかんべー"
+    }
+  ],
+  "ja17": [
+    {
+      "turn": 1,
+      "word": "おにぎり"
+    },
+    {
+      "turn": 4,
+      "word": "ラーメン"
+    }
+  ],
+  "ja18": [
+    {
+      "turn": 1,
+      "word": "シャツ"
+    }
+  ],
+  "ja19": [
+    {
+      "turn": 1,
+      "word": "予約"
+    },
+    {
+      "turn": 2,
+      "word": "パスポート"
+    }
+  ],
+  "ja20": [
+    {
+      "turn": 1,
+      "word": "会議"
+    }
+  ],
+  "ja21": [
+    {
+      "turn": 3,
+      "word": "よろしく"
+    }
+  ],
+  "ja22": [
+    {
+      "turn": 1,
+      "word": "父"
+    },
+    {
+      "turn": 5,
+      "word": "母"
+    }
+  ],
+  "ja23": [
+    {
+      "turn": 4,
+      "word": "上司"
+    }
+  ],
+  "ja24": [
+    {
+      "turn": 1,
+      "word": "靴"
+    },
+    {
+      "turn": 3,
+      "word": "現金"
+    },
+    {
+      "turn": 3,
+      "word": "財布"
+    },
+    {
+      "turn": 4,
+      "word": "かばん"
+    }
+  ],
+  "ja25": [
+    {
+      "turn": 1,
+      "word": "魚"
+    },
+    {
+      "turn": 2,
+      "word": "ご飯"
+    },
+    {
+      "turn": 4,
+      "word": "お茶"
+    },
+    {
+      "turn": 5,
+      "word": "水"
+    }
+  ],
+  "ja26": [
+    {
+      "turn": 1,
+      "word": "切符"
+    }
+  ],
+  "ja27": [
+    {
+      "turn": 3,
+      "word": "熱"
+    }
+  ],
+  "ja28": [
+    {
+      "turn": 1,
+      "word": "晴れ"
+    },
+    {
+      "turn": 2,
+      "word": "天気"
+    },
+    {
+      "turn": 2,
+      "word": "雨"
+    }
+  ],
+  "ja29": [
+    {
+      "turn": 5,
+      "word": "鉛筆"
+    }
+  ],
+  "ja30": [
+    {
+      "turn": 1,
+      "word": "メール"
+    },
+    {
+      "turn": 2,
+      "word": "スマホ"
+    }
+  ]
+}

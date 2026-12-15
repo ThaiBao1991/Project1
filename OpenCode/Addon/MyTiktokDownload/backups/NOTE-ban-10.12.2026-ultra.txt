@@ -1,0 +1,29 @@
+BẢN BACKUP — "bản 10.12.2026 ultra"
+=========================================
+
+Dự án     : MyTiktokDownload (Extension tải TikTok) — OpenCode/Addon
+Thời điểm : 10/12/2026
+Ghi chú   : bản 10.12.2026 ultra
+Nguồn     : C:\Users\games\Desktop\Project\Python\Python MyWork\Project1\OpenCode\Addon\MyTiktokDownload
+Đích      : backups\MyTiktokDownload-ban-10.12.2026-ultra.zip
+
+PHẠM VI — TRỪ 2 THỨ
+- TRỪ __pycache__/  : cache .pyc tái tạo được (src/ 0,40 MB + tools/ 0,27 MB)
+- TRỪ backups/      : thư mục chứa chính bản backup này (không tự nén chính nó)
+
+NỘI DUNG ĐƯỢC LƯU (dự án/... trong zip) — 62 file / 9,15 MB
+- Nguồn & công cụ : src/ (12 .py), tools/ (5 .py)
+- Extension       : addon/ (myfaveTTT-custom/, src_patch/vendor_1.12.84/,
+                    native_host/, INSTALL.md, myfaveTTT-custom.zip)
+- Webapp          : webapp/ (index.html, app.js, style.css, manifest.json,
+                    data.json — 4,4 MB dữ liệu cá nhân, .nojekyll)
+- Cấu hình & docs : settings.json, requirements.txt, .gitignore, README.md,
+                    ProjectLog.md, run_emulator_unfavorite.bat,
+                    sync_and_download.bat, Workspace2.code-workspace
+- Runtime giữ lại : logs/native_host.log (300 KB), downloads/video_index.db (32 KB)
+
+CÁCH PHỤC HỒI
+- Giải nén zip vào thư mục trống → có thư mục MyTiktokDownload/ + file NOTE này
+- Cài extension từ addon/ (chrome://extensions → Load unpacked addon/myfaveTTT-custom)
+- python -r requirements.txt rồi chạy src/main.py
+- CHÚ Ý: __pycache__/ KHÔNG có trong zip (Python tự sinh lại khi chạy)

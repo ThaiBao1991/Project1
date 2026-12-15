@@ -1,0 +1,41 @@
+{
+	"folders": [
+		{
+			"name": "Game",
+			"path": "Game"
+		},
+		{
+			"name": "SharedAIHub",
+			"path": "../../SharedAIHub"
+		},
+		{
+			"name": "AskCpl",
+			"path": "Download/AskCpl"
+		},
+		{
+			"name": "Google_AI_Ultra",
+			"path": "UpdateUltra/Google_AI_Ultra"
+		},
+		{
+			"name": "JobDetail",
+			"path": "../../Project2/JobDetail"
+		},
+		{
+			"name": "Update AI",
+			"path": "Update AI"
+		},
+		{
+			"name": "Project2",
+			"path": "../../Project2"
+		},
+		{
+			"name": "LocalAI",
+			"path": "MBC/LocalAI"
+		},
+		{
+			"name": "SettingAILocal",
+			"path": "../../Project2/SettingAILocal"
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,401 @@
+{
+  "schema_version": 6,
+  "academy_title": "Học Viện JavaScript & TypeScript Toàn Diện 2026 — Từ Con Số 0 Đến 100% Mọi Nền Tảng Thực Chiến",
+  "archetype": "software_it",
+  "rationale": "Thiết kế theo kiến trúc Modular Academy V6 gồm 9 Khóa học độc lập liên thông (0% trùng lặp, 100% có Unit Contract khóa phạm vi, Điểm sức khỏe 100/100) kèm 1 bản gộp toàn tập duy nhất (`javascript_complete_<N>d.md` & `.v6.json`). Người học đi từ con số 0 tuyệt đối (cơ chế Web/HTTP/UTF-8, JS ES6→ES2026, ruột máy ảo V8 JIT, chuẩn Intl tiếng Việt, DSA, tự viết Signals/VDOM) tiến tới làm chủ trọn vẹn mọi thứ JavaScript làm được ngoài đời thực: TypeScript 7 (tsgo)/Monorepo/Testing/k6/RUM, Đa hệ sinh thái Frontend (React 19/Next, Vue 3.5 Vapor, Svelte 5 Runes, Solid, Angular Signals, Astro, Motion, PWA/Local-First), Backend đa runtime (Node 24/Bun/Deno 2, TCP/mTLS/Protobuf, Postgres/Drizzle/Redis, E2EE WebCrypto, OWASP, FinTech VietQR/Stripe, Multi-Tenant SaaS), WebRTC/OTT Streaming DRM/Smart TV/WebCodecs/Web Audio/App cộng tác/DuckDB-WASM/GIS, Đồ họa 3D/Shaders/WebGPU/Game Multiplayer, Mobile React Native Fabric/JSI + Zalo/Telegram Mini App + Electron/Tauri 2 + Phần cứng IoT, Chrome Extension MV3 + VS Code LSP + Compiler/AST + Google Apps Script/Office.js/Figma, và In-Browser AI (WebLLM) + Agentic RAG/MCP + WebAssembly (Rust/C++ SIMD) + Web3 Testnet + Đại Đồ Án Liên Ngành 25 Ngày.",
+  "latest_trends": [
+    "ECMAScript 2025 & 2026: Temporal API Stage 4, Iterator Helpers, Set Algebra Methods, Explicit Resource Management (using / await using), Array.fromAsync, Error.isError, Math.sumPrecise, Float16Array, Uint8Array Base64/Hex, RegExp /v & RegExp.escape",
+    "V8 Engine & TypeScript Frontier: Ignition → Sparkplug/Maglev → TurboFan JIT, Hidden Classes/IC, Orinoco GC, TypeScript 7 Native Go Compiler (tsgo), Standard Schema (Zod / Valibot), Vite 6 / Rolldown & Biome",
+    "Modern Frontend & Local-First: React 19 (Compiler, Actions, RSC), Next.js PPR & 'use cache', Vue 3.5 Vapor, Svelte 5 Runes, SolidJS, Angular Zoneless Signals, Astro 5 Islands, View Transitions API, CRDT Yjs & SQLite WASM on OPFS",
+    "Multi-Runtime Backend, Security & FinTech: Node.js 24 (node:sqlite, AsyncContextFrame, Permission Model, napi-rs Rust), Bun & Deno 2, Hono/Fastify/NestJS, Passkeys, WebCrypto E2EE, Trusted Types CSP, Double-Entry Ledger & EMVCo VietQR HMAC",
+    "Media, GPU, Cross-Platform & Tooling: WebRTC SFU, OTT LL-HLS & EME DRM, Smart TV LRUD, WebCodecs, DuckDB-WASM/Apache Arrow, WebGPU WGSL Compute Shaders, Authoritative Netcode, React Native Fabric/JSI, Zalo/Telegram Mini Apps, Tauri v2, MV3 Extensions, VS Code LSP & GAS/Office.js/Figma",
+    "AI, WebAssembly & Cryptography: WebLLM & Transformers.js v3 100% In-Browser WebGPU AI, Vercel AI SDK, Hybrid RRF RAG, LangGraph.js, Model Context Protocol (MCP), Rust WASM SIMD & ZK-SNARKs (Circom/SnarkJS)"
+  ],
+  "hardware_or_legal_notes": [
+    "Mọi khóa học chạy mượt trên máy tính cá nhân phổ thông (RAM 8–16GB) với Node.js 24 LTS / Bun 1.2+ và trình duyệt Chromium hiện đại.",
+    "Các bài IoT/WebSerial/BLE đi kèm bộ mô phỏng phần mềm tự kiểm thử an toàn (khi cắm mạch thật chỉ dùng mức điện một chiều 3.3V/5V qua cổng USB).",
+    "Các bài Bảo mật OWASP và Blockchain/Web3 tuân thủ nghiêm ngặt góc độ phòng thủ chủ động và mạng thử nghiệm cục bộ miễn phí (localhost Hardhat/Anvil), tuyệt đối không áp dụng trái phép hay dùng tài sản thật."
+  ],
+  "total_courses": 9,
+  "total_days": 784,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "javascript_complete_784d",
+    "title": "Học Viện JavaScript & TypeScript Toàn Diện 2026 — Từ Con Số 0 Đến 100% Mọi Nền Tảng Thực Chiến",
+    "total_days": 784,
+    "chapters": 61,
+    "modules": 9,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 23,
+        "2": 129,
+        "3": 352,
+        "4": 231,
+        "5": 49
+      },
+      "lesson_type_distribution": {
+        "concept": 123,
+        "worked_example": 183,
+        "lab_practice": 312,
+        "pitfalls_debug": 62,
+        "review": 60,
+        "capstone": 44
+      },
+      "beginner_l1_l2_pct": 19.4,
+      "hands_on_pct": 71.0
+    },
+    "v6_json": "javascript_complete_784d.v6.json",
+    "markdown_md": "javascript_complete_784d.md",
+    "toc_md": "javascript_complete_784d.toc.md",
+    "audit_md": "javascript_complete_784d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "j1_js_core_v8_internals",
+      "title": "Khóa 1: HTML5/CSS3 Từ Số 0, Tư Duy Lập Trình JS → ES2026, Máy Ảo V8 JIT, Chuẩn Intl Tiếng Việt, Browser APIs & Giải Thuật DSA",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 139,
+      "chapters": 9,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 21,
+          "2": 33,
+          "3": 55,
+          "4": 30,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 24,
+          "worked_example": 31,
+          "lab_practice": 58,
+          "pitfalls_debug": 14,
+          "review": 9,
+          "capstone": 3
+        },
+        "beginner_l1_l2_pct": 38.8,
+        "hands_on_pct": 74.1
+      },
+      "v6_json": "j1_js_core_v8_internals.v6.json",
+      "markdown_md": "j1_js_core_v8_internals.md",
+      "toc_md": "j1_js_core_v8_internals.toc.md",
+      "audit_md": "j1_js_core_v8_internals.audit.md"
+    },
+    {
+      "course_id": "j2_typescript_architecture_testing",
+      "title": "Khóa 2: TypeScript Toàn Diện (TS 5 → TS 7 tsgo), Lập Trình Dòng Phản Ứng RxJS, Kiến Trúc Phần Mềm, Monorepo/Bundler, QA/Testing, k6 & RUM SDK",
+      "category": "foundation",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals"
+      ],
+      "total_days": 83,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 22,
+          "3": 37,
+          "4": 21,
+          "5": 1
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 21,
+          "lab_practice": 37,
+          "pitfalls_debug": 6,
+          "review": 6,
+          "capstone": 2
+        },
+        "beginner_l1_l2_pct": 28.9,
+        "hands_on_pct": 77.1
+      },
+      "v6_json": "j2_typescript_architecture_testing.v6.json",
+      "markdown_md": "j2_typescript_architecture_testing.md",
+      "toc_md": "j2_typescript_architecture_testing.toc.md",
+      "audit_md": "j2_typescript_architecture_testing.audit.md"
+    },
+    {
+      "course_id": "j3_modern_frontend_motion_pwa",
+      "title": "Khóa 3: Đại Toàn Thư Frontend (React 19, Next, Vue 3.5/Nuxt, Svelte 5, Angular, Solid, Astro, Qwik), UI System/Storybook 8, SEO, Motion & Local-First",
+      "category": "core_track",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing"
+      ],
+      "total_days": 124,
+      "chapters": 9,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 19,
+          "3": 72,
+          "4": 31,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 21,
+          "worked_example": 27,
+          "lab_practice": 54,
+          "pitfalls_debug": 10,
+          "review": 9,
+          "capstone": 3
+        },
+        "beginner_l1_l2_pct": 15.3,
+        "hands_on_pct": 73.4
+      },
+      "v6_json": "j3_modern_frontend_motion_pwa.v6.json",
+      "markdown_md": "j3_modern_frontend_motion_pwa.md",
+      "toc_md": "j3_modern_frontend_motion_pwa.toc.md",
+      "audit_md": "j3_modern_frontend_motion_pwa.audit.md"
+    },
+    {
+      "course_id": "j4_backend_fintech_saas_distributed",
+      "title": "Khóa 4: Backend Đa Runtime (Node 24/Bun/Deno 2), CSDL Đa Mô Hình, Bảo Mật OWASP/E2EE, CMS/E-Commerce, FinTech/VietQR, Temporal & Cloud IaC",
+      "category": "core_track",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing"
+      ],
+      "total_days": 124,
+      "chapters": 8,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 22,
+          "3": 59,
+          "4": 40,
+          "5": 3
+        },
+        "lesson_type_distribution": {
+          "concept": 22,
+          "worked_example": 32,
+          "lab_practice": 52,
+          "pitfalls_debug": 7,
+          "review": 8,
+          "capstone": 3
+        },
+        "beginner_l1_l2_pct": 17.7,
+        "hands_on_pct": 73.4
+      },
+      "v6_json": "j4_backend_fintech_saas_distributed.v6.json",
+      "markdown_md": "j4_backend_fintech_saas_distributed.md",
+      "toc_md": "j4_backend_fintech_saas_distributed.toc.md",
+      "audit_md": "j4_backend_fintech_saas_distributed.audit.md"
+    },
+    {
+      "course_id": "j5_realtime_ott_collab_gis",
+      "title": "Khóa 5: Đồ Họa Canvas 2D, Thời Gian Thực (WebRTC), OTT Streaming & DRM, Smart TV, WebCodecs, Web Audio, App Cộng Tác, DuckDB-WASM & Web GIS",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing",
+        "j3_modern_frontend_motion_pwa"
+      ],
+      "total_days": 62,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 8,
+          "3": 28,
+          "4": 24,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 14,
+          "lab_practice": 23,
+          "pitfalls_debug": 6,
+          "review": 6,
+          "capstone": 2
+        },
+        "beginner_l1_l2_pct": 12.9,
+        "hands_on_pct": 69.4
+      },
+      "v6_json": "j5_realtime_ott_collab_gis.v6.json",
+      "markdown_md": "j5_realtime_ott_collab_gis.md",
+      "toc_md": "j5_realtime_ott_collab_gis.toc.md",
+      "audit_md": "j5_realtime_ott_collab_gis.audit.md"
+    },
+    {
+      "course_id": "j6_3d_webgpu_creative_gamedev",
+      "title": "Khóa 6: Creative Coding, Tự Viết 2D Engine, PixiJS v8/Phaser 3, Toán 3D, WebGL2/GLSL, Three.js/R3F/Babylon, WebGPU/WGSL, Rapier3D, WebXR & Netcode",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing"
+      ],
+      "total_days": 63,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 6,
+          "3": 21,
+          "4": 29,
+          "5": 7
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 16,
+          "lab_practice": 24,
+          "pitfalls_debug": 4,
+          "review": 6,
+          "capstone": 2
+        },
+        "beginner_l1_l2_pct": 9.5,
+        "hands_on_pct": 69.8
+      },
+      "v6_json": "j6_3d_webgpu_creative_gamedev.v6.json",
+      "markdown_md": "j6_3d_webgpu_creative_gamedev.md",
+      "toc_md": "j6_3d_webgpu_creative_gamedev.toc.md",
+      "audit_md": "j6_3d_webgpu_creative_gamedev.audit.md"
+    },
+    {
+      "course_id": "j7_mobile_desktop_superapp_iot",
+      "title": "Khóa 7: Mobile (React Native Fabric/JSI + Expo), Super-App (Zalo & Telegram Mini Apps), Desktop (Electron & Tauri v2), CLI/Ink TUI & Phần Cứng IoT",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing",
+        "j3_modern_frontend_motion_pwa"
+      ],
+      "total_days": 62,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 11,
+          "3": 34,
+          "4": 16,
+          "5": 1
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "lab_practice": 22,
+          "worked_example": 16,
+          "pitfalls_debug": 6,
+          "review": 6,
+          "capstone": 2
+        },
+        "beginner_l1_l2_pct": 17.7,
+        "hands_on_pct": 71.0
+      },
+      "v6_json": "j7_mobile_desktop_superapp_iot.v6.json",
+      "markdown_md": "j7_mobile_desktop_superapp_iot.md",
+      "toc_md": "j7_mobile_desktop_superapp_iot.toc.md",
+      "audit_md": "j7_mobile_desktop_superapp_iot.audit.md"
+    },
+    {
+      "course_id": "j8_extensions_ide_ast_office_automation",
+      "title": "Khóa 8: Chrome Extension MV3, VS Code Extension & LSP/Tree-sitter, Tự Viết Compiler/Bytecode VM/Codemods, Unified/MDX, Apps Script/Office.js/Figma & Crawlee",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing"
+      ],
+      "total_days": 57,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 6,
+          "3": 30,
+          "4": 18,
+          "5": 3
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 15,
+          "lab_practice": 23,
+          "pitfalls_debug": 5,
+          "review": 6,
+          "capstone": 2
+        },
+        "beginner_l1_l2_pct": 10.5,
+        "hands_on_pct": 75.4
+      },
+      "v6_json": "j8_extensions_ide_ast_office_automation.v6.json",
+      "markdown_md": "j8_extensions_ide_ast_office_automation.md",
+      "toc_md": "j8_extensions_ide_ast_office_automation.toc.md",
+      "audit_md": "j8_extensions_ide_ast_office_automation.audit.md"
+    },
+    {
+      "course_id": "j9_ai_webllm_wasm_web3_capstone",
+      "title": "Khóa 9: In-Browser AI (WebLLM/Transformers.js), Agentic RAG/LangGraph.js/MCP, WebAssembly (Rust/C++ SIMD), Web3 Testnet & Đại Đồ Án 25 Ngày",
+      "category": "frontier_capstone",
+      "prerequisites_courses": [
+        "j1_js_core_v8_internals",
+        "j2_typescript_architecture_testing",
+        "j3_modern_frontend_motion_pwa",
+        "j4_backend_fintech_saas_distributed"
+      ],
+      "total_days": 70,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 2,
+          "3": 16,
+          "4": 22,
+          "5": 30
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 11,
+          "lab_practice": 19,
+          "pitfalls_debug": 4,
+          "review": 4,
+          "capstone": 25
+        },
+        "beginner_l1_l2_pct": 2.9,
+        "hands_on_pct": 48.6
+      },
+      "v6_json": "j9_ai_webllm_wasm_web3_capstone.v6.json",
+      "markdown_md": "j9_ai_webllm_wasm_web3_capstone.md",
+      "toc_md": "j9_ai_webllm_wasm_web3_capstone.toc.md",
+      "audit_md": "j9_ai_webllm_wasm_web3_capstone.audit.md"
+    }
+  ]
+}

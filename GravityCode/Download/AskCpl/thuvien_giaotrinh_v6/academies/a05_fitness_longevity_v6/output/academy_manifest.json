@@ -1,0 +1,226 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a05_fitness_longevity_v6",
+  "academy_title": "Học Viện Khoa Học Vận Động, Tăng Cơ – Giảm Mỡ Bảo Vệ Khớp & Dinh Dưỡng Thể Hình",
+  "archetype": "health_legal_advisory",
+  "legacy_sources": [
+    "roadmap_fitness_365days.md (365d lặp 7 tiêu đề)"
+  ],
+  "rationale": "Thiết kế mới hoàn toàn thay thế `roadmap_fitness_365days.md` (vốn chỉ lặp lại đúng 7 tiêu đề buổi tập suốt 52 tuần gây trùng lặp 98% khi sinh bài học AI) thành Học viện Khoa học Vận động & Dinh dưỡng 4 Khóa học nguyên tử 0% trùng lặp: từ sàng lọc sức khỏe `PAR-Q+`, cơ sinh học bảo vệ khớp gối – cột sống – vai & 7 mẫu chuyển động gốc, sang sinh lý tăng cơ `Hypertrophy` tại nhà/phòng Gym & `Calisthenics`, tim mạch `Zone 2 / VO2Max` êm khớp & mở biên độ `Mobility` văn phòng, đến dinh dưỡng `TDEE/Macros` bằng bữa cơm Việt Nam và chu kỳ hóa 52 tuần bền vững.",
+  "latest_trends": [
+    "Cơ sinh học bảo vệ khớp thực chứng: Hô hấp cơ hoành 360° Bracing, mặt phẳng xương bả vai 45°, kiềng 3 điểm bàn chân & biến thể thân thiện khớp gối",
+    "Khoa học tăng cơ hiện đại: Sức căng cơ học ở vị trí cơ giãn dài (Stretch-Mediated Hypertrophy), điều tiết cường độ 1–3 RIR & tăng tải lũy tiến kép",
+    "Tuổi thọ tim mạch & Công thái học: Nền tảng hiếu khí Zone 2 (80/20), giao thức nâng VO2Max ít chấn động khớp & mở đốt sống ngực/khớp hông",
+    "Dinh dưỡng bền vững thực phẩm Việt: Tính TDEE thực nghiệm theo trung bình trượt 7 ngày, đủ đạm dễ nấu, giấc ngủ phục hồi & tuần giảm tải Deload"
+  ],
+  "hardware_or_legal_notes": [
+    "Tài liệu mang tính chất giáo dục khoa học vận động và dinh dưỡng tham khảo, KHÔNG thay thế chẩn đoán hay chỉ định điều trị của bác sĩ chuyên khoa.",
+    "Luôn khởi động kỹ, giữ dự trữ an toàn 1–3 RIR và ngưng tập ngay nếu xuất hiện cơn đau nhói khớp, chóng mặt, hụt hơi bất thường hoặc tức ngực."
+  ],
+  "total_courses": 4,
+  "total_days": 208,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "fitness_complete_208d",
+    "title": "Học Viện Khoa Học Vận Động, Tăng Cơ – Giảm Mỡ Bảo Vệ Khớp & Dinh Dưỡng Thể Hình",
+    "total_days": 208,
+    "chapters": 11,
+    "modules": 4,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 39,
+        "2": 127,
+        "3": 38,
+        "4": 4,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 35,
+        "worked_example": 32,
+        "lab_practice": 57,
+        "pitfalls_debug": 36,
+        "review": 17,
+        "capstone": 31
+      },
+      "beginner_l1_l2_pct": 79.8,
+      "hands_on_pct": 60.1
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "fitness_complete_208d.v6.json",
+    "markdown_md": "fitness_complete_208d.md",
+    "toc_md": "fitness_complete_208d.toc.md",
+    "audit_md": "fitness_complete_208d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "fit1_anatomy_joint_safe_foundation",
+      "title": "Khóa 1: Sàng Lọc Sức Khỏe, Cơ Sinh Học Bảo Vệ Khớp Gối – Cột Sống – Vai & 7 Mẫu Chuyển Động Gốc",
+      "archetype": "health_legal_advisory",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 52,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 21,
+          "2": 31,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 9,
+          "lab_practice": 15,
+          "pitfalls_debug": 8,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 100.0,
+        "hands_on_pct": 61.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "fit1_anatomy_joint_safe_foundation.v6.json",
+      "markdown_md": "fit1_anatomy_joint_safe_foundation.md",
+      "toc_md": "fit1_anatomy_joint_safe_foundation.toc.md",
+      "audit_md": "fit1_anatomy_joint_safe_foundation.audit.md"
+    },
+    {
+      "course_id": "fit2_hypertrophy_home_gym_calisthenics",
+      "title": "Khóa 2: Khoa Học Tăng Cơ Hypertrophy, Kỹ Thuật Chi Tiết 12 Nhóm Cơ (Tại Nhà & Gym) & Lộ Trình Calisthenics",
+      "archetype": "health_legal_advisory",
+      "category": "core",
+      "prerequisites_courses": [
+        "fit1_anatomy_joint_safe_foundation"
+      ],
+      "total_days": 58,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 36,
+          "3": 21,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 9,
+          "lab_practice": 16,
+          "pitfalls_debug": 11,
+          "review": 4,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 62.1,
+        "hands_on_pct": 62.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "fit2_hypertrophy_home_gym_calisthenics.v6.json",
+      "markdown_md": "fit2_hypertrophy_home_gym_calisthenics.md",
+      "toc_md": "fit2_hypertrophy_home_gym_calisthenics.toc.md",
+      "audit_md": "fit2_hypertrophy_home_gym_calisthenics.audit.md"
+    },
+    {
+      "course_id": "fit3_cardio_vo2max_mobility_posture",
+      "title": "Khóa 3: Tim Mạch Zone 2, Nâng Chuẩn VO2Max Êm Khớp, Mở Biên Độ Khớp Mobility & Chỉnh Tư Thế Văn Phòng",
+      "archetype": "health_legal_advisory",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "fit1_anatomy_joint_safe_foundation"
+      ],
+      "total_days": 48,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 10,
+          "2": 34,
+          "3": 4,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 6,
+          "lab_practice": 13,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 91.7,
+        "hands_on_pct": 58.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "fit3_cardio_vo2max_mobility_posture.v6.json",
+      "markdown_md": "fit3_cardio_vo2max_mobility_posture.md",
+      "toc_md": "fit3_cardio_vo2max_mobility_posture.toc.md",
+      "audit_md": "fit3_cardio_vo2max_mobility_posture.audit.md"
+    },
+    {
+      "course_id": "fit4_nutrition_recovery_periodization",
+      "title": "Khóa 4: Dinh Dưỡng TDEE/Macros Món Việt, Giấc Ngủ Phục Hồi, Chu Kỳ Hóa 52 Tuần & Đại Đồ Án Trọn Đời",
+      "archetype": "health_legal_advisory",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "fit1_anatomy_joint_safe_foundation",
+        "fit2_hypertrophy_home_gym_calisthenics"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 8,
+          "2": 26,
+          "3": 13,
+          "4": 3,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 8,
+          "lab_practice": 13,
+          "pitfalls_debug": 8,
+          "review": 4,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 68.0,
+        "hands_on_pct": 58.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "fit4_nutrition_recovery_periodization.v6.json",
+      "markdown_md": "fit4_nutrition_recovery_periodization.md",
+      "toc_md": "fit4_nutrition_recovery_periodization.toc.md",
+      "audit_md": "fit4_nutrition_recovery_periodization.audit.md"
+    }
+  ]
+}

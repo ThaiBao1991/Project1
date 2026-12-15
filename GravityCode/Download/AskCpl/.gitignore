@@ -1,0 +1,11 @@
+# AskCpl local secrets & runtime artifacts
+settings.json
+gemini_keys.json
+*.pyc
+__pycache__/
+exercise_server.log*
+temp_htmls/
+uploads/
+data/state/key_health.json
+*.progress.json
+*.invalid_macro*.txt

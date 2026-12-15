@@ -1,0 +1,308 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a04_culinary_arts_v6",
+  "academy_title": "Đại Học Viện Khoa Học Ẩm Thực & Đầu Bếp Chuyên Nghiệp (Việt – Á – Âu & Patisserie)",
+  "archetype": "engineering_diy",
+  "legacy_sources": [
+    "roadmap_nau_an_sieu_chi_tiet.md (5220d)"
+  ],
+  "rationale": "Chuyển đổi và nâng cấp toàn diện `roadmap_nau_an_sieu_chi_tiet.md` (5.220 ngày không dấu nhân bản 348 chủ đề × 15 ngày) thành Đại Học Viện Ẩm Thực V6 tiếng Việt có dấu chuẩn xác 100%, 0% trùng lặp gồm 6 Khóa học chuyên sâu: từ An toàn thực phẩm HACCP, kỹ thuật dao & hóa lý thực phẩm (`Maillard`, nhũ tương, lên men), trọn bộ Quốc hồn món mặn, món nước & bánh truyền thống Việt Nam 3 miền, tinh hoa Châu Á (Nhật, Trung, Hàn, Thái, Ấn), bếp Âu cổ điển (`Mother Sauces`, `Sous-vide`, `Pasta`, `Pizza`), nghệ thuật bánh mì men tự nhiên `Sourdough` & `Patisserie` Pháp, đến Dinh dưỡng vòng đời, `Meal-Prep`, tính `Food Cost %` và Đại Đồ Án Tiệc 9 Món.",
+  "latest_trends": [
+    "Khoa học ẩm thực hiện đại (Food Science): Phản ứng Maillard, kiểm soát gradient nhiệt Reverse Sear / Sous-Vide, nhũ tương tinh bột & lên men tự nhiên",
+    "Bảo tồn & chuẩn hóa định lượng Quốc hồn Ẩm thực Việt Nam Bắc – Trung – Nam bằng nhiệt kế, cân gram và tỷ lệ ngũ vị rõ ràng",
+    "Artisan Baking & Patisserie tại gia: Baker's Percentage, men tự nhiên Sourdough nồi gang, cán bơ 27 lớp Croissant & Tempering Chocolate",
+    "Dinh dưỡng thực chứng & Kinh tế bếp chuyên nghiệp: Tinh bột kháng hạ GI, Meal-Prep cấp đông chuẩn HACCP, Butcher's Yield Test & Menu Engineering"
+  ],
+  "hardware_or_legal_notes": [
+    "Thực hành hoàn toàn với dụng cụ nhà bếp gia đình phổ thông, cân tiểu ly điện tử, nhiệt kế thăm tâm thực phẩm và đồ bảo hộ chống bỏng/trượt.",
+    "Luôn tuân thủ nghiêm ngặt quy tắc vệ sinh an toàn thực phẩm (tách thớt sống–chín, nấu đủ tâm nhiệt diệt khuẩn, bảo quản lạnh dưới 4°C)."
+  ],
+  "total_courses": 6,
+  "total_days": 376,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "culinary_complete_376d",
+    "title": "Đại Học Viện Khoa Học Ẩm Thực & Đầu Bếp Chuyên Nghiệp (Việt – Á – Âu & Patisserie)",
+    "total_days": 376,
+    "chapters": 20,
+    "modules": 6,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 12,
+        "2": 144,
+        "3": 181,
+        "4": 37,
+        "5": 2
+      },
+      "lesson_type_distribution": {
+        "concept": 81,
+        "worked_example": 73,
+        "lab_practice": 126,
+        "pitfalls_debug": 48,
+        "review": 19,
+        "capstone": 29
+      },
+      "beginner_l1_l2_pct": 41.5,
+      "hands_on_pct": 65.7
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "culinary_complete_376d.v6.json",
+    "markdown_md": "culinary_complete_376d.md",
+    "toc_md": "culinary_complete_376d.toc.md",
+    "audit_md": "culinary_complete_376d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "cul1_food_science_knife_heat",
+      "title": "Khóa 1: Khoa Học Ẩm Thực, An Toàn HACCP, 12 Kỹ Thuật Dao & 10 Phương Pháp Truyền Nhiệt",
+      "archetype": "engineering_diy",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 80,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 12,
+          "2": 45,
+          "3": 23,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 18,
+          "worked_example": 17,
+          "lab_practice": 27,
+          "pitfalls_debug": 10,
+          "review": 4,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 71.2,
+        "hands_on_pct": 67.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cul1_food_science_knife_heat.v6.json",
+      "markdown_md": "cul1_food_science_knife_heat.md",
+      "toc_md": "cul1_food_science_knife_heat.toc.md",
+      "audit_md": "cul1_food_science_knife_heat.audit.md"
+    },
+    {
+      "course_id": "cul2_vietnamese_savory_heritage",
+      "title": "Khóa 2: Quốc Hồn Món Mặn Việt Nam Ba Miền — Kho Tộ, Xào Lửa Lớn, Gỏi Nộm, Canh Chua, Hải Sản & Món Chay",
+      "archetype": "engineering_diy",
+      "category": "core",
+      "prerequisites_courses": [
+        "cul1_food_science_knife_heat"
+      ],
+      "total_days": 105,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 61,
+          "3": 41,
+          "4": 3,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 25,
+          "worked_example": 22,
+          "lab_practice": 35,
+          "pitfalls_debug": 13,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 58.1,
+        "hands_on_pct": 66.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cul2_vietnamese_savory_heritage.v6.json",
+      "markdown_md": "cul2_vietnamese_savory_heritage.md",
+      "toc_md": "cul2_vietnamese_savory_heritage.toc.md",
+      "audit_md": "cul2_vietnamese_savory_heritage.audit.md"
+    },
+    {
+      "course_id": "cul3_vietnamese_noodles_cakes",
+      "title": "Khóa 3: Tinh Hoa Món Nước, Phở – Bún – Mì Đặc Sản, Bánh Dân Gian & Chè Truyền Thống Việt Nam",
+      "archetype": "engineering_diy",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "cul2_vietnamese_savory_heritage"
+      ],
+      "total_days": 75,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 17,
+          "3": 50,
+          "4": 8,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 15,
+          "worked_example": 14,
+          "lab_practice": 26,
+          "pitfalls_debug": 12,
+          "review": 4,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 22.7,
+        "hands_on_pct": 69.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cul3_vietnamese_noodles_cakes.v6.json",
+      "markdown_md": "cul3_vietnamese_noodles_cakes.md",
+      "toc_md": "cul3_vietnamese_noodles_cakes.toc.md",
+      "audit_md": "cul3_vietnamese_noodles_cakes.audit.md"
+    },
+    {
+      "course_id": "cul4_asian_culinary_mastery",
+      "title": "Khóa 4: Ẩm Thực Châu Á Chuyên Sâu — Nhật Bản, Trung Hoa, Hàn Quốc, Thái Lan & Cấu Trúc Gia Vị Ấn Độ",
+      "archetype": "engineering_diy",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "cul1_food_science_knife_heat"
+      ],
+      "total_days": 71,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 14,
+          "3": 43,
+          "4": 14,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 15,
+          "worked_example": 13,
+          "lab_practice": 25,
+          "pitfalls_debug": 11,
+          "review": 3,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 19.7,
+        "hands_on_pct": 69.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cul4_asian_culinary_mastery.v6.json",
+      "markdown_md": "cul4_asian_culinary_mastery.md",
+      "toc_md": "cul4_asian_culinary_mastery.toc.md",
+      "audit_md": "cul4_asian_culinary_mastery.audit.md"
+    },
+    {
+      "course_id": "cul5_western_artisan_patisserie",
+      "title": "Khóa 5: Ẩm Thực Âu – Địa Trung Hải, Sous-Vide, Bánh Mì Men Tự Nhiên Sourdough, Patisserie Pháp & Pha Chế Đặc Sản",
+      "archetype": "engineering_diy",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "cul1_food_science_knife_heat"
+      ],
+      "total_days": 29,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 3,
+          "3": 20,
+          "4": 6,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 5,
+          "lab_practice": 10,
+          "pitfalls_debug": 2,
+          "review": 2,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 10.3,
+        "hands_on_pct": 58.6
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cul5_western_artisan_patisserie.v6.json",
+      "markdown_md": "cul5_western_artisan_patisserie.md",
+      "toc_md": "cul5_western_artisan_patisserie.toc.md",
+      "audit_md": "cul5_western_artisan_patisserie.audit.md"
+    },
+    {
+      "course_id": "cul6_nutrition_menu_costing_capstone",
+      "title": "Khóa 6: Dinh Dưỡng Ẩm Thực, Meal-Prep Cấp Đông Khoa Học, Tính Giá Vốn Food Cost & Đại Đồ Án Tiệc 9 Món",
+      "archetype": "engineering_diy",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "cul1_food_science_knife_heat",
+        "cul2_vietnamese_savory_heritage",
+        "cul5_western_artisan_patisserie"
+      ],
+      "total_days": 16,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 4,
+          "3": 4,
+          "4": 6,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 2,
+          "worked_example": 2,
+          "lab_practice": 3,
+          "review": 1,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 25.0,
+        "hands_on_pct": 31.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "cul6_nutrition_menu_costing_capstone.v6.json",
+      "markdown_md": "cul6_nutrition_menu_costing_capstone.md",
+      "toc_md": "cul6_nutrition_menu_costing_capstone.toc.md",
+      "audit_md": "cul6_nutrition_menu_costing_capstone.audit.md"
+    }
+  ]
+}

@@ -1,0 +1,1166 @@
+{
+  "88": {
+    "title": "Giải quyết chỗ ở bị đặt quá số phòng",
+    "turns": [
+      [
+        "Hi. My itinerary says I'm staying here tonight, but I can't check in.",
+        "Chào anh. Lịch trình ghi tối nay tôi ở khách sạn này, nhưng tôi không nhận phòng được."
+      ],
+      [
+        "I'm sorry. We're overbooked. May I see your confirmation?",
+        "Tôi rất tiếc. Khách sạn đã nhận đặt quá số phòng. Chị cho tôi xem xác nhận đặt phòng nhé?"
+      ],
+      [
+        "Here it is. There's a discrepancy between the date on my booking and the one on your screen.",
+        "Đây ạ. Ngày trên đơn đặt phòng của tôi khác với ngày trên màn hình của anh."
+      ],
+      [
+        "You're right. I can arrange a room at our other hotel, or issue a refund.",
+        "Chị nói đúng. Tôi có thể đặt phòng ở cơ sở khác của chúng tôi hoặc hoàn tiền cho chị."
+      ],
+      [
+        "I'll take the room. Is there any compensation for the extra trip?",
+        "Tôi nhận phòng đó. Khách sạn có hỗ trợ gì cho việc phải di chuyển thêm không?"
+      ],
+      [
+        "We'll cover the taxi fare. I'll call the other hotel while you wait.",
+        "Chúng tôi sẽ thanh toán tiền taxi. Tôi gọi sang cơ sở kia trong lúc chị chờ nhé."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Itinerary",
+        "turn": 1
+      },
+      {
+        "word": "Overbooked",
+        "turn": 2
+      },
+      {
+        "word": "Discrepancy",
+        "turn": 3
+      },
+      {
+        "word": "Refund",
+        "turn": 4
+      },
+      {
+        "word": "Compensation",
+        "turn": 5
+      }
+    ],
+    "corrections": {
+      "Overbooked": [
+        "nhận nhiều đặt chỗ hơn số chỗ còn có",
+        "Trong tình huống khách sạn, overbooked nghĩa là số phòng đã nhận đặt vượt quá số phòng có thể giao cho khách."
+      ]
+    }
+  },
+  "89": {
+    "title": "Kể lại lúc tắt điện trong cơn mưa",
+    "turns": [
+      [
+        "What were you doing when the lights went out?",
+        "Cậu đang làm gì lúc mất điện?"
+      ],
+      [
+        "I was sipping tea by the fire. Outside, it was drizzling.",
+        "Mình đang nhâm nhi trà bên lò sưởi. Bên ngoài trời đang mưa phùn."
+      ],
+      [
+        "I remember the wind was howling. Was Grandpa awake?",
+        "Mình nhớ gió đang rít. Ông còn thức không?"
+      ],
+      [
+        "No, he was snoring. I was rummaging in a drawer for a candle.",
+        "Không, ông đang ngáy. Mình đang lục ngăn kéo tìm nến."
+      ],
+      [
+        "So that was you! I heard something clatter on the floor.",
+        "Ra là cậu! Mình nghe thấy cái gì đó rơi lạch cạch xuống sàn."
+      ],
+      [
+        "Yes, I dropped a spoon. I whispered so I wouldn't wake him.",
+        "Ừ, mình làm rơi chiếc thìa. Mình nói khẽ để khỏi đánh thức ông."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "sip",
+        "turn": 2,
+        "surface": "sipping"
+      },
+      {
+        "word": "drizzle",
+        "turn": 2,
+        "surface": "drizzling"
+      },
+      {
+        "word": "howl",
+        "turn": 3,
+        "surface": "howling"
+      },
+      {
+        "word": "snore",
+        "turn": 4,
+        "surface": "snoring"
+      },
+      {
+        "word": "rummage",
+        "turn": 4,
+        "surface": "rummaging"
+      },
+      {
+        "word": "clatter",
+        "turn": 5
+      },
+      {
+        "word": "whisper",
+        "turn": 6,
+        "surface": "whispered"
+      }
+    ]
+  },
+  "104": {
+    "title": "Tìm đúng người duyệt chiến dịch quảng cáo",
+    "turns": [
+      [
+        "I just joined the marketing department. Who signs off on a new campaign?",
+        "Tôi vừa vào phòng tiếp thị. Ai duyệt chiến dịch mới vậy?"
+      ],
+      [
+        "Your supervisor checks the draft first. Then our representative at headquarters sends it for approval.",
+        "Quản lý trực tiếp xem bản thảo trước. Sau đó đại diện của mình ở trụ sở chính gửi đi xin duyệt."
+      ],
+      [
+        "A colleague told me it had to go to the board of directors. Is that right?",
+        "Một đồng nghiệp nói phải trình hội đồng quản trị. Có đúng không?"
+      ],
+      [
+        "Only for a major change in the budget. An executive can approve a routine campaign.",
+        "Chỉ khi ngân sách có thay đổi lớn. Một lãnh đạo có thể duyệt chiến dịch thông thường."
+      ],
+      [
+        "Thanks. And who can help me find my supervisor's contact details?",
+        "Cảm ơn chị. Tôi hỏi ai để lấy thông tin liên hệ của quản lý được?"
+      ],
+      [
+        "Human resources has the staff directory. I'll send you the link.",
+        "Phòng nhân sự có danh bạ nhân viên. Tôi sẽ gửi anh đường dẫn."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Marketing",
+        "turn": 1
+      },
+      {
+        "word": "Department",
+        "turn": 1
+      },
+      {
+        "word": "Supervisor",
+        "turn": 2
+      },
+      {
+        "word": "Representative",
+        "turn": 2
+      },
+      {
+        "word": "Headquarters",
+        "turn": 2
+      },
+      {
+        "word": "Colleague",
+        "turn": 3
+      },
+      {
+        "word": "Board of Directors",
+        "turn": 3
+      },
+      {
+        "word": "Executive",
+        "turn": 4
+      },
+      {
+        "word": "Human Resources (HR)",
+        "turn": 6,
+        "surface": "Human resources"
+      }
+    ],
+    "corrections": {
+      "Executive": [
+        "lãnh đạo, nhân sự quản lý cấp cao",
+        "Executive ở đây là một người quản lý cấp cao. Từ này có thể chỉ nhiều chức vụ khác nhau trong công ty."
+      ]
+    }
+  },
+  "110": {
+    "title": "Gỡ điểm nghẽn trong cuộc họp tiến độ",
+    "turns": [
+      [
+        "Are we on track for Friday's milestone?",
+        "Chúng ta có đang đi đúng tiến độ để đạt mốc ngày thứ Sáu không?"
+      ],
+      [
+        "The design is ready, but testing is behind schedule. We only have one test device.",
+        "Thiết kế đã xong nhưng kiểm thử đang chậm tiến độ. Ta chỉ có một thiết bị thử."
+      ],
+      [
+        "So the device is the bottleneck. Do we have the bandwidth to run a second test station?",
+        "Vậy thiết bị là điểm nghẽn. Đội mình có đủ người và thời gian để vận hành thêm một trạm thử không?"
+      ],
+      [
+        "Yes, if we borrow a device. Our deliverable is a tested prototype, so another designer wouldn't solve this.",
+        "Có, nếu mượn được thiết bị. Sản phẩm cần bàn giao là mẫu đã kiểm thử nên thêm nhà thiết kế cũng không giải quyết được."
+      ],
+      [
+        "That's actionable. I'll ask the lab for a device before lunch. Which KPI should we watch?",
+        "Việc đó làm được ngay. Tôi sẽ hỏi mượn thiết bị của phòng thí nghiệm trước bữa trưa. Ta nên theo dõi chỉ số nào?"
+      ],
+      [
+        "Tests completed per day. If that rises tomorrow, we'll know the extra station is helping.",
+        "Số bài kiểm thử hoàn tất mỗi ngày. Nếu ngày mai con số tăng, ta sẽ biết trạm bổ sung có tác dụng."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "On track",
+        "turn": 1
+      },
+      {
+        "word": "Milestone",
+        "turn": 1
+      },
+      {
+        "word": "Behind schedule",
+        "turn": 2
+      },
+      {
+        "word": "Bottleneck",
+        "turn": 3
+      },
+      {
+        "word": "Bandwidth",
+        "turn": 3
+      },
+      {
+        "word": "Deliverable",
+        "turn": 4
+      },
+      {
+        "word": "Actionable",
+        "turn": 5
+      },
+      {
+        "word": "KPI (Key Performance Indicator)",
+        "turn": 5,
+        "surface": "KPI"
+      }
+    ]
+  },
+  "131": {
+    "title": "Gọi xác nhận khoản tiền còn thiếu sau email nhắc nợ",
+    "turns": [
+      [
+        "I'm calling about the outstanding balance on invoice 74. It was due last Friday.",
+        "Tôi gọi về khoản tiền còn thiếu trên hóa đơn số 74. Hạn thanh toán là thứ Sáu tuần trước."
+      ],
+      [
+        "We sent a remittance on Thursday. Is there a discrepancy in the amount?",
+        "Chúng tôi đã chuyển tiền hôm thứ Năm. Số tiền có chênh lệch không?"
+      ],
+      [
+        "Yes. The transfer covered the goods, but the delivery charge is still overdue.",
+        "Có. Số tiền đã chuyển đủ cho hàng hóa, còn phí giao hàng vẫn đang quá hạn."
+      ],
+      [
+        "That was an oversight on our part. Could you send me the page that lists the charge?",
+        "Đó là sơ suất của chúng tôi. Chị gửi tôi trang có ghi khoản phí đó được không?"
+      ],
+      [
+        "Of course. When do you expect to settle the balance?",
+        "Được chứ. Anh dự kiến khi nào thanh toán nốt?"
+      ],
+      [
+        "This afternoon. I'm sorry for the inconvenience, and I'll email you the receipt.",
+        "Chiều nay. Xin lỗi vì sự bất tiện này. Tôi sẽ gửi biên nhận qua email."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "outstanding",
+        "turn": 1
+      },
+      {
+        "word": "remittance",
+        "turn": 2
+      },
+      {
+        "word": "discrepancy",
+        "turn": 2
+      },
+      {
+        "word": "overdue",
+        "turn": 3
+      },
+      {
+        "word": "oversight",
+        "turn": 4
+      },
+      {
+        "word": "settle",
+        "turn": 5
+      },
+      {
+        "word": "inconvenience",
+        "turn": 6
+      }
+    ]
+  },
+  "137": {
+    "title": "Cùng chọn một cách thử ý tưởng tại thư viện",
+    "turns": [
+      [
+        "Could you facilitate a short session to brainstorm ways to shorten the library queue?",
+        "Chị điều phối một buổi ngắn để cả nhóm nghĩ cách rút ngắn hàng chờ ở thư viện được không?"
+      ],
+      [
+        "Sure. Let's hear an idea from each person before we look for consensus.",
+        "Được. Hãy nghe mỗi người một ý tưởng trước khi tìm phương án đồng thuận."
+      ],
+      [
+        "I'd advocate trying a returns box. We could leverage the empty space by the door.",
+        "Tôi ủng hộ thử đặt một thùng trả sách. Ta có thể tận dụng khoảng trống cạnh cửa."
+      ],
+      [
+        "My only objection is that it might block the exit. Would a smaller box be feasible?",
+        "Tôi chỉ lo thùng sẽ chắn lối ra. Liệu đặt một thùng nhỏ hơn có khả thi không?"
+      ],
+      [
+        "Yes. Let's test one beside the desk for a week and count how many people use it.",
+        "Được. Ta thử đặt một thùng cạnh bàn thủ thư trong một tuần và đếm số người sử dụng."
+      ],
+      [
+        "That's a compelling reason to try it there. I'll draw up the trial schedule.",
+        "Đó là lý do thuyết phục để thử ở vị trí ấy. Tôi sẽ lập lịch thử."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "facilitate",
+        "turn": 1
+      },
+      {
+        "word": "brainstorm",
+        "turn": 1
+      },
+      {
+        "word": "consensus",
+        "turn": 2
+      },
+      {
+        "word": "advocate",
+        "turn": 3
+      },
+      {
+        "word": "leverage",
+        "turn": 3
+      },
+      {
+        "word": "objection",
+        "turn": 4
+      },
+      {
+        "word": "feasible",
+        "turn": 4
+      },
+      {
+        "word": "compelling",
+        "turn": 6
+      }
+    ],
+    "corrections": {
+      "leverage": [
+        "tận dụng một lợi thế hoặc nguồn lực",
+        "Là động từ trong cuộc họp này. Nhóm đề xuất tận dụng khoảng trống sẵn có để đặt thùng trả sách."
+      ]
+    }
+  },
+  "160": {
+    "title": "Thương lượng phạm vi của một dự án thử",
+    "turns": [
+      [
+        "Before we pitch the pilot, can we agree on a walk-away point?",
+        "Trước khi thuyết trình đề xuất thử nghiệm, mình thống nhất giới hạn mà dưới đó sẽ rút lui nhé?"
+      ],
+      [
+        "Eight weeks of support. Any less and we can't test the value proposition with real customers.",
+        "Tám tuần hỗ trợ. Ít hơn thì ta không thể kiểm nghiệm lợi ích sản phẩm mang lại với khách hàng thật."
+      ],
+      [
+        "The buyer only wants six weeks. What concession could break the deadlock?",
+        "Bên mua chỉ muốn sáu tuần. Ta có thể nhượng bộ điều gì để tháo gỡ bế tắc?"
+      ],
+      [
+        "We could facilitate the training ourselves. That cuts their costs without shortening the pilot.",
+        "Chúng ta có thể tự điều phối tập huấn. Như vậy chi phí của họ giảm mà thời gian thử nghiệm vẫn đủ."
+      ],
+      [
+        "Do we have consensus on that offer?",
+        "Mọi người đã thống nhất với đề nghị đó chưa?"
+      ],
+      [
+        "Yes. Let's put the training dates in writing before we try to seal the deal.",
+        "Rồi. Mình ghi rõ lịch tập huấn rồi hẵng chốt thỏa thuận."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "pitch",
+        "turn": 1
+      },
+      {
+        "word": "walk-away point",
+        "turn": 1
+      },
+      {
+        "word": "value proposition",
+        "turn": 2
+      },
+      {
+        "word": "concession",
+        "turn": 3
+      },
+      {
+        "word": "deadlock",
+        "turn": 3
+      },
+      {
+        "word": "facilitate",
+        "turn": 4
+      },
+      {
+        "word": "consensus",
+        "turn": 5
+      },
+      {
+        "word": "seal the deal",
+        "turn": 6
+      }
+    ]
+  },
+  "169": {
+    "title": "Đặt câu hỏi sau bài thuyết trình về chuyển đổi số",
+    "turns": [
+      [
+        "Your talk called the new booking tool a paradigm shift. What actually changed for staff?",
+        "Trong bài thuyết trình, chị gọi công cụ đặt lịch mới là sự thay đổi căn bản. Công việc của nhân viên thực tế thay đổi ra sao?"
+      ],
+      [
+        "They used to enter appointments twice because our legacy system couldn't share records.",
+        "Trước đây họ phải nhập lịch hẹn hai lần vì hệ thống cũ không chia sẻ được hồ sơ."
+      ],
+      [
+        "So interoperability mattered more than a new interface?",
+        "Vậy khả năng liên thông quan trọng hơn giao diện mới?"
+      ],
+      [
+        "Exactly. We could finally streamline check-in. Now one entry updates both calendars.",
+        "Đúng vậy. Cuối cùng chúng tôi đã đơn giản hóa được khâu tiếp nhận. Giờ chỉ cần nhập một lần để cập nhật cả hai lịch."
+      ],
+      [
+        "How will you assess scalability before the other clinics adopt it?",
+        "Chị sẽ đánh giá khả năng mở rộng thế nào trước khi các phòng khám khác áp dụng?"
+      ],
+      [
+        "We'll test it with twice the usual traffic. That gives us a data-driven basis for the decision.",
+        "Chúng tôi sẽ thử với lưu lượng gấp đôi thường lệ. Nhờ vậy quyết định sẽ có cơ sở dữ liệu thực tế."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "paradigm shift",
+        "turn": 1
+      },
+      {
+        "word": "legacy system",
+        "turn": 2
+      },
+      {
+        "word": "interoperability",
+        "turn": 3
+      },
+      {
+        "word": "streamline",
+        "turn": 4
+      },
+      {
+        "word": "scalability",
+        "turn": 5
+      },
+      {
+        "word": "data-driven",
+        "turn": 6
+      }
+    ]
+  },
+  "178": {
+    "title": "Sửa dàn ý cho bài luận về giờ mở cửa thư viện",
+    "turns": [
+      [
+        "Your outline lists the survey results, but where is your thesis statement?",
+        "Dàn ý của em có kết quả khảo sát, nhưng câu nêu luận đề ở đâu?"
+      ],
+      [
+        "I want to argue that the library should stay open later on two nights a week.",
+        "Em muốn lập luận rằng thư viện nên mở cửa muộn hơn hai tối mỗi tuần."
+      ],
+      [
+        "Good. How will you substantiate the claim that students need those extra hours?",
+        "Tốt. Em dùng bằng chứng gì để chứng minh sinh viên cần thêm những giờ đó?"
+      ],
+      [
+        "I'll use evening attendance figures. The main counterargument is the extra staffing cost.",
+        "Em sẽ dùng số liệu người đến vào buổi tối. Ý kiến phản bác chính là chi phí nhân sự tăng thêm."
+      ],
+      [
+        "You don't have to refute every concern. Could you narrow the proposal to a trial?",
+        "Em không nhất thiết phải bác bỏ mọi lo ngại. Em có thể thu hẹp đề xuất thành một đợt thử không?"
+      ],
+      [
+        "Yes. That should improve the coherence of the essay: the evidence and conclusion will support the same trial.",
+        "Được ạ. Như vậy bài luận sẽ mạch lạc hơn vì bằng chứng và kết luận đều hướng đến cùng một đợt thử."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "outline",
+        "turn": 1
+      },
+      {
+        "word": "thesis statement",
+        "turn": 1
+      },
+      {
+        "word": "argue",
+        "turn": 2
+      },
+      {
+        "word": "substantiate",
+        "turn": 3
+      },
+      {
+        "word": "counterargument",
+        "turn": 4
+      },
+      {
+        "word": "refute",
+        "turn": 5
+      },
+      {
+        "word": "coherence",
+        "turn": 6
+      }
+    ]
+  },
+  "189": {
+    "title": "Phân biệt thuật ngữ giải quyết tranh chấp khi dịch",
+    "turns": [
+      [
+        "The glossary lists mediation and arbitration together. Can we use the same translation for both?",
+        "Bảng thuật ngữ đặt hòa giải và trọng tài cạnh nhau. Mình dùng một bản dịch cho cả hai được không?"
+      ],
+      [
+        "I'd keep them separate. A mediator helps people reach an agreement. An arbitrator makes a decision.",
+        "Tôi sẽ dịch riêng. Hòa giải viên giúp các bên đạt thỏa thuận. Trọng tài viên đưa ra quyết định."
+      ],
+      [
+        "That makes sense. The next heading is confidentiality. Does the example mention what stays private?",
+        "Hợp lý. Tiêu đề tiếp theo là bảo mật. Ví dụ có nêu rõ thông tin nào phải giữ kín không?"
+      ],
+      [
+        "Yes, the draft designs. But the sentence about a breach doesn't say which promise was broken.",
+        "Có, đó là các bản thiết kế nháp. Nhưng câu nói về vi phạm chưa chỉ ra cam kết nào bị vi phạm."
+      ],
+      [
+        "I'll flag it for the author. What about termination in the final paragraph?",
+        "Tôi sẽ đánh dấu để hỏi tác giả. Còn từ chỉ việc chấm dứt ở đoạn cuối thì sao?"
+      ],
+      [
+        "Use the same term as in the heading, so readers can find the paragraph again.",
+        "Dùng cùng thuật ngữ với tiêu đề để người đọc có thể tìm lại đoạn đó."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Mediation",
+        "turn": 1
+      },
+      {
+        "word": "Arbitration",
+        "turn": 1
+      },
+      {
+        "word": "Confidentiality",
+        "turn": 3
+      },
+      {
+        "word": "Breach",
+        "turn": 4
+      },
+      {
+        "word": "Termination",
+        "turn": 5
+      }
+    ],
+    "corrections": {
+      "Indemnification": [
+        "việc bồi hoàn tổn thất hoặc thiệt hại",
+        "Trong từ vựng hợp đồng, indemnification nói đến việc một bên bồi hoàn tổn thất thuộc phạm vi cam kết."
+      ]
+    },
+    "source": "https://www.law.cornell.edu/wex/indemnity"
+  },
+  "199": {
+    "title": "Chuẩn bị lượt đáp trong tranh biện nghị viện",
+    "turns": [
+      [
+        "What's the motion for tonight's practice debate?",
+        "Kiến nghị cho buổi tranh biện tối nay là gì?"
+      ],
+      [
+        "That the city should fund night buses. We're the opposition, so listen closely to the government's model.",
+        "Thành phố nên tài trợ xe buýt đêm. Mình ở phe phản đối, nên hãy nghe kỹ phương án của phe ủng hộ."
+      ],
+      [
+        "If they say the service will pay for itself, can I offer a point of information about ticket sales?",
+        "Nếu họ nói dịch vụ sẽ tự trang trải, tôi có thể xin chất vấn ngắn về doanh thu bán vé không?"
+      ],
+      [
+        "Yes. Ask for the figures. Save your longer rebuttal for your own speech.",
+        "Được. Hãy hỏi số liệu và dành phần phản bác dài hơn cho bài nói của mình."
+      ],
+      [
+        "Then our main clash is whether fares can cover the late shifts. Is that clear enough for the adjudicator?",
+        "Vậy điểm tranh cãi chính là liệu tiền vé có đủ trả ca đêm không. Như vậy đã rõ với giám khảo chưa?"
+      ],
+      [
+        "It is. Our whip can sum up how each side dealt with that question.",
+        "Rõ rồi. Người nói tổng kết của phe mình có thể tóm lại cách mỗi bên xử lý câu hỏi đó."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Motion",
+        "turn": 1
+      },
+      {
+        "word": "Opposition",
+        "turn": 2
+      },
+      {
+        "word": "Government",
+        "turn": 2
+      },
+      {
+        "word": "Model",
+        "turn": 2
+      },
+      {
+        "word": "Point of Information (POI)",
+        "turn": 3,
+        "surface": "point of information"
+      },
+      {
+        "word": "Rebuttal",
+        "turn": 4
+      },
+      {
+        "word": "Clash",
+        "turn": 5
+      },
+      {
+        "word": "Adjudicator",
+        "turn": 5
+      },
+      {
+        "word": "Whip",
+        "turn": 6
+      }
+    ],
+    "corrections": {
+      "Point of Information (POI)": [
+        "câu hỏi hoặc ý kiến ngắn xin nêu trong lúc đối phương phát biểu",
+        "Người nói phe đối diện xin nêu một point of information trong bài phát biểu của đối thủ. Người đang phát biểu có thể nhận hoặc từ chối."
+      ],
+      "Whip": [
+        "diễn giả tổng kết lập luận cho phe mình",
+        "Trong thể thức tranh biện đang học, người giữ vai trò whip tổng hợp những điểm tranh chấp chính và giải thích vì sao phe mình thuyết phục hơn."
+      ]
+    },
+    "source": "https://www.worlddebating.org/wudc-manual"
+  },
+  "201": {
+    "title": "Bảo vệ đề xuất chương trình cốc dùng lại",
+    "turns": [
+      [
+        "Our motion calls for reusable cups at campus events. What's the strongest objection to that stance?",
+        "Kiến nghị của mình đề xuất dùng cốc tái sử dụng tại các sự kiện trong trường. Phản đối mạnh nhất đối với lập trường đó là gì?"
+      ],
+      [
+        "The caterer is a stakeholder too. They say washing that many cups isn't feasible with one sink.",
+        "Đơn vị cung cấp đồ ăn cũng là một bên liên quan. Họ cho rằng chỉ có một bồn rửa thì không thể rửa nổi số cốc đó."
+      ],
+      [
+        "That's fair. What would make implementation easier?",
+        "Điểm đó hợp lý. Làm sao để việc triển khai dễ hơn?"
+      ],
+      [
+        "Start with one small event. We can mitigate delays by collecting used cups at two tables.",
+        "Bắt đầu bằng một sự kiện nhỏ. Ta có thể giảm tình trạng chậm trễ bằng cách thu cốc đã dùng tại hai bàn."
+      ],
+      [
+        "So our rebuttal should show the trial is viable, rather than promise instant results?",
+        "Vậy phần phản bác cần cho thấy đợt thử có thể thực hiện được, thay vì hứa có kết quả ngay?"
+      ],
+      [
+        "Exactly. Count the cups we reuse and the staff time we need. That gives our sustainability argument some evidence.",
+        "Đúng. Hãy đếm số cốc được dùng lại và ghi thời gian làm việc của nhân viên. Đó sẽ là bằng chứng cho lập luận về tính bền vững."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Motion",
+        "turn": 1
+      },
+      {
+        "word": "Stance",
+        "turn": 1
+      },
+      {
+        "word": "Stakeholder",
+        "turn": 2
+      },
+      {
+        "word": "Feasible",
+        "turn": 2
+      },
+      {
+        "word": "Implementation",
+        "turn": 3
+      },
+      {
+        "word": "Mitigate",
+        "turn": 4
+      },
+      {
+        "word": "Rebuttal",
+        "turn": 5
+      },
+      {
+        "word": "Viable",
+        "turn": 5
+      },
+      {
+        "word": "Sustainability",
+        "turn": 6
+      }
+    ],
+    "corrections": {
+      "Stakeholder": [
+        "một bên liên quan",
+        "Trong dự án cốc tái sử dụng, nhà cung cấp dịch vụ ăn uống là một bên chịu ảnh hưởng bởi cách triển khai."
+      ]
+    }
+  },
+  "207": {
+    "title": "Trao đổi về một nhận xét bình duyệt",
+    "turns": [
+      [
+        "Your critique calls the result plausible but questions its validity. Can you give me an example?",
+        "Bài nhận xét của chị cho rằng kết quả có vẻ hợp lý nhưng đặt câu hỏi về tính xác đáng. Chị có thể cho tôi ví dụ không?"
+      ],
+      [
+        "The authors assume everyone finished the survey. That's a flaw in the premise.",
+        "Các tác giả giả định mọi người đều hoàn thành khảo sát. Tiền đề đó có vấn đề."
+      ],
+      [
+        "Could the authors substantiate the claim by reporting how many people dropped out?",
+        "Tác giả có thể củng cố nhận định bằng cách báo số người bỏ dở không?"
+      ],
+      [
+        "Yes. That omission matters more than the ambiguous wording in the conclusion.",
+        "Có. Việc bỏ sót thông tin đó đáng kể hơn cách diễn đạt mơ hồ ở kết luận."
+      ],
+      [
+        "I'll ask for the missing counts. Is there anything a rigorous follow-up should check?",
+        "Tôi sẽ yêu cầu bổ sung số lượng còn thiếu. Có điều gì một nghiên cứu tiếp theo được thiết kế chặt chẽ cần kiểm tra không?"
+      ],
+      [
+        "Whether the people who left differed from those who stayed. That would make the response much more useful.",
+        "Nên kiểm tra người bỏ dở có khác với người hoàn thành hay không. Như vậy phản hồi sẽ hữu ích hơn nhiều."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "critique",
+        "turn": 1
+      },
+      {
+        "word": "plausible",
+        "turn": 1
+      },
+      {
+        "word": "validity",
+        "turn": 1
+      },
+      {
+        "word": "flaw",
+        "turn": 2
+      },
+      {
+        "word": "premise",
+        "turn": 2
+      },
+      {
+        "word": "substantiate",
+        "turn": 3
+      },
+      {
+        "word": "omission",
+        "turn": 4
+      },
+      {
+        "word": "ambiguous",
+        "turn": 4
+      },
+      {
+        "word": "rigorous",
+        "turn": 5
+      }
+    ]
+  },
+  "212": {
+    "title": "Đối chiếu hai bộ số liệu trước khi viết báo cáo",
+    "turns": [
+      [
+        "I tried to aggregate the weekly counts, but there's a discrepancy between the report and the register.",
+        "Tôi thử cộng gộp số liệu theo tuần nhưng có chênh lệch giữa báo cáo và sổ ghi."
+      ],
+      [
+        "Can we reconcile them before we publish? Which week looks anomalous?",
+        "Ta đối chiếu cho khớp trước khi công bố được không? Tuần nào có vẻ bất thường?"
+      ],
+      [
+        "Week four. The register records visits, while the report counts individual visitors.",
+        "Tuần thứ tư. Sổ ghi đếm lượt đến, còn báo cáo đếm từng người."
+      ],
+      [
+        "Let's triangulate the findings with interviews and ticket records. Those may corroborate your explanation.",
+        "Hãy đối chiếu kết quả với phỏng vấn và sổ vé. Những nguồn đó có thể củng cố cách giải thích của anh."
+      ],
+      [
+        "If they do, we can synthesize the evidence without treating visits and visitors as the same thing.",
+        "Nếu khớp, mình có thể tổng hợp bằng chứng mà vẫn phân biệt lượt đến và số người."
+      ],
+      [
+        "Agreed. Put that distinction in the summary as well as in the table notes.",
+        "Đồng ý. Nhớ nêu rõ sự khác biệt đó cả ở phần tóm tắt lẫn chú thích bảng."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "aggregate",
+        "turn": 1
+      },
+      {
+        "word": "discrepancy",
+        "turn": 1
+      },
+      {
+        "word": "reconcile",
+        "turn": 2
+      },
+      {
+        "word": "anomalous",
+        "turn": 2
+      },
+      {
+        "word": "triangulate",
+        "turn": 4
+      },
+      {
+        "word": "corroborate",
+        "turn": 4
+      },
+      {
+        "word": "synthesize",
+        "turn": 5
+      }
+    ],
+    "corrections": {
+      "triangulate": [
+        "đối chiếu bằng chứng từ nhiều nguồn hoặc phương pháp",
+        "Trong nghiên cứu, từ này chỉ việc xem xét cùng một vấn đề theo nhiều nguồn hoặc cách tiếp cận. Số nguồn phụ thuộc vào thiết kế nghiên cứu."
+      ]
+    },
+    "quiz_edits": [
+      {
+        "group": "vocab",
+        "original": "When researchers use three or more different sources to cross-verify their findings, they ________ the data.",
+        "question": "When researchers cross-check their findings using different sources or methods, they ________ the data.",
+        "explanation": "Triangulate means to examine a finding from more than one perspective. Interview accounts and survey responses, for example, can help check the same finding."
+      },
+      {
+        "group": "pattern",
+        "original": "\"A closer look at the divergence ________ Metric A and Metric B reveals that the gap is widening.\"",
+        "question": "\"A closer look at the divergence ________ Metric A and Metric B reveals that the gap is widening.\"",
+        "explanation": "Between links the distinct metrics A and B. It can also link more than two named parties or items when their individual relationships matter."
+      }
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117321/"
+  },
+  "223": {
+    "title": "Chọn thành ngữ cho bài phê bình sách",
+    "turns": [
+      [
+        "You call the hero's impatience his Achilles' heel. Which scene shows that weakness?",
+        "Em gọi sự nóng vội là gót chân Achilles của nhân vật chính. Cảnh nào thể hiện điểm yếu ấy?"
+      ],
+      [
+        "He opens a sealed letter without asking. It opens a Pandora's box of family secrets.",
+        "Anh ấy tự ý mở một lá thư đã niêm phong. Việc đó khơi ra hàng loạt bí mật gia đình đầy rắc rối."
+      ],
+      [
+        "Good example. Why does the family then make his sister a scapegoat?",
+        "Ví dụ hay. Vì sao gia đình lại biến em gái anh ấy thành người chịu tội thay?"
+      ],
+      [
+        "They think she left the letter on the table. She didn't even know it existed.",
+        "Họ tưởng cô ấy để bức thư trên bàn. Cô ấy thậm chí còn chẳng biết có lá thư."
+      ],
+      [
+        "Then don't describe her complaint as sour grapes. She has a real reason to object.",
+        "Vậy đừng gọi lời phàn nàn của cô ấy là kiểu chê bai vì không có được thứ mình muốn. Cô ấy thực sự có lý do để phản đối."
+      ],
+      [
+        "You're right. I'll keep the first two images and explain why blaming her is unfair.",
+        "Đúng ạ. Em sẽ giữ hai hình ảnh đầu và giải thích vì sao đổ lỗi cho cô ấy là bất công."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Achilles' heel",
+        "turn": 1
+      },
+      {
+        "word": "Pandora's box",
+        "turn": 2
+      },
+      {
+        "word": "scapegoat",
+        "turn": 3
+      },
+      {
+        "word": "sour grapes",
+        "turn": 5
+      }
+    ],
+    "corrections": {
+      "sour grapes": [
+        "thái độ chê thứ mình không đạt được",
+        "Người nói cho rằng đối phương chê một điều vì không có được điều ấy. Thành ngữ dùng ở dạng số nhiều."
+      ]
+    }
+  },
+  "226": {
+    "title": "Hiểu lời góp ý nhẹ nhàng của đồng nghiệp",
+    "turns": [
+      [
+        "When Ben called the delay “rather inconvenient,” was he only a little annoyed?",
+        "Khi Ben nói việc chậm trễ “hơi bất tiện”, có phải anh ấy chỉ khó chịu một chút không?"
+      ],
+      [
+        "I think that was an understatement. The client had already left. The subtext was that we'd missed our chance.",
+        "Tôi nghĩ đó là cách nói giảm. Khách hàng đã về rồi. Ý ngầm là mình đã lỡ cơ hội."
+      ],
+      [
+        "So the criticism was implicit. What's a tactful way to respond?",
+        "Vậy lời phê bình không được nói thẳng. Nên đáp thế nào cho tế nhị?"
+      ],
+      [
+        "Acknowledge the delay and offer a new date. Keep it diplomatic.",
+        "Hãy thừa nhận việc chậm trễ rồi đề nghị một ngày khác. Trả lời sao cho khéo léo nhé."
+      ],
+      [
+        "Would “We'll see what we can do” sound too ambiguous?",
+        "Câu “Chúng tôi sẽ xem có thể làm gì” có nghe quá mơ hồ không?"
+      ],
+      [
+        "Yes. A specific date would be clearer, and Ben could pass it on to the client.",
+        "Có. Một ngày cụ thể sẽ rõ hơn, và Ben có thể báo lại cho khách hàng."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "rather",
+        "turn": 1
+      },
+      {
+        "word": "understatement",
+        "turn": 2
+      },
+      {
+        "word": "subtext",
+        "turn": 2
+      },
+      {
+        "word": "implicit",
+        "turn": 3
+      },
+      {
+        "word": "tactful",
+        "turn": 3
+      },
+      {
+        "word": "diplomatic",
+        "turn": 4
+      },
+      {
+        "word": "ambiguous",
+        "turn": 5
+      }
+    ]
+  },
+  "234": {
+    "title": "Chọn từ khi giới thiệu bài hát trên radio",
+    "turns": [
+      [
+        "What's the vibe of the song you're introducing tonight?",
+        "Bài hát bạn giới thiệu tối nay có không khí thế nào?"
+      ],
+      [
+        "The melody sounds cheerful, but there's a little melancholy in the singer's voice.",
+        "Giai điệu nghe vui, nhưng giọng hát lại phảng phất nỗi u buồn."
+      ],
+      [
+        "That chorus has been living rent-free in my head all week. Is the story about jealousy?",
+        "Điệp khúc ấy cứ quanh quẩn trong đầu mình suốt tuần. Câu chuyện có nói về sự ghen tuông không?"
+      ],
+      [
+        "Yes. The green-eyed monster turns up just as the two friends start trusting each other.",
+        "Có. Lòng ghen xuất hiện đúng lúc hai người bạn bắt đầu tin tưởng nhau."
+      ],
+      [
+        "I'll open with that contrast to break the ice, then let the audience hear the chorus.",
+        "Mình sẽ mở bằng sự tương phản đó để tạo không khí thân mật, rồi cho thính giả nghe điệp khúc."
+      ],
+      [
+        "Good idea. Give them the feeling of the song without giving away the ending.",
+        "Ý hay đấy. Gợi cho họ cảm xúc của bài hát mà vẫn giữ bất ngờ ở đoạn cuối."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "Vibe",
+        "turn": 1
+      },
+      {
+        "word": "Melancholy",
+        "turn": 2
+      },
+      {
+        "word": "Rent-free",
+        "turn": 3
+      },
+      {
+        "word": "Green-eyed monster",
+        "turn": 4
+      },
+      {
+        "word": "Break the ice",
+        "turn": 5
+      }
+    ],
+    "corrections": {
+      "Rent-free": [
+        "không mất tiền thuê; trong “live rent-free in someone's head” là cứ quanh quẩn trong tâm trí",
+        "Trong câu về điệp khúc, cả cụm diễn tả việc cứ nghĩ tới điều gì. Riêng rent-free diễn tả việc không phải trả tiền thuê."
+      ]
+    }
+  },
+  "252": {
+    "title": "Tập bảo vệ dự án trước hội đồng giả định",
+    "turns": [
+      [
+        "I'll chair the mock panel. You have two minutes to defend the feasibility of your pilot.",
+        "Tôi sẽ chủ trì hội đồng giả định. Bạn có hai phút để bảo vệ tính khả thi của dự án thử nghiệm."
+      ],
+      [
+        "Our methodology is to test in two branches for a month and compare waiting times.",
+        "Phương pháp của chúng tôi là thử tại hai chi nhánh trong một tháng rồi so sánh thời gian chờ."
+      ],
+      [
+        "Can you address the discrepancy between the staffing figures in your slides and in the appendix?",
+        "Bạn giải thích được chênh lệch giữa số liệu nhân sự trên trang trình chiếu và trong phụ lục không?"
+      ],
+      [
+        "Yes. The appendix includes weekend staff. I'll separate the two groups so the costs are clear.",
+        "Được. Phụ lục bao gồm cả nhân viên cuối tuần. Tôi sẽ tách hai nhóm để chi phí rõ ràng hơn."
+      ],
+      [
+        "Could you elaborate on long-term viability if the trial needs more staff than expected?",
+        "Bạn có thể nói rõ hơn về khả năng duy trì lâu dài nếu đợt thử cần nhiều nhân lực hơn dự kiến không?"
+      ],
+      [
+        "We can pivot to a shorter evening service. I'd test that option before asking for more funding.",
+        "Chúng tôi có thể chuyển sang phương án phục vụ buổi tối trong khung giờ ngắn hơn. Tôi sẽ thử hướng đó trước khi xin thêm kinh phí."
+      ]
+    ],
+    "targets": [
+      {
+        "word": "mock panel",
+        "turn": 1
+      },
+      {
+        "word": "defend",
+        "turn": 1
+      },
+      {
+        "word": "feasibility",
+        "turn": 1
+      },
+      {
+        "word": "methodology",
+        "turn": 2
+      },
+      {
+        "word": "address",
+        "turn": 3
+      },
+      {
+        "word": "discrepancy",
+        "turn": 3
+      },
+      {
+        "word": "elaborate",
+        "turn": 5
+      },
+      {
+        "word": "viability",
+        "turn": 5
+      },
+      {
+        "word": "pivot",
+        "turn": 6
+      }
+    ],
+    "corrections": {
+      "mock panel": [
+        "hội đồng giả định để luyện tập",
+        "Mock ở đây chỉ buổi mô phỏng. Người học luyện trình bày và trả lời câu hỏi trước hội đồng giả định."
+      ]
+    }
+  }
+}

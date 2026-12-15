@@ -1,0 +1,267 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a06_stem_toy_maker_v6",
+  "academy_title": "Học Viện Thiết Kế & Chế Tạo Đồ Chơi Trí Tuệ, Cơ Khí Automata & STEM Điện Tử (0–25 Tuổi)",
+  "archetype": "engineering_diy",
+  "legacy_sources": [
+    "roadmap_Tao_do_choi_0-25_tuoi.md (365d)"
+  ],
+  "rationale": "Nâng cấp và khử sạch toàn bộ lỗi chồng lấn độ tuổi, lỗi lặp lại 6 lần cùng một bài xe phản lực/tay thủy lực và trích dẫn PDF ảo của `roadmap_Tao_do_choi_0-25_tuoi.md` thành Học viện Chế tác Đồ chơi & STEM 5 Khóa học phân tách ranh giới độ tuổi chuẩn mực (`0-3`, `3-6`, `6-10`, `10-14`, `14-25` tuổi): từ quy tắc chống hóc `31.7mm` & học cụ Montessori không độc, tiến lên toán trực quan & đường đua bi mô-đun, nghệ thuật cơ khí `Automata` & vật lý thủy lực/quang học, thiết kế `CAD 3D` tham số & robot `ESP32` không dây, đến toán cân bằng `Boardgame` chiến thuật, điêu khắc động học để bàn và Đại Đồ Án `Phygital Boardgame`.",
+  "latest_trends": [
+    "Kiểm soát rủi ro cơ–điện–hóa thực nghiệm: Ống đo chống hóc 31.7mm, cọc vòng gập đàn hồi, nam châm bọc âm vĩnh viễn, cấm pin cúc áo & sáp ong thực phẩm",
+    "Cơ khí chính xác & Điêu khắc động Automata: Biên dạng cam Dwell/Snail, 4 khâu Grashof, chân bước Theo Jansen, hộp số hành tinh, Geneva & cơ cấu đàn hồi nguyên khối",
+    "Kỹ nghệ Maker số hóa lai đa vật liệu: CAD 3D tham số (in 3D PLA hoặc cắt gỗ Balsa/Plywood thay thế), dung sai ngàm Snap-Fit, firmware FSM không chặn & ESP-NOW",
+    "Game Theory & Phygital Tabletop: Toán xác suất siêu bội Deck-Building, bàn cờ gấp 4 phẳng gáy vải, đối thủ đơn Automa & Tháp quản trò NFC không màn hình"
+  ],
+  "hardware_or_legal_notes": [
+    "Tách biệt rõ người gia công (người lớn/thanh thiếu niên đeo đầy đủ kính bảo hộ, khẩu trang PPE) và độ tuổi người chơi; trẻ nhỏ luôn cần người lớn kiểm tra đồ chơi & giám sát trực tiếp.",
+    "Đồ chơi tự làm tại nhà chỉ đối chiếu các ngưỡng kích thước tham khảo an toàn cơ học, KHÔNG thay thế chứng nhận kiểm định phòng thí nghiệm độc lập thương mại."
+  ],
+  "total_courses": 5,
+  "total_days": 328,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "stem_toys_complete_328d",
+    "title": "Học Viện Thiết Kế & Chế Tạo Đồ Chơi Trí Tuệ, Cơ Khí Automata & STEM Điện Tử (0–25 Tuổi)",
+    "total_days": 328,
+    "chapters": 10,
+    "modules": 5,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 22,
+        "2": 111,
+        "3": 154,
+        "4": 41,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 51,
+        "worked_example": 50,
+        "lab_practice": 88,
+        "pitfalls_debug": 49,
+        "review": 14,
+        "capstone": 76
+      },
+      "beginner_l1_l2_pct": 40.5,
+      "hands_on_pct": 57.0
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "stem_toys_complete_328d.v6.json",
+    "markdown_md": "stem_toys_complete_328d.md",
+    "toc_md": "stem_toys_complete_328d.toc.md",
+    "audit_md": "stem_toys_complete_328d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "toy1_safety_materials_early_0_3",
+      "title": "Khóa 1: Vật Liệu Không Độc, Kiểm Tra Chống Hóc & Chế Tạo Học Cụ Giác Quan Montessori (0-3 tuổi)",
+      "archetype": "engineering_diy",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 13,
+          "2": 34,
+          "3": 17,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 10,
+          "lab_practice": 18,
+          "pitfalls_debug": 11,
+          "review": 3,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 73.4,
+        "hands_on_pct": 60.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "toy1_safety_materials_early_0_3.v6.json",
+      "markdown_md": "toy1_safety_materials_early_0_3.md",
+      "toc_md": "toy1_safety_materials_early_0_3.toc.md",
+      "audit_md": "toy1_safety_materials_early_0_3.audit.md"
+    },
+    {
+      "course_id": "toy2_montessori_logic_puzzles_3_6",
+      "title": "Khóa 2: Giáo Cụ Toán Trực Quan, Mê Cung Không Gian, Kỹ Năng Sống & Đường Đua Bi Mô-Đun (3-6 tuổi)",
+      "archetype": "engineering_diy",
+      "category": "core",
+      "prerequisites_courses": [
+        "toy1_safety_materials_early_0_3"
+      ],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 8,
+          "2": 34,
+          "3": 22,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 11,
+          "lab_practice": 17,
+          "pitfalls_debug": 11,
+          "review": 3,
+          "capstone": 12
+        },
+        "beginner_l1_l2_pct": 65.6,
+        "hands_on_pct": 60.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "toy2_montessori_logic_puzzles_3_6.v6.json",
+      "markdown_md": "toy2_montessori_logic_puzzles_3_6.md",
+      "toc_md": "toy2_montessori_logic_puzzles_3_6.toc.md",
+      "audit_md": "toy2_montessori_logic_puzzles_3_6.audit.md"
+    },
+    {
+      "course_id": "toy3_automata_physics_optics_6_10",
+      "title": "Khóa 3: Nghệ Thuật Cơ Khí Automata, Bánh Răng Geneva, Quang Học, Thủy Lực & STEM Vật Lý (6-10 tuổi)",
+      "archetype": "engineering_diy",
+      "category": "core",
+      "prerequisites_courses": [
+        "toy2_montessori_logic_puzzles_3_6"
+      ],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 24,
+          "3": 33,
+          "4": 10,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 10,
+          "lab_practice": 19,
+          "pitfalls_debug": 10,
+          "review": 3,
+          "capstone": 15
+        },
+        "beginner_l1_l2_pct": 36.8,
+        "hands_on_pct": 57.4
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "toy3_automata_physics_optics_6_10.v6.json",
+      "markdown_md": "toy3_automata_physics_optics_6_10.md",
+      "toc_md": "toy3_automata_physics_optics_6_10.toc.md",
+      "audit_md": "toy3_automata_physics_optics_6_10.audit.md"
+    },
+    {
+      "course_id": "toy4_cad_3dprint_electronics_10_14",
+      "title": "Khóa 4: Thiết Kế CAD 3D Tham Số, Cơ Khí Đàn Hồi, Vi Điều Khiển Arduino/ESP32 & Robot Thông Minh (10-14 tuổi)",
+      "archetype": "engineering_diy",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "toy3_automata_physics_optics_6_10"
+      ],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 11,
+          "3": 40,
+          "4": 17,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 10,
+          "lab_practice": 17,
+          "pitfalls_debug": 9,
+          "review": 3,
+          "capstone": 18
+        },
+        "beginner_l1_l2_pct": 16.2,
+        "hands_on_pct": 52.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "toy4_cad_3dprint_electronics_10_14.v6.json",
+      "markdown_md": "toy4_cad_3dprint_electronics_10_14.md",
+      "toc_md": "toy4_cad_3dprint_electronics_10_14.toc.md",
+      "audit_md": "toy4_cad_3dprint_electronics_10_14.audit.md"
+    },
+    {
+      "course_id": "toy5_robotics_boardgame_design_14_25",
+      "title": "Khóa 5: Lý Thuyết Trò Chơi, Thiết Kế Boardgame Chiến Thuật, Điêu Khắc Động Học & Đại Đồ Án (14-25 tuổi)",
+      "archetype": "engineering_diy",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "toy3_automata_physics_optics_6_10",
+        "toy4_cad_3dprint_electronics_10_14"
+      ],
+      "total_days": 64,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 8,
+          "3": 42,
+          "4": 14,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 9,
+          "lab_practice": 17,
+          "pitfalls_debug": 8,
+          "review": 2,
+          "capstone": 20
+        },
+        "beginner_l1_l2_pct": 12.5,
+        "hands_on_pct": 53.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "toy5_robotics_boardgame_design_14_25.v6.json",
+      "markdown_md": "toy5_robotics_boardgame_design_14_25.md",
+      "toc_md": "toy5_robotics_boardgame_design_14_25.toc.md",
+      "audit_md": "toy5_robotics_boardgame_design_14_25.audit.md"
+    }
+  ]
+}

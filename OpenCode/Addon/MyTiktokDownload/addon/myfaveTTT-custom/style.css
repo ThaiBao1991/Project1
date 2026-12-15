@@ -1,0 +1,30 @@
+:root {
+	--myfaveTTT-width: 390px;
+}
+
+body.pushed-by-myfaveTTT {
+	border-right: var(--myfaveTTT-width) solid transparent;
+}
+body.pushed-by-myfaveTTT #app-header {
+	width: calc(100% - var(--myfaveTTT-width));
+}
+
+body {
+	overflow-x: hidden;
+}
+
+iframe#myfaveTTT {
+	place-self: stretch;
+	border: none;
+}
+
+aside#myfaveTTT-container {
+	display: grid;
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: auto;
+	width: var(--myfaveTTT-width);
+	height: 100vh;
+	z-index: 1001;
+}

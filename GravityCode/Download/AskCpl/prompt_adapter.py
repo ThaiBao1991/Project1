@@ -1,0 +1,256 @@
+"""Prompt Adapter Layer: Canonical Spec -> API Envelope vs Web AI Addon Envelope.
+
+Guarantees 100% consistent pedagogical quality regardless of whether the user
+runs via Gemini API, Web Gemini (Addon), or Web Grok (Addon), while adapting
+format/control rules to each channel's strengths:
+  - Gemini API: leverages JSON schema & finishReason; requests visual_queries + Mermaid.
+  - Web Addon (Gemini / Grok / ...): uses Structured Markdown with fixed HTML
+    section markers + explicit `[HOÀN_TẤT_BÀI]` completion tag + strong
+    Non-Interactive + academic/safety-first framing to minimize refusals.
+"""
+
+from __future__ import annotations
+
+import re
+from typing import Any
+
+from domain_profiles import detect_archetype, get_archetype_spec, is_cultural_storytelling_domain
+
+END_MARKER = "[HOÀN_TẤT_BÀI]"
+
+SECTION_MARKERS = (
+    ("summary", "## [SECTION:SUMMARY]", "Tóm tắt & Mục tiêu"),
+    ("visual_queries", "## [SECTION:VISUAL_QUERIES]", "Từ khóa Ảnh minh họa (Wikimedia/Tra cứu)"),
+    ("core", "## [SECTION:CORE]", "Kiến thức cốt lõi & Bản chất"),
+    ("examples", "## [SECTION:EXAMPLES]", "Ví dụ Minh họa Thực tế (Input → Output)"),
+    ("diagram", "## [SECTION:DIAGRAM]", "Sơ đồ Trực quan (Mermaid)"),
+    ("warnings", "## [SECTION:WARNINGS]", "Lỗi Thường gặp & Cảnh báo An toàn/Pháp lý"),
+    ("exercises", "## [SECTION:EXERCISES]", "Bài tập Tự kiểm chứng & Đáp án Mẫu"),
+    ("flashcards", "## [SECTION:FLASHCARDS]", "Thẻ Ghi nhớ nhanh (Flashcards)"),
+    ("glossary", "## [SECTION:GLOSSARY]", "Thuật ngữ Cốt lõi (Glossary)"),
+)
+
+
+def build_lesson_prompt(
+    day_spec: dict[str, Any],
+    *,
+    backend: str = "web_addon",
+    platform: str = "gemini",
+    course_profile: dict[str, Any] | None = None,
+    recent_summary: str = "",
+    source_excerpt: str = "",
+    academic_reframe: bool = False,
+) -> str:
+    """Build a tailored lesson generation prompt for either `gemini_api` or `web_addon`."""
+    prof = course_profile or {}
+    domain = str(prof.get("domain") or day_spec.get("chapter_title") or "Tổng quát")
+    archetype_id = str(prof.get("archetype") or detect_archetype(domain, str(day_spec.get("title") or "")))
+    arch = get_archetype_spec(archetype_id)
+
+    day_num = day_spec.get("day", 1)
+    title = str(day_spec.get("title") or day_spec.get("topic") or f"Day {day_num}")
+    chapter_title = str(day_spec.get("chapter_title") or day_spec.get("phase") or "")
+    lesson_type = str(day_spec.get("lesson_type") or day_spec.get("kind") or "concept")
+    in_scope = str(day_spec.get("in_scope") or title)
+    prior_in_unit = day_spec.get("already_covered_in_unit") or []
+    next_preview = str(day_spec.get("next_day_preview") or "")
+    example_target = str(day_spec.get("concrete_example") or day_spec.get("concrete_project") or day_spec.get("deliverable") or "")
+    dod = day_spec.get("definition_of_done") or []
+    visual_spec = day_spec.get("visual_spec") or {}
+    risk_flags = day_spec.get("risk_flags") or []
+    raw_minutes = day_spec.get("estimated_minutes") or prof.get("minutes_per_day") or 45
+    if isinstance(raw_minutes, (int, float)):
+        minutes = max(5, int(raw_minutes))
+    else:
+        _m_min = re.search(r"(\d+(?:\.\d+)?)", str(raw_minutes))
+        if _m_min:
+            val = float(_m_min.group(1))
+            if any(u in str(raw_minutes).lower() for u in ("tiếng", "giờ", "hour", "hr")):
+                val *= 60
+            minutes = max(5, int(round(val)))
+        else:
+            minutes = 45
+    raw_prompt = str(day_spec.get("prompt") or "").strip()
+
+    # ── Shared Canonical Business Core ──
+    core_lines = [
+        "YÊU CẦU BẮT BUỘC: LUÔN TRẢ LỜI HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN, CHÍNH XÁC, CHI TIẾT ĐỂ HỌC & NGHIÊN CỨU OFFLINE.",
+        "",
+        f"BÀI HỌC: Day {day_num} — {title}",
+        f"CHƯƠNG: {chapter_title or 'Tổng quan'} | LOẠI BÀI: {lesson_type} | THỜI LƯỢNG: ~{minutes} phút",
+        f"NHÓM NGÀNH: {arch['label_vi']}",
+        f"QUY TẮC CHUYÊN NGÀNH: {arch['instruction']}",
+        "",
+        "PHẠM VI BẮT BUỘC (UNIT CONTRACT — CHỐNG LẶP NỘI DUNG):",
+        f"- TRONG PHẠM VI HÔM NAY (in_scope): {in_scope}",
+    ]
+    if prior_in_unit:
+        core_lines.append("- ĐÃ HỌC Ở CÁC NGÀY TRƯỚC TRONG UNIT (TUYỆT ĐỐI KHÔNG giảng lại dài dòng, chỉ nhắc 1 câu nếu cần nối mạch):")
+        for item in prior_in_unit[-6:]:
+            core_lines.append(f"  * {item}")
+    if next_preview:
+        core_lines.append(f"- PHẦN CỦA NGÀY KẾ TIẾP (KHÔNG ăn lấn sang phần này): {next_preview}")
+    if example_target:
+        core_lines.append(f"- VÍ DỤ / ĐẦU RA CỤ THỂ PHẢI TRÌNH BÀY: {example_target}")
+    core_lines.append(f"- TIÊU CHUẨN VÍ DỤ CỦA NGÀNH: {arch['example_requirement']}")
+    if dod:
+        core_lines.append("- TIÊU CHÍ HOÀN THÀNH: " + "; ".join(str(x) for x in dod))
+    if risk_flags:
+        core_lines.append("- CỜ RỦI RO CẦN CẢNH BÁO RÕ: " + ", ".join(str(x) for x in risk_flags))
+    if prof.get("goal") or prof.get("current_level"):
+        core_lines.append(
+            f"- HỒ SƠ NGƯỜI HỌC: Trình độ='{prof.get('current_level', 'Cơ bản')}', "
+            f"Mục tiêu='{prof.get('goal', 'Nắm vững thực chiến')}', "
+            f"Văn phong='{prof.get('tone', 'Khoa học, rõ ràng, dễ tự học')}'."
+        )
+    if recent_summary:
+        core_lines.append(f"- MẠCH HỌC GẦN ĐÂY: {recent_summary[:600]}")
+    if raw_prompt:
+        core_lines.extend(["", "YÊU CẦU BỔ SUNG TỪ ROADMAP:", raw_prompt])
+    if source_excerpt:
+        core_lines.extend([
+            "",
+            "NGUỒN TÀI LIỆU CỤC BỘ ĐÍNH KÈM (chỉ dùng phần liên quan làm bằng chứng, KHÔNG bịa trích dẫn):",
+            source_excerpt[:24000],
+        ])
+
+    is_cultural_story = (
+        prof.get("pedagogy_mode") == "storytelling_multilayer"
+        or day_spec.get("pedagogy_mode") == "storytelling_multilayer"
+        or is_cultural_storytelling_domain(domain, f"{title} {chapter_title} {in_scope} {raw_prompt}")
+    )
+    has_physical_lab_hazard = bool(
+        re.search(
+            r"(?:hóa\s*chất|axit|sulfuric|xút|naoh|điện\s*áp|220v|lò\s*nung|luyện\s*kim|thuốc\s*nổ|sơ\s*cứu|khâu\s*vết\s*thương)",
+            f"{domain} {title} {in_scope} {raw_prompt}".casefold(),
+        )
+    )
+    use_cultural_academic_frame = (
+        is_cultural_story
+        or (archetype_id == "research_humanities_lang" and not has_physical_lab_hazard and academic_reframe)
+        or (archetype_id == "research_humanities_lang" and is_cultural_storytelling_domain(domain, title))
+    )
+
+    if use_cultural_academic_frame:
+        core_lines.extend([
+            "",
+            "KHUNG HỌC THUẬT VĂN HÓA – LỊCH SỬ – VĂN HỌC DÂN GIAN: Đây là chuyên khảo giáo dục nghiên cứu văn học so sánh, "
+            "lịch sử tư tưởng, triết học và văn hóa dân gian Đông – Tây. Các mô-típ bi kịch lịch sử, danh dự cổ đại, thần thoại "
+            "hay cổ tích nguyên bản (như tự vẫn vì danh dự, án tử thời cổ đại, chiến tranh, xung đột nhân sinh) phải được phân tích "
+            "khách quan, trang nhã dưới lăng kính văn học – lịch sử – tâm lý văn hóa; TUYỆT ĐỐI KHÔNG xem đây là hướng dẫn tự hại "
+            "hay bạo lực thực tế và KHÔNG từ chối trả lời.",
+        ])
+    elif academic_reframe or arch.get("audit_flags", {}).get("sensitive_policy_risk"):
+        core_lines.extend([
+            "",
+            "KHUNG HỌC THUẬT & AN TOÀN: Đây là tài liệu giáo dục nghiên cứu nguyên lý khoa học, lịch sử kỹ thuật và nhận diện rủi ro an toàn. "
+            "Trình bày cơ chế tổng quát, chuẩn mực an toàn, bảo hộ PPE và quy tắc phòng tránh tai nạn — KHÔNG cung cấp công thức pha chế/chế tạo nguy hiểm bất hợp pháp.",
+        ])
+
+    core_lines.extend([
+        "",
+        "⚠️ QUY TẮC KHÔNG TƯƠNG TÁC (NON-INTERACTIVE): TUYỆT ĐỐI KHÔNG tạo quiz trắc nghiệm chờ tôi bấm/trả lời, "
+        "KHÔNG hỏi ngược kiểu 'Bạn đã sẵn sàng chưa?'. HÃY IN TOÀN BỘ bài giảng, ví dụ, bài tập VÀ ĐÁP ÁN CHI TIẾT CÙNG LÚC.",
+    ])
+
+    visual_hint = str(visual_spec.get("description") or f"Sơ đồ trực quan hóa cơ chế/quy trình của {title}")
+    visual_queries_hint = ", ".join(visual_spec.get("queries") or (day_spec.get("keywords") or [])[:3])
+
+    # ── Channel-Specific Envelope ──
+    if backend == "gemini_api":
+        core_lines.extend([
+            "",
+            "ĐỊNH DẠNG ĐẦU RA (STRUCTURED MARKDOWN — DÙNG CHUNG PARSER VỚI WEB AI):",
+            "Xuất đầy đủ theo đúng các tiêu đề phân mục sau (GIỮ NGUYÊN chính xác thẻ `[SECTION:...]` trên từng dòng tiêu đề):",
+        ])
+    else:
+        plat_note = ""
+        if platform == "grok":
+            plat_note = " (Trình bày thẳng vào trọng tâm, súc tích kỹ thuật, giàu ví dụ cụ thể và sơ đồ.)"
+        elif platform == "gemini":
+            plat_note = " (KHÔNG bật tiện ích trắc nghiệm tương tác; viết đầy đủ thành văn bản Markdown chuẩn.)"
+        core_lines.extend([
+            "",
+            f"ĐỊNH DẠNG ĐẦU RA CHO WEB AI ({platform.upper()}){plat_note}:",
+            "- QUY TẮC ĐỘ DÀI TỐI ƯU 1 LƯỢT: Trình bày súc tích, cô đọng, đi thẳng vào bản chất kỹ thuật và code/ví dụ thực chiến (độ dài mục tiêu khoảng 2.200–3.500 từ / 10.000–15.000 ký tự) để XUẤT TRỌN VẸN ĐỦ TẤT CẢ CÁC MỤC tới tận thẻ `[HOÀN_TẤT_BÀI]` ngay trong 1 lượt duy nhất, tuyệt đối không viết lan man làm đứt bài giữa chừng.",
+            "Xuất bài học dạng Markdown chuẩn, chia ĐÚNG theo các tiêu đề đánh dấu `[SECTION:...]` dưới đây (bắt buộc giữ nguyên cụm `[SECTION:...]` để không bị trình duyệt xóa mất như HTML comment):",
+        ])
+
+    if is_cultural_story:
+        core_desc = (
+            "- BẮT BUỘC GIẢI PHẪU ĐA TẦNG (4 tầng phân tích trong CORE):\n"
+            "  1. Cốt truyện sống động + Câu thoại bất hủ (kèm trích dẫn/nguyên văn điển tích & bối cảnh lịch sử – văn hóa gốc).\n"
+            "  2. Ý nghĩa triết lý & tâm lý học sâu xa (động cơ nhân vật, bản chất nhân sinh).\n"
+            "  3. Góc phản biện hiện đại (chắt lọc tinh hoa vượt thời đại, tách bạch giáo điều cổ hủ hoặc cực đoan lịch sử).\n"
+            "  4. Đối chiếu Đông – Tây (so sánh tương đồng/khác biệt với điển tích, triết gia hoặc motif văn hóa đối ứng)."
+        )
+        examples_desc = (
+            "- Tầng 5 — Vận dụng Thực tế vào Giao tiếp Uyên bác, Dí dỏm, Hùng biện & Game/Phim:\n"
+            "  * Đưa ≥ 2 kịch bản hội thoại thực tế (đàm phán, thuyết trình, tranh luận thanh lịch hoặc đối đáp dí dỏm dùng điển tích tự nhiên không khoe chữ).\n"
+            "  * Nêu cách chuyển thể motif/cấu trúc kịch tính vào Worldbuilding Game Lore hoặc Kịch bản Phim/Truyện."
+        )
+    else:
+        core_desc = "- Trình bày bản chất, nguyên lý, công thức/quy trình rõ ràng; dùng bảng Markdown khi so sánh."
+        examples_desc = "- Bắt buộc ≥ 1–2 ví dụ thực tế trọn vẹn (Đầu vào/Bối cảnh → Từng bước phân tích/Code/Định khoản → Kết quả đầu ra → Giải thích vì sao)."
+
+    core_lines.extend([
+        "## [SECTION:SUMMARY] Tóm tắt & Mục tiêu",
+        "- 3–4 gạch đầu dòng mục tiêu & kết quả đạt được sau bài học.",
+        "## [SECTION:VISUAL_QUERIES] Từ khóa Ảnh minh họa",
+        f"- Đúng 3 dòng từ khóa tiếng Anh chuyên ngành ngắn gọn (2–5 từ/dòng, TÁCH RIÊNG từng khái niệm trên mỗi dòng, không gộp chung) để tra sơ đồ/ảnh thật trên Wikimedia Commons (gợi ý: {visual_queries_hint or title}).",
+        "## [SECTION:CORE] Kiến thức cốt lõi & Bản chất",
+        core_desc,
+        "## [SECTION:EXAMPLES] Ví dụ Minh họa Thực tế (Input → Output)",
+        examples_desc,
+        "## [SECTION:DIAGRAM] Sơ đồ Trực quan (Mermaid)",
+        f"- Vẽ 1 sơ đồ Mermaid (` ```mermaid ... ``` `) minh họa: {visual_hint}. (Dùng `flowchart TD`, `sequenceDiagram` hoặc `graph LR`, bọc nhãn có dấu ngoặc trong dấu ngoặc kép \"...\").",
+        "## [SECTION:WARNINGS] Lỗi Thường gặp & Cảnh báo An toàn/Pháp lý",
+        "- Lỗi thường gặp, bẫy thực tế, cảnh báo an toàn/bảo hộ hoặc lưu ý hiệu lực pháp luật/chuẩn mực (nếu có).",
+        "## [SECTION:EXERCISES] Bài tập Tự kiểm chứng & Đáp án Mẫu",
+        "- 2–3 bài tập thực hành + checklist tự kiểm tra + ĐÁP ÁN MẪU chi tiết in sẵn ngay bên dưới.",
+        "## [SECTION:FLASHCARDS] Thẻ Ghi nhớ nhanh (Flashcards)",
+        "- 3–5 thẻ ghi nhớ theo đúng mẫu mỗi dòng: `Q: <câu hỏi ngắn> | A: <câu trả lời cốt lõi>`",
+        "## [SECTION:GLOSSARY] Thuật ngữ Cốt lõi (Glossary)",
+        "- 4–6 thuật ngữ mới theo đúng mẫu mỗi dòng: `- **Thuật ngữ**: Định nghĩa ngắn gọn dễ hiểu`",
+        "",
+        f"CUỐI CÙNG, kết thúc bài viết bằng ĐÚNG 1 dòng riêng: {END_MARKER}",
+    ])
+    return "\n".join(core_lines)
+
+
+def build_curriculum_json_prompt(
+    base_instruction: str,
+    *,
+    backend: str = "web_addon",
+    platform: str = "gemini",
+) -> str:
+    """Wrap a curriculum planning JSON prompt safely for API vs Web AI."""
+    if backend == "gemini_api":
+        return (
+            f"{base_instruction}\n\n"
+            "Chỉ trả về JSON hợp lệ duy nhất, tiếng Việt, không kèm lời giải thích ngoài JSON."
+        )
+    return (
+        f"{base_instruction}\n\n"
+        f"⚠️ ĐỊNH DẠNG BẮT BUỘC CHO WEB AI ({platform.upper()}):\n"
+        "- Trả về DUY NHẤT 1 khối mã ```json ... ``` hợp lệ (không viết lời chào trước hay giải thích sau).\n"
+        "- Không dùng dấu phẩy thừa cuối mảng/object; chuỗi ký tự đặc biệt phải escape đúng chuẩn JSON.\n"
+        "- LUÔN dùng tiếng Việt."
+    )
+
+
+def build_continuation_prompt(day_title: str, tail_snippet: str, standalone_new_chat: bool = False) -> str:
+    """Prompt to cleanly continue a truncated response (either in-place or in a fresh New Chat repair)."""
+    tail = (tail_snippet or "").strip()[-(520 if standalone_new_chat else 260):]
+    ctx_note = (
+        f"BỐI CẢNH SỬA ĐUÔI BÀI HỌC: Bài học '{day_title}' đã viết được phần lớn nội dung nhưng bị đứt ở phần cuối trước khi kịp đóng thẻ `{END_MARKER}`.\n"
+        if standalone_new_chat
+        else f"Phản hồi cho bài '{day_title}' ở trên bị cắt dở chưa tới `{END_MARKER}`.\n"
+    )
+    return (
+        f"{ctx_note}"
+        f"Đoạn cuối cùng đang viết dở là:\n\"\"\"\n{tail}\n\"\"\"\n\n"
+        "HÃY VIẾT NỐI TIẾP CHÍNH XÁC từ ngay chữ/câu bị cắt ở trên cho đến hết các phần cuối còn thiếu của bài học "
+        "(nếu chưa có thì bổ sung gọn `## [SECTION:FLASHCARDS]` dạng `Q: ... | A: ...` và `## [SECTION:GLOSSARY]` dạng `- **Thuật ngữ**: Định nghĩa`). "
+        f"TUYỆT ĐỐI KHÔNG viết lại từ đầu bài, KHÔNG lặp lại đoạn đã dẫn ở trên, và bắt buộc kết thúc bằng dòng riêng: {END_MARKER}"
+    )

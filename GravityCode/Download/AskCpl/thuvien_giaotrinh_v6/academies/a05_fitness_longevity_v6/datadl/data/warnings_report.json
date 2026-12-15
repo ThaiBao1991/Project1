@@ -1,0 +1,214 @@
+{
+  "summary": {
+    "course_title": "Học Viện Khoa Học Vận Động, Tăng Cơ – Giảm Mỡ Bảo Vệ Khớp & Dinh Dưỡng Thể Hình",
+    "archetype": "health_legal_advisory",
+    "archetype_label": "Y tế, Sơ cứu, Dinh dưỡng, Thể chất & Pháp lý",
+    "total_chapters": 11,
+    "total_units": 23,
+    "total_days": 208,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "health_score": 100,
+    "pass_gate": true,
+    "by_code": {},
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 39,
+        "2": 127,
+        "3": 38,
+        "4": 4,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 34,
+        "worked_example": 32,
+        "lab_practice": 58,
+        "pitfalls_debug": 36,
+        "review": 17,
+        "capstone": 31
+      },
+      "beginner_l1_l2_pct": 79.8,
+      "hands_on_pct": 60.6
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "fit1_ch01_screening_breathing_joint_alignment",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Sàng Lọc Y Sinh `PAR-Q+`, Hô Hấp `360° Bracing` & Định Tuyến Bảo Vệ Cột Sống – Gối – Vai",
+      "unit_count": 2,
+      "day_count": 15,
+      "day_range": [
+        1,
+        15
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit1_ch02_squat_hinge_lunge_lower_patterns",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Ba Mẫu Chuyển Động Thân Dưới Cốt Lõi — `Squat`, Bản Lề Hông `Hip Hinge` & Bước Tách Chân `Split / Lunge`",
+      "unit_count": 2,
+      "day_count": 12,
+      "day_range": [
+        16,
+        27
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit1_ch03_push_pull_core_carry_capstone",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Bốn Mẫu Thân Trên & Lõi Truyền Lực — `Push`, `Pull`, `Anti-Movement Core`, `Loaded Carry` & Capstone",
+      "unit_count": 3,
+      "day_count": 25,
+      "day_range": [
+        28,
+        52
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit2_ch01_hypertrophy_variables_programming",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Nguyên Lý Sinh Học Tăng Cơ (`Hypertrophy`), Quá Tải Lũy Tiến, Cường Độ `RIR` & Phân Bổ Số Hiệp Tuần",
+      "unit_count": 1,
+      "day_count": 7,
+      "day_range": [
+        53,
+        59
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit2_ch02_lower_body_anatomy_execution",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Kỹ Thuật Tăng Cơ Thân Dưới Chi Tiết — Tứ Đầu Đùi, Chuỗi Đùi Sau, Cơ Mông 3 Bó & Bắp Chân",
+      "unit_count": 2,
+      "day_count": 10,
+      "day_range": [
+        60,
+        69
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit2_ch03_upper_body_anatomy_execution",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Kỹ Thuật Tăng Cơ Thân Trên Chi Tiết — Ngực 2 Bó, Lưng Xô – Lưng Trên, Vai 3 Bó & Cánh Tay",
+      "unit_count": 2,
+      "day_count": 12,
+      "day_range": [
+        70,
+        81
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit2_ch04_calisthenics_splits_capstone",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Cây Kỹ Năng `Calisthenics` Bậc Thang, Thiết Kế Lịch Phân Chia Thông Minh & Capstone Khóa 2",
+      "unit_count": 2,
+      "day_count": 29,
+      "day_range": [
+        82,
+        110
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit3_ch01_aerobic_zone2_vo2max_conditioning",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: Sinh Lý Hệ Tim Mạch – Ty Thể, Nền Tảng `Zone 2`, Giao Thức `VO2Max` Ít Chấn Động & Vận Động `NEAT`",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        111,
+        123
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit3_ch02_mobility_flexibility_office_posture_capstone",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Khoa Học Linh Hoạt Khớp Chủ Động (`Active Mobility`), Giải Cứu Tư Thế Bàn Giấy & Capstone Khóa 3",
+      "unit_count": 3,
+      "day_count": 35,
+      "day_range": [
+        124,
+        158
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit4_ch01_energy_balance_macros_vietnamese_diet",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Cân Bằng Năng Lượng `TDEE` Thực Nghiệm, Định Mức `Protein – Carb – Fat – Xơ` & Bữa Cơm Gia Đình Việt Nam",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        159,
+        175
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "fit4_ch02_sleep_psychology_periodization_capstone",
+      "chapter_num": 11,
+      "chapter_title": "Chương 11: Giấc Ngủ Phục Hồi Sâu, Tâm Lý Thói Quen, Chu Kỳ Hóa 52 Tuần & Đại Đồ Án Tốt Nghiệp Học Viện",
+      "unit_count": 2,
+      "day_count": 33,
+      "day_range": [
+        176,
+        208
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    }
+  ],
+  "warnings": []
+}

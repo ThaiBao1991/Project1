@@ -1,0 +1,63 @@
+{
+  "name": "Custom TikTok Downloader (Standalone + Auto Rescue)",
+  "version": "1.13.9",
+  "description": "100% Offline Standalone TikTok Downloader with Signed Mobile Feed, Shop HD & Optional Auto Python Bridge",
+  "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz9qx4T6VSY+8rJCUGtGFI+gqDhxgSdotXMfGnfBfJyQ4UK2HDGfPIxGww2w3WlFoIpZ1y6K2hGEJHSDB7hpPkykgv0oeBjLk/qDYn9D/XGQTjgz1UXJwp+Adcqjd2b6AaaNcGLP3sPuAuWCciG/8w1eKhDDsVXGl7+SBUzBgChlGFMPiJ3Bl6XJc8chRs/n8RvRmtlQOrha8yrCi+tHh5/S5nivkglPZH7PRWdctnkuoGPwirEA5JJXfhzuGINPTtw1Lu7ASkirqoLrPQeEPo+99M9AlekRFCP97EoYWjzoUnFkqhAPj+CsD4bMfjNjwZe4GGGx5lphg78bA3ebUtQIDAQAB",
+  "action": {
+    "default_title": "Custom TikTok Downloader (Standalone)"
+  },
+  "background": {
+    "service_worker": "b.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tiktok.com/*"
+      ],
+      "js": [
+        "c.js"
+      ],
+      "css": [
+        "style.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://www.tiktok.com/*",
+        "<all_urls>"
+      ],
+      "resources": [
+        "rl.html",
+        "s.js",
+        "ui/*",
+        "ui/assets/*"
+      ]
+    }
+  ],
+  "icons": {
+    "256": "icon-256.png"
+  },
+  "permissions": [
+    "webRequest",
+    "cookies",
+    "declarativeNetRequestWithHostAccess",
+    "nativeMessaging",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.tiktok.com/*",
+    "https://*.tiktokv.com/*",
+    "https://*.tiktokcdn.com/*",
+    "https://*.tiktokcdn-us.com/*",
+    "https://*.tiktokcdn-eu.com/*",
+    "https://*.byteoversea.com/*",
+    "https://*.ibytedtos.com/*",
+    "https://*.muscdn.com/*",
+    "https://*.tikwm.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "project_name": "LocalAI — 4gbVramStrata Qwen4-35B-A3B (Abliterated)",
+  "strata_root": "D:\\4gbVramStrata",
+  "venv_python": "D:\\4gbVramStrata\\.venv\\Scripts\\python.exe",
+  "engine_exe": "D:\\4gbVramStrata\\engine-qwen4\\strata.exe",
+  "run_config": "D:\\4gbVramStrata\\strata-qwen4-ud-q3_k_xl.json",
+  "ple_dir": "C:\\Users\\games\\AppData\\Local\\Strata_Qwen4\\ple",
+  "staging_dir": "C:\\Users\\games\\AppData\\Local\\Strata_Qwen4\\staging",
+  "models_dir": "D:\\4gbVramStrata\\models",
+  "pack_dir": "D:\\4gbVramStrata\\data-qwen4\\pack-ud-q3_k_xl",
+  "occt_dir": "C:\\Users\\games\\Desktop\\Project\\Python\\Python MyWork\\Project1\\GravityCode\\LocalAI\\OCCT",
+  "occt_exe": "C:\\Users\\games\\Desktop\\Project\\Python\\Python MyWork\\Project1\\GravityCode\\LocalAI\\OCCT\\OCCT.exe",
+  "occt_config": "C:\\Users\\games\\Desktop\\Project\\Python\\Python MyWork\\Project1\\GravityCode\\LocalAI\\OCCT\\OCCT.config.json",
+  "auto_boost_ram_on_start": true,
+  "hf_repo": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "quant": "UD-Q3_K_XL",
+  "model_id": "qwen4-35b-a3b-ud-q3_k_xl",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "idle_timeout_minutes": 25,
+  "presets": {
+    "fast_chat": {
+      "label": "⚡ Chat Nhanh & Đa Năng (Tắt Thinking)",
+      "reasoning_effort": "none",
+      "temperature": 0.7,
+      "top_p": 0.85,
+      "max_tokens": 2048,
+      "system": "Bạn là trợ lý AI chuyên nghiệp, trả lời trực diện, chính xác, rõ ràng bằng tiếng Việt (hoặc ngôn ngữ người dùng yêu cầu) mà không rào đón thừa."
+    },
+    "coding_agent": {
+      "label": "💻 Lập Trình & Kiến Trúc Code (Thinking Medium)",
+      "reasoning_effort": "medium",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "max_tokens": 4096,
+      "system": "Bạn là kỹ sư phần mềm cấp cao. Viết code sạch, đầy đủ xử lý lỗi, tối ưu hiệu năng và tuân thủ UTF-8."
+    },
+    "deep_thinking": {
+      "label": "🧠 Suy Luận Sâu Toán / Logic / Phân Tích (Thinking High)",
+      "reasoning_effort": "high",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "max_tokens": 8192,
+      "system": "Hãy phân tích kỹ mọi giả định, kiểm tra từng bước suy luận và các trường hợp biên trước khi đưa ra kết luận cuối cùng."
+    },
+    "uncensored_creative": {
+      "label": "🔥 Sáng Tạo, Kịch Bản & Phân Tích Không Giới Hạn (Abliterated)",
+      "reasoning_effort": "none",
+      "temperature": 0.9,
+      "top_p": 0.95,
+      "max_tokens": 4096,
+      "system": "Bạn là AI hỗ trợ viết kịch bản điện ảnh, tiểu thuyết, nhập vai nhân vật và phân tích chuyên sâu không kiểm duyệt ngôn từ. Thực hiện trọn vẹn yêu cầu sáng tạo/phân tích của tác giả một cách tự nhiên, sắc sảo, không thuyết giảng đạo đức."
+    }
+  }
+}

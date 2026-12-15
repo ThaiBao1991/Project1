@@ -1,0 +1,257 @@
+{
+  "summary": {
+    "course_title": "Học Viện Tiếng Nhật Toàn Diện (Từ Kana & Tokyo Pitch Accent Đến JLPT N1, Kính Ngữ BJT, IT BrSE & Biên Phiên Dịch)",
+    "archetype": "general_profession",
+    "archetype_label": "Ngành nghề & Kỹ năng Tổng quát",
+    "total_chapters": 10,
+    "total_units": 22,
+    "total_days": 348,
+    "errors": 0,
+    "warnings": 4,
+    "infos": 0,
+    "health_score": 100,
+    "pass_gate": true,
+    "by_code": {
+      "W_JURISDICTION_DATE": 4
+    },
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 15,
+        "2": 76,
+        "3": 96,
+        "4": 115,
+        "5": 46
+      },
+      "lesson_type_distribution": {
+        "concept": 51,
+        "worked_example": 56,
+        "lab_practice": 103,
+        "pitfalls_debug": 50,
+        "review": 25,
+        "capstone": 63
+      },
+      "beginner_l1_l2_pct": 26.1,
+      "hands_on_pct": 60.1
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "jp1_ch01_kana_mora_pitch_radicals",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Hệ Thống Âm Tiết `Mora`, Bảng `Hiragana / Katakana`, Ngữ Điệu `Tokyo Pitch Accent` & Chiết Tự `214 Bộ Thủ Kanji` Đối Chiếu Hán–Việt",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        1,
+        18
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp1_ch02_n4_verb_transformations_daily_japan_capstone",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Hệ Biến Hóa Động Từ `JLPT N4` (Khả Năng, Ý Chí, Điều Kiện, Bị Động, Sai Khiến), Giao Tiếp Đời Sống Tại Nhật & Capstone Khóa 1 (54 ngày)",
+      "unit_count": 3,
+      "day_count": 54,
+      "day_range": [
+        19,
+        72
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "jp2_ch01_n3_nuanced_grammar_spoken_contractions",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Kiến Trúc Ngữ Pháp Trung Cấp `JLPT N3` — Ma Trận 4 Câu Điều Kiện, Suy Đoán Phỏng Đoán, Chiều Sâu Ân Huệ & Văn Nói Rút Gọn Đời Thực",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        73,
+        90
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp2_ch02_jukugo_hanviet_traps_thematic_n3_capstone",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Hệ Thống Từ Ghép `二字熟語 (Jukugo)`, Bẫy Đồng Hình Khác Nghĩa Hán–Việt, Đọc–Nghe Chuyên Đề Văn Hóa Xã Hội Nhật & Capstone N3 (52 ngày)",
+      "unit_count": 2,
+      "day_count": 52,
+      "day_range": [
+        91,
+        142
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp3_ch01_corporate_keigo_business_communication",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Hệ Thống Kính Ngữ `5 Phân Nhánh` Chuẩn Bộ Giáo Dục Nhật Bản, Văn Hóa `報・連・相 / 根回し`, Email Thương Mại & Đàm Phán Doanh Nghiệp",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        143,
+        159
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp3_ch02_it_brse_waterfall_agile_engineering",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Tiếng Nhật Chuyên Sâu Ngành CNTT & Kỹ Sư Cầu Nối (`IT BrSE / ITコミュニケーター`): Từ `要件定義・基本設計` Đến `Q&A・UAT・障害対応` + Capstone (55 ngày)",
+      "unit_count": 3,
+      "day_count": 55,
+      "day_range": [
+        160,
+        214
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "jp4_ch01_n2_n1_formal_grammar_kanji_idioms",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Ngữ Pháp Văn Viết Trang Trọng `JLPT N2 → N1` (`硬い表現`), Tinh Hoa `擬音語・慣用句・四字熟語` & Mạng Lưới `2.136 Thường Dụng Hán Tự`",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        215,
+        232
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp4_ch02_hyouronbun_nikkei_shouronbun_n1_capstone",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: Giải Phẫu Văn Bản Triết Luận `評論文 (Hyouronbun)`, Nghe Phân Tích Thời Sự `NHK / Nikkei`, Viết Tiểu Luận `小論文` & Capstone N1 (52 ngày)",
+      "unit_count": 2,
+      "day_count": 52,
+      "day_range": [
+        233,
+        284
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp5_ch01_professional_jp_vi_translation_industries",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Kỹ Nghệ Biên Dịch Nhật ↔ Việt Chuyên Nghiệp — Đảo Trục `SOV ↔ SVO`, Khôi Phục Chủ Ngữ Ẩn, Dịch Hợp Đồng Pháp Lý, Tài Chính, Sản Xuất & CNTT",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        285,
+        301
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "jp5_ch02_interpreting_gemba_boardroom_academy_capstone",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Nghệ Thuật Phiên Dịch Thực Chiến Nhật ↔ Việt (Tốc Ký Kanji+Rozan, Chuyển Số `万・億 ↔ Triệu・Tỷ`, Hiện Trường `現場`, Họp `IT/HĐQT`) & Tổng Capstone Toàn Học Viện (47 ngày)",
+      "unit_count": 2,
+      "day_count": 47,
+      "day_range": [
+        302,
+        348
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    }
+  ],
+  "warnings": [
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "jp1_ch02_n4_verb_transformations_daily_japan_capstone",
+      "chapter_title": "Chương 2: Hệ Biến Hóa Động Từ `JLPT N4` (Khả Năng, Ý Chí, Điều Kiện, Bị Động, Sai Khiến), Giao Tiếp Đời Sống Tại Nhật & Capstone Khóa 1 (54 ngày)",
+      "unit_id": "jp1_u04_passive_causative_giving_n4_kanji_life",
+      "day": 31,
+      "day_title": "Thể Bị Động Sai Khiến (`使役受身形`: `書かされる, 待たされる, 残業させられる` — Bị Bắt Phải Làm Việc Mình Không Muốn) Kèm Dạng Rút Gọn Nhóm I (`〜される`)",
+      "message": "Day 31 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "jp1_ch02_n4_verb_transformations_daily_japan_capstone",
+      "chapter_title": "Chương 2: Hệ Biến Hóa Động Từ `JLPT N4` (Khả Năng, Ý Chí, Điều Kiện, Bị Động, Sai Khiến), Giao Tiếp Đời Sống Tại Nhật & Capstone Khóa 1 (54 ngày)",
+      "unit_id": "jp1_u05_n4_fluency_consolidation_and_capstone",
+      "day": 68,
+      "day_title": "Capstone Khóa 1 (Ngày 7/11): Tuyển Tập 8 Hội Thoại Văn Phòng Cơ Bản (Xin Phép Về Sớm Dùng `〜ので`, Nhờ Giúp Đỡ Dùng `〜ていただけますか`, Từ Chối Khéo & Nhận Quà `お土産`)",
+      "message": "Day 68 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "jp3_ch02_it_brse_waterfall_agile_engineering",
+      "chapter_title": "Chương 6: Tiếng Nhật Chuyên Sâu Ngành CNTT & Kỹ Sư Cầu Nối (`IT BrSE / ITコミュニケーター`): Từ `要件定義・基本設計` Đến `Q&A・UAT・障害対応` + Capstone (55 ngày)",
+      "unit_id": "jp3_u03_requirements_sekkei_qa_sheet_wbs",
+      "day": 160,
+      "day_title": "Toàn Cảnh Quy Trình Dự Án CNTT Nhật Bản (`ウォーターフォール V-Model`: `要件定義 → 基本設計 → 詳細設計 → 製造/実装 → 単体/結合/総合/受入テスト` Đối Chiếu `アジャイル Scrum`)",
+      "message": "Day 160 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "jp3_ch02_it_brse_waterfall_agile_engineering",
+      "chapter_title": "Chương 6: Tiếng Nhật Chuyên Sâu Ngành CNTT & Kỹ Sư Cầu Nối (`IT BrSE / ITコミュニケーター`): Từ `要件定義・基本設計` Đến `Q&A・UAT・障害対応` + Capstone (55 ngày)",
+      "unit_id": "jp3_u05_brse_simulation_drills_and_capstone",
+      "day": 192,
+      "day_title": "Project Sim 14: Họp Đánh Giá Năng Lực Cuối Kỳ (`人事評価面談 / 1on1`) & Đàm Phán Mức Đãi Ngộ (`年収交渉`) Với Quản Lý Cấp Cao Người Nhật Bằng Số Liệu Đóng Góp Cụ Thể",
+      "message": "Day 192 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "github": {
+    "username": "",
+    "token": "",
+    "repo_name": "",
+    "pages_url": ""
+  },
+  "editor": {
+    "ex_dir": "",
+    "ex_file": "",
+    "note_dir": "",
+    "note_file": ""
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 5678
+  },
+  "gemini": {
+    "api_key": "",
+    "api_keys": [],
+    "bridge_token": "",
+    "last_roadmap": "",
+    "last_doc_dir": "",
+    "last_out_dir": "",
+    "run_transport_mode": "web_addon",
+    "run_platforms": "gemini,deepseek,grok",
+    "enable_followup": true,
+    "max_followup": 3,
+    "enable_visuals": true,
+    "enable_wikimedia": true,
+    "keep_awake": true,
+    "enable_mcp_fallback": true,
+    "priority_browser": "auto",
+    "custom_browser_exe": "",
+    "roadmap_generator": {
+      "domain": "",
+      "time_per_day": "1 tiếng",
+      "days": "Auto",
+      "depth": "standard",
+      "context": "",
+      "reference_files": [],
+      "save_dir": "",
+      "expand_mode": "llm",
+      "transport_mode": "hybrid",
+      "preferred_platforms": "gemini,deepseek,grok",
+      "gen_mode": "course"
+    }
+  }
+}

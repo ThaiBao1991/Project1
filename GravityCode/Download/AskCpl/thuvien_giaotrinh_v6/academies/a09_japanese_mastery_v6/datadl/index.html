@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AskCpl Offline Knowledge Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1 id="courseTitle">📚 AskCpl Offline Knowledge Studio</h1>
+      <div id="courseStats" class="stats-bar">Đang nạp giáo trình offline...</div>
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-btn active" data-view="study">📖 Học &amp; Nghiên cứu</button>
+      <button class="nav-btn" data-view="flashcards">🃏 Flashcards (SM-2)</button>
+      <button class="nav-btn" data-view="warnings">⚠️ Cảnh báo (<span id="warnBadge">0</span>)</button>
+      <button class="nav-btn" data-view="glossary">📚 Thuật ngữ (<span id="glossBadge">0</span>)</button>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <input type="search" id="searchInput" class="search-input" placeholder="Tìm bài học, khái niệm, từ khóa...">
+      <div id="moduleFilterWrap" class="module-filter-wrap" style="display:none">
+        <select id="filterModule" class="module-select" aria-label="Lọc theo Phần / Khóa học"></select>
+      </div>
+      <div class="filter-row">
+        <label><input type="checkbox" id="filterWarnOnly"> Chỉ cảnh báo</label>
+        <label><input type="checkbox" id="filterTodoOnly"> Chưa học</label>
+        <button id="toggleAllChaptersBtn" class="mini-inline-btn" type="button" title="Thu gọn hoặc mở rộng tất cả các chương">⊟ Thu gọn</button>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-text" id="progressText">Tiến độ: 0%</div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div id="curriculumTree" class="tree"></div>
+      <div class="backup-row">
+        <button id="exportProgressBtn" class="mini-btn">💾 Lưu tiến độ JSON</button>
+        <button id="importProgressBtn" class="mini-btn">📂 Nạp tiến độ</button>
+        <input type="file" id="importProgressFile" accept=".json" style="display:none">
+      </div>
+    </aside>
+
+    <main class="main-pane">
+      <!-- View 1: Study & Research -->
+      <section id="view-study" class="view active">
+        <div id="lessonContainer" class="lesson-card">
+          <p class="empty-msg">Chọn một bài học trong cây Chương → Học phần → Ngày bên trái để bắt đầu.</p>
+        </div>
+      </section>
+
+      <!-- View 2: Flashcards SM-2 -->
+      <section id="view-flashcards" class="view">
+        <div class="panel-card">
+          <h2>🃏 Ôn tập Flashcards (Spaced Repetition SM-2)</h2>
+          <p class="muted" id="fcMeta">Đang tải thẻ ghi nhớ...</p>
+          <div id="fcStage" class="fc-stage"></div>
+        </div>
+      </section>
+
+      <!-- View 3: Warnings & Audit Dashboard -->
+      <section id="view-warnings" class="view">
+        <div class="panel-card">
+          <h2>⚠️ Bảng Kiểm Định &amp; Cảnh Báo Theo Chương / Ngày</h2>
+          <div id="auditSummary" class="audit-summary"></div>
+          <div class="filter-bar">
+            <select id="warnCodeFilter"><option value="">Tất cả mã cảnh báo</option></select>
+            <select id="warnSevFilter">
+              <option value="">Tất cả mức độ</option>
+              <option value="error">🔴 Error (Chặn)</option>
+              <option value="warn">🟠 Warning</option>
+              <option value="info">🟡 Info</option>
+            </select>
+          </div>
+          <h3>Sức khỏe từng Chương</h3>
+          <div id="chapterHealthTable"></div>
+          <h3>Chi tiết cảnh báo</h3>
+          <div id="warningsList"></div>
+        </div>
+      </section>
+
+      <!-- View 4: Glossary -->
+      <section id="view-glossary" class="view">
+        <div class="panel-card">
+          <h2>📚 Từ điển Thuật ngữ Toàn khóa</h2>
+          <input type="search" id="glossarySearch" class="search-input" placeholder="Lọc thuật ngữ...">
+          <div id="glossaryList"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Lightbox for offline images -->
+  <div id="lightbox" class="lightbox" style="display:none">
+    <div class="lightbox-inner">
+      <button id="lightboxClose" class="lightbox-close">✕</button>
+      <img id="lightboxImg" src="" alt="">
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- 100% Offline dual-mode data scripts (work on file:// with zero server & zero CDN) -->
+  <script src="data/course_manifest.js"></script>
+  <script src="data/warnings_report.js"></script>
+  <script src="data/glossary.js"></script>
+  <script src="data/search_index.js"></script>
+  <script src="mermaid_lite.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

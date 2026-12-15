@@ -1,0 +1,5162 @@
+{
+  "en01": [
+    {
+      "line_target": {
+        "text": "Is this your cat?",
+        "speaker": "Mia",
+        "voice": "enUS_Zira",
+        "file": "media/10fcb65cdd8b5cff.mp3"
+      },
+      "line_vi": {
+        "text": "Đây là mèo của bạn à?",
+        "speaker": "Mia",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ef249d981b2e0225.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "No, she lives here. Her name is Dot.",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/afef101b447c38a1.mp3"
+      },
+      "line_vi": {
+        "text": "Không, nó sống ở đây. Tên nó là Dot.",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f4b81b063bc63491.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Dot? Does she like this toy?",
+        "speaker": "Mia",
+        "voice": "enUS_Zira",
+        "file": "media/68368f2638958ac3.mp3"
+      },
+      "line_vi": {
+        "text": "Dot à? Nó có thích món đồ chơi này không?",
+        "speaker": "Mia",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c157ab4364ad9c07.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Put it on the mat.",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/ee8520ee52dc3a66.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Bạn đặt nó lên tấm thảm đi.",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f7707cecf7cbf812.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Like this?",
+        "speaker": "Mia",
+        "voice": "enUS_Zira",
+        "file": "media/cbf50e85240f86a8.mp3"
+      },
+      "line_vi": {
+        "text": "Như thế này à?",
+        "speaker": "Mia",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3ba27861e98b7313.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That's right. Look, she's coming over!",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/da9459e4deaa2f7c.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Nhìn kìa, nó đang lại gần!",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cd42746ee9c2d2e1.mp3"
+      }
+    }
+  ],
+  "en07": [
+    {
+      "line_target": {
+        "text": "Did you play yesterday?",
+        "speaker": "Anna",
+        "voice": "enUS_Zira",
+        "file": "media/3b74ce3a047a6e65.mp3"
+      },
+      "line_vi": {
+        "text": "Hôm qua bạn có chơi không?",
+        "speaker": "Anna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/617dd0aa8dc75603.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, I played with Sam. Did you watch?",
+        "speaker": "Max",
+        "voice": "enUS_David",
+        "file": "media/679331fd061eee2e.mp3"
+      },
+      "line_vi": {
+        "text": "Có, mình chơi với Sam. Bạn có xem không?",
+        "speaker": "Max",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a1815d6fae141751.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I watched the last game. What happened at the end?",
+        "speaker": "Anna",
+        "voice": "enUS_Zira",
+        "file": "media/094fc74c60593463.mp3"
+      },
+      "line_vi": {
+        "text": "Mình xem ván cuối. Cuối trận có chuyện gì vậy?",
+        "speaker": "Anna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f575359d4079ed1e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "The ball hit my bag. We both laughed!",
+        "speaker": "Max",
+        "voice": "enUS_David",
+        "file": "media/404c71a4db854123.mp3"
+      },
+      "line_vi": {
+        "text": "Quả bóng đập vào túi của mình. Cả hai đứa đều cười!",
+        "speaker": "Max",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/147603fbf2c1dd4f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Are you playing again tomorrow?",
+        "speaker": "Anna",
+        "voice": "enUS_Zira",
+        "file": "media/e9a5405f8c1258d6.mp3"
+      },
+      "line_vi": {
+        "text": "Ngày mai bạn lại chơi à?",
+        "speaker": "Anna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a4f41d228af22b5b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Come and play with us!",
+        "speaker": "Max",
+        "voice": "enUS_David",
+        "file": "media/ed9d307368844b11.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ. Đến chơi với bọn mình nhé!",
+        "speaker": "Max",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e446f4858374f97d.mp3"
+      }
+    }
+  ],
+  "en30": [
+    {
+      "line_target": {
+        "text": "Hi, I'm Ava. I teach at the school next door.",
+        "speaker": "Ava",
+        "voice": "enUS_Zira",
+        "file": "media/d5291bebe27352ff.mp3"
+      },
+      "line_vi": {
+        "text": "Chào anh, tôi là Ava. Tôi dạy ở trường bên cạnh.",
+        "speaker": "Ava",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7bd1378bd8e7b37b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Nice to meet you. I'm Tom.",
+        "speaker": "Tom",
+        "voice": "enUS_David",
+        "file": "media/9b077fe487901429.mp3"
+      },
+      "line_vi": {
+        "text": "Rất vui được gặp chị. Tôi là Tom.",
+        "speaker": "Tom",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7e12dac59cf03583.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Do you work here, Tom?",
+        "speaker": "Ava",
+        "voice": "enUS_Zira",
+        "file": "media/27ba450b8d5fca88.mp3"
+      },
+      "line_vi": {
+        "text": "Anh làm việc ở đây à, Tom?",
+        "speaker": "Ava",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4576b59e9aaca492.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, I'm a chef at this restaurant.",
+        "speaker": "Tom",
+        "voice": "enUS_David",
+        "file": "media/3254604038443c8d.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng, tôi là đầu bếp của nhà hàng này.",
+        "speaker": "Tom",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4665dbbdd75e03ff.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "What are you cooking today?",
+        "speaker": "Ava",
+        "voice": "enUS_Zira",
+        "file": "media/0c5f237825b8412f.mp3"
+      },
+      "line_vi": {
+        "text": "Hôm nay anh nấu món gì?",
+        "speaker": "Ava",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3b4af5cc86706a32.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Today we're making tomato soup. Would you like to try it?",
+        "speaker": "Tom",
+        "voice": "enUS_David",
+        "file": "media/b0372faa8566fada.mp3"
+      },
+      "line_vi": {
+        "text": "Hôm nay chúng tôi nấu súp cà chua. Chị muốn thử không?",
+        "speaker": "Tom",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ddce8de937da15f2.mp3"
+      }
+    }
+  ],
+  "ja01": [
+    {
+      "line_target": {
+        "text": "おはよう、けん。",
+        "speaker": "ゆい",
+        "voice": "jaJP_Haruka",
+        "file": "media/01ff9d760d2c525c.mp3"
+      },
+      "line_vi": {
+        "text": "Chào buổi sáng, Ken.",
+        "speaker": "ゆい",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/afa7b3ab96a2391c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "おはよう、ゆい。これ、ゆいのペン？",
+        "speaker": "けん",
+        "voice": "jaJP_Ichiro",
+        "file": "media/c0adb7b2ba63049c.mp3"
+      },
+      "line_vi": {
+        "text": "Chào buổi sáng, Yui. Đây là bút của bạn à?",
+        "speaker": "けん",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e8247a29c06f1727.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "あおいペン？",
+        "speaker": "ゆい",
+        "voice": "jaJP_Haruka",
+        "file": "media/e563de4f81e88e82.mp3"
+      },
+      "line_vi": {
+        "text": "Bút màu xanh dương à?",
+        "speaker": "ゆい",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/57e5cca8afd0c558.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん、あおいペン。",
+        "speaker": "けん",
+        "voice": "jaJP_Ichiro",
+        "file": "media/64e520c8723f0493.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ, bút màu xanh dương.",
+        "speaker": "けん",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/fa2ce0387e3316c8.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "わたしの！ありがとう。",
+        "speaker": "ゆい",
+        "voice": "jaJP_Haruka",
+        "file": "media/18391792eb61c86f.mp3"
+      },
+      "line_vi": {
+        "text": "Của mình đấy! Cảm ơn nhé.",
+        "speaker": "ゆい",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/50fa337482e0d322.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "どういたしまして。",
+        "speaker": "けん",
+        "voice": "jaJP_Ichiro",
+        "file": "media/c8b3a035c1f99b8b.mp3"
+      },
+      "line_vi": {
+        "text": "Không có gì.",
+        "speaker": "けん",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ba2f0588f71b89af.mp3"
+      }
+    }
+  ],
+  "ja07": [
+    {
+      "line_target": {
+        "text": "こんにちは。どうしましたか。",
+        "speaker": "受付",
+        "voice": "jaJP_Haruka",
+        "file": "media/78fb5dc72864af68.mp3"
+      },
+      "line_vi": {
+        "text": "Xin chào. Anh thấy trong người thế nào?",
+        "speaker": "受付",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/470fe6ebc43e64c0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "熱があります。",
+        "speaker": "ミン",
+        "voice": "jaJP_Ichiro",
+        "file": "media/7eb9a271c10e2c17.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi bị sốt.",
+        "speaker": "ミン",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4d28dbf2807a4527.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いつからですか。",
+        "speaker": "受付",
+        "voice": "jaJP_Haruka",
+        "file": "media/12ab11f975d61674.mp3"
+      },
+      "line_vi": {
+        "text": "Anh bị từ khi nào?",
+        "speaker": "受付",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/11115f338dca915d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "きのうからです。",
+        "speaker": "ミン",
+        "voice": "jaJP_Ichiro",
+        "file": "media/5e84c0d245752067.mp3"
+      },
+      "line_vi": {
+        "text": "Từ hôm qua.",
+        "speaker": "ミン",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b3d3e5a66df24ac0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "わかりました。こちらでお待ちください。",
+        "speaker": "受付",
+        "voice": "jaJP_Haruka",
+        "file": "media/c8a9df9a53e0e235.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi hiểu rồi. Anh vui lòng đợi ở đây.",
+        "speaker": "受付",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a1550eaaf9000be2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい、ありがとうございます。",
+        "speaker": "ミン",
+        "voice": "jaJP_Ichiro",
+        "file": "media/0fb7eabc45526dcd.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng, cảm ơn chị.",
+        "speaker": "ミン",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d22696150935058f.mp3"
+      }
+    }
+  ],
+  "ja30": [
+    {
+      "line_target": {
+        "text": "この写真、メールで送れる？",
+        "speaker": "ミカ",
+        "voice": "jaJP_Haruka",
+        "file": "media/c92f72109b51cf5d.mp3"
+      },
+      "line_vi": {
+        "text": "Ảnh này gửi qua email được không?",
+        "speaker": "ミカ",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/47c07f2357a0f494.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん。スマホでメールを開いて。",
+        "speaker": "タロウ",
+        "voice": "jaJP_Ichiro",
+        "file": "media/092d0c40f379d175.mp3"
+      },
+      "line_vi": {
+        "text": "Được. Mở email trên điện thoại đi.",
+        "speaker": "タロウ",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2fe5976b1fdef4b2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "開いたよ。次は？",
+        "speaker": "ミカ",
+        "voice": "jaJP_Haruka",
+        "file": "media/30e9fcc0d6cc2bb0.mp3"
+      },
+      "line_vi": {
+        "text": "Mình mở rồi. Tiếp theo làm gì?",
+        "speaker": "ミカ",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c19041a05dd068d3.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "写真を選んで、送信ボタンを押して。",
+        "speaker": "タロウ",
+        "voice": "jaJP_Ichiro",
+        "file": "media/70827e93a2807182.mp3"
+      },
+      "line_vi": {
+        "text": "Chọn ảnh rồi bấm nút gửi.",
+        "speaker": "タロウ",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9a100476fdd80f66.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "送ったよ。届いた？",
+        "speaker": "ミカ",
+        "voice": "jaJP_Haruka",
+        "file": "media/ba2c6a8134ee0669.mp3"
+      },
+      "line_vi": {
+        "text": "Mình gửi rồi. Bạn nhận được chưa?",
+        "speaker": "ミカ",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5879adc6dc53d179.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん、届いたよ。かわいい猫だね。",
+        "speaker": "タロウ",
+        "voice": "jaJP_Ichiro",
+        "file": "media/7b8bc0f9335fb88f.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ, mình nhận được rồi. Con mèo dễ thương nhỉ.",
+        "speaker": "タロウ",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ab58eb521c0bccf0.mp3"
+      }
+    }
+  ],
+  "en02": [
+    {
+      "line_target": {
+        "text": "Is this my bed?",
+        "speaker": "Tess",
+        "voice": "enUS_Zira",
+        "file": "media/d0228119eda1970a.mp3"
+      },
+      "line_vi": {
+        "text": "Đây có phải giường của tôi không?",
+        "speaker": "Tess",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/83862a812021fccd.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yours is by the window.",
+        "speaker": "Max",
+        "voice": "enUS_David",
+        "file": "media/cae2140fbeb27c97.mp3"
+      },
+      "line_vi": {
+        "text": "Giường của chị ở cạnh cửa sổ.",
+        "speaker": "Max",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cf006cb1ad2e63bd.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "The one with the red blanket?",
+        "speaker": "Tess",
+        "voice": "enUS_Zira",
+        "file": "media/6085aa238b8d04b0.mp3"
+      },
+      "line_vi": {
+        "text": "Cái có chăn đỏ ấy à?",
+        "speaker": "Tess",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6e3d8a1ed891d0d6.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Is this pillow big enough?",
+        "speaker": "Max",
+        "voice": "enUS_David",
+        "file": "media/c78050eeab29780f.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Chiếc gối này đủ to chưa?",
+        "speaker": "Max",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4ad35a56c496d53e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "It's a bit small. Do you have a bigger one?",
+        "speaker": "Tess",
+        "voice": "enUS_Zira",
+        "file": "media/5237346b581e9462.mp3"
+      },
+      "line_vi": {
+        "text": "Hơi nhỏ một chút. Anh có cái nào to hơn không?",
+        "speaker": "Tess",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/75dcaa51500331b7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Sure. Try this blue one.",
+        "speaker": "Max",
+        "voice": "enUS_David",
+        "file": "media/c2b9df4f7df16640.mp3"
+      },
+      "line_vi": {
+        "text": "Có chứ. Chị thử chiếc màu xanh này nhé.",
+        "speaker": "Max",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/995d8638392a7e71.mp3"
+      }
+    }
+  ],
+  "en03": [
+    {
+      "line_target": {
+        "text": "I'd like that little ship, please.",
+        "speaker": "Jill",
+        "voice": "enUS_Zira",
+        "file": "media/9bddfa607898ea01.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi muốn mua chiếc tàu nhỏ kia.",
+        "speaker": "Jill",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/45224b83c2b56534.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "The sheep? The soft white one?",
+        "speaker": "Leo",
+        "voice": "enUS_David",
+        "file": "media/28c7401f2cc1b43c.mp3"
+      },
+      "line_vi": {
+        "text": "Con cừu à? Con trắng mềm ấy sao?",
+        "speaker": "Leo",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/aa11306ea6c26ad5.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "No, the ship. The one with the sails.",
+        "speaker": "Jill",
+        "voice": "enUS_Zira",
+        "file": "media/e17a618045be28ca.mp3"
+      },
+      "line_vi": {
+        "text": "Không, chiếc tàu cơ. Chiếc có buồm ấy.",
+        "speaker": "Jill",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9384b7a3c0febd06.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Oh, the wooden boat! Here you go.",
+        "speaker": "Leo",
+        "voice": "enUS_David",
+        "file": "media/45c93d6f98e4d0a3.mp3"
+      },
+      "line_vi": {
+        "text": "À, chiếc thuyền gỗ! Của chị đây.",
+        "speaker": "Leo",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8d3fd754b2393091.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That's it. How much is it?",
+        "speaker": "Jill",
+        "voice": "enUS_Zira",
+        "file": "media/ad47b7108b5e58ff.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Nó giá bao nhiêu?",
+        "speaker": "Jill",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e7c6b7f3127bc6e1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "It's six dollars.",
+        "speaker": "Leo",
+        "voice": "enUS_David",
+        "file": "media/587d31aad862bdfb.mp3"
+      },
+      "line_vi": {
+        "text": "Sáu đô la.",
+        "speaker": "Leo",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/53425bb150fd9609.mp3"
+      }
+    }
+  ],
+  "en04": [
+    {
+      "line_target": {
+        "text": "Can I borrow a pen?",
+        "speaker": "May",
+        "voice": "enUS_Zira",
+        "file": "media/e91ddf04f0e9aac7.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi mượn một chiếc bút được không?",
+        "speaker": "May",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/25f7022a2a68b482.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Sure. Blue or black?",
+        "speaker": "Dan",
+        "voice": "enUS_David",
+        "file": "media/cb6c36becc24b8fc.mp3"
+      },
+      "line_vi": {
+        "text": "Được chứ. Mực xanh hay đen?",
+        "speaker": "Dan",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4199b0dd4bf9067f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Black, please. It's for this form.",
+        "speaker": "May",
+        "voice": "enUS_Zira",
+        "file": "media/7959367e465078ef.mp3"
+      },
+      "line_vi": {
+        "text": "Mực đen nhé. Tôi cần điền mẫu này.",
+        "speaker": "May",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/bae8340592c28032.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Here. Put your name at the top in big letters.",
+        "speaker": "Dan",
+        "voice": "enUS_David",
+        "file": "media/a283e5bf8f6e1ffa.mp3"
+      },
+      "line_vi": {
+        "text": "Đây. Chị viết tên ở đầu mẫu, viết chữ to nhé.",
+        "speaker": "Dan",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b2f9b12421b3d4c5.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Do I put today's date here too?",
+        "speaker": "May",
+        "voice": "enUS_Zira",
+        "file": "media/5d0937ab8b3ae7ee.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi cũng điền ngày hôm nay vào đây à?",
+        "speaker": "May",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e8b4011a5d4c3dfc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, just under your name.",
+        "speaker": "Dan",
+        "voice": "enUS_David",
+        "file": "media/7a5d8709be301a17.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi, ngay dưới tên chị.",
+        "speaker": "Dan",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ed813d0f94e3850d.mp3"
+      }
+    }
+  ],
+  "en05": [
+    {
+      "line_target": {
+        "text": "Dad, can you hear my voice?",
+        "speaker": "Beth",
+        "voice": "enUS_Zira",
+        "file": "media/288b0b0b43e15af4.mp3"
+      },
+      "line_vi": {
+        "text": "Bố có nghe thấy tiếng con không?",
+        "speaker": "Beth",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5a3d2c02db85756f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Just a little. I think your mic is too far away.",
+        "speaker": "Dad",
+        "voice": "enUS_David",
+        "file": "media/78765cab079e82dc.mp3"
+      },
+      "line_vi": {
+        "text": "Chỉ nghe nhỏ thôi. Bố nghĩ mic của con ở xa quá.",
+        "speaker": "Dad",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/719cb1f98ae409cf.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I'll move it closer. How's that?",
+        "speaker": "Beth",
+        "voice": "enUS_Zira",
+        "file": "media/94b5397300fcd344.mp3"
+      },
+      "line_vi": {
+        "text": "Con đưa mic lại gần nhé. Thế này thì sao ạ?",
+        "speaker": "Beth",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a31bf7a6f2ea7b80.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Much better. Your voice is clear now.",
+        "speaker": "Dad",
+        "voice": "enUS_David",
+        "file": "media/7fc7d74b5db0dc63.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt hơn hẳn. Giờ bố nghe rõ tiếng con rồi.",
+        "speaker": "Dad",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4c35794ad7d7ac41.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Great! Can you see me too?",
+        "speaker": "Beth",
+        "voice": "enUS_Zira",
+        "file": "media/7aeee4cba0754d6b.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt quá! Bố cũng nhìn thấy con chứ?",
+        "speaker": "Beth",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/49894c517ab93a74.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Give me a wave!",
+        "speaker": "Dad",
+        "voice": "enUS_David",
+        "file": "media/b3a1d7fddd7a23ab.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Con vẫy tay chào bố đi!",
+        "speaker": "Dad",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5d0bb0569183b5a3.mp3"
+      }
+    }
+  ],
+  "en06": [
+    {
+      "line_target": {
+        "text": "Which way do we walk from here?",
+        "speaker": "Wendy",
+        "voice": "enUS_Zira",
+        "file": "media/00c29564b46505fa.mp3"
+      },
+      "line_vi": {
+        "text": "Từ đây mình đi bộ lối nào nhỉ?",
+        "speaker": "Wendy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/aefd148a78a4745e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Turn right at the bench.",
+        "speaker": "Will",
+        "voice": "enUS_David",
+        "file": "media/d2fe75fc845ea9f1.mp3"
+      },
+      "line_vi": {
+        "text": "Rẽ phải ở chiếc ghế dài.",
+        "speaker": "Will",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/16fbbfabd065a45c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "The yellow bench by the tree?",
+        "speaker": "Wendy",
+        "voice": "enUS_Zira",
+        "file": "media/c3847a97745b1c8d.mp3"
+      },
+      "line_vi": {
+        "text": "Chiếc ghế màu vàng cạnh cái cây ấy à?",
+        "speaker": "Wendy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5356f77decc56e50.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That's right. Then follow the lake.",
+        "speaker": "Will",
+        "voice": "enUS_David",
+        "file": "media/7658401a3e15e34f.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Sau đó cứ đi dọc theo hồ.",
+        "speaker": "Will",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d56aeb194951baea.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Would you like to stop by the water?",
+        "speaker": "Wendy",
+        "voice": "enUS_Zira",
+        "file": "media/a0dc8f79f8ae481f.mp3"
+      },
+      "line_vi": {
+        "text": "Anh có muốn dừng lại bên hồ không?",
+        "speaker": "Wendy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/063774bcba5099f0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Let's sit there for a minute.",
+        "speaker": "Will",
+        "voice": "enUS_David",
+        "file": "media/6e02a9879b873b66.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Mình ngồi đó một lát nhé.",
+        "speaker": "Will",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a223e8a94ebf52be.mp3"
+      }
+    }
+  ],
+  "en08": [
+    {
+      "line_target": {
+        "text": "How do you say this word?",
+        "speaker": "Nina",
+        "voice": "enUS_Zira",
+        "file": "media/a5405f23d2b30506.mp3"
+      },
+      "line_vi": {
+        "text": "Từ này đọc thế nào?",
+        "speaker": "Nina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/adaa6cc18d8fe223.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Orange. Listen: orange.",
+        "speaker": "Paul",
+        "voice": "enUS_David",
+        "file": "media/87a8a1d78b52bb2d.mp3"
+      },
+      "line_vi": {
+        "text": "Orange. Nghe nhé: orange.",
+        "speaker": "Paul",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/666e41a4c913d1f7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I hear two syllables. Is that right?",
+        "speaker": "Nina",
+        "voice": "enUS_Zira",
+        "file": "media/723da1ecb0af900e.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi nghe có hai âm tiết. Đúng không?",
+        "speaker": "Nina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/481f4d4cced7f721.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. The first one is stronger.",
+        "speaker": "Paul",
+        "voice": "enUS_David",
+        "file": "media/781b69f185357684.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng. Âm tiết đầu được nhấn mạnh hơn.",
+        "speaker": "Paul",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e57879328707a9db.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Does the little mark show the stress?",
+        "speaker": "Nina",
+        "voice": "enUS_Zira",
+        "file": "media/d65e4a073d262799.mp3"
+      },
+      "line_vi": {
+        "text": "Dấu nhỏ này cho biết trọng âm à?",
+        "speaker": "Nina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f86067b74119edb2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Exactly. In a dictionary, it comes before the stressed syllable.",
+        "speaker": "Paul",
+        "voice": "enUS_David",
+        "file": "media/8af4b0904e245a0f.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Trong từ điển, dấu đó đứng trước âm tiết mang trọng âm.",
+        "speaker": "Paul",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/83df75e017118052.mp3"
+      }
+    }
+  ],
+  "en09": [
+    {
+      "line_target": {
+        "text": "I'd like to pick up my bus ticket.",
+        "speaker": "Rose",
+        "voice": "enUS_Zira",
+        "file": "media/bdca08332b7a58c5.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi muốn lấy vé xe đã đặt.",
+        "speaker": "Rose",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/628a7ab6d92a321a.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Of course. What's your last name?",
+        "speaker": "Ken",
+        "voice": "enUS_David",
+        "file": "media/fe293faff2a16bda.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Họ của chị là gì?",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/25e37a0b85ce20ac.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Shaw. That's S, H, A, W.",
+        "speaker": "Rose",
+        "voice": "enUS_Zira",
+        "file": "media/f2350e83b8bb0f72.mp3"
+      },
+      "line_vi": {
+        "text": "Shaw. Đánh vần là S, H, A, W.",
+        "speaker": "Rose",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c30aee418266525b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thank you. One ticket to Bath?",
+        "speaker": "Ken",
+        "voice": "enUS_David",
+        "file": "media/b9ad94ee872eadcf.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn chị. Một vé đi Bath phải không?",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/48264776f539acc8.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, on the ten o'clock bus.",
+        "speaker": "Rose",
+        "voice": "enUS_Zira",
+        "file": "media/136f156fcca4645a.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng, chuyến mười giờ.",
+        "speaker": "Rose",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2fdaa8ffa4504e8a.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Here it is. Have a good trip!",
+        "speaker": "Ken",
+        "voice": "enUS_David",
+        "file": "media/888b495797862019.mp3"
+      },
+      "line_vi": {
+        "text": "Vé của chị đây. Chúc chị đi vui vẻ!",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7caa720f9c6ecac3.mp3"
+      }
+    }
+  ],
+  "en10": [
+    {
+      "line_target": {
+        "text": "Is this present for Jo?",
+        "speaker": "Amy",
+        "voice": "enUS_Zira",
+        "file": "media/4ed9ae9409eed7fc.mp3"
+      },
+      "line_vi": {
+        "text": "Món quà này dành cho Jo à?",
+        "speaker": "Amy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4ee79b9bd851bbf5.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. It's beautiful, isn't it? Is she here yet?",
+        "speaker": "Rob",
+        "voice": "enUS_David",
+        "file": "media/387a1d5983df0688.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Quà đẹp nhỉ? Jo đến chưa?",
+        "speaker": "Rob",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0b78f7a376e70637.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Not yet. Where shall I put it?",
+        "speaker": "Amy",
+        "voice": "enUS_Zira",
+        "file": "media/f988f00206aed22d.mp3"
+      },
+      "line_vi": {
+        "text": "Chưa. Mình để nó ở đâu nhỉ?",
+        "speaker": "Amy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/34ffd05f6bfe2934.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Behind the chair. It's a surprise.",
+        "speaker": "Rob",
+        "voice": "enUS_David",
+        "file": "media/af1394e1db579d7b.mp3"
+      },
+      "line_vi": {
+        "text": "Sau ghế nhé. Đây là quà bất ngờ.",
+        "speaker": "Rob",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2b39f487d9b71fb1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Behind this chair?",
+        "speaker": "Amy",
+        "voice": "enUS_Zira",
+        "file": "media/d30138d15dd1c3e7.mp3"
+      },
+      "line_vi": {
+        "text": "Sau chiếc ghế này à?",
+        "speaker": "Amy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a13e3a2eea5c3253.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That's the one. I can hear her coming!",
+        "speaker": "Rob",
+        "voice": "enUS_David",
+        "file": "media/94826911a6431823.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng chiếc đó. Mình nghe tiếng cô ấy đến rồi!",
+        "speaker": "Rob",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a890ff79ef0f4f36.mp3"
+      }
+    }
+  ],
+  "en11": [
+    {
+      "line_target": {
+        "text": "Do you want to share a sandwich?",
+        "speaker": "Emma",
+        "voice": "enUS_Zira",
+        "file": "media/b64f9fe6b66cf816.mp3"
+      },
+      "line_vi": {
+        "text": "Bạn muốn ăn chung một chiếc bánh mì kẹp không?",
+        "speaker": "Emma",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0ebc23b403921a17.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Sure. What are you going to get?",
+        "speaker": "Nick",
+        "voice": "enUS_David",
+        "file": "media/f27df58c9165bc30.mp3"
+      },
+      "line_vi": {
+        "text": "Được. Bạn định lấy loại nào?",
+        "speaker": "Nick",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4b00ebd7500424e9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Cheese and tomato. Is that okay?",
+        "speaker": "Emma",
+        "voice": "enUS_Zira",
+        "file": "media/74375bc0912c3ccc.mp3"
+      },
+      "line_vi": {
+        "text": "Phô mai và cà chua. Được chứ?",
+        "speaker": "Emma",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7dc81119f54642e1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Sounds good. I'll ask them to cut it in half.",
+        "speaker": "Nick",
+        "voice": "enUS_David",
+        "file": "media/34ddbc1265d0b7ad.mp3"
+      },
+      "line_vi": {
+        "text": "Nghe được đấy. Mình sẽ nhờ họ cắt đôi.",
+        "speaker": "Nick",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cd8fe80978022a53.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thanks. I'll get some water for us.",
+        "speaker": "Emma",
+        "voice": "enUS_Zira",
+        "file": "media/015bb8e6f79586cd.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn. Mình sẽ lấy nước cho cả hai.",
+        "speaker": "Emma",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d92ab323ee9acc39.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Great. I'll meet you by the window.",
+        "speaker": "Nick",
+        "voice": "enUS_David",
+        "file": "media/3230d9b8e4068195.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt quá. Gặp bạn bên cửa sổ nhé.",
+        "speaker": "Nick",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b2e921ef0f91f734.mp3"
+      }
+    }
+  ],
+  "en12": [
+    {
+      "line_target": {
+        "text": "Is this the train to the airport?",
+        "speaker": "Grace",
+        "voice": "enUS_Zira",
+        "file": "media/13348c6b8abc25b7.mp3"
+      },
+      "line_vi": {
+        "text": "Đây có phải tàu đi sân bay không?",
+        "speaker": "Grace",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/16f72642e16910f0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "No, you need the blue line.",
+        "speaker": "Roy",
+        "voice": "enUS_David",
+        "file": "media/e338cf8308c4a026.mp3"
+      },
+      "line_vi": {
+        "text": "Không, chị cần đi tuyến màu xanh dương.",
+        "speaker": "Roy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/22d533c8b14afcea.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Where do I catch it?",
+        "speaker": "Grace",
+        "voice": "enUS_Zira",
+        "file": "media/ee255856e6c1097a.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi đón tàu ở đâu?",
+        "speaker": "Grace",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/50b490c9884b7f78.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Across the bridge, on platform five.",
+        "speaker": "Roy",
+        "voice": "enUS_David",
+        "file": "media/3d34c7f2d6dbe5ac.mp3"
+      },
+      "line_vi": {
+        "text": "Qua cầu, ở sân ga số năm.",
+        "speaker": "Roy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6280158f7b539ca9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thanks. My flight is at nine.",
+        "speaker": "Grace",
+        "voice": "enUS_Zira",
+        "file": "media/14653791f1efd8cb.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn anh. Chuyến bay của tôi lúc chín giờ.",
+        "speaker": "Grace",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/36380ac3aa376ed4.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "You've got time. The train takes twenty minutes.",
+        "speaker": "Roy",
+        "voice": "enUS_David",
+        "file": "media/6ee9a768cfb22c0a.mp3"
+      },
+      "line_vi": {
+        "text": "Chị còn kịp. Đi tàu mất hai mươi phút.",
+        "speaker": "Roy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/08d101fd39ec52a0.mp3"
+      }
+    }
+  ],
+  "en13": [
+    {
+      "line_target": {
+        "text": "What shall we call the new dessert? 'A Taste of Paris' sounds like a cliché.",
+        "speaker": "Claire",
+        "voice": "enUS_Zira",
+        "file": "media/9a51a3e46db20e3d.mp3"
+      },
+      "line_vi": {
+        "text": "Mình đặt tên món tráng miệng mới là gì nhỉ? “Hương vị Paris” nghe sáo quá.",
+        "speaker": "Claire",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/150e758fec8015a4.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "How about a Paris crêpe?",
+        "speaker": "Mark",
+        "voice": "enUS_David",
+        "file": "media/db1fa51d8ea39ce7.mp3"
+      },
+      "line_vi": {
+        "text": "Gọi là bánh crêpe Paris thì sao?",
+        "speaker": "Mark",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9b9b825a3ab5a568.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I like that. Does Paris need a capital P?",
+        "speaker": "Claire",
+        "voice": "enUS_Zira",
+        "file": "media/d8e3774a004d79f9.mp3"
+      },
+      "line_vi": {
+        "text": "Mình thích đấy. Từ Paris cần viết hoa chữ P à?",
+        "speaker": "Claire",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ff7d087867d80aa6.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, because it's the name of a city.",
+        "speaker": "Mark",
+        "voice": "enUS_David",
+        "file": "media/6f6c05501ecd3b0b.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng, vì đó là tên một thành phố.",
+        "speaker": "Mark",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/eefc8e69551a80ab.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "And what goes inside the crêpe?",
+        "speaker": "Claire",
+        "voice": "enUS_Zira",
+        "file": "media/b9cfba267ffa400b.mp3"
+      },
+      "line_vi": {
+        "text": "Thế bên trong bánh có gì?",
+        "speaker": "Claire",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4e5f390752172f02.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Fresh strawberries and cream.",
+        "speaker": "Mark",
+        "voice": "enUS_David",
+        "file": "media/0fdee3b16697873b.mp3"
+      },
+      "line_vi": {
+        "text": "Dâu tây tươi và kem.",
+        "speaker": "Mark",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4ace984bdb1f7955.mp3"
+      }
+    }
+  ],
+  "en14": [
+    {
+      "line_target": {
+        "text": "The message says ASAP. Is it urgent?",
+        "speaker": "Zoe",
+        "voice": "enUS_Zira",
+        "file": "media/a7a3d4927e1494a0.mp3"
+      },
+      "line_vi": {
+        "text": "Tin nhắn ghi ASAP. Có gấp không?",
+        "speaker": "Zoe",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2309fe5591a320f1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. It means as soon as possible.",
+        "speaker": "Tim",
+        "voice": "enUS_David",
+        "file": "media/7d56397d8f3eda37.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Nó nghĩa là càng sớm càng tốt.",
+        "speaker": "Tim",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/52a6d773caa81cee.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Can we meet at two?",
+        "speaker": "Zoe",
+        "voice": "enUS_Zira",
+        "file": "media/d8914f18b2f89639.mp3"
+      },
+      "line_vi": {
+        "text": "Mình gặp nhau lúc hai giờ được không?",
+        "speaker": "Zoe",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/551358b5c4d50f0e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I can't. I've got a call then.",
+        "speaker": "Tim",
+        "voice": "enUS_David",
+        "file": "media/3ce2e8a668fcbc88.mp3"
+      },
+      "line_vi": {
+        "text": "Mình không được. Lúc đó mình có cuộc gọi.",
+        "speaker": "Tim",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/534b27dd3fc8d8ad.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "What about half past one?",
+        "speaker": "Zoe",
+        "voice": "enUS_Zira",
+        "file": "media/076f5bb09b8aab6a.mp3"
+      },
+      "line_vi": {
+        "text": "Thế một giờ rưỡi thì sao?",
+        "speaker": "Zoe",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a9bb96061ea10352.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That works. I'll book the room.",
+        "speaker": "Tim",
+        "voice": "enUS_David",
+        "file": "media/2a78c3406c2f7496.mp3"
+      },
+      "line_vi": {
+        "text": "Được đấy. Mình sẽ đặt phòng họp.",
+        "speaker": "Tim",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d9b2df976205affb.mp3"
+      }
+    }
+  ],
+  "en15": [
+    {
+      "line_target": {
+        "text": "Hi. Are you still looking for a server?",
+        "speaker": "Elena",
+        "voice": "enUS_Zira",
+        "file": "media/08c0d4461925b2d4.mp3"
+      },
+      "line_vi": {
+        "text": "Chào anh. Quán mình còn tuyển nhân viên phục vụ không?",
+        "speaker": "Elena",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/178e2eff46760dea.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, we are. Do you have a résumé?",
+        "speaker": "Jack",
+        "voice": "enUS_David",
+        "file": "media/7285ff7d4c2b0400.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Chị có mang hồ sơ xin việc không?",
+        "speaker": "Jack",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/00bd7f0ad8253d57.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, here it is. I worked at a café last year.",
+        "speaker": "Elena",
+        "voice": "enUS_Zira",
+        "file": "media/2d57d9afc7e8050e.mp3"
+      },
+      "line_vi": {
+        "text": "Có, của tôi đây. Năm ngoái tôi làm ở một quán cà phê.",
+        "speaker": "Elena",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/38b33693de3214a1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Great. Is your phone number on here?",
+        "speaker": "Jack",
+        "voice": "enUS_David",
+        "file": "media/327a173fd662d794.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt quá. Chị có ghi số điện thoại trên này không?",
+        "speaker": "Jack",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0b25f6cc9dad53a4.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "It's at the top, under my name.",
+        "speaker": "Elena",
+        "voice": "enUS_Zira",
+        "file": "media/a0c9fac14f008725.mp3"
+      },
+      "line_vi": {
+        "text": "Có ở phía trên, dưới tên của tôi.",
+        "speaker": "Elena",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5fad9a6a600b8087.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thanks. We'll call you on Friday.",
+        "speaker": "Jack",
+        "voice": "enUS_David",
+        "file": "media/f185342ce33e713f.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn chị. Chúng tôi sẽ gọi cho chị vào thứ Sáu.",
+        "speaker": "Jack",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/58ec791cba63574a.mp3"
+      }
+    }
+  ],
+  "en16": [
+    {
+      "line_target": {
+        "text": "Hold on! Is this your scarf?",
+        "speaker": "Kate",
+        "voice": "enUS_Zira",
+        "file": "media/018192d8887524ef.mp3"
+      },
+      "line_vi": {
+        "text": "Khoan đã! Khăn này của bạn à?",
+        "speaker": "Kate",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4d083074d861814e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "My scarf? I thought it was in my bag.",
+        "speaker": "Luke",
+        "voice": "enUS_David",
+        "file": "media/804cf85c9f6593d2.mp3"
+      },
+      "line_vi": {
+        "text": "Khăn của mình à? Mình tưởng nó ở trong túi.",
+        "speaker": "Luke",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e7c581b930708b87.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I found it on the bench outside the hotel.",
+        "speaker": "Kate",
+        "voice": "enUS_Zira",
+        "file": "media/ff19d13b457f1ac1.mp3"
+      },
+      "line_vi": {
+        "text": "Mình thấy nó trên ghế dài ngoài khách sạn.",
+        "speaker": "Kate",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/562792744b2a4725.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Oh, the green one! Thanks for spotting it.",
+        "speaker": "Luke",
+        "voice": "enUS_David",
+        "file": "media/73eb9e3b8efb3d14.mp3"
+      },
+      "line_vi": {
+        "text": "Ồ, chiếc màu xanh lá! Cảm ơn bạn đã nhìn thấy nó.",
+        "speaker": "Luke",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d6c1b50227461bd1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "No problem. Ready to go?",
+        "speaker": "Kate",
+        "voice": "enUS_Zira",
+        "file": "media/db19784e359c4134.mp3"
+      },
+      "line_vi": {
+        "text": "Không có gì. Sẵn sàng đi chưa?",
+        "speaker": "Kate",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6769899b639f50cc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. This time I'll wear it!",
+        "speaker": "Luke",
+        "voice": "enUS_David",
+        "file": "media/17c6699213d9e205.mp3"
+      },
+      "line_vi": {
+        "text": "Rồi. Lần này mình sẽ quàng nó!",
+        "speaker": "Luke",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/75fbe21b2e4f889c.mp3"
+      }
+    }
+  ],
+  "en17": [
+    {
+      "line_target": {
+        "text": "Whose lunch bag is this?",
+        "speaker": "Liv",
+        "voice": "enUS_Zira",
+        "file": "media/9dfdc8c793426f6d.mp3"
+      },
+      "line_vi": {
+        "text": "Túi đồ ăn trưa này của ai vậy?",
+        "speaker": "Liv",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2469996a0fe892bd.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "I think it's Sam's. Look at the tag.",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/7eb5b4c5454d5e54.mp3"
+      },
+      "line_vi": {
+        "text": "Mình nghĩ của Sam. Nhìn thẻ tên này.",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3c4157bec3ccbfa2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "It says Sam. Do I write Sam's on the shelf label?",
+        "speaker": "Liv",
+        "voice": "enUS_Zira",
+        "file": "media/5478d2dceba0cdb2.mp3"
+      },
+      "line_vi": {
+        "text": "Thẻ ghi Sam. Trên nhãn ở kệ mình viết Sam's à?",
+        "speaker": "Liv",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/91f31aadaa98284f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Add an apostrophe and an s to show it's Sam's shelf.",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/dfaa8f99e5f7210d.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Thêm dấu nháy và chữ s để cho biết đó là kệ của Sam.",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/66e2effdbf4fe667.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Got it. Where's his shelf?",
+        "speaker": "Liv",
+        "voice": "enUS_Zira",
+        "file": "media/520863fbfd4b5155.mp3"
+      },
+      "line_vi": {
+        "text": "Hiểu rồi. Kệ của anh ấy ở đâu?",
+        "speaker": "Liv",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/873fd7feb9dcfb74.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "The middle one, next to mine.",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/9fb82190f0c6841d.mp3"
+      },
+      "line_vi": {
+        "text": "Kệ ở giữa, cạnh kệ của mình.",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7a2284743b6bae7f.mp3"
+      }
+    }
+  ],
+  "en18": [
+    {
+      "line_target": {
+        "text": "How do I type the at sign on this keyboard?",
+        "speaker": "Eva",
+        "voice": "enUS_Zira",
+        "file": "media/c94008fbeade27fb.mp3"
+      },
+      "line_vi": {
+        "text": "Gõ dấu a còng trên bàn phím này thế nào?",
+        "speaker": "Eva",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/962ca54329d13e56.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Hold Shift and press two.",
+        "speaker": "Tom",
+        "voice": "enUS_David",
+        "file": "media/b9c741a1fba57391.mp3"
+      },
+      "line_vi": {
+        "text": "Giữ Shift rồi nhấn phím số hai.",
+        "speaker": "Tom",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ad7545b2949178c1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "There it is. Oops, I typed two of them.",
+        "speaker": "Eva",
+        "voice": "enUS_Zira",
+        "file": "media/71727c863e7245d8.mp3"
+      },
+      "line_vi": {
+        "text": "Được rồi. Ôi, mình gõ hai dấu mất rồi.",
+        "speaker": "Eva",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e20148ca1e43440a.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Press Backspace once.",
+        "speaker": "Tom",
+        "voice": "enUS_David",
+        "file": "media/228fad41e4226fc2.mp3"
+      },
+      "line_vi": {
+        "text": "Nhấn Backspace một lần.",
+        "speaker": "Tom",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cccabbcee4aebf4f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Perfect. Is the address all lowercase?",
+        "speaker": "Eva",
+        "voice": "enUS_Zira",
+        "file": "media/8ae0ebe399b1cef9.mp3"
+      },
+      "line_vi": {
+        "text": "Được rồi. Địa chỉ này viết thường hết à?",
+        "speaker": "Eva",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/efce294074b4c5f1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Now press Enter.",
+        "speaker": "Tom",
+        "voice": "enUS_David",
+        "file": "media/3435429d3f582d5d.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng. Bây giờ nhấn Enter.",
+        "speaker": "Tom",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4dce2ca4ca08a67a.mp3"
+      }
+    }
+  ],
+  "en19": [
+    {
+      "line_target": {
+        "text": "I'm looking for a toy sheep.",
+        "speaker": "Kim",
+        "voice": "enUS_Zira",
+        "file": "media/a0c599693f263be0.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi đang tìm một con cừu đồ chơi.",
+        "speaker": "Kim",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0b301a23844459ca.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "A ship? We have a red boat here.",
+        "speaker": "Joe",
+        "voice": "enUS_David",
+        "file": "media/a28b8a2e9da8e18b.mp3"
+      },
+      "line_vi": {
+        "text": "Một chiếc tàu à? Ở đây có thuyền màu đỏ.",
+        "speaker": "Joe",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/082904c42752fd5c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "A sheep, please. A soft animal for my niece.",
+        "speaker": "Kim",
+        "voice": "enUS_Zira",
+        "file": "media/0a9a6550802ac7db.mp3"
+      },
+      "line_vi": {
+        "text": "Con cừu cơ. Một con thú mềm cho cháu gái tôi.",
+        "speaker": "Kim",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/1e46e57c51db35ce.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Ah, this fluffy one?",
+        "speaker": "Joe",
+        "voice": "enUS_David",
+        "file": "media/1ea90e31768342bb.mp3"
+      },
+      "line_vi": {
+        "text": "À, con lông xù này à?",
+        "speaker": "Joe",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c3424221c79b23c1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes! Could you wrap it for me?",
+        "speaker": "Kim",
+        "voice": "enUS_Zira",
+        "file": "media/50e0f61d82f9ae35.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi! Anh gói quà giúp tôi được không?",
+        "speaker": "Kim",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/73c1d68c818d888f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Of course. Would you like a ribbon?",
+        "speaker": "Joe",
+        "voice": "enUS_David",
+        "file": "media/b88fce11a255d3fc.mp3"
+      },
+      "line_vi": {
+        "text": "Tất nhiên. Chị có muốn thêm nơ không?",
+        "speaker": "Joe",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8425e217a190f346.mp3"
+      }
+    }
+  ],
+  "en20": [
+    {
+      "line_target": {
+        "text": "I'd like three apples and two pears.",
+        "speaker": "June",
+        "voice": "enUS_Zira",
+        "file": "media/e63eb643fdc7ed81.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi muốn mua ba quả táo và hai quả lê.",
+        "speaker": "June",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/97d63ed376c8b4d5.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Three plus two. That's five pieces of fruit.",
+        "speaker": "Sam",
+        "voice": "enUS_David",
+        "file": "media/f6672c79a9dc7cb1.mp3"
+      },
+      "line_vi": {
+        "text": "Ba cộng hai. Vậy là năm quả.",
+        "speaker": "Sam",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7ff1618fc9be4f56.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "How much are the apples?",
+        "speaker": "June",
+        "voice": "enUS_Zira",
+        "file": "media/7cfb0661dd8338d7.mp3"
+      },
+      "line_vi": {
+        "text": "Táo giá bao nhiêu?",
+        "speaker": "June",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/69b933b21a4723b0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Three dollars for the apples, and two for the pears.",
+        "speaker": "Sam",
+        "voice": "enUS_David",
+        "file": "media/092a18539505db7f.mp3"
+      },
+      "line_vi": {
+        "text": "Táo hết ba đô, còn lê hết hai đô.",
+        "speaker": "Sam",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/1233dceb3345fe33.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "So that's five dollars altogether?",
+        "speaker": "June",
+        "voice": "enUS_Zira",
+        "file": "media/73bf4b5aff3049f7.mp3"
+      },
+      "line_vi": {
+        "text": "Vậy tổng cộng là năm đô phải không?",
+        "speaker": "June",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4e6b00f8b89a4e77.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Exactly. Here's your change from ten.",
+        "speaker": "Sam",
+        "voice": "enUS_David",
+        "file": "media/28e185717fffe0d9.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng vậy. Đây là tiền thừa của chị khi trả mười đô.",
+        "speaker": "Sam",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/adc89c26527c4e41.mp3"
+      }
+    }
+  ],
+  "en21": [
+    {
+      "line_target": {
+        "text": "I have a room booked under Bell.",
+        "speaker": "Lucy",
+        "voice": "enUS_Zira",
+        "file": "media/e0102ad33e627074.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi đặt một phòng dưới tên Bell.",
+        "speaker": "Lucy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d37e94ba06eabd96.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Could you spell that for me?",
+        "speaker": "Ed",
+        "voice": "enUS_David",
+        "file": "media/61f96d41f444439a.mp3"
+      },
+      "line_vi": {
+        "text": "Chị đánh vần giúp tôi được không?",
+        "speaker": "Ed",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e52b2381343e2879.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "B, E, double L. Like a bell.",
+        "speaker": "Lucy",
+        "voice": "enUS_Zira",
+        "file": "media/f08d355f2f4add35.mp3"
+      },
+      "line_vi": {
+        "text": "B, E, hai chữ L. Như từ chỉ cái chuông ấy.",
+        "speaker": "Lucy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2661290d89d56794.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thanks. Is that Lucy Bell?",
+        "speaker": "Ed",
+        "voice": "enUS_David",
+        "file": "media/1cc7d8dccc55e399.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn chị. Có phải Lucy Bell không?",
+        "speaker": "Ed",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c8f2fb1bc2a8c81c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, that's me. Is the room ready?",
+        "speaker": "Lucy",
+        "voice": "enUS_Zira",
+        "file": "media/1c7ecbef3a691b57.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng, là tôi. Phòng sẵn sàng chưa?",
+        "speaker": "Lucy",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/836f70fa1b544d0d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "It is. Here's your key.",
+        "speaker": "Ed",
+        "voice": "enUS_David",
+        "file": "media/eaf1d8d57bd3c614.mp3"
+      },
+      "line_vi": {
+        "text": "Rồi ạ. Chìa khóa của chị đây.",
+        "speaker": "Ed",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/bc84ce392f0ac5eb.mp3"
+      }
+    }
+  ],
+  "en22": [
+    {
+      "line_target": {
+        "text": "See those two people by the gate?",
+        "speaker": "Anna",
+        "voice": "enUS_Zira",
+        "file": "media/6155d07e2639b99b.mp3"
+      },
+      "line_vi": {
+        "text": "Bạn thấy hai người cạnh cổng không?",
+        "speaker": "Anna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9a5f6f7a7a4d851a.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. Are they volunteers too?",
+        "speaker": "Lee",
+        "voice": "enUS_David",
+        "file": "media/7a9c3b159a221a43.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Họ cũng là tình nguyện viên à?",
+        "speaker": "Lee",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/15aa4658cc2eef36.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "They are. She's Sara, and he's Mike.",
+        "speaker": "Anna",
+        "voice": "enUS_Zira",
+        "file": "media/9059e262fb7d936a.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng. Cô ấy là Sara, còn anh ấy là Mike.",
+        "speaker": "Anna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/82d29983f66de4d7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Does she look after the herbs?",
+        "speaker": "Lee",
+        "voice": "enUS_David",
+        "file": "media/2a4164cd7fe37003.mp3"
+      },
+      "line_vi": {
+        "text": "Cô ấy phụ trách các cây rau thơm à?",
+        "speaker": "Lee",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cd960230b0b0496e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. He grows the tomatoes.",
+        "speaker": "Anna",
+        "voice": "enUS_Zira",
+        "file": "media/98cfc003de457284.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng. Còn anh ấy trồng cà chua.",
+        "speaker": "Anna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/fae4d5cc8d931d7a.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Great. I'll go and introduce myself.",
+        "speaker": "Lee",
+        "voice": "enUS_David",
+        "file": "media/937be6f599bc3059.mp3"
+      },
+      "line_vi": {
+        "text": "Hay quá. Mình sẽ qua tự giới thiệu.",
+        "speaker": "Lee",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/acb9182ed571bb4f.mp3"
+      }
+    }
+  ],
+  "en23": [
+    {
+      "line_target": {
+        "text": "Oh, sorry! I bumped your bag.",
+        "speaker": "Molly",
+        "voice": "enUS_Zira",
+        "file": "media/472df949962d2cc4.mp3"
+      },
+      "line_vi": {
+        "text": "Ôi, xin lỗi! Tôi va vào túi của anh.",
+        "speaker": "Molly",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/26d784592e942996.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "It's okay. Only my book fell out.",
+        "speaker": "Jay",
+        "voice": "enUS_David",
+        "file": "media/df7a1e091931c77a.mp3"
+      },
+      "line_vi": {
+        "text": "Không sao. Chỉ có sách của tôi rơi ra thôi.",
+        "speaker": "Jay",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/163d99bd2b37faeb.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Let me get it for you.",
+        "speaker": "Molly",
+        "voice": "enUS_Zira",
+        "file": "media/d390e09dd4a8eb07.mp3"
+      },
+      "line_vi": {
+        "text": "Để tôi nhặt giúp anh.",
+        "speaker": "Molly",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/498c97c86f3cb4bf.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thanks. That's very kind of you.",
+        "speaker": "Jay",
+        "voice": "enUS_David",
+        "file": "media/adb22f58b8f6b165.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn chị. Chị tốt quá.",
+        "speaker": "Jay",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9d5838419c80c505.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "You're welcome. Have a good afternoon!",
+        "speaker": "Molly",
+        "voice": "enUS_Zira",
+        "file": "media/f20148612fb961fc.mp3"
+      },
+      "line_vi": {
+        "text": "Không có gì. Chúc anh buổi chiều vui vẻ!",
+        "speaker": "Molly",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/db77f090c9e49f16.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "You too. Bye!",
+        "speaker": "Jay",
+        "voice": "enUS_David",
+        "file": "media/68530023c471d26f.mp3"
+      },
+      "line_vi": {
+        "text": "Chị cũng vậy nhé. Tạm biệt!",
+        "speaker": "Jay",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/74fc6df6f81554c4.mp3"
+      }
+    }
+  ],
+  "en24": [
+    {
+      "line_target": {
+        "text": "When's my next violin lesson?",
+        "speaker": "Ella",
+        "voice": "enUS_Zira",
+        "file": "media/1ebc6738d3387db5.mp3"
+      },
+      "line_vi": {
+        "text": "Buổi học vĩ cầm tiếp theo của em khi nào ạ?",
+        "speaker": "Ella",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a41dc44fd1eea968.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thursday afternoon. Does that work?",
+        "speaker": "Owen",
+        "voice": "enUS_David",
+        "file": "media/d8cafb1e4a7b6382.mp3"
+      },
+      "line_vi": {
+        "text": "Chiều thứ Năm. Em có tiện không?",
+        "speaker": "Owen",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/1152fe5ca8c192cf.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. At four o'clock again?",
+        "speaker": "Ella",
+        "voice": "enUS_Zira",
+        "file": "media/ed4f0eb117c99ad2.mp3"
+      },
+      "line_vi": {
+        "text": "Dạ tiện. Lại lúc bốn giờ ạ?",
+        "speaker": "Ella",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/370b4c60850a80f7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "A little later. Half past four.",
+        "speaker": "Owen",
+        "voice": "enUS_David",
+        "file": "media/d8203a4a3805f446.mp3"
+      },
+      "line_vi": {
+        "text": "Muộn hơn một chút. Bốn giờ rưỡi.",
+        "speaker": "Owen",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e96e760ae311b521.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Thursday at four thirty. I've written it down.",
+        "speaker": "Ella",
+        "voice": "enUS_Zira",
+        "file": "media/fb18955759306667.mp3"
+      },
+      "line_vi": {
+        "text": "Thứ Năm lúc bốn giờ rưỡi. Em ghi lại rồi.",
+        "speaker": "Ella",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c25a5ecc7d14625d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Good. Bring your music book.",
+        "speaker": "Owen",
+        "voice": "enUS_David",
+        "file": "media/66c954b90a0bda7c.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt. Nhớ mang sách nhạc của em nhé.",
+        "speaker": "Owen",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c0901fff9e6b5b56.mp3"
+      }
+    }
+  ],
+  "en25": [
+    {
+      "line_target": {
+        "text": "Could I have a blue circle?",
+        "speaker": "Ruby",
+        "voice": "enUS_Zira",
+        "file": "media/ee1a5fbc5f528d46.mp3"
+      },
+      "line_vi": {
+        "text": "Cho mình xin một hình tròn màu xanh dương nhé?",
+        "speaker": "Ruby",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2ee06d8d353e31da.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "A blue square?",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/646ee98c3d3708e8.mp3"
+      },
+      "line_vi": {
+        "text": "Hình vuông màu xanh dương à?",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3ba4bcee4b6d84d6.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "A circle, please. It's for the moon.",
+        "speaker": "Ruby",
+        "voice": "enUS_Zira",
+        "file": "media/9e48d4c7ec86cb99.mp3"
+      },
+      "line_vi": {
+        "text": "Hình tròn nhé. Mình dùng làm mặt trăng.",
+        "speaker": "Ruby",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c7706cdd421dfa32.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Here you are. Do you need a red square too?",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/667026b86fc55ae9.mp3"
+      },
+      "line_vi": {
+        "text": "Đây này. Bạn có cần cả hình vuông đỏ không?",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a825dba935f3686b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, two red squares for the windows.",
+        "speaker": "Ruby",
+        "voice": "enUS_Zira",
+        "file": "media/1159fbc299d708eb.mp3"
+      },
+      "line_vi": {
+        "text": "Có, hai hình vuông đỏ để làm cửa sổ.",
+        "speaker": "Ruby",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/85f4d5dd8b013a4a.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Your paper house is nearly finished!",
+        "speaker": "Ben",
+        "voice": "enUS_David",
+        "file": "media/0b61def0779e18c9.mp3"
+      },
+      "line_vi": {
+        "text": "Ngôi nhà giấy của bạn sắp xong rồi!",
+        "speaker": "Ben",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/593bdf4d345d30f9.mp3"
+      }
+    }
+  ],
+  "en26": [
+    {
+      "line_target": {
+        "text": "Is that your sister holding the baby?",
+        "speaker": "Rita",
+        "voice": "enUS_Zira",
+        "file": "media/62522ca06d1bfe00.mp3"
+      },
+      "line_vi": {
+        "text": "Người bế em bé kia là chị gái bạn à?",
+        "speaker": "Rita",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/55523345104bf2bc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes, my older sister, Leah.",
+        "speaker": "Noah",
+        "voice": "enUS_David",
+        "file": "media/356c0f3de9002f01.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng, chị gái mình, Leah.",
+        "speaker": "Noah",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f0dce6d4548ddaaa.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "And is the baby her daughter?",
+        "speaker": "Rita",
+        "voice": "enUS_Zira",
+        "file": "media/9a04d4708c4f153f.mp3"
+      },
+      "line_vi": {
+        "text": "Còn em bé là con gái chị ấy à?",
+        "speaker": "Rita",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/107c863d3b506e6b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Yes. That makes me her uncle.",
+        "speaker": "Noah",
+        "voice": "enUS_David",
+        "file": "media/d967e87dc25d648a.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng. Vậy nên mình là cậu của bé.",
+        "speaker": "Noah",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/952f688be29c8732.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Your parents must be happy!",
+        "speaker": "Rita",
+        "voice": "enUS_Zira",
+        "file": "media/9b3e0931bb28adf6.mp3"
+      },
+      "line_vi": {
+        "text": "Chắc bố mẹ bạn vui lắm!",
+        "speaker": "Rita",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8fc37c144228cd50.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "They are. It's their first grandchild.",
+        "speaker": "Noah",
+        "voice": "enUS_David",
+        "file": "media/d20752d9ef8d4994.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng vậy. Đây là đứa cháu đầu tiên của họ.",
+        "speaker": "Noah",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2dc86b1784364e52.mp3"
+      }
+    }
+  ],
+  "en27": [
+    {
+      "line_target": {
+        "text": "Hi, Alex! Over here, by the exit!",
+        "speaker": "Mia",
+        "voice": "enUS_Zira",
+        "file": "media/c220752d426ecf47.mp3"
+      },
+      "line_vi": {
+        "text": "Chào anh Alex! Em ở đây, cạnh lối ra!",
+        "speaker": "Mia",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b048194910aaad9f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Good to see you, little sis. Am I late?",
+        "speaker": "Alex",
+        "voice": "enUS_David",
+        "file": "media/b5257af683b9057e.mp3"
+      },
+      "line_vi": {
+        "text": "Gặp em vui quá. Anh đến muộn à?",
+        "speaker": "Alex",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e7dff96496aa8cd1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "No. It's only a quarter to three.",
+        "speaker": "Mia",
+        "voice": "enUS_Zira",
+        "file": "media/c6173f85c37dc723.mp3"
+      },
+      "line_vi": {
+        "text": "Không. Mới ba giờ kém mười lăm thôi.",
+        "speaker": "Mia",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ecec751e544d4789.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Good. When are we meeting Mum?",
+        "speaker": "Alex",
+        "voice": "enUS_David",
+        "file": "media/3fffd1d8b44766b5.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt rồi. Mấy giờ mình gặp mẹ?",
+        "speaker": "Alex",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cdeae618794f7723.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "At three, at the café across the street.",
+        "speaker": "Mia",
+        "voice": "enUS_Zira",
+        "file": "media/42ca13f14299d27c.mp3"
+      },
+      "line_vi": {
+        "text": "Ba giờ, ở quán cà phê bên kia đường.",
+        "speaker": "Mia",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6937f639c5e0e972.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Then we've got fifteen minutes. Let's walk.",
+        "speaker": "Alex",
+        "voice": "enUS_David",
+        "file": "media/f483633dfa121db9.mp3"
+      },
+      "line_vi": {
+        "text": "Vậy mình còn mười lăm phút. Đi bộ nhé.",
+        "speaker": "Alex",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a1707603e4e789ac.mp3"
+      }
+    }
+  ],
+  "en28": [
+    {
+      "line_target": {
+        "text": "Excuse me, has anyone handed in a gray backpack?",
+        "speaker": "Ava",
+        "voice": "enUS_Zira",
+        "file": "media/b8a3de60467d7b85.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, có ai gửi lại một chiếc ba lô màu xám không?",
+        "speaker": "Ava",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a94d7c261b2eae99.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "We have one here. What's inside it?",
+        "speaker": "Finn",
+        "voice": "enUS_David",
+        "file": "media/853b94b56695aec2.mp3"
+      },
+      "line_vi": {
+        "text": "Ở đây có một chiếc. Bên trong có gì?",
+        "speaker": "Finn",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/324ff7af01b88949.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "My keys, a phone charger and a red notebook.",
+        "speaker": "Ava",
+        "voice": "enUS_Zira",
+        "file": "media/e5fccbe30192f452.mp3"
+      },
+      "line_vi": {
+        "text": "Chìa khóa của tôi, một bộ sạc điện thoại và một cuốn sổ đỏ.",
+        "speaker": "Ava",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/42cf56b49466e20f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Where do you keep the charger?",
+        "speaker": "Finn",
+        "voice": "enUS_David",
+        "file": "media/44264fc71a200fb4.mp3"
+      },
+      "line_vi": {
+        "text": "Chị để bộ sạc ở chỗ nào?",
+        "speaker": "Finn",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2cd5df1197413517.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "In the front pocket.",
+        "speaker": "Ava",
+        "voice": "enUS_Zira",
+        "file": "media/29ac0943e07aef7e.mp3"
+      },
+      "line_vi": {
+        "text": "Trong ngăn phía trước.",
+        "speaker": "Ava",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b3a3ffab41974d80.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That's a match. Here you are.",
+        "speaker": "Finn",
+        "voice": "enUS_David",
+        "file": "media/a74059ac9a449298.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Ba lô của chị đây.",
+        "speaker": "Finn",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/83b082a10bc93ed1.mp3"
+      }
+    }
+  ],
+  "en29": [
+    {
+      "line_target": {
+        "text": "How many mugs go in this box?",
+        "speaker": "Sue",
+        "voice": "enUS_Zira",
+        "file": "media/38ad3d1227831d9d.mp3"
+      },
+      "line_vi": {
+        "text": "Bao nhiêu cái cốc có quai cho vào thùng này?",
+        "speaker": "Sue",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/412cde53b697ba41.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Four mugs. Keep the glasses in a different box.",
+        "speaker": "Matt",
+        "voice": "enUS_David",
+        "file": "media/2e74a85feb430f97.mp3"
+      },
+      "line_vi": {
+        "text": "Bốn ca. Để mấy chiếc ly thủy tinh vào thùng khác nhé.",
+        "speaker": "Matt",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/bae650a891151179.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "What about these two cups?",
+        "speaker": "Sue",
+        "voice": "enUS_Zira",
+        "file": "media/2f9d7554a7030878.mp3"
+      },
+      "line_vi": {
+        "text": "Còn hai chiếc tách này thì sao?",
+        "speaker": "Sue",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/240523d005f9ae51.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "Put them in the small box with the plates.",
+        "speaker": "Matt",
+        "voice": "enUS_David",
+        "file": "media/c6c629d29716d79b.mp3"
+      },
+      "line_vi": {
+        "text": "Cho chúng vào thùng nhỏ cùng mấy cái đĩa.",
+        "speaker": "Matt",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/519398222327cac9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "So we've got two boxes for the kitchen?",
+        "speaker": "Sue",
+        "voice": "enUS_Zira",
+        "file": "media/cefedbb19141de52.mp3"
+      },
+      "line_vi": {
+        "text": "Vậy mình có hai thùng đồ bếp à?",
+        "speaker": "Sue",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/acacf8d31ef58419.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "That's right. I'll label them both.",
+        "speaker": "Matt",
+        "voice": "enUS_David",
+        "file": "media/48078c2d07cd2e43.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng vậy. Mình sẽ ghi nhãn cả hai thùng.",
+        "speaker": "Matt",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f94381d291935db1.mp3"
+      }
+    }
+  ],
+  "ja02": [
+    {
+      "line_target": {
+        "text": "こんにちは。おじゃまします。",
+        "speaker": "Mai",
+        "voice": "jaJP_Haruka",
+        "file": "media/0993c08b872b71c0.mp3"
+      },
+      "line_vi": {
+        "text": "Chào cô. Cháu xin phép vào nhà ạ.",
+        "speaker": "Mai",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cd2eb0e09513b2e1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いらっしゃい。まいさん、こちらは母です。",
+        "speaker": "Ken",
+        "voice": "jaJP_Ichiro",
+        "file": "media/fca86e36defa45bf.mp3"
+      },
+      "line_vi": {
+        "text": "Chào bạn. Mai này, đây là mẹ mình.",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/18094ca902b1c2e2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "けんさんのお母さんですか。はじめまして。友達のまいです。",
+        "speaker": "Mai",
+        "voice": "jaJP_Haruka",
+        "file": "media/2a3c053f962a58d6.mp3"
+      },
+      "line_vi": {
+        "text": "Bác là mẹ của Ken ạ? Cháu chào bác. Cháu là Mai, bạn của Ken.",
+        "speaker": "Mai",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c3ee71bef38336b6.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "母はベトナム料理が好きなんだ。",
+        "speaker": "Ken",
+        "voice": "jaJP_Ichiro",
+        "file": "media/cd8b496015b98a4c.mp3"
+      },
+      "line_vi": {
+        "text": "Mẹ mình thích món Việt Nam lắm.",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e7ca5d30d6559edd.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "そうなんですか。今度、生春巻きを作りますね。",
+        "speaker": "Mai",
+        "voice": "jaJP_Haruka",
+        "file": "media/c1d1a843e3ceab0a.mp3"
+      },
+      "line_vi": {
+        "text": "Thật vậy ạ? Lần tới cháu sẽ làm gỏi cuốn nhé.",
+        "speaker": "Mai",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/84ddccf0503598f2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいね。母も喜ぶよ。",
+        "speaker": "Ken",
+        "voice": "jaJP_Ichiro",
+        "file": "media/b977f416070ad2c3.mp3"
+      },
+      "line_vi": {
+        "text": "Hay đấy. Mẹ mình sẽ vui lắm.",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ccbfeecaf8a1da70.mp3"
+      }
+    }
+  ],
+  "ja03": [
+    {
+      "line_target": {
+        "text": "すみません。写真家の方ですか。",
+        "speaker": "Yui",
+        "voice": "jaJP_Haruka",
+        "file": "media/f13316118c9ae6e6.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, anh là nhiếp ảnh gia phải không ạ?",
+        "speaker": "Yui",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d43c9630b38d23c9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。今日は公園の鳥を撮っています。",
+        "speaker": "Sato",
+        "voice": "jaJP_Ichiro",
+        "file": "media/22b05f243d72bbd3.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Hôm nay tôi đang chụp ảnh chim trong công viên.",
+        "speaker": "Sato",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/59426c9b143504e9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "あの木にいる鳥ですか。",
+        "speaker": "Yui",
+        "voice": "jaJP_Haruka",
+        "file": "media/091bc36a215a050b.mp3"
+      },
+      "line_vi": {
+        "text": "Con chim ở trên cây kia phải không ạ?",
+        "speaker": "Yui",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b5faecf259e118fc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "そうです。よかったら、ここから見てください。",
+        "speaker": "Sato",
+        "voice": "jaJP_Ichiro",
+        "file": "media/5f60ffd70284de7c.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Nếu muốn, chị nhìn từ đây nhé.",
+        "speaker": "Sato",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8eb3e7d21f14b612.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "見えました！きれいな色ですね。",
+        "speaker": "Yui",
+        "voice": "jaJP_Haruka",
+        "file": "media/03750427622317cf.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi thấy rồi! Màu đẹp quá nhỉ.",
+        "speaker": "Yui",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/89ec1568fc11742d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ええ。朝はよくここに来るんですよ。",
+        "speaker": "Sato",
+        "voice": "jaJP_Ichiro",
+        "file": "media/ac5b63ef257e2b05.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Buổi sáng nó thường đến đây đấy.",
+        "speaker": "Sato",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/bd96c585051332f7.mp3"
+      }
+    }
+  ],
+  "ja04": [
+    {
+      "line_target": {
+        "text": "抹茶のアイスを一つください。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/aafd27a988982784.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi một phần kem trà xanh.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2051209fc7d1a027.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "カップとコーン、どちらにしますか。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/c11d7b9f34cc2e18.mp3"
+      },
+      "line_vi": {
+        "text": "Chị chọn cốc hay ốc quế ạ?",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/acb5c74c7a3ac321.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "コーンでお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/a90374f498153c3e.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi loại ốc quế nhé.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/1fe0cdee9bd19adf.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。スプーンは要りますか。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/0e6d87adc8cd82cf.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Chị có cần thìa không ạ?",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ad8e4d84d63a6356.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいえ、大丈夫です。いくらですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/8eb94f72a9d98532.mp3"
+      },
+      "line_vi": {
+        "text": "Không cần đâu ạ. Hết bao nhiêu vậy?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6bbc47ec07af0d7c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "三百円です。ありがとうございます。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/5271bac77fc9f073.mp3"
+      },
+      "line_vi": {
+        "text": "Ba trăm yên ạ. Cảm ơn chị.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8952a32d1e0b5d2e.mp3"
+      }
+    }
+  ],
+  "ja05": [
+    {
+      "line_target": {
+        "text": "すみません。お茶はどこですか。",
+        "speaker": "Aki",
+        "voice": "jaJP_Haruka",
+        "file": "media/45ac0e4377268cde.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, trà ở đâu ạ?",
+        "speaker": "Aki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/143727d70184c84b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "あちらです。水の隣にあります。",
+        "speaker": "Jun",
+        "voice": "jaJP_Ichiro",
+        "file": "media/bcf866438c62b512.mp3"
+      },
+      "line_vi": {
+        "text": "Ở đằng kia. Trà ở cạnh chỗ lấy nước.",
+        "speaker": "Jun",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b57d11cfa27f4179.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "このお茶は冷たいですか。",
+        "speaker": "Aki",
+        "voice": "jaJP_Haruka",
+        "file": "media/15b83186de3809e8.mp3"
+      },
+      "line_vi": {
+        "text": "Trà này lạnh phải không ạ?",
+        "speaker": "Aki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5eeaf2263c907b28.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいえ、温かいですよ。コップをどうぞ。",
+        "speaker": "Jun",
+        "voice": "jaJP_Ichiro",
+        "file": "media/a0ba7041e46e4d37.mp3"
+      },
+      "line_vi": {
+        "text": "Không, trà ấm đấy. Mời chị lấy cốc.",
+        "speaker": "Jun",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/08eb718aadba02fb.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありがとうございます。ご飯と一緒にいただきます。",
+        "speaker": "Aki",
+        "voice": "jaJP_Haruka",
+        "file": "media/65a3cf3a777b6d8b.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn anh. Tôi sẽ uống cùng bữa cơm.",
+        "speaker": "Aki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ec8f557fbd62cc7c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "どうぞ。おかわりもできますよ。",
+        "speaker": "Jun",
+        "voice": "jaJP_Ichiro",
+        "file": "media/a4b7591e1d2b13f4.mp3"
+      },
+      "line_vi": {
+        "text": "Mời chị. Chị cũng có thể lấy thêm đấy.",
+        "speaker": "Jun",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c359c4cfaf7762c2.mp3"
+      }
+    }
+  ],
+  "ja06": [
+    {
+      "line_target": {
+        "text": "すみません。駅までどう行けばいいですか。",
+        "speaker": "Hana",
+        "voice": "jaJP_Haruka",
+        "file": "media/f7ba3d1bb9207b0e.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, tôi đi đến ga bằng đường nào ạ?",
+        "speaker": "Hana",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f339d644a28c7275.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "この地図を見てください。今いるのはここです。この道をまっすぐ行ってください。",
+        "speaker": "Ito",
+        "voice": "jaJP_Ichiro",
+        "file": "media/6cf10d99afae9de1.mp3"
+      },
+      "line_vi": {
+        "text": "Anh nhìn bản đồ này nhé. Mình đang ở đây. Anh cứ đi thẳng theo đường này.",
+        "speaker": "Ito",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/50e480b80027b7e8.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "あの信号までですか。",
+        "speaker": "Hana",
+        "voice": "jaJP_Haruka",
+        "file": "media/de145e0e4469954c.mp3"
+      },
+      "line_vi": {
+        "text": "Đến đèn giao thông kia phải không ạ?",
+        "speaker": "Hana",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/24327388e3244b08.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。信号を左に曲がると、駅があります。",
+        "speaker": "Ito",
+        "voice": "jaJP_Ichiro",
+        "file": "media/ded493d36fb49785.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Rẽ trái ở đèn giao thông là thấy ga.",
+        "speaker": "Ito",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0a28a58598be86cb.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "歩いて何分ぐらいですか。",
+        "speaker": "Hana",
+        "voice": "jaJP_Haruka",
+        "file": "media/ae4c33b2fbb36c0a.mp3"
+      },
+      "line_vi": {
+        "text": "Đi bộ khoảng bao nhiêu phút ạ?",
+        "speaker": "Hana",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2f44f2e5ffc001e0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "五分ぐらいですよ。",
+        "speaker": "Ito",
+        "voice": "jaJP_Ichiro",
+        "file": "media/9e7730669b0b5b8f.mp3"
+      },
+      "line_vi": {
+        "text": "Khoảng năm phút thôi.",
+        "speaker": "Ito",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7b19dee19d660a82.mp3"
+      }
+    }
+  ],
+  "ja08": [
+    {
+      "line_target": {
+        "text": "雨も風も強くなりましたね。",
+        "speaker": "Miki",
+        "voice": "jaJP_Haruka",
+        "file": "media/69b3213489862ce8.mp3"
+      },
+      "line_vi": {
+        "text": "Mưa và gió đều mạnh lên rồi nhỉ.",
+        "speaker": "Miki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/595087c6c463f137.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ええ。傘を家に忘れました。",
+        "speaker": "Ryo",
+        "voice": "jaJP_Ichiro",
+        "file": "media/f89261b9039cbe16.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Tôi để quên ô ở nhà.",
+        "speaker": "Ryo",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4a710987798e93bc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "駅までなら、一緒に入りませんか。",
+        "speaker": "Miki",
+        "voice": "jaJP_Haruka",
+        "file": "media/d901e9462d665c02.mp3"
+      },
+      "line_vi": {
+        "text": "Nếu đi đến ga thì anh đi chung ô với tôi nhé?",
+        "speaker": "Miki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ffc070997745f016.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいんですか。助かります。",
+        "speaker": "Ryo",
+        "voice": "jaJP_Ichiro",
+        "file": "media/0a5570e733629371.mp3"
+      },
+      "line_vi": {
+        "text": "Được thật ạ? May quá, cảm ơn chị.",
+        "speaker": "Ryo",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d93b926b348bfb7f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "大きい傘だから、大丈夫ですよ。",
+        "speaker": "Miki",
+        "voice": "jaJP_Haruka",
+        "file": "media/a95437cd145200b7.mp3"
+      },
+      "line_vi": {
+        "text": "Ô to nên không sao đâu.",
+        "speaker": "Miki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/bd7efb09bedf1066.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありがとうございます。では、行きましょう。",
+        "speaker": "Ryo",
+        "voice": "jaJP_Ichiro",
+        "file": "media/edb86063f3883cb1.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn chị. Vậy mình đi nhé.",
+        "speaker": "Ryo",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/1f9b2c4ad168d565.mp3"
+      }
+    }
+  ],
+  "ja09": [
+    {
+      "line_target": {
+        "text": "教科書を忘れちゃった。見せてくれる？",
+        "speaker": "Emi",
+        "voice": "jaJP_Haruka",
+        "file": "media/df3944c0fa115376.mp3"
+      },
+      "line_vi": {
+        "text": "Mình quên mang sách giáo khoa mất rồi. Cho mình xem cùng nhé?",
+        "speaker": "Emi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/62efc0855ef8a75b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいよ。一緒に見よう。",
+        "speaker": "Ken",
+        "voice": "jaJP_Ichiro",
+        "file": "media/9a15e9064fdbddf0.mp3"
+      },
+      "line_vi": {
+        "text": "Được chứ. Cùng xem nhé.",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/90c491ee7eef9d2e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありがとう。何ページ？",
+        "speaker": "Emi",
+        "voice": "jaJP_Haruka",
+        "file": "media/f93632a44bc25b39.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn bạn. Trang mấy vậy?",
+        "speaker": "Emi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/81ce142dd0c1845f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "十二ページ。上の絵を見て。",
+        "speaker": "Ken",
+        "voice": "jaJP_Ichiro",
+        "file": "media/4d18f07532c80c40.mp3"
+      },
+      "line_vi": {
+        "text": "Trang mười hai. Nhìn hình phía trên này.",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/44356f39a72dd7e3.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "この山の絵？",
+        "speaker": "Emi",
+        "voice": "jaJP_Haruka",
+        "file": "media/2c9a8d999bc05ee0.mp3"
+      },
+      "line_vi": {
+        "text": "Hình ngọn núi này à?",
+        "speaker": "Emi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/fab4cf6f8a699e39.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "そう。先生が今、説明しているよ。",
+        "speaker": "Ken",
+        "voice": "jaJP_Ichiro",
+        "file": "media/904f74a7a46bc944.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Thầy đang giải thích đấy.",
+        "speaker": "Ken",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/963d6c9d96571066.mp3"
+      }
+    }
+  ],
+  "ja10": [
+    {
+      "line_target": {
+        "text": "すみません。ここでワイファイは使えますか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/6b48e639db5440f3.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, ở đây dùng Wi-Fi được không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ad42a1ad6287ebc8.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。パスワードはテーブルのカードに書いてあります。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/4ef22aa5beb872a4.mp3"
+      },
+      "line_vi": {
+        "text": "Được ạ. Mật khẩu ghi trên tấm thẻ ở bàn.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/37ffce2fb71d93bd.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "この青いカードですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/577bf08934b2908a.mp3"
+      },
+      "line_vi": {
+        "text": "Tấm thẻ màu xanh dương này ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4fa7d0b9188226dc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "そうです。最後は数字のゼロです。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/fa784cf4b87e9943.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Ký tự cuối là số không.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e164e6c0c2aa063f.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "あ、スマホがつながりました。ありがとうございます。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/3234f561a8935257.mp3"
+      },
+      "line_vi": {
+        "text": "À, điện thoại của tôi kết nối được rồi. Cảm ơn anh.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8fbdce05fced1c2b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "よかったです。ごゆっくりどうぞ。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/f1f76f6fe8cd3abd.mp3"
+      },
+      "line_vi": {
+        "text": "Tốt quá. Mời chị cứ thong thả nhé.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7deb16038b6abecf.mp3"
+      }
+    }
+  ],
+  "ja11": [
+    {
+      "line_target": {
+        "text": "このペットボトルはどこに入れますか。",
+        "speaker": "Nao",
+        "voice": "jaJP_Haruka",
+        "file": "media/eb91319ae03fee2b.mp3"
+      },
+      "line_vi": {
+        "text": "Chai nhựa này bỏ vào đâu ạ?",
+        "speaker": "Nao",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/de3e40b4053472cf.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "リサイクル用の青い箱です。先にキャップを外してください。",
+        "speaker": "Shun",
+        "voice": "jaJP_Ichiro",
+        "file": "media/2b94ecf164839cf2.mp3"
+      },
+      "line_vi": {
+        "text": "Cho vào thùng xanh dành cho đồ tái chế. Trước hết hãy tháo nắp chai nhé.",
+        "speaker": "Shun",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b6be75c3d477208d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "キャップも同じ箱ですか。",
+        "speaker": "Nao",
+        "voice": "jaJP_Haruka",
+        "file": "media/772427a879ecc88c.mp3"
+      },
+      "line_vi": {
+        "text": "Nắp cũng bỏ chung thùng đó ạ?",
+        "speaker": "Nao",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/482f036f357ab3b2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいえ、キャップは隣の小さい箱です。",
+        "speaker": "Shun",
+        "voice": "jaJP_Ichiro",
+        "file": "media/d22bbc51dffa05e8.mp3"
+      },
+      "line_vi": {
+        "text": "Không, nắp bỏ vào thùng nhỏ bên cạnh.",
+        "speaker": "Shun",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/86a1439196e23ef2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "分かりました。これでいいですか。",
+        "speaker": "Nao",
+        "voice": "jaJP_Haruka",
+        "file": "media/ed03f8a7a7264300.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi hiểu rồi. Thế này được chưa ạ?",
+        "speaker": "Nao",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/35688c1eee5506de.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい、ありがとうございます。公園がきれいになりましたね。",
+        "speaker": "Shun",
+        "voice": "jaJP_Ichiro",
+        "file": "media/b8b341aa27b9188d.mp3"
+      },
+      "line_vi": {
+        "text": "Được rồi, cảm ơn chị. Công viên sạch hơn rồi nhỉ.",
+        "speaker": "Shun",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/80cd63d7ee2fb6ba.mp3"
+      }
+    }
+  ],
+  "ja12": [
+    {
+      "line_target": {
+        "text": "桜がきれいだね。ここに座ろうか。",
+        "speaker": "Saki",
+        "voice": "jaJP_Haruka",
+        "file": "media/ca4a387614b446cc.mp3"
+      },
+      "line_vi": {
+        "text": "Hoa anh đào đẹp nhỉ. Mình ngồi đây nhé?",
+        "speaker": "Saki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cfddcebefceb62fa.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん。抹茶を持ってきたよ。飲む？",
+        "speaker": "Ren",
+        "voice": "jaJP_Ichiro",
+        "file": "media/1ddc61f9b9b21608.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ. Mình mang trà matcha đến này. Bạn uống nhé?",
+        "speaker": "Ren",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6ef05e8b4f1d9c35.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありがとう。少しだけお願い。",
+        "speaker": "Saki",
+        "voice": "jaJP_Haruka",
+        "file": "media/9cc5b8ae6b481dcb.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn bạn. Cho mình một chút thôi nhé.",
+        "speaker": "Saki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c169da9bbe398caf.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい、どうぞ。熱いから気をつけて。",
+        "speaker": "Ren",
+        "voice": "jaJP_Ichiro",
+        "file": "media/f6772fb23e558b32.mp3"
+      },
+      "line_vi": {
+        "text": "Đây, mời bạn. Trà nóng nên cẩn thận nhé.",
+        "speaker": "Ren",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4a3cc9924030a97b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いい香り。外で飲むとおいしいね。",
+        "speaker": "Saki",
+        "voice": "jaJP_Haruka",
+        "file": "media/d0c42e0d20082dec.mp3"
+      },
+      "line_vi": {
+        "text": "Thơm quá. Uống ngoài trời ngon thật nhỉ.",
+        "speaker": "Saki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cf52e89b342e7711.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "本当だね。また花見に来よう。",
+        "speaker": "Ren",
+        "voice": "jaJP_Ichiro",
+        "file": "media/e7e09313c79a4950.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng vậy. Lần sau mình lại đi ngắm hoa nhé.",
+        "speaker": "Ren",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ed9de278439bc860.mp3"
+      }
+    }
+  ],
+  "ja13": [
+    {
+      "line_target": {
+        "text": "このお城はいつのものですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/5888f55b5aad675f.mp3"
+      },
+      "line_vi": {
+        "text": "Tòa thành này có từ thời nào ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4fec766fbb8a1603.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "江戸時代のお城です。これはその模型ですよ。",
+        "speaker": "Hướng dẫn viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/16a78de5f888299e.mp3"
+      },
+      "line_vi": {
+        "text": "Đó là thành thời Edo. Đây là mô hình của thành.",
+        "speaker": "Hướng dẫn viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d46132f6d272fb5e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "小さいのに、よくできていますね。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/5fba2646c6250398.mp3"
+      },
+      "line_vi": {
+        "text": "Nhỏ mà làm khéo quá nhỉ.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3b8ebdc65dba8d13.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ええ。全部、木でできています。",
+        "speaker": "Hướng dẫn viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/4317f092728df07f.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Toàn bộ mô hình làm bằng gỗ.",
+        "speaker": "Hướng dẫn viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/acece294f5742259.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "写真を撮ってもいいですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/6b6fcefc2c0f4efc.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi chụp ảnh được không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0162efcf5ef1128d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。フラッシュは使わないでください。",
+        "speaker": "Hướng dẫn viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/d30d99ee4fe701b7.mp3"
+      },
+      "line_vi": {
+        "text": "Được ạ. Xin đừng bật đèn flash.",
+        "speaker": "Hướng dẫn viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9d7a29c0a9ea6c31.mp3"
+      }
+    }
+  ],
+  "ja14": [
+    {
+      "line_target": {
+        "text": "この海の絵、いいですね。",
+        "speaker": "Mei",
+        "voice": "jaJP_Haruka",
+        "file": "media/ee2b84b70e4742bc.mp3"
+      },
+      "line_vi": {
+        "text": "Bức tranh biển này đẹp nhỉ.",
+        "speaker": "Mei",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/604c28d458a7ce86.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "そうですね。どこが好きですか。",
+        "speaker": "Haru",
+        "voice": "jaJP_Ichiro",
+        "file": "media/95ce9123e0cb1486.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng vậy. Chị thích điểm nào?",
+        "speaker": "Haru",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3d9bb62edd0eba28.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "青い色が好きです。静かな感じがします。",
+        "speaker": "Mei",
+        "voice": "jaJP_Haruka",
+        "file": "media/b0d1ae7be8027ed5.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi thích màu xanh. Nó cho tôi cảm giác yên tĩnh.",
+        "speaker": "Mei",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/af14b7875b3b5814.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "僕は波の白いところが好きです。この画家のほかの絵も見たいです。",
+        "speaker": "Haru",
+        "voice": "jaJP_Ichiro",
+        "file": "media/f3057f394339d35d.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi thích phần trắng của con sóng. Tôi cũng muốn xem những bức khác của họa sĩ này.",
+        "speaker": "Haru",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4ffdb3e54fee32d1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "この絵のはがきはありますか。",
+        "speaker": "Mei",
+        "voice": "jaJP_Haruka",
+        "file": "media/5f34a1d3fbcd3e55.mp3"
+      },
+      "line_vi": {
+        "text": "Có bưu thiếp in bức tranh này không ạ?",
+        "speaker": "Mei",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a31e77cbbcbf1ff8.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。出口の売店にありますよ。",
+        "speaker": "Haru",
+        "voice": "jaJP_Ichiro",
+        "file": "media/91f7dbfeac409701.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Quầy hàng ở lối ra có bán đấy.",
+        "speaker": "Haru",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/074cb284d7fe3870.mp3"
+      }
+    }
+  ],
+  "ja15": [
+    {
+      "line_target": {
+        "text": "初めてなんですが、水泳帽は必要ですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/82e3e5ce087deda9.mp3"
+      },
+      "line_vi": {
+        "text": "Đây là lần đầu tôi đến. Tôi có cần mũ bơi không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/979eb8564d8a8ccc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。プールではかぶってください。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/c8b18c508b0a1f42.mp3"
+      },
+      "line_vi": {
+        "text": "Có ạ. Xin hãy đội mũ khi xuống bể.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d5da42191d708934.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "持っていないんですが、借りられますか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/926c7f44b2266ac4.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi không mang theo. Tôi mượn được không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e898dc9f7b716ca9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。この青い帽子をどうぞ。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/a299cb8101796c97.mp3"
+      },
+      "line_vi": {
+        "text": "Được. Mời chị dùng chiếc mũ xanh này.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d0b4ff91f35cd9e2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "どこに返せばいいですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/f65eac1d04ba3e77.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi trả lại ở đâu ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/5e5799e5ce2a13b5.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "泳ぎ終わったら、この受付に返してください。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/f48f4c2d18e38011.mp3"
+      },
+      "line_vi": {
+        "text": "Sau khi bơi xong, chị trả lại tại quầy này nhé.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/07484606e88d208f.mp3"
+      }
+    }
+  ],
+  "ja16": [
+    {
+      "line_target": {
+        "text": "この写真、見て。弟が変な顔をしてる！",
+        "speaker": "Yuna",
+        "voice": "jaJP_Haruka",
+        "file": "media/16ae5d05fc4ac94a.mp3"
+      },
+      "line_vi": {
+        "text": "Xem ảnh này đi. Em trai mình đang làm mặt buồn cười kìa!",
+        "speaker": "Yuna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/65fc09a7d39a68ba.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "本当だ。あっかんべーしてるね。",
+        "speaker": "Sota",
+        "voice": "jaJP_Ichiro",
+        "file": "media/3cd85a7285ef0080.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng thật. Em ấy đang làm mặt trêu, thè lưỡi kìa.",
+        "speaker": "Sota",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/fdb64ad2fbf0a1e9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "面白いけど、おばあちゃんにはどれを送ろう。",
+        "speaker": "Yuna",
+        "voice": "jaJP_Haruka",
+        "file": "media/0331cfaa262f2444.mp3"
+      },
+      "line_vi": {
+        "text": "Vui thật, nhưng nên gửi cho bà tấm nào nhỉ?",
+        "speaker": "Yuna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6970f6d87bddeaec.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "みんなが笑っているほうはどう？",
+        "speaker": "Sota",
+        "voice": "jaJP_Ichiro",
+        "file": "media/21d973ad1781177f.mp3"
+      },
+      "line_vi": {
+        "text": "Tấm mà cả nhà đều cười thì sao?",
+        "speaker": "Sota",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a56b2e1dff266e92.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいね。変な顔の写真は私がもらう。",
+        "speaker": "Yuna",
+        "voice": "jaJP_Haruka",
+        "file": "media/138f2cb27c82c2e1.mp3"
+      },
+      "line_vi": {
+        "text": "Được đấy. Tấm làm mặt buồn cười thì mình giữ.",
+        "speaker": "Yuna",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b7f20074e44e8a6c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "じゃあ、もう一枚撮ろうか。",
+        "speaker": "Sota",
+        "voice": "jaJP_Ichiro",
+        "file": "media/47e8b3de731cb721.mp3"
+      },
+      "line_vi": {
+        "text": "Thế mình chụp thêm một tấm nhé?",
+        "speaker": "Sota",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/07403c69f078af5f.mp3"
+      }
+    }
+  ],
+  "ja17": [
+    {
+      "line_target": {
+        "text": "すみません。おにぎりを一つ追加できますか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/f409eb4d8ad198d0.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, cho tôi gọi thêm một cơm nắm được không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d3a967f8a1b1eaa4.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。鮭と梅があります。",
+        "speaker": "Đầu bếp",
+        "voice": "jaJP_Ichiro",
+        "file": "media/1a67810f104b12db.mp3"
+      },
+      "line_vi": {
+        "text": "Được. Có nhân cá hồi và nhân mơ muối.",
+        "speaker": "Đầu bếp",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/07882d4f0bd16115.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "鮭をお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/34573dbbbb6b75e4.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi nhân cá hồi nhé.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c111725a4b4b07d3.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "かしこまりました。ラーメンと一緒でいいですか。",
+        "speaker": "Đầu bếp",
+        "voice": "jaJP_Ichiro",
+        "file": "media/ccf8cacf400307b8.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng ạ. Tôi mang ra cùng mì ramen nhé?",
+        "speaker": "Đầu bếp",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9a0d0a7415b510e0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい、一緒にお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/3e675fc2bf80c565.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng, cho tôi lấy cùng lúc.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3cc62c84aedc9638.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "お待たせしました。鮭のおにぎりです。",
+        "speaker": "Đầu bếp",
+        "voice": "jaJP_Ichiro",
+        "file": "media/5bc431c39dd23e3e.mp3"
+      },
+      "line_vi": {
+        "text": "Để chị chờ rồi. Cơm nắm cá hồi của chị đây.",
+        "speaker": "Đầu bếp",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b60af8612a2debab.mp3"
+      }
+    }
+  ],
+  "ja18": [
+    {
+      "line_target": {
+        "text": "この青いシャツ、試着してもいいですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/2d36b364f17af940.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi thử chiếc sơ mi xanh này được không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/100b6fa0afab900b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "もちろんです。試着室は右側です。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/97f525b632709774.mp3"
+      },
+      "line_vi": {
+        "text": "Tất nhiên ạ. Phòng thử ở bên phải.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e8744e2992910cc2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "少し小さいです。もう少し大きいのはありますか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/637d01b3ddd64a98.mp3"
+      },
+      "line_vi": {
+        "text": "Hơi nhỏ. Có chiếc nào lớn hơn chút không ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f32db449bd6c99d7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。一つ上のサイズをお持ちします。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/d4350b4564e9c9ee.mp3"
+      },
+      "line_vi": {
+        "text": "Có ạ. Tôi sẽ mang cho chị cỡ lớn hơn một nấc.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e48700afcff980fc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありがとう。今度はちょうどいいです。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/d0c1fd90426d434b.mp3"
+      },
+      "line_vi": {
+        "text": "Cảm ơn anh. Lần này vừa rồi.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d177abf8bb42d0d7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "よくお似合いです。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/a30efbe644abcbe3.mp3"
+      },
+      "line_vi": {
+        "text": "Chiếc áo rất hợp với chị.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9df3fd2ae7c10561.mp3"
+      }
+    }
+  ],
+  "ja19": [
+    {
+      "line_target": {
+        "text": "チェックインをお願いします。森で予約しています。",
+        "speaker": "Mori",
+        "voice": "jaJP_Haruka",
+        "file": "media/e8547c69dba7e56b.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi muốn nhận phòng. Tôi đã đặt dưới tên Mori.",
+        "speaker": "Mori",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/a3b53134763c3ef0.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "森様ですね。パスポートを拝見できますか。",
+        "speaker": "Lễ tân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/ae240f3345a5af97.mp3"
+      },
+      "line_vi": {
+        "text": "Chị Mori phải không ạ? Tôi xem hộ chiếu của chị được chứ?",
+        "speaker": "Lễ tân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/82f609caf2f9aef4.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい、どうぞ。チェックアウトは何時ですか。",
+        "speaker": "Mori",
+        "voice": "jaJP_Haruka",
+        "file": "media/9039920fad18aef2.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng, đây ạ. Mấy giờ phải trả phòng ạ?",
+        "speaker": "Mori",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f13467e32972ab23.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "明日の午前十時です。",
+        "speaker": "Lễ tân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/79a37f0687174406.mp3"
+      },
+      "line_vi": {
+        "text": "Mười giờ sáng mai ạ.",
+        "speaker": "Lễ tân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/86907e481c6150ed.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "分かりました。鍵はこれですか。",
+        "speaker": "Mori",
+        "voice": "jaJP_Haruka",
+        "file": "media/66f5679f68df9649.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi hiểu rồi. Đây là chìa khóa phải không ạ?",
+        "speaker": "Mori",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ce5b2acbafa30092.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。お部屋は三階です。",
+        "speaker": "Lễ tân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/b0ee1d603b594e10.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng ạ. Phòng của chị ở tầng ba.",
+        "speaker": "Lễ tân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cf0ef4b16dfe5b9d.mp3"
+      }
+    }
+  ],
+  "ja20": [
+    {
+      "line_target": {
+        "text": "田中さん、会議はどの部屋ですか。",
+        "speaker": "Aya",
+        "voice": "jaJP_Haruka",
+        "file": "media/d7b376759953cdca.mp3"
+      },
+      "line_vi": {
+        "text": "Anh Tanaka, cuộc họp ở phòng nào ạ?",
+        "speaker": "Aya",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8935c24c9bc528b4.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "二階の会議室です。階段のすぐ横ですよ。",
+        "speaker": "Tanaka",
+        "voice": "jaJP_Ichiro",
+        "file": "media/85e6300a21382d78.mp3"
+      },
+      "line_vi": {
+        "text": "Phòng họp ở tầng hai. Ngay cạnh cầu thang ấy.",
+        "speaker": "Tanaka",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9dc6ed667fc0c9fa.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "十時からですね。資料は要りますか。",
+        "speaker": "Aya",
+        "voice": "jaJP_Haruka",
+        "file": "media/c3c73b8723448187.mp3"
+      },
+      "line_vi": {
+        "text": "Bắt đầu lúc mười giờ nhỉ. Có cần mang tài liệu không ạ?",
+        "speaker": "Aya",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9b5b9331ad1b3816.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。昨日の資料を持ってきてください。",
+        "speaker": "Tanaka",
+        "voice": "jaJP_Ichiro",
+        "file": "media/3b4b29b799ead734.mp3"
+      },
+      "line_vi": {
+        "text": "Có. Chị mang tài liệu hôm qua đến nhé.",
+        "speaker": "Tanaka",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cb06a01c7248bf67.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "分かりました。今、取りに行きます。",
+        "speaker": "Aya",
+        "voice": "jaJP_Haruka",
+        "file": "media/6d63594805162092.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi hiểu rồi. Giờ tôi đi lấy đây.",
+        "speaker": "Aya",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/64b16f207d4f0796.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "では、会議室で会いましょう。",
+        "speaker": "Tanaka",
+        "voice": "jaJP_Ichiro",
+        "file": "media/82b1d9172fcc95e2.mp3"
+      },
+      "line_vi": {
+        "text": "Vậy gặp nhau ở phòng họp nhé.",
+        "speaker": "Tanaka",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6a72878824439fe7.mp3"
+      }
+    }
+  ],
+  "ja21": [
+    {
+      "line_target": {
+        "text": "加藤さん、お先に失礼します。",
+        "speaker": "Aoi",
+        "voice": "jaJP_Haruka",
+        "file": "media/5a457f33f0e28658.mp3"
+      },
+      "line_vi": {
+        "text": "Anh Kato, tôi xin phép về trước ạ.",
+        "speaker": "Aoi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/f7dc8304a0d2c08e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "お疲れさまでした。もう帰るんですね。",
+        "speaker": "Kato",
+        "voice": "jaJP_Ichiro",
+        "file": "media/66984e29436f9d73.mp3"
+      },
+      "line_vi": {
+        "text": "Chị vất vả rồi. Chị về rồi nhỉ.",
+        "speaker": "Kato",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0e01613715134d41.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。明日もよろしくお願いします。",
+        "speaker": "Aoi",
+        "voice": "jaJP_Haruka",
+        "file": "media/8d6743b204bd7d56.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Ngày mai mong anh tiếp tục giúp đỡ.",
+        "speaker": "Aoi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/33d99bdcf54e1492.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "こちらこそ。明日は九時に会いましょう。",
+        "speaker": "Kato",
+        "voice": "jaJP_Ichiro",
+        "file": "media/9e9b58c5a7197c75.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi cũng vậy. Ngày mai gặp nhau lúc chín giờ nhé.",
+        "speaker": "Kato",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/32b15c8b88a8434e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "九時ですね。では、また明日。",
+        "speaker": "Aoi",
+        "voice": "jaJP_Haruka",
+        "file": "media/488eb2dd4f54fac8.mp3"
+      },
+      "line_vi": {
+        "text": "Chín giờ nhé. Hẹn gặp anh ngày mai.",
+        "speaker": "Aoi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7f95033b08950ef6.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。気をつけて帰ってください。",
+        "speaker": "Kato",
+        "voice": "jaJP_Ichiro",
+        "file": "media/2d3ee6e1b7f6a150.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Chị về cẩn thận nhé.",
+        "speaker": "Kato",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/487919ade521557b.mp3"
+      }
+    }
+  ],
+  "ja22": [
+    {
+      "line_target": {
+        "text": "この写真、見て。父が料理しているところ。",
+        "speaker": "Rina",
+        "voice": "jaJP_Haruka",
+        "file": "media/3fa6f8c2a8a2a822.mp3"
+      },
+      "line_vi": {
+        "text": "Xem tấm ảnh này đi. Đây là lúc bố mình đang nấu ăn.",
+        "speaker": "Rina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ed062debb0f8c363.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "りなさんのお父さん、料理が上手なんだね。",
+        "speaker": "Daichi",
+        "voice": "jaJP_Ichiro",
+        "file": "media/981f6d266c6494b6.mp3"
+      },
+      "line_vi": {
+        "text": "Bố của Rina nấu ăn giỏi nhỉ.",
+        "speaker": "Daichi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0f9e94df985558af.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん。日曜日はいつも父が作るの。",
+        "speaker": "Rina",
+        "voice": "jaJP_Haruka",
+        "file": "media/cd66ab9fdb8bbbdf.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ. Chủ nhật lúc nào bố mình cũng nấu.",
+        "speaker": "Rina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7dc0539fc73a3e8b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "何が得意なの？",
+        "speaker": "Daichi",
+        "voice": "jaJP_Ichiro",
+        "file": "media/3f03711d95b2572c.mp3"
+      },
+      "line_vi": {
+        "text": "Bố bạn nấu món gì giỏi nhất?",
+        "speaker": "Daichi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3295edd86d5661e1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "カレーだよ。母も私も大好き。",
+        "speaker": "Rina",
+        "voice": "jaJP_Haruka",
+        "file": "media/d0f584ad2361f69f.mp3"
+      },
+      "line_vi": {
+        "text": "Cà ri đấy. Cả mẹ và mình đều rất thích.",
+        "speaker": "Rina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/404f58cfda2a3ec9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいな。いつか食べてみたいな。",
+        "speaker": "Daichi",
+        "voice": "jaJP_Ichiro",
+        "file": "media/302479904d840e09.mp3"
+      },
+      "line_vi": {
+        "text": "Thích nhỉ. Mình muốn được ăn thử món đó một hôm.",
+        "speaker": "Daichi",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/eaf6042662656e99.mp3"
+      }
+    }
+  ],
+  "ja23": [
+    {
+      "line_target": {
+        "text": "今日からこちらで働く鈴木です。よろしくお願いします。",
+        "speaker": "Suzuki",
+        "voice": "jaJP_Haruka",
+        "file": "media/ea12738effcf5d83.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi là Suzuki, từ hôm nay tôi làm việc ở đây. Mong anh giúp đỡ.",
+        "speaker": "Suzuki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/2e290736480f58d1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "岡田です。よろしくお願いします。",
+        "speaker": "Okada",
+        "voice": "jaJP_Ichiro",
+        "file": "media/d244ed2a1ebe9a2e.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi là Okada. Rất vui được làm việc cùng chị.",
+        "speaker": "Okada",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e403ec8f763a30bc.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "チームリーダーにご挨拶したいのですが。",
+        "speaker": "Suzuki",
+        "voice": "jaJP_Haruka",
+        "file": "media/8bed672166386bf3.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi muốn đến chào trưởng nhóm ạ.",
+        "speaker": "Suzuki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c69236a05206eead.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "私たちの上司の山本さんですね。窓のそばにいますよ。",
+        "speaker": "Okada",
+        "voice": "jaJP_Ichiro",
+        "file": "media/278f504973294249.mp3"
+      },
+      "line_vi": {
+        "text": "Chị muốn gặp anh Yamamoto, cấp trên của chúng ta, đúng không? Anh ấy đang ở cạnh cửa sổ.",
+        "speaker": "Okada",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/234ffb5ac6cbc1b1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "あの白いシャツの方ですか。",
+        "speaker": "Suzuki",
+        "voice": "jaJP_Haruka",
+        "file": "media/ba3e09f48483cae6.mp3"
+      },
+      "line_vi": {
+        "text": "Có phải người mặc áo sơ mi trắng kia không ạ?",
+        "speaker": "Suzuki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e319de79d5e6355d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。ご紹介しますね。",
+        "speaker": "Okada",
+        "voice": "jaJP_Ichiro",
+        "file": "media/1e7a7f25d1aa04a9.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng rồi. Để tôi giới thiệu chị nhé.",
+        "speaker": "Okada",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/ad5c3fa0516c39c2.mp3"
+      }
+    }
+  ],
+  "ja24": [
+    {
+      "line_target": {
+        "text": "この茶色の靴をお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/53cf4ac89a02d183.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi mua đôi giày nâu này.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/44ebba39eaff2f85.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありがとうございます。お支払いはどうしますか。",
+        "speaker": "Thu ngân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/ad7449d2b06eb30a.mp3"
+      },
+      "line_vi": {
+        "text": "Xin cảm ơn. Chị muốn thanh toán thế nào ạ?",
+        "speaker": "Thu ngân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c8d4b6b59259b925.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "現金で。あれ、財布がない。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/631c0321fb59bf87.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi trả tiền mặt. Ơ, không thấy ví đâu.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/88b518bae511babb.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "かばんの中をもう一度見てみますか。",
+        "speaker": "Thu ngân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/daba52d3cef3b0fd.mp3"
+      },
+      "line_vi": {
+        "text": "Chị thử xem lại trong túi một lần nữa nhé?",
+        "speaker": "Thu ngân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/80927d0c8634ea99.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "ありました！内側のポケットに入っていました。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/04e2a0a6e3418b3c.mp3"
+      },
+      "line_vi": {
+        "text": "Thấy rồi! Ví ở trong ngăn phía trong.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/3a351acb08838538.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "よかったですね。では、お預かりします。",
+        "speaker": "Thu ngân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/91d5976ab32ba1fa.mp3"
+      },
+      "line_vi": {
+        "text": "May quá. Vậy tôi xin nhận tiền ạ.",
+        "speaker": "Thu ngân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/656df803c303e2a7.mp3"
+      }
+    }
+  ],
+  "ja25": [
+    {
+      "line_target": {
+        "text": "焼き魚の定食を一つお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/5572e496ee0f44c0.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi một suất cơm cá nướng.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/26823e43731b30ff.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。ご飯の量は普通でいいですか。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/1767d7588cd30bc1.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Chị lấy lượng cơm như bình thường ạ?",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/427bbfb06b4ab09c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "少なめでお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/a11b699048390f91.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi ít cơm một chút nhé.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8f1136bbd2ed4e12.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "分かりました。お飲み物はお茶にしますか。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/5e8bb10a9b619902.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi hiểu rồi. Đồ uống chị chọn trà ạ?",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/6253814d5d1df8d2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "冷たい水をお願いします。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/6ff45211796ef7a7.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi nước lạnh nhé.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/47bc3ab36171b199.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。お水を先にお持ちします。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/cf6e101e01f7da66.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Tôi sẽ mang nước ra trước.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/affcb3ed9a422370.mp3"
+      }
+    }
+  ],
+  "ja26": [
+    {
+      "line_target": {
+        "text": "京都までの切符を一枚ください。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/2e2b9ba526ddfb12.mp3"
+      },
+      "line_vi": {
+        "text": "Cho tôi một vé đi Kyoto ạ.",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/7414a48ac8405e51.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "片道ですか、往復ですか。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/e77eb01aa4513c05.mp3"
+      },
+      "line_vi": {
+        "text": "Chị mua vé một chiều hay khứ hồi ạ?",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e49da71da5fe94c5.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "片道でお願いします。次の電車は何時ですか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/8c095866fca30acd.mp3"
+      },
+      "line_vi": {
+        "text": "Một chiều ạ. Chuyến tàu tiếp theo lúc mấy giờ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/e6f416b14787519b.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "十一時十分発です。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/21822c12916ae491.mp3"
+      },
+      "line_vi": {
+        "text": "Tàu khởi hành lúc mười một giờ mười phút.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/0bd520726784ef2c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "どのホームから出ますか。",
+        "speaker": "Khách",
+        "voice": "jaJP_Haruka",
+        "file": "media/a2008e0e7f983f85.mp3"
+      },
+      "line_vi": {
+        "text": "Tàu xuất phát từ sân ga nào ạ?",
+        "speaker": "Khách",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b114d2c3e6ccb038.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "三番ホームです。こちらが切符です。",
+        "speaker": "Nhân viên",
+        "voice": "jaJP_Ichiro",
+        "file": "media/73511f148473159b.mp3"
+      },
+      "line_vi": {
+        "text": "Sân ga số ba. Đây là vé của chị.",
+        "speaker": "Nhân viên",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/90138ebb57780bca.mp3"
+      }
+    }
+  ],
+  "ja27": [
+    {
+      "line_target": {
+        "text": "すみません。のどが痛くて、診ていただきたいのですが。",
+        "speaker": "Người khám",
+        "voice": "jaJP_Haruka",
+        "file": "media/fe6ef285015bae24.mp3"
+      },
+      "line_vi": {
+        "text": "Xin hỏi, tôi đau họng và muốn được khám ạ.",
+        "speaker": "Người khám",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/cdb4f100a9a0bbe1.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いつから痛みますか。",
+        "speaker": "Lễ tân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/eb63a229a62b6335.mp3"
+      },
+      "line_vi": {
+        "text": "Chị đau từ khi nào ạ?",
+        "speaker": "Lễ tân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/c9fa559deaee26c8.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "今朝からです。熱も少しあります。予約はしていません。",
+        "speaker": "Người khám",
+        "voice": "jaJP_Haruka",
+        "file": "media/e5c72268e3068f5d.mp3"
+      },
+      "line_vi": {
+        "text": "Từ sáng nay ạ. Tôi còn hơi sốt nữa. Tôi chưa đặt lịch.",
+        "speaker": "Người khám",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/852f59ac7f9c4bd2.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "大丈夫です。この用紙にお名前を書いてください。",
+        "speaker": "Lễ tân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/2e118e2b61876c14.mp3"
+      },
+      "line_vi": {
+        "text": "Được ạ. Chị ghi tên vào tờ này nhé.",
+        "speaker": "Lễ tân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b8e03539af39cdb7.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "書きました。ここで待てばいいですか。",
+        "speaker": "Người khám",
+        "voice": "jaJP_Haruka",
+        "file": "media/106cc41a3bf42f15.mp3"
+      },
+      "line_vi": {
+        "text": "Tôi ghi xong rồi. Tôi chờ ở đây được không ạ?",
+        "speaker": "Người khám",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/985a681558b076c9.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "はい。順番が来たらお呼びします。",
+        "speaker": "Lễ tân",
+        "voice": "jaJP_Ichiro",
+        "file": "media/c1e754bb1598335b.mp3"
+      },
+      "line_vi": {
+        "text": "Vâng. Đến lượt chúng tôi sẽ gọi chị.",
+        "speaker": "Lễ tân",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/110d23d340dc60bf.mp3"
+      }
+    }
+  ],
+  "ja28": [
+    {
+      "line_target": {
+        "text": "今日は晴れてるね。午後、公園に行かない？",
+        "speaker": "Mina",
+        "voice": "jaJP_Haruka",
+        "file": "media/17ecb0e3004fe569.mp3"
+      },
+      "line_vi": {
+        "text": "Hôm nay trời nắng nhỉ. Chiều mình đi công viên nhé?",
+        "speaker": "Mina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/9265a74397f5695e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "天気予報を見て。午後は雨らしいよ。",
+        "speaker": "Taku",
+        "voice": "jaJP_Ichiro",
+        "file": "media/e81e77e8b17e9e1b.mp3"
+      },
+      "line_vi": {
+        "text": "Xem dự báo này. Hình như buổi chiều sẽ mưa đấy.",
+        "speaker": "Taku",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/4291e5db27e58837.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "そうなの？じゃあ、午前中に行こうか。",
+        "speaker": "Mina",
+        "voice": "jaJP_Haruka",
+        "file": "media/4e2fb263332e4ab1.mp3"
+      },
+      "line_vi": {
+        "text": "Vậy à? Thế mình đi trong buổi sáng nhé?",
+        "speaker": "Mina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/636bf32cce3439f6.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "いいね。十時ならまだ晴れだよ。",
+        "speaker": "Taku",
+        "voice": "jaJP_Ichiro",
+        "file": "media/5cf3fb652dd7421a.mp3"
+      },
+      "line_vi": {
+        "text": "Được đấy. Mười giờ trời vẫn còn nắng.",
+        "speaker": "Taku",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/623119423e42b4fd.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "お弁当は家で食べよう。",
+        "speaker": "Mina",
+        "voice": "jaJP_Haruka",
+        "file": "media/e8ffba52c8d1815e.mp3"
+      },
+      "line_vi": {
+        "text": "Mình ăn cơm hộp ở nhà nhé.",
+        "speaker": "Mina",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/d4f4e325466ead94.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん。雨が降る前に帰ろう。",
+        "speaker": "Taku",
+        "voice": "jaJP_Ichiro",
+        "file": "media/75d6c4968e442b67.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ. Mình về trước khi trời mưa nhé.",
+        "speaker": "Taku",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/25bd482fc27997a4.mp3"
+      }
+    }
+  ],
+  "ja29": [
+    {
+      "line_target": {
+        "text": "この漢字、どう読むの？",
+        "speaker": "Yuki",
+        "voice": "jaJP_Haruka",
+        "file": "media/fb94c734891977f9.mp3"
+      },
+      "line_vi": {
+        "text": "Chữ Hán này đọc thế nào?",
+        "speaker": "Yuki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/88d033cbf316778e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "「やま」だよ。山の形に似ているでしょう。",
+        "speaker": "Ren",
+        "voice": "jaJP_Ichiro",
+        "file": "media/dd72b48499b969c6.mp3"
+      },
+      "line_vi": {
+        "text": "Đọc là yama. Trông giống hình ngọn núi nhỉ.",
+        "speaker": "Ren",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b21b56813ba4d85c.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "本当だ。最初はどこから書くの？",
+        "speaker": "Yuki",
+        "voice": "jaJP_Haruka",
+        "file": "media/b6c01dcf8425c992.mp3"
+      },
+      "line_vi": {
+        "text": "Đúng thật. Đầu tiên viết từ đâu vậy?",
+        "speaker": "Yuki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/57805d6c95e1700e.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "真ん中の縦の線から書くよ。",
+        "speaker": "Ren",
+        "voice": "jaJP_Ichiro",
+        "file": "media/71d59d55f6327b20.mp3"
+      },
+      "line_vi": {
+        "text": "Bắt đầu từ nét dọc ở giữa.",
+        "speaker": "Ren",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/b63bef1f31a58281.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "鉛筆でこう書くのかな。もう一回書いてみるね。",
+        "speaker": "Yuki",
+        "voice": "jaJP_Haruka",
+        "file": "media/feb7bfcb11c05b9b.mp3"
+      },
+      "line_vi": {
+        "text": "Mình dùng bút chì viết thế này nhỉ? Để mình thử viết lại lần nữa.",
+        "speaker": "Yuki",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/aad9b6b762e35d5d.mp3"
+      }
+    },
+    {
+      "line_target": {
+        "text": "うん、今のは上手に書けたね。",
+        "speaker": "Ren",
+        "voice": "jaJP_Ichiro",
+        "file": "media/2b0d7859d9ec24e2.mp3"
+      },
+      "line_vi": {
+        "text": "Ừ, lần này bạn viết đẹp rồi đấy.",
+        "speaker": "Ren",
+        "voice": "vi_VN-vais1000-medium",
+        "file": "media/8c66f06d0d923e5f.mp3"
+      }
+    }
+  ]
+}

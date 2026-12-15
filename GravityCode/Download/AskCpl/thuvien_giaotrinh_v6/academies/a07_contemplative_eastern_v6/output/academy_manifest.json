@@ -1,0 +1,269 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a07_contemplative_eastern_v6",
+  "academy_title": "Học Viện Chánh Niệm Khoa Học, Tâm Lý Nhận Thức & Nghiên Cứu Cổ Học Phương Đông",
+  "archetype": "research_humanities_lang",
+  "legacy_sources": [
+    "roadmap_thien_thoimien_mentalism_daogiao_yoga_phatgiao.md (990d không dấu)",
+    "roadmap_mysticism_365.md (365d)",
+    "roadmap_noidan_luyenthan.md (141d)"
+  ],
+  "rationale": "Hợp nhất và chuẩn hóa học thuật toàn diện 3 lộ trình cũ (`thien_thoimien_...` 990 ngày không dấu lặp 15×, `mysticism_365` và `noidan_luyenthan`) thành Học viện Nghiên cứu Liên ngành Đông–Tây 5 Khóa học tiếng Việt chuẩn mực, 100% khoa học nhận thức – văn bản học – lịch sử tư tưởng (0% mê tín, 0% từ chối chính sách AI): từ Thần kinh học sự chú ý & `MBSR/ACT`, sang `Yoga Sutras Patanjali` + sinh lý thở `Pranayama/NSDR` & Thiền học đối chiếu (`Tứ Niệm Xứ, Trúc Lâm, Stoicism`), Tâm lý học `Kahneman`, ngôn ngữ `Erickson`, `Cung điện trí nhớ` & giải mã `Cold Reading/Barnum`, Triết học `Lão–Trang` + điều khiển học `Ngũ Hành` & ký hiệu học `Needham/Jung`, đến Toán nhị phân `Leibniz` của `64 quẻ Chu Dịch` và Thiên văn Hoàng đạo `24 Tiết khí`.",
+  "latest_trends": [
+    "Khoa học thần kinh chiêm nghiệm (Contemplative Neuroscience): Mạng lưới mặc định DMN, trương lực phế vị, Interoception, ACT Defusion & NSDR phục hồi não",
+    "Tâm lý học nhận thức & Siêu trí nhớ: Thiên kiến Hệ thống 1/2 Kahneman, cung điện trí nhớ 100 trạm Loci + PAO, kỹ thuật Feynman & lá chắn chống Cold Reading",
+    "Văn bản học khảo cổ & Điều khiển học Đông Á: Đạo Đức Kinh bản Quách Điếm, Vô vi = Flow, đồ thị phản hồi âm Ngũ Hành & công trình lịch sử khoa học Needham/Jung",
+    "Nhân văn số & Ký hiệu học Chu Dịch: Siêu lập phương 6-bit Hamming của 64 quẻ (Leibniz 1703), thiên văn lịch pháp 24 Tiết khí & tư duy quản trị rủi ro không định mệnh"
+  ],
+  "hardware_or_legal_notes": [
+    "Toàn bộ nội dung được đóng khung nghiêm ngặt dưới góc độ nghiên cứu triết học, lịch sử văn hóa, tâm lý học nhận thức và rèn luyện chú ý thế tục lành mạnh.",
+    "Không thay thế chẩn đoán/trị liệu tâm thần y khoa, không tập nín ép hơi cực đoan và bác bỏ hoàn toàn mọi hình thức bói toán định mệnh hay thao túng trục lợi."
+  ],
+  "total_courses": 5,
+  "total_days": 344,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "contemplative_complete_344d",
+    "title": "Học Viện Chánh Niệm Khoa Học, Tâm Lý Nhận Thức & Nghiên Cứu Cổ Học Phương Đông",
+    "total_days": 344,
+    "chapters": 10,
+    "modules": 5,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 24,
+        "2": 153,
+        "3": 145,
+        "4": 22,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 50,
+        "worked_example": 47,
+        "lab_practice": 84,
+        "pitfalls_debug": 50,
+        "review": 19,
+        "capstone": 94
+      },
+      "beginner_l1_l2_pct": 51.5,
+      "hands_on_pct": 52.6
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "contemplative_complete_344d.v6.json",
+    "markdown_md": "contemplative_complete_344d.md",
+    "toc_md": "contemplative_complete_344d.toc.md",
+    "audit_md": "contemplative_complete_344d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "con1_mbsr_neuroscience_mindfulness",
+      "title": "Khóa 1: Khoa Học Thần Kinh Về Sự Chú Ý, Chương Trình Chuẩn MBSR 8 Tuần & Điều Hòa Cảm Xúc Thực Chứng",
+      "archetype": "research_humanities_lang",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 17,
+          "2": 43,
+          "3": 8,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 18,
+          "pitfalls_debug": 11,
+          "review": 4,
+          "capstone": 13
+        },
+        "beginner_l1_l2_pct": 88.2,
+        "hands_on_pct": 58.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "con1_mbsr_neuroscience_mindfulness.v6.json",
+      "markdown_md": "con1_mbsr_neuroscience_mindfulness.md",
+      "toc_md": "con1_mbsr_neuroscience_mindfulness.toc.md",
+      "audit_md": "con1_mbsr_neuroscience_mindfulness.audit.md"
+    },
+    {
+      "course_id": "con2_yoga_patanjali_comparative_meditation",
+      "title": "Khóa 2: Văn Bản Yoga Sutras Patanjali, Sinh Lý Hô Hấp Pranayama & Tâm Lý Học Thiền Định Đối Chiếu",
+      "archetype": "research_humanities_lang",
+      "category": "core",
+      "prerequisites_courses": [
+        "con1_mbsr_neuroscience_mindfulness"
+      ],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 27,
+          "3": 34,
+          "4": 5,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 9,
+          "lab_practice": 16,
+          "pitfalls_debug": 10,
+          "review": 3,
+          "capstone": 21
+        },
+        "beginner_l1_l2_pct": 42.6,
+        "hands_on_pct": 51.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "con2_yoga_patanjali_comparative_meditation.v6.json",
+      "markdown_md": "con2_yoga_patanjali_comparative_meditation.md",
+      "toc_md": "con2_yoga_patanjali_comparative_meditation.toc.md",
+      "audit_md": "con2_yoga_patanjali_comparative_meditation.audit.md"
+    },
+    {
+      "course_id": "con3_ericksonian_psychology_mentalism",
+      "title": "Khóa 3: Tâm Lý Học Nhận Thức, Thiên Kiến Kahneman, Ngôn Ngữ Erickson, Cung Điện Trí Nhớ & Giải Mã Mentalism",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "con1_mbsr_neuroscience_mindfulness"
+      ],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 34,
+          "3": 32,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 8,
+          "lab_practice": 15,
+          "pitfalls_debug": 11,
+          "review": 4,
+          "capstone": 21
+        },
+        "beginner_l1_l2_pct": 51.5,
+        "hands_on_pct": 50.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "con3_ericksonian_psychology_mentalism.v6.json",
+      "markdown_md": "con3_ericksonian_psychology_mentalism.md",
+      "toc_md": "con3_ericksonian_psychology_mentalism.toc.md",
+      "audit_md": "con3_ericksonian_psychology_mentalism.audit.md"
+    },
+    {
+      "course_id": "con4_daoist_philosophy_classical_texts",
+      "title": "Khóa 4: Triết Học Lão–Trang, Điều Khiển Học Âm Dương – Ngũ Hành & Văn Bản Dưỡng Sinh Cổ Điển Đối Chiếu",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "con1_mbsr_neuroscience_mindfulness"
+      ],
+      "total_days": 68,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 4,
+          "2": 27,
+          "3": 33,
+          "4": 4,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 10,
+          "lab_practice": 19,
+          "pitfalls_debug": 10,
+          "review": 4,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 45.6,
+        "hands_on_pct": 57.4
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "con4_daoist_philosophy_classical_texts.v6.json",
+      "markdown_md": "con4_daoist_philosophy_classical_texts.md",
+      "toc_md": "con4_daoist_philosophy_classical_texts.toc.md",
+      "audit_md": "con4_daoist_philosophy_classical_texts.audit.md"
+    },
+    {
+      "course_id": "con5_iching_bazi_ziwei_symbolic_systems",
+      "title": "Khóa 5: Toán Nhị Phân Kinh Dịch (64 Quẻ), Thiên Văn Tiết Khí Can Chi, Ký Hiệu Học Cổ Học & Đại Đồ Án",
+      "archetype": "research_humanities_lang",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "con3_ericksonian_psychology_mentalism",
+        "con4_daoist_philosophy_classical_texts"
+      ],
+      "total_days": 72,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 22,
+          "3": 38,
+          "4": 12,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 9,
+          "lab_practice": 16,
+          "pitfalls_debug": 8,
+          "review": 4,
+          "capstone": 25
+        },
+        "beginner_l1_l2_pct": 30.6,
+        "hands_on_pct": 45.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "con5_iching_bazi_ziwei_symbolic_systems.v6.json",
+      "markdown_md": "con5_iching_bazi_ziwei_symbolic_systems.md",
+      "toc_md": "con5_iching_bazi_ziwei_symbolic_systems.toc.md",
+      "audit_md": "con5_iching_bazi_ziwei_symbolic_systems.audit.md"
+    }
+  ]
+}

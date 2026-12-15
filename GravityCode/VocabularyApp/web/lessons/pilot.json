@@ -1,0 +1,7100 @@
+{
+  "tiếng_anh": {
+    "1": {
+      "id": "en01",
+      "day": 1,
+      "title": "Gặp con mèo ở trạm cứu hộ",
+      "learning_goal": "Nghe âm cuối và hỏi tên con vật.",
+      "scene_alt": "Hai người ngồi cạnh một chú mèo đeo vòng cổ xanh ở trạm cứu hộ.",
+      "roles": [
+        "Mia",
+        "Ben"
+      ],
+      "turns": [
+        {
+          "speaker": "Mia",
+          "line_target": "Is this your cat?",
+          "line_vi": "Đây là mèo của bạn à?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "No, she lives here. Her name is Dot.",
+          "line_vi": "Không, nó sống ở đây. Tên nó là Dot."
+        },
+        {
+          "speaker": "Mia",
+          "line_target": "Dot? Does she like this toy?",
+          "line_vi": "Dot à? Nó có thích món đồ chơi này không?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "Yes. Put it on the mat.",
+          "line_vi": "Có. Bạn đặt nó lên tấm thảm đi."
+        },
+        {
+          "speaker": "Mia",
+          "line_target": "Like this?",
+          "line_vi": "Như thế này à?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "That's right. Look, she's coming over!",
+          "line_vi": "Đúng rồi. Nhìn kìa, nó đang lại gần!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "cat",
+          "reading": "/kæt/",
+          "meaning": "con mèo"
+        },
+        {
+          "word": "Dot",
+          "reading": "/dɑt/",
+          "meaning": "tên của con mèo"
+        },
+        {
+          "word": "toy",
+          "reading": "/tɔɪ/",
+          "meaning": "đồ chơi"
+        },
+        {
+          "word": "mat",
+          "reading": "/mæt/",
+          "meaning": "tấm thảm"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en01-q1",
+          "question": "Nghe Ben. Con mèo tên gì?",
+          "options": [
+            "Dot",
+            "Cat",
+            "Mia"
+          ],
+          "answer_index": 0,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en01-q2",
+          "question": "Mia nên đặt đồ chơi ở đâu?",
+          "options": [
+            "Trong túi",
+            "Trên thảm",
+            "Ngoài cửa"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en01-q3",
+          "question": "Bạn chỉ vào mèo của một người và muốn xác nhận. Bạn hỏi gì?",
+          "options": [
+            "What's this toy?",
+            "Is this your mat?",
+            "Is this your cat?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en01-q4",
+          "question": "Từ nào kết thúc bằng cùng âm /t/ như cat?",
+          "options": [
+            "mat",
+            "map",
+            "man"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en01-q5",
+          "question": "Ben nói “Put it on the mat.” Bạn muốn kiểm tra mình làm đúng. Bạn nói gì?",
+          "options": [
+            "My name is Ben.",
+            "Like this?",
+            "Where is Dot?"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "2": {
+      "id": "en02",
+      "day": 2,
+      "title": "Tìm đúng giường ở nhà nghỉ",
+      "learning_goal": "Phân biệt các nguyên âm ngắn khi hỏi chỗ ngủ.",
+      "scene_alt": "Khách và lễ tân đứng cạnh hai giường đơn và chiếc gối xanh.",
+      "roles": [
+        "Tess",
+        "Max"
+      ],
+      "turns": [
+        {
+          "speaker": "Tess",
+          "line_target": "Is this my bed?",
+          "line_vi": "Đây có phải giường của tôi không?"
+        },
+        {
+          "speaker": "Max",
+          "line_target": "Yours is by the window.",
+          "line_vi": "Giường của chị ở cạnh cửa sổ."
+        },
+        {
+          "speaker": "Tess",
+          "line_target": "The one with the red blanket?",
+          "line_vi": "Cái có chăn đỏ ấy à?"
+        },
+        {
+          "speaker": "Max",
+          "line_target": "Yes. Is this pillow big enough?",
+          "line_vi": "Vâng. Chiếc gối này đủ to chưa?"
+        },
+        {
+          "speaker": "Tess",
+          "line_target": "It's a bit small. Do you have a bigger one?",
+          "line_vi": "Hơi nhỏ một chút. Anh có cái nào to hơn không?"
+        },
+        {
+          "speaker": "Max",
+          "line_target": "Sure. Try this blue one.",
+          "line_vi": "Có chứ. Chị thử chiếc màu xanh này nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "bed",
+          "reading": "/bɛd/",
+          "meaning": "giường"
+        },
+        {
+          "word": "red",
+          "reading": "/rɛd/",
+          "meaning": "màu đỏ"
+        },
+        {
+          "word": "big",
+          "reading": "/bɪɡ/",
+          "meaning": "to"
+        },
+        {
+          "word": "a bit",
+          "reading": "/ə bɪt/",
+          "meaning": "một chút"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en02-q1",
+          "question": "Nghe Max. Giường của khách nằm ở đâu?",
+          "options": [
+            "Cạnh cửa ra vào",
+            "Sau quầy lễ tân",
+            "Cạnh cửa sổ"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en02-q2",
+          "question": "Vì sao Tess muốn đổi gối?",
+          "options": [
+            "Gối quá cứng",
+            "Gối hơi nhỏ",
+            "Gối bị ướt"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en02-q3",
+          "question": "Bạn cần một chiếc gối lớn hơn. Nên hỏi thế nào?",
+          "options": [
+            "Do you have a bigger pillow?",
+            "Is my blanket red?",
+            "Can I open the window?"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en02-q4",
+          "question": "Trong bài, “a bit” có nghĩa là gì?",
+          "options": [
+            "giường",
+            "màu đỏ",
+            "một chút"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en02-q5",
+          "question": "Câu nào diễn đạt đúng ý “Hơi nhỏ một chút. Anh có cái nào to hơn không?”?",
+          "options": [
+            "Sure. Try this blue one.",
+            "It's a bit small. Do you have a bigger one?",
+            "Yours is by the window."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "3": {
+      "id": "en03",
+      "day": 3,
+      "title": "Chọn quà ở bảo tàng hàng hải",
+      "learning_goal": "Nghe và phân biệt ship với sheep khi mua quà.",
+      "scene_alt": "Hai người xem một con tàu mô hình và một con cừu nhồi bông.",
+      "roles": [
+        "Jill",
+        "Leo"
+      ],
+      "turns": [
+        {
+          "speaker": "Jill",
+          "line_target": "I'd like that little ship, please.",
+          "line_vi": "Tôi muốn mua chiếc tàu nhỏ kia."
+        },
+        {
+          "speaker": "Leo",
+          "line_target": "The sheep? The soft white one?",
+          "line_vi": "Con cừu à? Con trắng mềm ấy sao?"
+        },
+        {
+          "speaker": "Jill",
+          "line_target": "No, the ship. The one with the sails.",
+          "line_vi": "Không, chiếc tàu cơ. Chiếc có buồm ấy."
+        },
+        {
+          "speaker": "Leo",
+          "line_target": "Oh, the wooden boat! Here you go.",
+          "line_vi": "À, chiếc thuyền gỗ! Của chị đây."
+        },
+        {
+          "speaker": "Jill",
+          "line_target": "That's it. How much is it?",
+          "line_vi": "Đúng rồi. Nó giá bao nhiêu?"
+        },
+        {
+          "speaker": "Leo",
+          "line_target": "It's six dollars.",
+          "line_vi": "Sáu đô la."
+        }
+      ],
+      "focus": [
+        {
+          "word": "ship",
+          "reading": "/ʃɪp/",
+          "meaning": "tàu thủy"
+        },
+        {
+          "word": "sheep",
+          "reading": "/ʃiːp/",
+          "meaning": "con cừu"
+        },
+        {
+          "word": "sail",
+          "reading": "/seɪl/",
+          "meaning": "cánh buồm"
+        },
+        {
+          "word": "wooden",
+          "reading": "/ˈwʊdən/",
+          "meaning": "bằng gỗ"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en03-q1",
+          "question": "Nghe Jill. Chi tiết nào giúp phân biệt món quà?",
+          "options": [
+            "Có cánh buồm",
+            "Có lông trắng",
+            "Có chuông"
+          ],
+          "answer_index": 0,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en03-q2",
+          "question": "Leo nghe nhầm tên món đồ thành con gì?",
+          "options": [
+            "Con tàu",
+            "Con chó",
+            "Con cừu"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en03-q3",
+          "question": "Bạn muốn chỉ đúng chiếc thuyền gỗ. Chọn câu nào?",
+          "options": [
+            "The soft sheep, please.",
+            "The wooden boat, please.",
+            "The white bag, please."
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en03-q4",
+          "question": "Trong bài, “ship” có nghĩa là gì?",
+          "options": [
+            "tàu thủy",
+            "con cừu",
+            "cánh buồm"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en03-q5",
+          "question": "Câu nào diễn đạt đúng ý “Sáu đô la.”?",
+          "options": [
+            "I'd like that little ship, please.",
+            "No, the ship. The one with the sails.",
+            "It's six dollars."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "4": {
+      "id": "en04",
+      "day": 4,
+      "title": "Mượn bút ở bàn đăng ký",
+      "learning_goal": "Nghe phụ âm đầu và cuối trong pen, black và blue.",
+      "scene_alt": "Một người chỉ vào mẫu đăng ký, trên bàn có bút xanh và bút đen.",
+      "roles": [
+        "May",
+        "Dan"
+      ],
+      "turns": [
+        {
+          "speaker": "May",
+          "line_target": "Can I borrow a pen?",
+          "line_vi": "Tôi mượn một chiếc bút được không?"
+        },
+        {
+          "speaker": "Dan",
+          "line_target": "Sure. Blue or black?",
+          "line_vi": "Được chứ. Mực xanh hay đen?"
+        },
+        {
+          "speaker": "May",
+          "line_target": "Black, please. It's for this form.",
+          "line_vi": "Mực đen nhé. Tôi cần điền mẫu này."
+        },
+        {
+          "speaker": "Dan",
+          "line_target": "Here. Put your name at the top in big letters.",
+          "line_vi": "Đây. Chị viết tên ở đầu mẫu, viết chữ to nhé."
+        },
+        {
+          "speaker": "May",
+          "line_target": "Do I put today's date here too?",
+          "line_vi": "Tôi cũng điền ngày hôm nay vào đây à?"
+        },
+        {
+          "speaker": "Dan",
+          "line_target": "Yes, just under your name.",
+          "line_vi": "Đúng rồi, ngay dưới tên chị."
+        }
+      ],
+      "focus": [
+        {
+          "word": "pen",
+          "reading": "/pɛn/",
+          "meaning": "bút mực"
+        },
+        {
+          "word": "black",
+          "reading": "/blæk/",
+          "meaning": "màu đen"
+        },
+        {
+          "word": "top",
+          "reading": "/tɑp/",
+          "meaning": "phần trên cùng"
+        },
+        {
+          "word": "big",
+          "reading": "/bɪɡ/",
+          "meaning": "to, lớn"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en04-q1",
+          "question": "Nghe Dan. Ngày tháng được viết ở đâu?",
+          "options": [
+            "Ở mặt sau",
+            "Ngay dưới tên",
+            "Trên cùng bên phải"
+          ],
+          "answer_index": 1,
+          "listen_turn": 5
+        },
+        {
+          "item_id": "en04-q2",
+          "question": "May mượn bút màu gì?",
+          "options": [
+            "Đen",
+            "Xanh",
+            "Đỏ"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en04-q3",
+          "question": "Bạn muốn mượn bút. Chọn lời mở đầu phù hợp.",
+          "options": [
+            "Do I keep this form?",
+            "What's today's date?",
+            "Can I borrow a pen?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en04-q4-v2",
+          "question": "Dan dặn May viết tên thế nào?",
+          "options": [
+            "Bằng bút đỏ",
+            "Bằng chữ to",
+            "Ở cuối mẫu"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en04-q5",
+          "question": "Câu nào diễn đạt đúng ý “Mực đen nhé. Tôi cần điền mẫu này.”?",
+          "options": [
+            "Black, please. It's for this form.",
+            "Here. Put your name at the top.",
+            "Yes, just under your name."
+          ],
+          "answer_index": 0
+        }
+      ],
+      "quiz_revision": "en04-v2"
+    },
+    "5": {
+      "id": "en05",
+      "day": 5,
+      "title": "Kiểm tra mic khi gọi cho bố",
+      "learning_goal": "Nghe các phụ âm xát trong voice, hear và think.",
+      "scene_alt": "Một người chỉnh mic tai nghe khi bố xuất hiện trên màn hình.",
+      "roles": [
+        "Beth",
+        "Dad"
+      ],
+      "turns": [
+        {
+          "speaker": "Beth",
+          "line_target": "Dad, can you hear my voice?",
+          "line_vi": "Bố có nghe thấy tiếng con không?"
+        },
+        {
+          "speaker": "Dad",
+          "line_target": "Just a little. I think your mic is too far away.",
+          "line_vi": "Chỉ nghe nhỏ thôi. Bố nghĩ mic của con ở xa quá."
+        },
+        {
+          "speaker": "Beth",
+          "line_target": "I'll move it closer. How's that?",
+          "line_vi": "Con đưa mic lại gần nhé. Thế này thì sao ạ?"
+        },
+        {
+          "speaker": "Dad",
+          "line_target": "Much better. Your voice is clear now.",
+          "line_vi": "Tốt hơn hẳn. Giờ bố nghe rõ tiếng con rồi."
+        },
+        {
+          "speaker": "Beth",
+          "line_target": "Great! Can you see me too?",
+          "line_vi": "Tốt quá! Bố cũng nhìn thấy con chứ?"
+        },
+        {
+          "speaker": "Dad",
+          "line_target": "Yes. Give me a wave!",
+          "line_vi": "Có. Con vẫy tay chào bố đi!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "voice",
+          "reading": "/vɔɪs/",
+          "meaning": "giọng nói"
+        },
+        {
+          "word": "think",
+          "reading": "/θɪŋk/",
+          "meaning": "nghĩ"
+        },
+        {
+          "word": "clear",
+          "reading": "/klɪr/",
+          "meaning": "rõ ràng"
+        },
+        {
+          "word": "wave",
+          "reading": "/weɪv/",
+          "meaning": "vẫy tay"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en05-q1",
+          "question": "Nghe người bố. Tại sao âm thanh nhỏ?",
+          "options": [
+            "Mạng đã ngắt",
+            "Tai nghe hết pin",
+            "Mic đặt quá xa"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en05-q2",
+          "question": "Beth làm gì để bố nghe rõ?",
+          "options": [
+            "Tắt camera",
+            "Đưa mic lại gần",
+            "Mở cửa sổ"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en05-q3",
+          "question": "Bạn muốn kiểm tra đầu bên kia có nghe mình không. Hỏi thế nào?",
+          "options": [
+            "Can you hear me?",
+            "Can I see the time?",
+            "Can you wave again?"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en05-q4",
+          "question": "Trong bài, “clear” có nghĩa là gì?",
+          "options": [
+            "vẫy tay",
+            "giọng nói",
+            "rõ ràng"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en05-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tốt quá! Bố cũng nhìn thấy con chứ?”?",
+          "options": [
+            "Yes. Give me a wave!",
+            "Great! Can you see me too?",
+            "Just a little. I think your mic is too far away."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "6": {
+      "id": "en06",
+      "day": 6,
+      "title": "Chọn lối đi ở công viên",
+      "learning_goal": "Nghe cách phát âm walk, right và yellow khi hỏi đường trong công viên.",
+      "scene_alt": "Hai người đi bộ tới một chỗ rẽ bên chiếc ghế dài.",
+      "roles": [
+        "Wendy",
+        "Will"
+      ],
+      "turns": [
+        {
+          "speaker": "Wendy",
+          "line_target": "Which way do we walk from here?",
+          "line_vi": "Từ đây mình đi bộ lối nào nhỉ?"
+        },
+        {
+          "speaker": "Will",
+          "line_target": "Turn right at the bench.",
+          "line_vi": "Rẽ phải ở chiếc ghế dài."
+        },
+        {
+          "speaker": "Wendy",
+          "line_target": "The yellow bench by the tree?",
+          "line_vi": "Chiếc ghế màu vàng cạnh cái cây ấy à?"
+        },
+        {
+          "speaker": "Will",
+          "line_target": "That's right. Then follow the lake.",
+          "line_vi": "Đúng rồi. Sau đó cứ đi dọc theo hồ."
+        },
+        {
+          "speaker": "Wendy",
+          "line_target": "Would you like to stop by the water?",
+          "line_vi": "Anh có muốn dừng lại bên hồ không?"
+        },
+        {
+          "speaker": "Will",
+          "line_target": "Yes. Let's sit there for a minute.",
+          "line_vi": "Có. Mình ngồi đó một lát nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "walk",
+          "reading": "/wɔk/",
+          "meaning": "đi bộ"
+        },
+        {
+          "word": "right",
+          "reading": "/raɪt/",
+          "meaning": "bên phải"
+        },
+        {
+          "word": "yellow",
+          "reading": "/ˈjɛloʊ/",
+          "meaning": "màu vàng"
+        },
+        {
+          "word": "lake",
+          "reading": "/leɪk/",
+          "meaning": "hồ"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en06-q1",
+          "question": "Nghe Will. Hai người cần rẽ ở đâu?",
+          "options": [
+            "Ở chiếc ghế dài",
+            "Ở cây cầu",
+            "Ở cổng công viên"
+          ],
+          "answer_index": 0,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en06-q2",
+          "question": "Sau khi rẽ, hai người đi dọc theo đâu?",
+          "options": [
+            "Hàng rào",
+            "Đường tàu",
+            "Hồ nước"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en06-q3",
+          "question": "Chữ nào không được phát âm trong walk?",
+          "options": [
+            "w",
+            "l",
+            "k"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en06-q4",
+          "question": "Trong bài, “lake” có nghĩa là gì?",
+          "options": [
+            "hồ",
+            "đi bộ",
+            "bên phải"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en06-q5",
+          "question": "Câu nào diễn đạt đúng ý “Anh có muốn dừng lại bên hồ không?”?",
+          "options": [
+            "Yes. Let's sit there for a minute.",
+            "Turn right at the bench.",
+            "Would you like to stop by the water?"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "7": {
+      "id": "en07",
+      "day": 7,
+      "title": "Kể lại trận quần vợt",
+      "learning_goal": "Kể hai việc vừa làm và nghe ra âm cuối của động từ quá khứ.",
+      "scene_alt": "Hai người bạn nghỉ trên ghế cạnh sân quần vợt, một người cầm bóng.",
+      "roles": [
+        "Anna",
+        "Max"
+      ],
+      "turns": [
+        {
+          "speaker": "Anna",
+          "line_target": "Did you play yesterday?",
+          "line_vi": "Hôm qua bạn có chơi không?"
+        },
+        {
+          "speaker": "Max",
+          "line_target": "Yes, I played with Sam. Did you watch?",
+          "line_vi": "Có, mình chơi với Sam. Bạn có xem không?"
+        },
+        {
+          "speaker": "Anna",
+          "line_target": "I watched the last game. What happened at the end?",
+          "line_vi": "Mình xem ván cuối. Cuối trận có chuyện gì vậy?"
+        },
+        {
+          "speaker": "Max",
+          "line_target": "The ball hit my bag. We both laughed!",
+          "line_vi": "Quả bóng đập vào túi của mình. Cả hai đứa đều cười!"
+        },
+        {
+          "speaker": "Anna",
+          "line_target": "Are you playing again tomorrow?",
+          "line_vi": "Ngày mai bạn lại chơi à?"
+        },
+        {
+          "speaker": "Max",
+          "line_target": "Yes. Come and play with us!",
+          "line_vi": "Ừ. Đến chơi với bọn mình nhé!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "played",
+          "reading": "/pleɪd/",
+          "meaning": "đã chơi"
+        },
+        {
+          "word": "watched",
+          "reading": "/wɑtʃt/",
+          "meaning": "đã xem"
+        },
+        {
+          "word": "laughed",
+          "reading": "/læft/",
+          "meaning": "đã cười"
+        },
+        {
+          "word": "game",
+          "reading": "/ɡeɪm/",
+          "meaning": "ván đấu"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en07-q1",
+          "question": "Nghe Anna. Cô ấy đã xem phần nào?",
+          "options": [
+            "Cả trận",
+            "Ván đầu",
+            "Ván cuối"
+          ],
+          "answer_index": 2,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en07-q2",
+          "question": "Từ nào có đuôi -ed đọc là /d/?",
+          "options": [
+            "played",
+            "watched",
+            "laughed"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en07-q3",
+          "question": "Vì sao hai bạn cười?",
+          "options": [
+            "Quả bóng bị mất",
+            "Quả bóng đập vào túi",
+            "Họ quên vợt"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en07-q4",
+          "question": "Bạn muốn hỏi về hôm qua. Chọn câu phù hợp.",
+          "options": [
+            "Are you playing tomorrow?",
+            "Do you play every week?",
+            "Did you play yesterday?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en07-q5",
+          "question": "Max mời Anna làm gì?",
+          "options": [
+            "Đến chơi cùng",
+            "Giữ túi giúp",
+            "Xem lại trận đấu"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "8": {
+      "id": "en08",
+      "day": 8,
+      "title": "Tra cách đọc từ orange",
+      "learning_goal": "Dùng từ điển để hỏi trọng âm và số âm tiết.",
+      "scene_alt": "Hai người xem từ điển mở bên cạnh một quả cam.",
+      "roles": [
+        "Nina",
+        "Paul"
+      ],
+      "turns": [
+        {
+          "speaker": "Nina",
+          "line_target": "How do you say this word?",
+          "line_vi": "Từ này đọc thế nào?"
+        },
+        {
+          "speaker": "Paul",
+          "line_target": "Orange. Listen: orange.",
+          "line_vi": "Orange. Nghe nhé: orange."
+        },
+        {
+          "speaker": "Nina",
+          "line_target": "I hear two syllables. Is that right?",
+          "line_vi": "Tôi nghe có hai âm tiết. Đúng không?"
+        },
+        {
+          "speaker": "Paul",
+          "line_target": "Yes. The first one is stronger.",
+          "line_vi": "Đúng. Âm tiết đầu được nhấn mạnh hơn."
+        },
+        {
+          "speaker": "Nina",
+          "line_target": "Does the little mark show the stress?",
+          "line_vi": "Dấu nhỏ này cho biết trọng âm à?"
+        },
+        {
+          "speaker": "Paul",
+          "line_target": "Exactly. In a dictionary, it comes before the stressed syllable.",
+          "line_vi": "Đúng rồi. Trong từ điển, dấu đó đứng trước âm tiết mang trọng âm."
+        }
+      ],
+      "focus": [
+        {
+          "word": "orange",
+          "reading": "/ˈɔrɪndʒ/",
+          "meaning": "quả cam"
+        },
+        {
+          "word": "syllable",
+          "reading": "/ˈsɪləbəl/",
+          "meaning": "âm tiết"
+        },
+        {
+          "word": "stress",
+          "reading": "/strɛs/",
+          "meaning": "trọng âm"
+        },
+        {
+          "word": "dictionary",
+          "reading": "/ˈdɪkʃəˌnɛri/",
+          "meaning": "từ điển"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en08-q1",
+          "question": "Nghe Paul. Âm tiết nào được nhấn?",
+          "options": [
+            "Âm tiết cuối",
+            "Cả hai như nhau",
+            "Âm tiết đầu"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en08-q2",
+          "question": "Dấu trọng âm trong từ điển đặt ở vị trí nào?",
+          "options": [
+            "Sau chữ cái cuối",
+            "Trước âm tiết được nhấn",
+            "Cuối câu"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en08-q3",
+          "question": "Bạn muốn nhờ đọc mẫu một từ. Nên hỏi gì?",
+          "options": [
+            "How do you say this word?",
+            "Where did you buy this orange?",
+            "Is this a new dictionary?"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en08-q4-v2",
+          "question": "Paul nói dấu trọng âm nằm ở đâu trong dictionary?",
+          "options": [
+            "Trước âm tiết được nhấn",
+            "Sau âm tiết cuối",
+            "Dưới nguyên âm"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en08-q5",
+          "question": "Câu nào diễn đạt đúng ý “Từ này đọc thế nào?”?",
+          "options": [
+            "Orange. Listen: orange.",
+            "How do you say this word?",
+            "Yes. The first one is stronger."
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "en08-v2"
+    },
+    "9": {
+      "id": "en09",
+      "day": 9,
+      "title": "Đánh vần họ ở bến xe",
+      "learning_goal": "Đánh vần và xác nhận thông tin trên vé xe.",
+      "scene_alt": "Hành khách đọc họ cho nhân viên đang cầm một vé xe.",
+      "roles": [
+        "Rose",
+        "Ken"
+      ],
+      "turns": [
+        {
+          "speaker": "Rose",
+          "line_target": "I'd like to pick up my bus ticket.",
+          "line_vi": "Tôi muốn lấy vé xe đã đặt."
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "Of course. What's your last name?",
+          "line_vi": "Vâng. Họ của chị là gì?"
+        },
+        {
+          "speaker": "Rose",
+          "line_target": "Shaw. That's S, H, A, W.",
+          "line_vi": "Shaw. Đánh vần là S, H, A, W."
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "Thank you. One ticket to Bath?",
+          "line_vi": "Cảm ơn chị. Một vé đi Bath phải không?"
+        },
+        {
+          "speaker": "Rose",
+          "line_target": "Yes, on the ten o'clock bus.",
+          "line_vi": "Vâng, chuyến mười giờ."
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "Here it is. Have a good trip!",
+          "line_vi": "Vé của chị đây. Chúc chị đi vui vẻ!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "ticket",
+          "reading": "/ˈtɪkɪt/",
+          "meaning": "vé"
+        },
+        {
+          "word": "name",
+          "reading": "/neɪm/",
+          "meaning": "tên, trong last name là họ"
+        },
+        {
+          "word": "bus",
+          "reading": "/bʌs/",
+          "meaning": "xe buýt"
+        },
+        {
+          "word": "trip",
+          "reading": "/trɪp/",
+          "meaning": "chuyến đi"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en09-q1",
+          "question": "Nghe khách đánh vần. Họ của khách là gì?",
+          "options": [
+            "Shaw",
+            "Show",
+            "Shah"
+          ],
+          "answer_index": 0,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en09-q2",
+          "question": "Rose đi chuyến mấy giờ?",
+          "options": [
+            "Chín giờ",
+            "Mười hai giờ",
+            "Mười giờ"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en09-q3",
+          "question": "Bạn chưa nghe rõ họ của khách. Hỏi thế nào?",
+          "options": [
+            "Could you change buses?",
+            "Could you spell that?",
+            "Could you take a seat?"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en09-q4",
+          "question": "Trong bài, “bus” có nghĩa là gì?",
+          "options": [
+            "xe buýt",
+            "chuyến đi",
+            "vé"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en09-q5",
+          "question": "Câu nào diễn đạt đúng ý “Vé của chị đây. Chúc chị đi vui vẻ!”?",
+          "options": [
+            "I'd like to pick up my bus ticket.",
+            "Shaw. That's S, H, A, W.",
+            "Here it is. Have a good trip!"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "10": {
+      "id": "en10",
+      "day": 10,
+      "title": "Giữ bí mật món quà",
+      "learning_goal": "Dùng ngữ điệu câu hỏi để xác nhận người nhận quà.",
+      "scene_alt": "Một người cầm quà sinh nhật, người kia ra hiệu nói nhỏ trước cửa phòng tiệc.",
+      "roles": [
+        "Amy",
+        "Rob"
+      ],
+      "turns": [
+        {
+          "speaker": "Amy",
+          "line_target": "Is this present for Jo?",
+          "line_vi": "Món quà này dành cho Jo à?"
+        },
+        {
+          "speaker": "Rob",
+          "line_target": "Yes. It's beautiful, isn't it? Is she here yet?",
+          "line_vi": "Đúng rồi. Quà đẹp nhỉ? Jo đến chưa?"
+        },
+        {
+          "speaker": "Amy",
+          "line_target": "Not yet. Where shall I put it?",
+          "line_vi": "Chưa. Mình để nó ở đâu nhỉ?"
+        },
+        {
+          "speaker": "Rob",
+          "line_target": "Behind the chair. It's a surprise.",
+          "line_vi": "Sau ghế nhé. Đây là quà bất ngờ."
+        },
+        {
+          "speaker": "Amy",
+          "line_target": "Behind this chair?",
+          "line_vi": "Sau chiếc ghế này à?"
+        },
+        {
+          "speaker": "Rob",
+          "line_target": "That's the one. I can hear her coming!",
+          "line_vi": "Đúng chiếc đó. Mình nghe tiếng cô ấy đến rồi!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "present",
+          "reading": "/ˈprɛzənt/",
+          "meaning": "món quà"
+        },
+        {
+          "word": "beautiful",
+          "reading": "/ˈbjuːtəfəl/",
+          "meaning": "đẹp"
+        },
+        {
+          "word": "behind",
+          "reading": "/bɪˈhaɪnd/",
+          "meaning": "phía sau"
+        },
+        {
+          "word": "surprise",
+          "reading": "/sɚˈpraɪz/",
+          "meaning": "điều bất ngờ"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en10-q1",
+          "question": "Nghe Rob. Amy nên đặt quà ở đâu?",
+          "options": [
+            "Trên bàn",
+            "Sau ghế",
+            "Ngoài cửa"
+          ],
+          "answer_index": 1,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en10-q2",
+          "question": "Vì sao hai người giấu quà?",
+          "options": [
+            "Muốn Jo bất ngờ",
+            "Sợ quà bị ướt",
+            "Cần đổi quà"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en10-q3",
+          "question": "Từ present mang nghĩa món quà nhấn âm nào?",
+          "options": [
+            "Âm thứ hai",
+            "Hai âm mạnh như nhau",
+            "Âm thứ nhất"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en10-q4-v2",
+          "question": "Rob dùng beautiful để nhận xét điều gì?",
+          "options": [
+            "Chiếc ghế êm",
+            "Bữa tiệc đông",
+            "Món quà đẹp"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en10-q5",
+          "question": "Câu nào diễn đạt đúng ý “Món quà này dành cho Jo à?”?",
+          "options": [
+            "Is this present for Jo?",
+            "Yes. Is she here yet?",
+            "Behind the chair. It's a surprise."
+          ],
+          "answer_index": 0
+        }
+      ],
+      "quiz_revision": "en10-v2"
+    },
+    "11": {
+      "id": "en11",
+      "day": 11,
+      "title": "Chia đôi bánh mì",
+      "learning_goal": "Nghe các cụm want to và going to trong lời rủ ăn cùng.",
+      "scene_alt": "Hai người đứng ở quầy bánh mì với một chiếc bánh kẹp phô mai cắt đôi.",
+      "roles": [
+        "Emma",
+        "Nick"
+      ],
+      "turns": [
+        {
+          "speaker": "Emma",
+          "line_target": "Do you want to share a sandwich?",
+          "line_vi": "Bạn muốn ăn chung một chiếc bánh mì kẹp không?"
+        },
+        {
+          "speaker": "Nick",
+          "line_target": "Sure. What are you going to get?",
+          "line_vi": "Được. Bạn định lấy loại nào?"
+        },
+        {
+          "speaker": "Emma",
+          "line_target": "Cheese and tomato. Is that okay?",
+          "line_vi": "Phô mai và cà chua. Được chứ?"
+        },
+        {
+          "speaker": "Nick",
+          "line_target": "Sounds good. I'll ask them to cut it in half.",
+          "line_vi": "Nghe được đấy. Mình sẽ nhờ họ cắt đôi."
+        },
+        {
+          "speaker": "Emma",
+          "line_target": "Thanks. I'll get some water for us.",
+          "line_vi": "Cảm ơn. Mình sẽ lấy nước cho cả hai."
+        },
+        {
+          "speaker": "Nick",
+          "line_target": "Great. I'll meet you by the window.",
+          "line_vi": "Tốt quá. Gặp bạn bên cửa sổ nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "share",
+          "reading": "/ʃɛr/",
+          "meaning": "dùng chung"
+        },
+        {
+          "word": "in half",
+          "reading": "/ɪn hæf/",
+          "meaning": "làm hai phần"
+        },
+        {
+          "word": "going to",
+          "reading": "/ˈɡoʊɪŋ tə/",
+          "meaning": "định làm gì"
+        },
+        {
+          "word": "want to",
+          "reading": "/ˈwɑnt tu/",
+          "meaning": "muốn làm gì"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en11-q1",
+          "question": "Nghe Emma. Bánh kẹp có nhân gì?",
+          "options": [
+            "Gà và trứng",
+            "Cá và dưa chuột",
+            "Phô mai và cà chua"
+          ],
+          "answer_index": 2,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en11-q2",
+          "question": "Nick sẽ nhờ nhân viên làm gì?",
+          "options": [
+            "Cho thêm nước",
+            "Cắt đôi bánh",
+            "Đổi bàn"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en11-q3",
+          "question": "Bạn muốn rủ bạn mình ăn chung. Nói gì?",
+          "options": [
+            "Do you want to share?",
+            "Do you work here?",
+            "Is that the whole bill?"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en11-q4",
+          "question": "Trong bài, “share” có nghĩa là gì?",
+          "options": [
+            "làm hai phần",
+            "định làm gì",
+            "dùng chung"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en11-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tốt quá. Gặp bạn bên cửa sổ nhé.”?",
+          "options": [
+            "Do you want to share a sandwich?",
+            "Great. I'll meet you by the window.",
+            "Cheese and tomato. Is that okay?"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "12": {
+      "id": "en12",
+      "day": 12,
+      "title": "Tìm tàu ra sân bay",
+      "learning_goal": "Nghe nguyên âm đôi trong train, flight và line khi hỏi đường.",
+      "scene_alt": "Một hành khách kéo vali hỏi nhân viên sân ga về tàu ra sân bay.",
+      "roles": [
+        "Grace",
+        "Roy"
+      ],
+      "turns": [
+        {
+          "speaker": "Grace",
+          "line_target": "Is this the train to the airport?",
+          "line_vi": "Đây có phải tàu đi sân bay không?"
+        },
+        {
+          "speaker": "Roy",
+          "line_target": "No, you need the blue line.",
+          "line_vi": "Không, chị cần đi tuyến màu xanh dương."
+        },
+        {
+          "speaker": "Grace",
+          "line_target": "Where do I catch it?",
+          "line_vi": "Tôi đón tàu ở đâu?"
+        },
+        {
+          "speaker": "Roy",
+          "line_target": "Across the bridge, on platform five.",
+          "line_vi": "Qua cầu, ở sân ga số năm."
+        },
+        {
+          "speaker": "Grace",
+          "line_target": "Thanks. My flight is at nine.",
+          "line_vi": "Cảm ơn anh. Chuyến bay của tôi lúc chín giờ."
+        },
+        {
+          "speaker": "Roy",
+          "line_target": "You've got time. The train takes twenty minutes.",
+          "line_vi": "Chị còn kịp. Đi tàu mất hai mươi phút."
+        }
+      ],
+      "focus": [
+        {
+          "word": "train",
+          "reading": "/treɪn/",
+          "meaning": "tàu hỏa"
+        },
+        {
+          "word": "flight",
+          "reading": "/flaɪt/",
+          "meaning": "chuyến bay"
+        },
+        {
+          "word": "line",
+          "reading": "/laɪn/",
+          "meaning": "tuyến"
+        },
+        {
+          "word": "bridge",
+          "reading": "/brɪdʒ/",
+          "meaning": "cầu"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en12-q1",
+          "question": "Nghe Roy. Tàu khởi hành từ sân ga số mấy?",
+          "options": [
+            "Số năm",
+            "Số chín",
+            "Số hai"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en12-q2",
+          "question": "Đi từ ga đến sân bay mất bao lâu?",
+          "options": [
+            "Chín phút",
+            "Năm mươi phút",
+            "Hai mươi phút"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en12-q3",
+          "question": "Bạn muốn xác nhận tàu đi sân bay. Chọn câu nào?",
+          "options": [
+            "Is my flight on time?",
+            "Is this the train to the airport?",
+            "Where is the bus stop?"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en12-q4",
+          "question": "Trong bài, “flight” có nghĩa là gì?",
+          "options": [
+            "chuyến bay",
+            "tuyến",
+            "cầu"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en12-q5",
+          "question": "Câu nào diễn đạt đúng ý “Đây có phải tàu đi sân bay không?”?",
+          "options": [
+            "No, you need the blue line.",
+            "Across the bridge, on platform five.",
+            "Is this the train to the airport?"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "13": {
+      "id": "en13",
+      "day": 13,
+      "title": "Viết tên món mới lên thực đơn",
+      "learning_goal": "Nhận ra cách nói sáo mòn với cliché và dùng tên riêng viết hoa khi đặt tên món.",
+      "scene_alt": "Hai người xem bản nháp thực đơn bên quầy bánh và tấm bưu thiếp Paris.",
+      "roles": [
+        "Claire",
+        "Mark"
+      ],
+      "turns": [
+        {
+          "speaker": "Claire",
+          "line_target": "What shall we call the new dessert? 'A Taste of Paris' sounds like a cliché.",
+          "line_vi": "Mình đặt tên món tráng miệng mới là gì nhỉ? “Hương vị Paris” nghe sáo quá."
+        },
+        {
+          "speaker": "Mark",
+          "line_target": "How about a Paris crêpe?",
+          "line_vi": "Gọi là bánh crêpe Paris thì sao?"
+        },
+        {
+          "speaker": "Claire",
+          "line_target": "I like that. Does Paris need a capital P?",
+          "line_vi": "Mình thích đấy. Từ Paris cần viết hoa chữ P à?"
+        },
+        {
+          "speaker": "Mark",
+          "line_target": "Yes, because it's the name of a city.",
+          "line_vi": "Đúng, vì đó là tên một thành phố."
+        },
+        {
+          "speaker": "Claire",
+          "line_target": "And what goes inside the crêpe?",
+          "line_vi": "Thế bên trong bánh có gì?"
+        },
+        {
+          "speaker": "Mark",
+          "line_target": "Fresh strawberries and cream.",
+          "line_vi": "Dâu tây tươi và kem."
+        }
+      ],
+      "focus": [
+        {
+          "word": "cliché",
+          "reading": "/kliːˈʃeɪ/",
+          "meaning": "cách nói sáo mòn"
+        },
+        {
+          "word": "crêpe",
+          "reading": "/kreɪp/",
+          "meaning": "bánh kếp mỏng kiểu Pháp"
+        },
+        {
+          "word": "capital",
+          "reading": "/ˈkæpɪtəl/",
+          "meaning": "chữ hoa"
+        },
+        {
+          "word": "cream",
+          "reading": "/kriːm/",
+          "meaning": "kem sữa"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en13-q1",
+          "question": "Nghe Mark. Bánh mới có nhân gì?",
+          "options": [
+            "Táo và quế",
+            "Dâu tây và kem",
+            "Chuối và sô-cô-la"
+          ],
+          "answer_index": 1,
+          "listen_turn": 5
+        },
+        {
+          "item_id": "en13-q2",
+          "question": "Vì sao từ Paris được viết hoa?",
+          "options": [
+            "Đó là tên riêng của thành phố",
+            "Đó là món ngọt",
+            "Đó là từ đứng sau crêpe"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en13-q3",
+          "question": "Cách viết nào đúng cho tên thành phố?",
+          "options": [
+            "paris",
+            "pAris",
+            "Paris"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en13-q4-v2",
+          "question": "Claire gọi tên món đầu tiên là “a cliché”. Cô thấy tên ấy thế nào?",
+          "options": [
+            "Khó phát âm",
+            "Sáo mòn",
+            "Quá ngắn"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en13-q5",
+          "question": "Câu nào diễn đạt đúng ý “Mình thích đấy. Từ Paris cần viết hoa chữ P à?”?",
+          "options": [
+            "I like that. Does Paris need a capital P?",
+            "Yes, because it's the name of a city.",
+            "Fresh strawberries and cream."
+          ],
+          "answer_index": 0
+        }
+      ],
+      "quiz_revision": "en13-v2"
+    },
+    "14": {
+      "id": "en14",
+      "day": 14,
+      "title": "Đọc lời nhắn gấp ở văn phòng",
+      "learning_goal": "Hiểu ASAP và các dạng rút gọn khi xác nhận lịch.",
+      "scene_alt": "Hai đồng nghiệp xem lời nhắn trên điện thoại cạnh chiếc đồng hồ.",
+      "roles": [
+        "Zoe",
+        "Tim"
+      ],
+      "turns": [
+        {
+          "speaker": "Zoe",
+          "line_target": "The message says ASAP. Is it urgent?",
+          "line_vi": "Tin nhắn ghi ASAP. Có gấp không?"
+        },
+        {
+          "speaker": "Tim",
+          "line_target": "Yes. It means as soon as possible.",
+          "line_vi": "Có. Nó nghĩa là càng sớm càng tốt."
+        },
+        {
+          "speaker": "Zoe",
+          "line_target": "Can we meet at two?",
+          "line_vi": "Mình gặp nhau lúc hai giờ được không?"
+        },
+        {
+          "speaker": "Tim",
+          "line_target": "I can't. I've got a call then.",
+          "line_vi": "Mình không được. Lúc đó mình có cuộc gọi."
+        },
+        {
+          "speaker": "Zoe",
+          "line_target": "What about half past one?",
+          "line_vi": "Thế một giờ rưỡi thì sao?"
+        },
+        {
+          "speaker": "Tim",
+          "line_target": "That works. I'll book the room.",
+          "line_vi": "Được đấy. Mình sẽ đặt phòng họp."
+        }
+      ],
+      "focus": [
+        {
+          "word": "ASAP",
+          "reading": "/ˌeɪ ɛs eɪ ˈpiː/",
+          "meaning": "càng sớm càng tốt"
+        },
+        {
+          "word": "urgent",
+          "reading": "/ˈɝdʒənt/",
+          "meaning": "khẩn cấp"
+        },
+        {
+          "word": "can't",
+          "reading": "/kænt/",
+          "meaning": "không thể"
+        },
+        {
+          "word": "I'll",
+          "reading": "/aɪl/",
+          "meaning": "tôi sẽ"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en14-q1",
+          "question": "Nghe Tim. Vì sao anh không gặp lúc hai giờ được?",
+          "options": [
+            "Anh phải về nhà",
+            "Phòng đang sửa",
+            "Anh có cuộc gọi"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en14-q2",
+          "question": "Hai người thống nhất gặp lúc mấy giờ?",
+          "options": [
+            "Hai giờ",
+            "Một giờ rưỡi",
+            "Hai giờ rưỡi"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en14-q3",
+          "question": "Dạng đầy đủ của I'll book the room là gì?",
+          "options": [
+            "I will book the room.",
+            "I am booking the room.",
+            "I have booked the room."
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en14-q4",
+          "question": "Trong bài, “I'll” có nghĩa là gì?",
+          "options": [
+            "càng sớm càng tốt",
+            "khẩn cấp",
+            "tôi sẽ"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en14-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tin nhắn ghi ASAP. Có gấp không?”?",
+          "options": [
+            "Yes. It means as soon as possible.",
+            "The message says ASAP. Is it urgent?",
+            "I can't. I've got a call then."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "15": {
+      "id": "en15",
+      "day": 15,
+      "title": "Nộp hồ sơ xin việc ở quán cà phê",
+      "learning_goal": "Dùng résumé và café khi hỏi cách nộp hồ sơ.",
+      "scene_alt": "Ứng viên đưa hồ sơ cho người quản lý quán cà phê đeo tạp dề.",
+      "roles": [
+        "Elena",
+        "Jack"
+      ],
+      "turns": [
+        {
+          "speaker": "Elena",
+          "line_target": "Hi. Are you still looking for a server?",
+          "line_vi": "Chào anh. Quán mình còn tuyển nhân viên phục vụ không?"
+        },
+        {
+          "speaker": "Jack",
+          "line_target": "Yes, we are. Do you have a résumé?",
+          "line_vi": "Có. Chị có mang hồ sơ xin việc không?"
+        },
+        {
+          "speaker": "Elena",
+          "line_target": "Yes, here it is. I worked at a café last year.",
+          "line_vi": "Có, của tôi đây. Năm ngoái tôi làm ở một quán cà phê."
+        },
+        {
+          "speaker": "Jack",
+          "line_target": "Great. Is your phone number on here?",
+          "line_vi": "Tốt quá. Chị có ghi số điện thoại trên này không?"
+        },
+        {
+          "speaker": "Elena",
+          "line_target": "It's at the top, under my name.",
+          "line_vi": "Có ở phía trên, dưới tên của tôi."
+        },
+        {
+          "speaker": "Jack",
+          "line_target": "Thanks. We'll call you on Friday.",
+          "line_vi": "Cảm ơn chị. Chúng tôi sẽ gọi cho chị vào thứ Sáu."
+        }
+      ],
+      "focus": [
+        {
+          "word": "résumé",
+          "reading": "/ˈrɛzəmeɪ/",
+          "meaning": "hồ sơ xin việc"
+        },
+        {
+          "word": "café",
+          "reading": "/kæˈfeɪ/",
+          "meaning": "quán cà phê"
+        },
+        {
+          "word": "server",
+          "reading": "/ˈsɝvɚ/",
+          "meaning": "nhân viên phục vụ"
+        },
+        {
+          "word": "Friday",
+          "reading": "/ˈfraɪdeɪ/",
+          "meaning": "thứ Sáu"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en15-q1",
+          "question": "Nghe Jack. Quán sẽ gọi lại khi nào?",
+          "options": [
+            "Thứ Sáu",
+            "Thứ Hai",
+            "Cuối tuần sau"
+          ],
+          "answer_index": 0,
+          "listen_turn": 5
+        },
+        {
+          "item_id": "en15-q2",
+          "question": "Số điện thoại nằm ở đâu trên hồ sơ?",
+          "options": [
+            "Mặt sau",
+            "Cuối trang",
+            "Bên dưới tên"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en15-q3",
+          "question": "Bạn muốn hỏi quán còn tuyển người phục vụ không. Chọn câu nào?",
+          "options": [
+            "May I see the menu?",
+            "Are you still looking for a server?",
+            "Can I book a table?"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en15-q4",
+          "question": "Trong bài, “résumé” có nghĩa là gì?",
+          "options": [
+            "hồ sơ xin việc",
+            "quán cà phê",
+            "nhân viên phục vụ"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en15-q5",
+          "question": "Câu nào diễn đạt đúng ý “Có, của tôi đây. Năm ngoái tôi làm ở một quán cà phê.”?",
+          "options": [
+            "Great. Is your phone number on here?",
+            "Thanks. We'll call you on Friday.",
+            "Yes, here it is. I worked at a café last year."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "16": {
+      "id": "en16",
+      "day": 16,
+      "title": "Gọi bạn quay lại lấy khăn",
+      "learning_goal": "Dùng hold on để ngắt lời lịch sự và báo có đồ bị bỏ quên.",
+      "scene_alt": "Một người gọi bạn đang kéo vali quay lại lấy khăn choàng trên ghế.",
+      "roles": [
+        "Kate",
+        "Luke"
+      ],
+      "turns": [
+        {
+          "speaker": "Kate",
+          "line_target": "Hold on! Is this your scarf?",
+          "line_vi": "Khoan đã! Khăn này của bạn à?"
+        },
+        {
+          "speaker": "Luke",
+          "line_target": "My scarf? I thought it was in my bag.",
+          "line_vi": "Khăn của mình à? Mình tưởng nó ở trong túi."
+        },
+        {
+          "speaker": "Kate",
+          "line_target": "I found it on the bench outside the hotel.",
+          "line_vi": "Mình thấy nó trên ghế dài ngoài khách sạn."
+        },
+        {
+          "speaker": "Luke",
+          "line_target": "Oh, the green one! Thanks for spotting it.",
+          "line_vi": "Ồ, chiếc màu xanh lá! Cảm ơn bạn đã nhìn thấy nó."
+        },
+        {
+          "speaker": "Kate",
+          "line_target": "No problem. Ready to go?",
+          "line_vi": "Không có gì. Sẵn sàng đi chưa?"
+        },
+        {
+          "speaker": "Luke",
+          "line_target": "Yes. This time I'll wear it!",
+          "line_vi": "Rồi. Lần này mình sẽ quàng nó!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "hold on",
+          "reading": "/hoʊld ɑn/",
+          "meaning": "khoan đã"
+        },
+        {
+          "word": "scarf",
+          "reading": "/skɑrf/",
+          "meaning": "khăn choàng"
+        },
+        {
+          "word": "bench",
+          "reading": "/bɛntʃ/",
+          "meaning": "ghế dài"
+        },
+        {
+          "word": "wear",
+          "reading": "/wɛr/",
+          "meaning": "mặc hoặc quàng"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en16-q1",
+          "question": "Nghe Kate. Khăn được tìm thấy ở đâu?",
+          "options": [
+            "Trong vali",
+            "Trên ghế ngoài khách sạn",
+            "Trong phòng ngủ"
+          ],
+          "answer_index": 1,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en16-q2",
+          "question": "Luke quyết định làm gì để giữ chiếc khăn?",
+          "options": [
+            "Quàng khăn lên người",
+            "Cho vào vali",
+            "Gửi ở quầy"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en16-q3",
+          "question": "Bạn muốn bạn mình đợi một chút. Nói gì?",
+          "options": [
+            "Check out!",
+            "Take a seat!",
+            "Hold on!"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en16-q4",
+          "question": "Trong bài, “scarf” có nghĩa là gì?",
+          "options": [
+            "ghế dài",
+            "khăn choàng",
+            "mặc hoặc quàng"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en16-q5",
+          "question": "Câu nào diễn đạt đúng ý “Rồi. Lần này mình sẽ quàng nó!”?",
+          "options": [
+            "Yes. This time I'll wear it!",
+            "Hold on! Is this your scarf?",
+            "I found it on the bench outside the hotel."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "17": {
+      "id": "en17",
+      "day": 17,
+      "title": "Tìm chủ túi đồ ăn trưa",
+      "learning_goal": "Phân biệt tên người với dạng sở hữu có dấu nháy.",
+      "scene_alt": "Hai đồng nghiệp nhìn thẻ tên trên một túi đồ ăn trưa ở bếp chung.",
+      "roles": [
+        "Liv",
+        "Ben"
+      ],
+      "turns": [
+        {
+          "speaker": "Liv",
+          "line_target": "Whose lunch bag is this?",
+          "line_vi": "Túi đồ ăn trưa này của ai vậy?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "I think it's Sam's. Look at the tag.",
+          "line_vi": "Mình nghĩ của Sam. Nhìn thẻ tên này."
+        },
+        {
+          "speaker": "Liv",
+          "line_target": "It says Sam. Do I write Sam's on the shelf label?",
+          "line_vi": "Thẻ ghi Sam. Trên nhãn ở kệ mình viết Sam's à?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "Yes. Add an apostrophe and an s to show it's Sam's shelf.",
+          "line_vi": "Đúng rồi. Thêm dấu nháy và chữ s để cho biết đó là kệ của Sam."
+        },
+        {
+          "speaker": "Liv",
+          "line_target": "Got it. Where's his shelf?",
+          "line_vi": "Hiểu rồi. Kệ của anh ấy ở đâu?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "The middle one, next to mine.",
+          "line_vi": "Kệ ở giữa, cạnh kệ của mình."
+        }
+      ],
+      "focus": [
+        {
+          "word": "whose",
+          "reading": "/huːz/",
+          "meaning": "của ai"
+        },
+        {
+          "word": "tag",
+          "reading": "/tæɡ/",
+          "meaning": "thẻ tên"
+        },
+        {
+          "word": "shelf",
+          "reading": "/ʃɛlf/",
+          "meaning": "kệ"
+        },
+        {
+          "word": "apostrophe",
+          "reading": "/əˈpɑstrəfi/",
+          "meaning": "dấu nháy đơn"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en17-q1",
+          "question": "Nghe Ben. Sam dùng chiếc kệ nào?",
+          "options": [
+            "Kệ dưới cùng",
+            "Kệ trên cùng",
+            "Kệ giữa"
+          ],
+          "answer_index": 2,
+          "listen_turn": 5
+        },
+        {
+          "item_id": "en17-q2",
+          "question": "Dấu nháy trong Sam's shelf cho biết điều gì?",
+          "options": [
+            "Có nhiều người tên Sam",
+            "Kệ thuộc về Sam",
+            "Sam đang nói"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en17-q3",
+          "question": "Bạn muốn biết chủ chiếc túi. Hỏi câu nào?",
+          "options": [
+            "Whose bag is this?",
+            "How much is this bag?",
+            "What's in the bag?"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en17-q4-v2",
+          "question": "Ben nhắc đến apostrophe. Dấu đó nằm ở đâu trong tên kệ?",
+          "options": [
+            "Trước chữ S đầu tiên",
+            "Sau toàn bộ chữ Sam’s",
+            "Giữa Sam và s"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en17-q5",
+          "question": "Câu nào diễn đạt đúng ý “Thẻ ghi Sam. Trên nhãn ở kệ mình viết Sam's à?”?",
+          "options": [
+            "Yes, if you mean Sam's shelf.",
+            "It says Sam. Do I write Sam's on the shelf label?",
+            "The middle one, next to mine."
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "en17-v2"
+    },
+    "18": {
+      "id": "en18",
+      "day": 18,
+      "title": "Gõ địa chỉ email trên máy thư viện",
+      "learning_goal": "Hỏi cách gõ ký hiệu và sửa một chữ bị gõ thừa.",
+      "scene_alt": "Hai người xem bàn phím máy tính ở thư viện.",
+      "roles": [
+        "Eva",
+        "Tom"
+      ],
+      "turns": [
+        {
+          "speaker": "Eva",
+          "line_target": "How do I type the at sign on this keyboard?",
+          "line_vi": "Gõ dấu a còng trên bàn phím này thế nào?"
+        },
+        {
+          "speaker": "Tom",
+          "line_target": "Hold Shift and press two.",
+          "line_vi": "Giữ Shift rồi nhấn phím số hai."
+        },
+        {
+          "speaker": "Eva",
+          "line_target": "There it is. Oops, I typed two of them.",
+          "line_vi": "Được rồi. Ôi, mình gõ hai dấu mất rồi."
+        },
+        {
+          "speaker": "Tom",
+          "line_target": "Press Backspace once.",
+          "line_vi": "Nhấn Backspace một lần."
+        },
+        {
+          "speaker": "Eva",
+          "line_target": "Perfect. Is the address all lowercase?",
+          "line_vi": "Được rồi. Địa chỉ này viết thường hết à?"
+        },
+        {
+          "speaker": "Tom",
+          "line_target": "Yes. Now press Enter.",
+          "line_vi": "Đúng. Bây giờ nhấn Enter."
+        }
+      ],
+      "focus": [
+        {
+          "word": "at sign",
+          "reading": "/æt saɪn/",
+          "meaning": "dấu a còng"
+        },
+        {
+          "word": "press",
+          "reading": "/prɛs/",
+          "meaning": "nhấn"
+        },
+        {
+          "word": "once",
+          "reading": "/wʌns/",
+          "meaning": "một lần"
+        },
+        {
+          "word": "lowercase",
+          "reading": "/ˈloʊɚkeɪs/",
+          "meaning": "chữ thường"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en18-q1",
+          "question": "Nghe Tom. Để xóa dấu thừa, Eva nhấn gì?",
+          "options": [
+            "Backspace một lần",
+            "Shift hai lần",
+            "Enter một lần"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en18-q2",
+          "question": "Trên chiếc bàn phím trong bài, tổ hợp nào tạo dấu @?",
+          "options": [
+            "Shift và Enter",
+            "Backspace và 2",
+            "Shift và 2"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en18-q3",
+          "question": "Bạn muốn biết có cần viết thường toàn bộ địa chỉ. Hỏi gì?",
+          "options": [
+            "Where is the library?",
+            "Is the address all lowercase?",
+            "Can I print my ticket?"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en18-q4",
+          "question": "Trong bài, “lowercase” có nghĩa là gì?",
+          "options": [
+            "chữ thường",
+            "dấu a còng",
+            "nhấn"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en18-q5",
+          "question": "Câu nào diễn đạt đúng ý “Gõ dấu a còng trên bàn phím này thế nào?”?",
+          "options": [
+            "Hold Shift and press two.",
+            "Press Backspace once.",
+            "How do I type the at sign on this keyboard?"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "19": {
+      "id": "en19",
+      "day": 19,
+      "title": "Nghe lại tên món đồ chơi",
+      "learning_goal": "Phân biệt ship và sheep bằng cách xác nhận chất liệu của món đồ.",
+      "scene_alt": "Khách chỉ vào cừu nhồi bông cạnh thuyền buồm đồ chơi.",
+      "roles": [
+        "Kim",
+        "Joe"
+      ],
+      "turns": [
+        {
+          "speaker": "Kim",
+          "line_target": "I'm looking for a toy sheep.",
+          "line_vi": "Tôi đang tìm một con cừu đồ chơi."
+        },
+        {
+          "speaker": "Joe",
+          "line_target": "A ship? We have a red boat here.",
+          "line_vi": "Một chiếc tàu à? Ở đây có thuyền màu đỏ."
+        },
+        {
+          "speaker": "Kim",
+          "line_target": "A sheep, please. A soft animal for my niece.",
+          "line_vi": "Con cừu cơ. Một con thú mềm cho cháu gái tôi."
+        },
+        {
+          "speaker": "Joe",
+          "line_target": "Ah, this fluffy one?",
+          "line_vi": "À, con lông xù này à?"
+        },
+        {
+          "speaker": "Kim",
+          "line_target": "Yes! Could you wrap it for me?",
+          "line_vi": "Đúng rồi! Anh gói quà giúp tôi được không?"
+        },
+        {
+          "speaker": "Joe",
+          "line_target": "Of course. Would you like a ribbon?",
+          "line_vi": "Tất nhiên. Chị có muốn thêm nơ không?"
+        }
+      ],
+      "focus": [
+        {
+          "word": "sheep",
+          "reading": "/ʃiːp/",
+          "meaning": "con cừu"
+        },
+        {
+          "word": "ship",
+          "reading": "/ʃɪp/",
+          "meaning": "tàu thủy"
+        },
+        {
+          "word": "fluffy",
+          "reading": "/ˈflʌfi/",
+          "meaning": "lông xù mềm"
+        },
+        {
+          "word": "wrap",
+          "reading": "/ræp/",
+          "meaning": "gói lại"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en19-q1",
+          "question": "Nghe Kim. Người nhận quà là ai?",
+          "options": [
+            "Em trai của cô ấy",
+            "Cháu gái của cô ấy",
+            "Con trai của cô ấy"
+          ],
+          "answer_index": 1,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en19-q2",
+          "question": "Chi tiết nào giúp Joe hiểu đúng món quà?",
+          "options": [
+            "Kim muốn một con thú mềm",
+            "Kim thích màu đỏ",
+            "Kim cần mua gỗ"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en19-q3",
+          "question": "Bạn muốn nhờ cửa hàng gói món đồ làm quà. Nói thế nào?",
+          "options": [
+            "Could you draw it for me?",
+            "Could you wash it for me?",
+            "Could you wrap it for me?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en19-q4",
+          "question": "Trong bài, “sheep” có nghĩa là gì?",
+          "options": [
+            "tàu thủy",
+            "con cừu",
+            "lông xù mềm"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en19-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tất nhiên. Chị có muốn thêm nơ không?”?",
+          "options": [
+            "Of course. Would you like a ribbon?",
+            "I'm looking for a toy sheep.",
+            "A sheep, please. A soft animal for my niece."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "20": {
+      "id": "en20",
+      "day": 20,
+      "title": "Tính tiền trái cây ở chợ",
+      "learning_goal": "Dùng số đếm và phép cộng khi mua hàng.",
+      "scene_alt": "Một người mua táo và lê bên quầy trái cây.",
+      "roles": [
+        "June",
+        "Sam"
+      ],
+      "turns": [
+        {
+          "speaker": "June",
+          "line_target": "I'd like three apples and two pears.",
+          "line_vi": "Tôi muốn mua ba quả táo và hai quả lê."
+        },
+        {
+          "speaker": "Sam",
+          "line_target": "Three plus two. That's five pieces of fruit.",
+          "line_vi": "Ba cộng hai. Vậy là năm quả."
+        },
+        {
+          "speaker": "June",
+          "line_target": "How much are the apples?",
+          "line_vi": "Táo giá bao nhiêu?"
+        },
+        {
+          "speaker": "Sam",
+          "line_target": "Three dollars for the apples, and two for the pears.",
+          "line_vi": "Táo hết ba đô, còn lê hết hai đô."
+        },
+        {
+          "speaker": "June",
+          "line_target": "So that's five dollars altogether?",
+          "line_vi": "Vậy tổng cộng là năm đô phải không?"
+        },
+        {
+          "speaker": "Sam",
+          "line_target": "Exactly. Here's your change from ten.",
+          "line_vi": "Đúng vậy. Đây là tiền thừa của chị khi trả mười đô."
+        }
+      ],
+      "focus": [
+        {
+          "word": "plus",
+          "reading": "/plʌs/",
+          "meaning": "cộng"
+        },
+        {
+          "word": "pear",
+          "reading": "/pɛr/",
+          "meaning": "quả lê"
+        },
+        {
+          "word": "altogether",
+          "reading": "/ˌɔltəˈɡɛðɚ/",
+          "meaning": "tổng cộng"
+        },
+        {
+          "word": "change",
+          "reading": "/tʃeɪndʒ/",
+          "meaning": "tiền thừa"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en20-q1",
+          "question": "Nghe Sam. Riêng phần lê giá bao nhiêu?",
+          "options": [
+            "Ba đô",
+            "Năm đô",
+            "Hai đô"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en20-q2",
+          "question": "June trả mười đô cho đơn năm đô. Cô nhận lại bao nhiêu?",
+          "options": [
+            "Hai đô",
+            "Năm đô",
+            "Mười đô"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en20-q3",
+          "question": "Bạn muốn hỏi tổng giá trị cả đơn. Nói gì?",
+          "options": [
+            "How much is that altogether?",
+            "How many pears are left?",
+            "How fresh are the apples?"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en20-q4-v2",
+          "question": "June mua 3 quả táo và 2 quả lê. Người bán tính số quả thế nào?",
+          "options": [
+            "Three plus two.",
+            "Three minus two.",
+            "Three times two."
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en20-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi muốn mua ba quả táo và hai quả lê.”?",
+          "options": [
+            "That's five pieces of fruit.",
+            "I'd like three apples and two pears.",
+            "Three dollars for the apples, and two for the pears."
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "en20-v2"
+    },
+    "21": {
+      "id": "en21",
+      "day": 21,
+      "title": "Đánh vần họ khi nhận phòng",
+      "learning_goal": "Phân biệt tên chữ cái với âm khi đọc họ cho lễ tân.",
+      "scene_alt": "Khách đọc họ cho lễ tân đang tra sổ đặt phòng.",
+      "roles": [
+        "Lucy",
+        "Ed"
+      ],
+      "turns": [
+        {
+          "speaker": "Lucy",
+          "line_target": "I have a room booked under Bell.",
+          "line_vi": "Tôi đặt một phòng dưới tên Bell."
+        },
+        {
+          "speaker": "Ed",
+          "line_target": "Could you spell that for me?",
+          "line_vi": "Chị đánh vần giúp tôi được không?"
+        },
+        {
+          "speaker": "Lucy",
+          "line_target": "B, E, double L. Like a bell.",
+          "line_vi": "B, E, hai chữ L. Như từ chỉ cái chuông ấy."
+        },
+        {
+          "speaker": "Ed",
+          "line_target": "Thanks. Is that Lucy Bell?",
+          "line_vi": "Cảm ơn chị. Có phải Lucy Bell không?"
+        },
+        {
+          "speaker": "Lucy",
+          "line_target": "Yes, that's me. Is the room ready?",
+          "line_vi": "Vâng, là tôi. Phòng sẵn sàng chưa?"
+        },
+        {
+          "speaker": "Ed",
+          "line_target": "It is. Here's your key.",
+          "line_vi": "Rồi ạ. Chìa khóa của chị đây."
+        }
+      ],
+      "focus": [
+        {
+          "word": "spell",
+          "reading": "/spɛl/",
+          "meaning": "đánh vần"
+        },
+        {
+          "word": "double",
+          "reading": "/ˈdʌbəl/",
+          "meaning": "gấp đôi"
+        },
+        {
+          "word": "bell",
+          "reading": "/bɛl/",
+          "meaning": "chuông"
+        },
+        {
+          "word": "key",
+          "reading": "/kiː/",
+          "meaning": "chìa khóa"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en21-q1",
+          "question": "Nghe Lucy đánh vần. Có bao nhiêu chữ L trong họ?",
+          "options": [
+            "Hai",
+            "Một",
+            "Ba"
+          ],
+          "answer_index": 0,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en21-q2",
+          "question": "Lễ tân đưa gì sau khi xác nhận tên?",
+          "options": [
+            "Sổ đăng ký",
+            "Hóa đơn ăn uống",
+            "Chìa khóa phòng"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en21-q3",
+          "question": "Bạn muốn nhờ người khác đánh vần. Nói gì?",
+          "options": [
+            "Could you tell me the time?",
+            "Could you spell that for me?",
+            "Could you open the window?"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en21-q4",
+          "question": "Trong bài, “bell” có nghĩa là gì?",
+          "options": [
+            "chuông",
+            "chìa khóa",
+            "đánh vần"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en21-q5",
+          "question": "Câu nào diễn đạt đúng ý “Rồi ạ. Chìa khóa của chị đây.”?",
+          "options": [
+            "I have a room booked under Bell.",
+            "B, E, double L. Like a bell.",
+            "It is. Here's your key."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "22": {
+      "id": "en22",
+      "day": 22,
+      "title": "Giới thiệu đội làm vườn",
+      "learning_goal": "Dùng she, he và they để giới thiệu từng người và cả nhóm.",
+      "scene_alt": "Ở vườn cộng đồng, hai người nhìn về phía những người đang trồng rau.",
+      "roles": [
+        "Anna",
+        "Lee"
+      ],
+      "turns": [
+        {
+          "speaker": "Anna",
+          "line_target": "See those two people by the gate?",
+          "line_vi": "Bạn thấy hai người cạnh cổng không?"
+        },
+        {
+          "speaker": "Lee",
+          "line_target": "Yes. Are they volunteers too?",
+          "line_vi": "Có. Họ cũng là tình nguyện viên à?"
+        },
+        {
+          "speaker": "Anna",
+          "line_target": "They are. She's Sara, and he's Mike.",
+          "line_vi": "Đúng. Cô ấy là Sara, còn anh ấy là Mike."
+        },
+        {
+          "speaker": "Lee",
+          "line_target": "Does she look after the herbs?",
+          "line_vi": "Cô ấy phụ trách các cây rau thơm à?"
+        },
+        {
+          "speaker": "Anna",
+          "line_target": "Yes. He grows the tomatoes.",
+          "line_vi": "Đúng. Còn anh ấy trồng cà chua."
+        },
+        {
+          "speaker": "Lee",
+          "line_target": "Great. I'll go and introduce myself.",
+          "line_vi": "Hay quá. Mình sẽ qua tự giới thiệu."
+        }
+      ],
+      "focus": [
+        {
+          "word": "she",
+          "reading": "/ʃiː/",
+          "meaning": "cô ấy"
+        },
+        {
+          "word": "he",
+          "reading": "/hiː/",
+          "meaning": "anh ấy"
+        },
+        {
+          "word": "they",
+          "reading": "/ðeɪ/",
+          "meaning": "họ"
+        },
+        {
+          "word": "volunteer",
+          "reading": "/ˌvɑlənˈtɪr/",
+          "meaning": "tình nguyện viên"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en22-q1",
+          "question": "Nghe Anna. Mike trồng gì?",
+          "options": [
+            "Rau thơm",
+            "Cà chua",
+            "Hoa hồng"
+          ],
+          "answer_index": 1,
+          "listen_turn": 4
+        },
+        {
+          "item_id": "en22-q2",
+          "question": "Trong câu Are they volunteers too?, they chỉ ai?",
+          "options": [
+            "Sara và Mike",
+            "Anna và Lee",
+            "Chỉ Sara"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en22-q3",
+          "question": "Muốn nói về Sara, bạn điền từ nào vào “___ looks after the herbs”?",
+          "options": [
+            "He",
+            "They",
+            "She"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en22-q4",
+          "question": "Trong bài, “volunteer” có nghĩa là gì?",
+          "options": [
+            "cô ấy",
+            "tình nguyện viên",
+            "anh ấy"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en22-q5",
+          "question": "Câu nào diễn đạt đúng ý “Có. Họ cũng là tình nguyện viên à?”?",
+          "options": [
+            "Yes. Are they volunteers too?",
+            "They are. She's Sara, and he's Mike.",
+            "Yes. He grows the tomatoes."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "23": {
+      "id": "en23",
+      "day": 23,
+      "title": "Xin lỗi khi làm rơi sách",
+      "learning_goal": "Dùng lời xin lỗi, đáp lời cảm ơn và chào tạm biệt.",
+      "scene_alt": "Hai người cúi nhặt quyển sách rơi cạnh chiếc túi vải trong quán.",
+      "roles": [
+        "Molly",
+        "Jay"
+      ],
+      "turns": [
+        {
+          "speaker": "Molly",
+          "line_target": "Oh, sorry! I bumped your bag.",
+          "line_vi": "Ôi, xin lỗi! Tôi va vào túi của anh."
+        },
+        {
+          "speaker": "Jay",
+          "line_target": "It's okay. Only my book fell out.",
+          "line_vi": "Không sao. Chỉ có sách của tôi rơi ra thôi."
+        },
+        {
+          "speaker": "Molly",
+          "line_target": "Let me get it for you.",
+          "line_vi": "Để tôi nhặt giúp anh."
+        },
+        {
+          "speaker": "Jay",
+          "line_target": "Thanks. That's very kind of you.",
+          "line_vi": "Cảm ơn chị. Chị tốt quá."
+        },
+        {
+          "speaker": "Molly",
+          "line_target": "You're welcome. Have a good afternoon!",
+          "line_vi": "Không có gì. Chúc anh buổi chiều vui vẻ!"
+        },
+        {
+          "speaker": "Jay",
+          "line_target": "You too. Bye!",
+          "line_vi": "Chị cũng vậy nhé. Tạm biệt!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "sorry",
+          "reading": "/ˈsɑri/",
+          "meaning": "xin lỗi"
+        },
+        {
+          "word": "fell out",
+          "reading": "/fɛl aʊt/",
+          "meaning": "đã rơi ra"
+        },
+        {
+          "word": "kind",
+          "reading": "/kaɪnd/",
+          "meaning": "tử tế"
+        },
+        {
+          "word": "you're welcome",
+          "reading": "/jʊr ˈwɛlkəm/",
+          "meaning": "không có gì"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en23-q1",
+          "question": "Nghe Jay. Thứ gì rơi ra khỏi túi?",
+          "options": [
+            "Một chiếc ví",
+            "Một chùm chìa khóa",
+            "Một quyển sách"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en23-q2",
+          "question": "Molly làm gì sau khi xin lỗi?",
+          "options": [
+            "Mua túi mới",
+            "Đề nghị nhặt đồ giúp",
+            "Gọi nhân viên quán"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en23-q3",
+          "question": "Người khác nói Thanks. Bạn đáp thế nào?",
+          "options": [
+            "You're welcome.",
+            "I'm leaving now.",
+            "It's in my bag."
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en23-q4",
+          "question": "Trong bài, “sorry” có nghĩa là gì?",
+          "options": [
+            "đã rơi ra",
+            "tử tế",
+            "xin lỗi"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en23-q5",
+          "question": "Câu nào diễn đạt đúng ý “Không có gì. Chúc anh buổi chiều vui vẻ!”?",
+          "options": [
+            "You too. Bye!",
+            "You're welcome. Have a good afternoon!",
+            "It's okay. Only my book fell out."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "24": {
+      "id": "en24",
+      "day": 24,
+      "title": "Hẹn giờ học đàn",
+      "learning_goal": "Nói thứ, buổi và giờ rưỡi khi đặt lịch học.",
+      "scene_alt": "Học viên cầm đàn vĩ cầm xem lịch cùng giáo viên trong phòng nhạc.",
+      "roles": [
+        "Ella",
+        "Owen"
+      ],
+      "turns": [
+        {
+          "speaker": "Ella",
+          "line_target": "When's my next violin lesson?",
+          "line_vi": "Buổi học vĩ cầm tiếp theo của em khi nào ạ?"
+        },
+        {
+          "speaker": "Owen",
+          "line_target": "Thursday afternoon. Does that work?",
+          "line_vi": "Chiều thứ Năm. Em có tiện không?"
+        },
+        {
+          "speaker": "Ella",
+          "line_target": "Yes. At four o'clock again?",
+          "line_vi": "Dạ tiện. Lại lúc bốn giờ ạ?"
+        },
+        {
+          "speaker": "Owen",
+          "line_target": "A little later. Half past four.",
+          "line_vi": "Muộn hơn một chút. Bốn giờ rưỡi."
+        },
+        {
+          "speaker": "Ella",
+          "line_target": "Thursday at four thirty. I've written it down.",
+          "line_vi": "Thứ Năm lúc bốn giờ rưỡi. Em ghi lại rồi."
+        },
+        {
+          "speaker": "Owen",
+          "line_target": "Good. Bring your music book.",
+          "line_vi": "Tốt. Nhớ mang sách nhạc của em nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "Thursday",
+          "reading": "/ˈθɝzdeɪ/",
+          "meaning": "thứ Năm"
+        },
+        {
+          "word": "afternoon",
+          "reading": "/ˌæftɚˈnuːn/",
+          "meaning": "buổi chiều"
+        },
+        {
+          "word": "half past",
+          "reading": "/hæf pæst/",
+          "meaning": "hơn ba mươi phút"
+        },
+        {
+          "word": "lesson",
+          "reading": "/ˈlɛsən/",
+          "meaning": "buổi học"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en24-q1",
+          "question": "Nghe giáo viên. Buổi học bắt đầu lúc nào?",
+          "options": [
+            "4 giờ 30",
+            "4 giờ",
+            "3 giờ 30"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en24-q2",
+          "question": "Ella cần mang theo gì?",
+          "options": [
+            "Lịch treo tường",
+            "Bút đỏ",
+            "Sách nhạc"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en24-q3",
+          "question": "Cách nói nào tương đương four thirty?",
+          "options": [
+            "A quarter to four",
+            "Half past four",
+            "Half past three"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en24-q4",
+          "question": "Trong bài, “afternoon” có nghĩa là gì?",
+          "options": [
+            "buổi chiều",
+            "hơn ba mươi phút",
+            "buổi học"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en24-q5",
+          "question": "Câu nào diễn đạt đúng ý “Buổi học vĩ cầm tiếp theo của em khi nào ạ?”?",
+          "options": [
+            "Thursday afternoon. Does that work?",
+            "A little later. Half past four.",
+            "When's my next violin lesson?"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "25": {
+      "id": "en25",
+      "day": 25,
+      "title": "Xin đúng miếng giấy thủ công",
+      "learning_goal": "Kết hợp màu sắc và hình dạng để yêu cầu đồ vật.",
+      "scene_alt": "Trên bàn thủ công có những hình tròn xanh và hình vuông đỏ.",
+      "roles": [
+        "Ruby",
+        "Ben"
+      ],
+      "turns": [
+        {
+          "speaker": "Ruby",
+          "line_target": "Could I have a blue circle?",
+          "line_vi": "Cho mình xin một hình tròn màu xanh dương nhé?"
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "A blue square?",
+          "line_vi": "Hình vuông màu xanh dương à?"
+        },
+        {
+          "speaker": "Ruby",
+          "line_target": "A circle, please. It's for the moon.",
+          "line_vi": "Hình tròn nhé. Mình dùng làm mặt trăng."
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "Here you are. Do you need a red square too?",
+          "line_vi": "Đây này. Bạn có cần cả hình vuông đỏ không?"
+        },
+        {
+          "speaker": "Ruby",
+          "line_target": "Yes, two red squares for the windows.",
+          "line_vi": "Có, hai hình vuông đỏ để làm cửa sổ."
+        },
+        {
+          "speaker": "Ben",
+          "line_target": "Your paper house is nearly finished!",
+          "line_vi": "Ngôi nhà giấy của bạn sắp xong rồi!"
+        }
+      ],
+      "focus": [
+        {
+          "word": "blue",
+          "reading": "/bluː/",
+          "meaning": "xanh dương"
+        },
+        {
+          "word": "red",
+          "reading": "/rɛd/",
+          "meaning": "màu đỏ"
+        },
+        {
+          "word": "circle",
+          "reading": "/ˈsɝkəl/",
+          "meaning": "hình tròn"
+        },
+        {
+          "word": "square",
+          "reading": "/skwɛr/",
+          "meaning": "hình vuông"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en25-q1",
+          "question": "Nghe Ruby. Cô cần mấy hình vuông đỏ?",
+          "options": [
+            "Một",
+            "Hai",
+            "Ba"
+          ],
+          "answer_index": 1,
+          "listen_turn": 4
+        },
+        {
+          "item_id": "en25-q2",
+          "question": "Hình tròn xanh dùng để làm gì?",
+          "options": [
+            "Làm mặt trăng",
+            "Làm cửa sổ",
+            "Làm mái nhà"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en25-q3",
+          "question": "Bạn muốn xin một hình vuông màu đỏ. Nên nói gì?",
+          "options": [
+            "Could I have a blue circle?",
+            "Could I have a red circle?",
+            "Could I have a red square?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en25-q4",
+          "question": "Trong bài, “circle” có nghĩa là gì?",
+          "options": [
+            "hình vuông",
+            "hình tròn",
+            "xanh dương"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en25-q5",
+          "question": "Câu nào diễn đạt đúng ý “Hình vuông màu xanh dương à?”?",
+          "options": [
+            "A blue square?",
+            "A circle, please. It's for the moon.",
+            "Yes, two red squares for the windows."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "26": {
+      "id": "en26",
+      "day": 26,
+      "title": "Giới thiệu gia đình qua ảnh",
+      "learning_goal": "Xác định quan hệ anh chị em, cháu và cha mẹ.",
+      "scene_alt": "Hai người xem ảnh gia đình có một người lớn đang bế em bé.",
+      "roles": [
+        "Rita",
+        "Noah"
+      ],
+      "turns": [
+        {
+          "speaker": "Rita",
+          "line_target": "Is that your sister holding the baby?",
+          "line_vi": "Người bế em bé kia là chị gái bạn à?"
+        },
+        {
+          "speaker": "Noah",
+          "line_target": "Yes, my older sister, Leah.",
+          "line_vi": "Đúng, chị gái mình, Leah."
+        },
+        {
+          "speaker": "Rita",
+          "line_target": "And is the baby her daughter?",
+          "line_vi": "Còn em bé là con gái chị ấy à?"
+        },
+        {
+          "speaker": "Noah",
+          "line_target": "Yes. That makes me her uncle.",
+          "line_vi": "Đúng. Vậy nên mình là cậu của bé."
+        },
+        {
+          "speaker": "Rita",
+          "line_target": "Your parents must be happy!",
+          "line_vi": "Chắc bố mẹ bạn vui lắm!"
+        },
+        {
+          "speaker": "Noah",
+          "line_target": "They are. It's their first grandchild.",
+          "line_vi": "Đúng vậy. Đây là đứa cháu đầu tiên của họ."
+        }
+      ],
+      "focus": [
+        {
+          "word": "older sister",
+          "reading": "/ˈoʊldɚ ˈsɪstɚ/",
+          "meaning": "chị gái"
+        },
+        {
+          "word": "daughter",
+          "reading": "/ˈdɔtɚ/",
+          "meaning": "con gái"
+        },
+        {
+          "word": "uncle",
+          "reading": "/ˈʌŋkəl/",
+          "meaning": "chú, bác hoặc cậu"
+        },
+        {
+          "word": "grandchild",
+          "reading": "/ˈɡræntʃaɪld/",
+          "meaning": "cháu nội hoặc ngoại"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en26-q1",
+          "question": "Nghe Noah. Leah là ai trong gia đình anh?",
+          "options": [
+            "Con gái",
+            "Em họ",
+            "Chị gái"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en26-q2",
+          "question": "Noah có quan hệ gì với em bé trong ảnh?",
+          "options": [
+            "Là bố của bé",
+            "Là cậu của bé",
+            "Là ông của bé"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en26-q3",
+          "question": "Con của con gái mình là gì trong tiếng Anh?",
+          "options": [
+            "Grandchild",
+            "Sibling",
+            "Parent"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en26-q4",
+          "question": "Trong bài, “grandchild” có nghĩa là gì?",
+          "options": [
+            "chị gái",
+            "con gái",
+            "cháu nội hoặc ngoại"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en26-q5",
+          "question": "Câu nào diễn đạt đúng ý “Chắc bố mẹ bạn vui lắm!”?",
+          "options": [
+            "They are. It's their first grandchild.",
+            "Your parents must be happy!",
+            "Yes, my older sister, Leah."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "27": {
+      "id": "en27",
+      "day": 27,
+      "title": "Đón anh trai ở ga",
+      "learning_goal": "Kết hợp cách chào, quan hệ gia đình và giờ kém mười lăm.",
+      "scene_alt": "Hai anh em gặp nhau gần lối ra của ga tàu.",
+      "roles": [
+        "Mia",
+        "Alex"
+      ],
+      "turns": [
+        {
+          "speaker": "Mia",
+          "line_target": "Hi, Alex! Over here, by the exit!",
+          "line_vi": "Chào anh Alex! Em ở đây, cạnh lối ra!"
+        },
+        {
+          "speaker": "Alex",
+          "line_target": "Good to see you, little sis. Am I late?",
+          "line_vi": "Gặp em vui quá. Anh đến muộn à?"
+        },
+        {
+          "speaker": "Mia",
+          "line_target": "No. It's only a quarter to three.",
+          "line_vi": "Không. Mới ba giờ kém mười lăm thôi."
+        },
+        {
+          "speaker": "Alex",
+          "line_target": "Good. When are we meeting Mum?",
+          "line_vi": "Tốt rồi. Mấy giờ mình gặp mẹ?"
+        },
+        {
+          "speaker": "Mia",
+          "line_target": "At three, at the café across the street.",
+          "line_vi": "Ba giờ, ở quán cà phê bên kia đường."
+        },
+        {
+          "speaker": "Alex",
+          "line_target": "Then we've got fifteen minutes. Let's walk.",
+          "line_vi": "Vậy mình còn mười lăm phút. Đi bộ nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "exit",
+          "reading": "/ˈɛɡzɪt/",
+          "meaning": "lối ra"
+        },
+        {
+          "word": "a quarter to",
+          "reading": "/ə ˈkwɔrtɚ tə/",
+          "meaning": "kém mười lăm phút"
+        },
+        {
+          "word": "across",
+          "reading": "/əˈkrɔs/",
+          "meaning": "ở phía bên kia"
+        },
+        {
+          "word": "sister",
+          "reading": "/ˈsɪstɚ/",
+          "meaning": "chị hoặc em gái"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en27-q1",
+          "question": "Nghe Mia. Hiện tại là mấy giờ?",
+          "options": [
+            "2 giờ 45",
+            "3 giờ 15",
+            "3 giờ 45"
+          ],
+          "answer_index": 0,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "en27-q2",
+          "question": "Hai anh em sẽ gặp mẹ ở đâu?",
+          "options": [
+            "Trên sân ga",
+            "Trong phòng vé",
+            "Quán cà phê bên kia đường"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en27-q3",
+          "question": "Bạn muốn gọi người đang tìm mình ở ga. Chọn câu nào?",
+          "options": [
+            "I'll call you next week.",
+            "Over here, by the exit!",
+            "It's closed on Mondays."
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en27-q4",
+          "question": "Trong bài, “exit” có nghĩa là gì?",
+          "options": [
+            "lối ra",
+            "kém mười lăm phút",
+            "ở phía bên kia"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en27-q5",
+          "question": "Câu nào diễn đạt đúng ý “Vậy mình còn mười lăm phút. Đi bộ nhé.”?",
+          "options": [
+            "Hi, Alex! Over here, by the exit!",
+            "No. It's only a quarter to three.",
+            "Then we've got fifteen minutes. Let's walk."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "28": {
+      "id": "en28",
+      "day": 28,
+      "title": "Nhận lại ba lô ở quầy đồ thất lạc",
+      "learning_goal": "Mô tả vật dùng cá nhân để chứng minh đồ thất lạc là của mình.",
+      "scene_alt": "Nhân viên mở ba lô xám tại quầy đồ thất lạc, có dây sạc bên trong.",
+      "roles": [
+        "Ava",
+        "Finn"
+      ],
+      "turns": [
+        {
+          "speaker": "Ava",
+          "line_target": "Excuse me, has anyone handed in a gray backpack?",
+          "line_vi": "Xin hỏi, có ai gửi lại một chiếc ba lô màu xám không?"
+        },
+        {
+          "speaker": "Finn",
+          "line_target": "We have one here. What's inside it?",
+          "line_vi": "Ở đây có một chiếc. Bên trong có gì?"
+        },
+        {
+          "speaker": "Ava",
+          "line_target": "My keys, a phone charger and a red notebook.",
+          "line_vi": "Chìa khóa của tôi, một bộ sạc điện thoại và một cuốn sổ đỏ."
+        },
+        {
+          "speaker": "Finn",
+          "line_target": "Where do you keep the charger?",
+          "line_vi": "Chị để bộ sạc ở chỗ nào?"
+        },
+        {
+          "speaker": "Ava",
+          "line_target": "In the front pocket.",
+          "line_vi": "Trong ngăn phía trước."
+        },
+        {
+          "speaker": "Finn",
+          "line_target": "That's a match. Here you are.",
+          "line_vi": "Đúng rồi. Ba lô của chị đây."
+        }
+      ],
+      "focus": [
+        {
+          "word": "backpack",
+          "reading": "/ˈbækˌpæk/",
+          "meaning": "ba lô"
+        },
+        {
+          "word": "charger",
+          "reading": "/ˈtʃɑrdʒɚ/",
+          "meaning": "bộ sạc"
+        },
+        {
+          "word": "pocket",
+          "reading": "/ˈpɑkɪt/",
+          "meaning": "ngăn túi"
+        },
+        {
+          "word": "keys",
+          "reading": "/kiːz/",
+          "meaning": "chìa khóa"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en28-q1",
+          "question": "Nghe Ava. Bộ sạc ở đâu?",
+          "options": [
+            "Ngăn bên hông",
+            "Ngăn phía trước",
+            "Đáy ba lô"
+          ],
+          "answer_index": 1,
+          "listen_turn": 4
+        },
+        {
+          "item_id": "en28-q2",
+          "question": "Ava mô tả cuốn sổ nào trong ba lô?",
+          "options": [
+            "Cuốn sổ đỏ",
+            "Chiếc ví đen",
+            "Chìa khóa bạc"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en28-q3",
+          "question": "Bạn cần hỏi có ai gửi lại ví không. Nói thế nào?",
+          "options": [
+            "Does this wallet cost much?",
+            "Can I use your charger?",
+            "Has anyone handed in a wallet?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en28-q4-v2",
+          "question": "Ava kể món nào cùng với charger và cuốn sổ đỏ?",
+          "options": [
+            "A wallet",
+            "Her keys",
+            "A mirror"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en28-q5",
+          "question": "Câu nào diễn đạt đúng ý “Ở đây có một chiếc. Bên trong có gì?”?",
+          "options": [
+            "We have one here. What's inside it?",
+            "A phone charger and a red notebook.",
+            "In the front pocket."
+          ],
+          "answer_index": 0
+        }
+      ],
+      "quiz_revision": "en28-v2"
+    },
+    "29": {
+      "id": "en29",
+      "day": 29,
+      "title": "Đếm cốc khi chuyển nhà",
+      "learning_goal": "Nghe và dùng danh từ số nhiều cups, mugs và boxes.",
+      "scene_alt": "Hai người xếp cốc và thùng giấy trên bàn bếp khi chuyển nhà.",
+      "roles": [
+        "Sue",
+        "Matt"
+      ],
+      "turns": [
+        {
+          "speaker": "Sue",
+          "line_target": "How many mugs go in this box?",
+          "line_vi": "Bao nhiêu cái cốc có quai cho vào thùng này?"
+        },
+        {
+          "speaker": "Matt",
+          "line_target": "Four mugs. Keep the glasses in a different box.",
+          "line_vi": "Bốn ca. Để mấy chiếc ly thủy tinh vào thùng khác nhé."
+        },
+        {
+          "speaker": "Sue",
+          "line_target": "What about these two cups?",
+          "line_vi": "Còn hai chiếc tách này thì sao?"
+        },
+        {
+          "speaker": "Matt",
+          "line_target": "Put them in the small box with the plates.",
+          "line_vi": "Cho chúng vào thùng nhỏ cùng mấy cái đĩa."
+        },
+        {
+          "speaker": "Sue",
+          "line_target": "So we've got two boxes for the kitchen?",
+          "line_vi": "Vậy mình có hai thùng đồ bếp à?"
+        },
+        {
+          "speaker": "Matt",
+          "line_target": "That's right. I'll label them both.",
+          "line_vi": "Đúng vậy. Mình sẽ ghi nhãn cả hai thùng."
+        }
+      ],
+      "focus": [
+        {
+          "word": "glasses",
+          "reading": "/ˈɡlæsɪz/",
+          "meaning": "những chiếc ly thủy tinh"
+        },
+        {
+          "word": "cups",
+          "reading": "/kʌps/",
+          "meaning": "những chiếc tách"
+        },
+        {
+          "word": "boxes",
+          "reading": "/ˈbɑksɪz/",
+          "meaning": "những chiếc thùng"
+        },
+        {
+          "word": "plates",
+          "reading": "/pleɪts/",
+          "meaning": "những cái đĩa"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en29-q1",
+          "question": "Nghe Matt. Bao nhiêu cốc có quai cần được bọc?",
+          "options": [
+            "Hai",
+            "Sáu",
+            "Bốn"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "en29-q2",
+          "question": "Hai chiếc tách được xếp chung với gì?",
+          "options": [
+            "Quần áo",
+            "Những cái đĩa",
+            "Sách"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en29-q3",
+          "question": "Dạng số nhiều của box là gì?",
+          "options": [
+            "Boxes",
+            "Boxs",
+            "Boxies"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en29-q4",
+          "question": "Trong bài, “boxes” có nghĩa là gì?",
+          "options": [
+            "những cái đĩa",
+            "cốc có quai",
+            "những chiếc thùng"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en29-q5",
+          "question": "Câu nào diễn đạt đúng ý “Vậy mình có hai thùng đồ bếp à?”?",
+          "options": [
+            "That's right. I'll label them both.",
+            "So we've got two boxes for the kitchen?",
+            "Four mugs. Wrap each one first."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "30": {
+      "id": "en30",
+      "day": 30,
+      "title": "Làm quen với người hàng xóm",
+      "learning_goal": "Hỏi nghề nghiệp và nơi làm việc khi mới gặp.",
+      "scene_alt": "Một giáo viên cầm sổ trò chuyện với một đầu bếp trước cửa bếp nhà hàng.",
+      "roles": [
+        "Ava",
+        "Tom"
+      ],
+      "turns": [
+        {
+          "speaker": "Ava",
+          "line_target": "Hi, I'm Ava. I teach at the school next door.",
+          "line_vi": "Chào anh, tôi là Ava. Tôi dạy ở trường bên cạnh."
+        },
+        {
+          "speaker": "Tom",
+          "line_target": "Nice to meet you. I'm Tom.",
+          "line_vi": "Rất vui được gặp chị. Tôi là Tom."
+        },
+        {
+          "speaker": "Ava",
+          "line_target": "Do you work here, Tom?",
+          "line_vi": "Anh làm việc ở đây à, Tom?"
+        },
+        {
+          "speaker": "Tom",
+          "line_target": "Yes, I'm a chef at this restaurant.",
+          "line_vi": "Vâng, tôi là đầu bếp của nhà hàng này."
+        },
+        {
+          "speaker": "Ava",
+          "line_target": "What are you cooking today?",
+          "line_vi": "Hôm nay anh nấu món gì?"
+        },
+        {
+          "speaker": "Tom",
+          "line_target": "Today we're making tomato soup. Would you like to try it?",
+          "line_vi": "Hôm nay chúng tôi nấu súp cà chua. Chị muốn thử không?"
+        }
+      ],
+      "focus": [
+        {
+          "word": "teacher",
+          "reading": "/ˈtiːtʃər/",
+          "meaning": "giáo viên"
+        },
+        {
+          "word": "chef",
+          "reading": "/ʃɛf/",
+          "meaning": "đầu bếp"
+        },
+        {
+          "word": "school",
+          "reading": "/skuːl/",
+          "meaning": "trường học"
+        },
+        {
+          "word": "restaurant",
+          "reading": "/ˈrɛstərɑnt/",
+          "meaning": "nhà hàng"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "en30-q1",
+          "question": "Nghe Tom. Anh ấy làm nghề gì?",
+          "options": [
+            "Giáo viên",
+            "Đầu bếp",
+            "Bác sĩ"
+          ],
+          "answer_index": 1,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "en30-q2",
+          "question": "Ava làm việc ở đâu?",
+          "options": [
+            "Ở trường bên cạnh",
+            "Trong nhà bếp",
+            "Tại bệnh viện"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "en30-q3",
+          "question": "Bạn muốn hỏi nơi làm việc của người mới gặp. Chọn câu phù hợp.",
+          "options": [
+            "Would you like soup?",
+            "Is this your bag?",
+            "Where do you work?"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "en30-q4",
+          "question": "Tom mời Ava thử món gì?",
+          "options": [
+            "Salad",
+            "Súp cà chua",
+            "Bánh mì"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "en30-q5",
+          "question": "Bạn dạy học. Bạn giới thiệu thế nào?",
+          "options": [
+            "I'm a teacher.",
+            "I'm a chef.",
+            "I'm a doctor."
+          ],
+          "answer_index": 0
+        }
+      ]
+    }
+  },
+  "tiếng_nhật": {
+    "1": {
+      "id": "ja01",
+      "day": 1,
+      "title": "Chào bạn ở cổng trường",
+      "learning_goal": "Chào buổi sáng, nhận ra âm あ trong あお và cảm ơn bạn.",
+      "scene_alt": "Hai học sinh Nhật cúi chào nhau ở cổng trường vào buổi sáng.",
+      "roles": [
+        "ゆい",
+        "けん"
+      ],
+      "turns": [
+        {
+          "speaker": "ゆい",
+          "line_target": "おはよう、けん。",
+          "line_vi": "Chào buổi sáng, Ken."
+        },
+        {
+          "speaker": "けん",
+          "line_target": "おはよう、ゆい。これ、ゆいのペン？",
+          "line_vi": "Chào buổi sáng, Yui. Đây là bút của bạn à?"
+        },
+        {
+          "speaker": "ゆい",
+          "line_target": "あおいペン？",
+          "line_vi": "Bút màu xanh dương à?"
+        },
+        {
+          "speaker": "けん",
+          "line_target": "うん、あおいペン。",
+          "line_vi": "Ừ, bút màu xanh dương."
+        },
+        {
+          "speaker": "ゆい",
+          "line_target": "わたしの！ありがとう。",
+          "line_vi": "Của mình đấy! Cảm ơn nhé."
+        },
+        {
+          "speaker": "けん",
+          "line_target": "どういたしまして。",
+          "line_vi": "Không có gì."
+        }
+      ],
+      "focus": [
+        {
+          "word": "おはよう",
+          "reading": "ohayō",
+          "meaning": "chào buổi sáng, dùng với bạn bè"
+        },
+        {
+          "word": "あお",
+          "reading": "ao",
+          "meaning": "màu xanh dương"
+        },
+        {
+          "word": "あおい",
+          "reading": "aoi",
+          "meaning": "có màu xanh dương"
+        },
+        {
+          "word": "ありがとう",
+          "reading": "arigatō",
+          "meaning": "cảm ơn"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja01-q1",
+          "question": "Nghe Yui. Hai bạn gặp nhau lúc nào?",
+          "options": [
+            "Buổi tối",
+            "Buổi sáng",
+            "Buổi trưa"
+          ],
+          "answer_index": 1,
+          "listen_turn": 0
+        },
+        {
+          "item_id": "ja01-q2",
+          "question": "Yui hỏi về bút màu gì?",
+          "options": [
+            "Đỏ",
+            "Đen",
+            "Xanh dương"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja01-q3",
+          "question": "Âm đầu của あお là chữ nào?",
+          "options": [
+            "あ",
+            "お",
+            "い"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja01-q4",
+          "question": "Một người bạn trả lại bút. Bạn nói gì?",
+          "options": [
+            "おはよう。",
+            "ありがとう。",
+            "いいえ。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja01-q5",
+          "question": "Ken đáp lời cảm ơn thế nào?",
+          "options": [
+            "おやすみ。",
+            "こんにちは。",
+            "どういたしまして。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "2": {
+      "id": "ja02",
+      "day": 2,
+      "title": "Gặp mẹ của bạn lần đầu",
+      "learning_goal": "Giới thiệu người thân và chào hỏi lịch sự khi đến nhà bạn.",
+      "scene_alt": "Một vị khách chào mẹ của bạn mình ở cửa nhà tại Nhật.",
+      "roles": [
+        "Mai",
+        "Ken"
+      ],
+      "turns": [
+        {
+          "speaker": "Mai",
+          "line_target": "こんにちは。おじゃまします。",
+          "line_vi": "Chào cô. Cháu xin phép vào nhà ạ."
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "いらっしゃい。まいさん、こちらは母です。",
+          "line_vi": "Chào bạn. Mai này, đây là mẹ mình."
+        },
+        {
+          "speaker": "Mai",
+          "line_target": "けんさんのお母さんですか。はじめまして。友達のまいです。",
+          "line_vi": "Bác là mẹ của Ken ạ? Cháu chào bác. Cháu là Mai, bạn của Ken."
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "母はベトナム料理が好きなんだ。",
+          "line_vi": "Mẹ mình thích món Việt Nam lắm."
+        },
+        {
+          "speaker": "Mai",
+          "line_target": "そうなんですか。今度、生春巻きを作りますね。",
+          "line_vi": "Thật vậy ạ? Lần tới cháu sẽ làm gỏi cuốn nhé."
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "いいね。母も喜ぶよ。",
+          "line_vi": "Hay đấy. Mẹ mình sẽ vui lắm."
+        }
+      ],
+      "focus": [
+        {
+          "word": "母",
+          "reading": "はは",
+          "meaning": "mẹ mình"
+        },
+        {
+          "word": "お母さん",
+          "reading": "おかあさん",
+          "meaning": "mẹ của người đối diện"
+        },
+        {
+          "word": "料理",
+          "reading": "りょうり",
+          "meaning": "món ăn"
+        },
+        {
+          "word": "今度",
+          "reading": "こんど",
+          "meaning": "lần tới"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja02-q1",
+          "question": "Nghe Ken. Mẹ anh ấy thích gì?",
+          "options": [
+            "Trà xanh",
+            "Nhạc cổ điển",
+            "Món Việt Nam"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja02-q2",
+          "question": "Mai định làm món gì lần tới?",
+          "options": [
+            "Cơm nắm",
+            "Gỏi cuốn",
+            "Bánh rán"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja02-q3",
+          "question": "Ken giới thiệu mẹ mình với khách bằng câu nào?",
+          "options": [
+            "こちらは母です。",
+            "こちらは先生です。",
+            "こちらは姉です。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja02-q4-v2",
+          "question": "Mai dùng từ nào khi nhắc đến mẹ của Ken?",
+          "options": [
+            "母",
+            "父",
+            "お母さん"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja02-q5",
+          "question": "Câu nào diễn đạt đúng ý “Chào cô. Cháu xin phép vào nhà ạ.”?",
+          "options": [
+            "いらっしゃい。まいさん、こちらは母です。",
+            "こんにちは。おじゃまします。",
+            "母はベトナム料理が好きなんだ。"
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "ja02-v2"
+    },
+    "3": {
+      "id": "ja03",
+      "day": 3,
+      "title": "Hỏi chuyện nhiếp ảnh gia trong công viên",
+      "learning_goal": "Hỏi nghề nghiệp và mục đích chụp ảnh một cách lịch sự.",
+      "scene_alt": "Một người hỏi người đàn ông mang máy ảnh và chân máy trong công viên.",
+      "roles": [
+        "Yui",
+        "Sato"
+      ],
+      "turns": [
+        {
+          "speaker": "Yui",
+          "line_target": "すみません。写真家の方ですか。",
+          "line_vi": "Xin hỏi, anh là nhiếp ảnh gia phải không ạ?"
+        },
+        {
+          "speaker": "Sato",
+          "line_target": "はい。今日は公園の鳥を撮っています。",
+          "line_vi": "Vâng. Hôm nay tôi đang chụp ảnh chim trong công viên."
+        },
+        {
+          "speaker": "Yui",
+          "line_target": "あの木にいる鳥ですか。",
+          "line_vi": "Con chim ở trên cây kia phải không ạ?"
+        },
+        {
+          "speaker": "Sato",
+          "line_target": "そうです。よかったら、ここから見てください。",
+          "line_vi": "Đúng rồi. Nếu muốn, chị nhìn từ đây nhé."
+        },
+        {
+          "speaker": "Yui",
+          "line_target": "見えました！きれいな色ですね。",
+          "line_vi": "Tôi thấy rồi! Màu đẹp quá nhỉ."
+        },
+        {
+          "speaker": "Sato",
+          "line_target": "ええ。朝はよくここに来るんですよ。",
+          "line_vi": "Vâng. Buổi sáng nó thường đến đây đấy."
+        }
+      ],
+      "focus": [
+        {
+          "word": "写真家",
+          "reading": "しゃしんか",
+          "meaning": "nhiếp ảnh gia"
+        },
+        {
+          "word": "鳥",
+          "reading": "とり",
+          "meaning": "chim"
+        },
+        {
+          "word": "撮る",
+          "reading": "とる",
+          "meaning": "chụp ảnh"
+        },
+        {
+          "word": "木",
+          "reading": "き",
+          "meaning": "cây"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja03-q1",
+          "question": "Nghe nhiếp ảnh gia. Hôm nay anh đang chụp gì?",
+          "options": [
+            "Chim trong công viên",
+            "Tòa nhà bên hồ",
+            "Khách đi bộ"
+          ],
+          "answer_index": 0,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja03-q2",
+          "question": "Con vật ở vị trí nào?",
+          "options": [
+            "Dưới ghế",
+            "Bên đài phun nước",
+            "Trên cây"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja03-q3",
+          "question": "Bạn muốn hỏi người đối diện có phải nhiếp ảnh gia. Nói gì?",
+          "options": [
+            "写真はいくらですか。",
+            "写真家の方ですか。",
+            "公園はどこですか。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja03-q4",
+          "question": "Trong bài, “写真家” có nghĩa là gì?",
+          "options": [
+            "nhiếp ảnh gia",
+            "chim",
+            "chụp ảnh"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja03-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi thấy rồi! Màu đẹp quá nhỉ.”?",
+          "options": [
+            "ええ。朝はよくここに来るんですよ。",
+            "はい。今日は公園の鳥を撮っています。",
+            "見えました！きれいな色ですね。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "4": {
+      "id": "ja04",
+      "day": 4,
+      "title": "Mua kem vị trà xanh",
+      "learning_goal": "Gọi món và chọn cốc hoặc ốc quế ở quầy kem.",
+      "scene_alt": "Khách chọn kem trà xanh tại một quầy kem Nhật Bản.",
+      "roles": [
+        "Khách",
+        "Nhân viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "抹茶のアイスを一つください。",
+          "line_vi": "Cho tôi một phần kem trà xanh."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "カップとコーン、どちらにしますか。",
+          "line_vi": "Chị chọn cốc hay ốc quế ạ?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "コーンでお願いします。",
+          "line_vi": "Cho tôi loại ốc quế nhé."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。スプーンは要りますか。",
+          "line_vi": "Vâng. Chị có cần thìa không ạ?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "いいえ、大丈夫です。いくらですか。",
+          "line_vi": "Không cần đâu ạ. Hết bao nhiêu vậy?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "三百円です。ありがとうございます。",
+          "line_vi": "Ba trăm yên ạ. Cảm ơn chị."
+        }
+      ],
+      "focus": [
+        {
+          "word": "アイス",
+          "reading": "アイス",
+          "meaning": "kem lạnh"
+        },
+        {
+          "word": "一つ",
+          "reading": "ひとつ",
+          "meaning": "một phần"
+        },
+        {
+          "word": "コーン",
+          "reading": "こーん",
+          "meaning": "ốc quế"
+        },
+        {
+          "word": "三百円",
+          "reading": "さんびゃくえん",
+          "meaning": "ba trăm yên"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja04-q1",
+          "question": "Nghe nhân viên. Khách được chọn giữa hai loại nào?",
+          "options": [
+            "Trà xanh và dâu",
+            "Cốc và ốc quế",
+            "Cỡ to và cỡ nhỏ"
+          ],
+          "answer_index": 1,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja04-q2",
+          "question": "Khách có lấy thìa không?",
+          "options": [
+            "Không",
+            "Có, một chiếc",
+            "Có, hai chiếc"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja04-q3",
+          "question": "Bạn muốn chọn loại ốc quế. Nói gì?",
+          "options": [
+            "カップはどこですか。",
+            "スプーンを二つください。",
+            "コーンでお願いします。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja04-q4",
+          "question": "Trong bài, “一つ” có nghĩa là gì?",
+          "options": [
+            "ốc quế",
+            "một phần",
+            "ba trăm yên"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja04-q5",
+          "question": "Câu nào diễn đạt đúng ý “Không cần đâu ạ. Hết bao nhiêu vậy?”?",
+          "options": [
+            "いいえ、大丈夫です。いくらですか。",
+            "三百円です。ありがとうございます。",
+            "カップとコーン、どちらにしますか。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "5": {
+      "id": "ja05",
+      "day": 5,
+      "title": "Xin trà ở căng tin",
+      "learning_goal": "Hỏi chỗ lấy đồ uống và kiểm tra trà nóng hay lạnh.",
+      "scene_alt": "Hai người đứng cạnh khay ăn và những chiếc cốc ở căng tin.",
+      "roles": [
+        "Aki",
+        "Jun"
+      ],
+      "turns": [
+        {
+          "speaker": "Aki",
+          "line_target": "すみません。お茶はどこですか。",
+          "line_vi": "Xin hỏi, trà ở đâu ạ?"
+        },
+        {
+          "speaker": "Jun",
+          "line_target": "あちらです。水の隣にあります。",
+          "line_vi": "Ở đằng kia. Trà ở cạnh chỗ lấy nước."
+        },
+        {
+          "speaker": "Aki",
+          "line_target": "このお茶は冷たいですか。",
+          "line_vi": "Trà này lạnh phải không ạ?"
+        },
+        {
+          "speaker": "Jun",
+          "line_target": "いいえ、温かいですよ。コップをどうぞ。",
+          "line_vi": "Không, trà ấm đấy. Mời chị lấy cốc."
+        },
+        {
+          "speaker": "Aki",
+          "line_target": "ありがとうございます。ご飯と一緒にいただきます。",
+          "line_vi": "Cảm ơn anh. Tôi sẽ uống cùng bữa cơm."
+        },
+        {
+          "speaker": "Jun",
+          "line_target": "どうぞ。おかわりもできますよ。",
+          "line_vi": "Mời chị. Chị cũng có thể lấy thêm đấy."
+        }
+      ],
+      "focus": [
+        {
+          "word": "お茶",
+          "reading": "おちゃ",
+          "meaning": "trà"
+        },
+        {
+          "word": "水",
+          "reading": "みず",
+          "meaning": "nước"
+        },
+        {
+          "word": "隣",
+          "reading": "となり",
+          "meaning": "bên cạnh"
+        },
+        {
+          "word": "温かい",
+          "reading": "あたたかい",
+          "meaning": "ấm"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja05-q1",
+          "question": "Nghe Jun. Trà ở nhiệt độ nào?",
+          "options": [
+            "Lạnh",
+            "Đông đá",
+            "Ấm"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja05-q2",
+          "question": "Aki tìm thấy trà ở đâu?",
+          "options": [
+            "Sau quầy thanh toán",
+            "Cạnh chỗ lấy nước",
+            "Trên bàn ăn"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja05-q3",
+          "question": "Bạn muốn biết trà ở đâu. Nói gì?",
+          "options": [
+            "お茶はどこですか。",
+            "ご飯はいくらですか。",
+            "コップは小さいですか。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja05-q4",
+          "question": "Trong bài, “隣” có nghĩa là gì?",
+          "options": [
+            "ấm",
+            "trà",
+            "bên cạnh"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja05-q5",
+          "question": "Câu nào diễn đạt đúng ý “Xin hỏi, trà ở đâu ạ?”?",
+          "options": [
+            "あちらです。水の隣にあります。",
+            "すみません。お茶はどこですか。",
+            "いいえ、温かいですよ。コップをどうぞ。"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "6": {
+      "id": "ja06",
+      "day": 6,
+      "title": "Hỏi đường từ khách sạn đến ga",
+      "learning_goal": "Theo lời chỉ đường có mốc giao thông và hướng rẽ.",
+      "scene_alt": "Người kéo vali hỏi đường ở góc phố có đèn giao thông.",
+      "roles": [
+        "Hana",
+        "Ito"
+      ],
+      "turns": [
+        {
+          "speaker": "Hana",
+          "line_target": "すみません。駅までどう行けばいいですか。",
+          "line_vi": "Xin hỏi, tôi đi đến ga bằng đường nào ạ?"
+        },
+        {
+          "speaker": "Ito",
+          "line_target": "この地図を見てください。今いるのはここです。この道をまっすぐ行ってください。",
+          "line_vi": "Anh nhìn bản đồ này nhé. Mình đang ở đây. Anh cứ đi thẳng theo đường này."
+        },
+        {
+          "speaker": "Hana",
+          "line_target": "あの信号までですか。",
+          "line_vi": "Đến đèn giao thông kia phải không ạ?"
+        },
+        {
+          "speaker": "Ito",
+          "line_target": "はい。信号を左に曲がると、駅があります。",
+          "line_vi": "Vâng. Rẽ trái ở đèn giao thông là thấy ga."
+        },
+        {
+          "speaker": "Hana",
+          "line_target": "歩いて何分ぐらいですか。",
+          "line_vi": "Đi bộ khoảng bao nhiêu phút ạ?"
+        },
+        {
+          "speaker": "Ito",
+          "line_target": "五分ぐらいですよ。",
+          "line_vi": "Khoảng năm phút thôi."
+        }
+      ],
+      "focus": [
+        {
+          "word": "駅",
+          "reading": "えき",
+          "meaning": "nhà ga"
+        },
+        {
+          "word": "信号",
+          "reading": "しんごう",
+          "meaning": "đèn giao thông"
+        },
+        {
+          "word": "地図",
+          "reading": "ちず",
+          "meaning": "bản đồ"
+        },
+        {
+          "word": "まっすぐ",
+          "reading": "まっすぐ",
+          "meaning": "thẳng"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja06-q1",
+          "question": "Nghe Ito. Cần rẽ về hướng nào ở đèn giao thông?",
+          "options": [
+            "Trái",
+            "Phải",
+            "Quay lại"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja06-q2",
+          "question": "Hana cần đi bộ bao lâu?",
+          "options": [
+            "Khoảng mười lăm phút",
+            "Khoảng nửa giờ",
+            "Khoảng năm phút"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja06-q3",
+          "question": "Bạn muốn hỏi thời gian đi bộ. Chọn câu nào?",
+          "options": [
+            "駅で何を買いますか。",
+            "歩いて何分ぐらいですか。",
+            "どのホテルに泊まりますか。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja06-q4",
+          "question": "Trong bài, “まっすぐ” có nghĩa là gì?",
+          "options": [
+            "thẳng",
+            "nhà ga",
+            "đèn giao thông"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja06-q5",
+          "question": "Câu nào diễn đạt đúng ý “Xin hỏi, tôi đi đến ga bằng đường nào ạ?”?",
+          "options": [
+            "この道をまっすぐ行ってください。",
+            "はい。信号を左に曲がると、駅があります。",
+            "すみません。駅までどう行けばいいですか。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "7": {
+      "id": "ja07",
+      "day": 7,
+      "title": "Nói với lễ tân khi bị sốt",
+      "learning_goal": "Nói được triệu chứng đơn giản và hiểu lời chỉ chỗ ngồi chờ.",
+      "scene_alt": "Một người đến quầy tiếp nhận phòng khám, tay đặt lên trán. Lễ tân chỉ vào ghế chờ.",
+      "roles": [
+        "受付",
+        "ミン"
+      ],
+      "turns": [
+        {
+          "speaker": "受付",
+          "line_target": "こんにちは。どうしましたか。",
+          "line_vi": "Xin chào. Anh thấy trong người thế nào?"
+        },
+        {
+          "speaker": "ミン",
+          "line_target": "熱があります。",
+          "line_vi": "Tôi bị sốt."
+        },
+        {
+          "speaker": "受付",
+          "line_target": "いつからですか。",
+          "line_vi": "Anh bị từ khi nào?"
+        },
+        {
+          "speaker": "ミン",
+          "line_target": "きのうからです。",
+          "line_vi": "Từ hôm qua."
+        },
+        {
+          "speaker": "受付",
+          "line_target": "わかりました。こちらでお待ちください。",
+          "line_vi": "Tôi hiểu rồi. Anh vui lòng đợi ở đây."
+        },
+        {
+          "speaker": "ミン",
+          "line_target": "はい、ありがとうございます。",
+          "line_vi": "Vâng, cảm ơn chị."
+        }
+      ],
+      "focus": [
+        {
+          "word": "熱",
+          "reading": "ねつ",
+          "meaning": "sốt"
+        },
+        {
+          "word": "きのう",
+          "reading": "kinō",
+          "meaning": "hôm qua"
+        },
+        {
+          "word": "いつから",
+          "reading": "itsu kara",
+          "meaning": "từ khi nào"
+        },
+        {
+          "word": "待つ",
+          "reading": "まつ",
+          "meaning": "chờ"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja07-q1",
+          "question": "Nghe Minh. Minh đang gặp vấn đề gì?",
+          "options": [
+            "Đau chân",
+            "Mất ngủ",
+            "Bị sốt"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja07-q2",
+          "question": "Minh bắt đầu bị sốt khi nào?",
+          "options": [
+            "Hôm qua",
+            "Hôm nay",
+            "Tuần trước"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja07-q3",
+          "question": "Lễ tân muốn biết thời điểm bắt đầu. Chị hỏi gì?",
+          "options": [
+            "どこですか。",
+            "いつからですか。",
+            "いくらですか。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja07-q4",
+          "question": "Lễ tân đề nghị Minh làm gì tiếp theo?",
+          "options": [
+            "Mua thuốc",
+            "Về nhà",
+            "Chờ ở đây"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja07-q5",
+          "question": "Nếu mới bị từ sáng nay, bạn trả lời thế nào?",
+          "options": [
+            "けさからです。",
+            "きのうからです。",
+            "らいねんです。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "8": {
+      "id": "ja08",
+      "day": 8,
+      "title": "Đi chung ô trong cơn mưa",
+      "learning_goal": "Nói về trời mưa và đề nghị đi chung ô.",
+      "scene_alt": "Hai người đứng dưới mái hiên, một người mở ô để che mưa.",
+      "roles": [
+        "Miki",
+        "Ryo"
+      ],
+      "turns": [
+        {
+          "speaker": "Miki",
+          "line_target": "雨も風も強くなりましたね。",
+          "line_vi": "Mưa và gió đều mạnh lên rồi nhỉ."
+        },
+        {
+          "speaker": "Ryo",
+          "line_target": "ええ。傘を家に忘れました。",
+          "line_vi": "Vâng. Tôi để quên ô ở nhà."
+        },
+        {
+          "speaker": "Miki",
+          "line_target": "駅までなら、一緒に入りませんか。",
+          "line_vi": "Nếu đi đến ga thì anh đi chung ô với tôi nhé?"
+        },
+        {
+          "speaker": "Ryo",
+          "line_target": "いいんですか。助かります。",
+          "line_vi": "Được thật ạ? May quá, cảm ơn chị."
+        },
+        {
+          "speaker": "Miki",
+          "line_target": "大きい傘だから、大丈夫ですよ。",
+          "line_vi": "Ô to nên không sao đâu."
+        },
+        {
+          "speaker": "Ryo",
+          "line_target": "ありがとうございます。では、行きましょう。",
+          "line_vi": "Cảm ơn chị. Vậy mình đi nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "雨",
+          "reading": "あめ",
+          "meaning": "mưa"
+        },
+        {
+          "word": "風",
+          "reading": "かぜ",
+          "meaning": "gió"
+        },
+        {
+          "word": "家",
+          "reading": "いえ",
+          "meaning": "nhà"
+        },
+        {
+          "word": "一緒に",
+          "reading": "いっしょに",
+          "meaning": "cùng nhau"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja08-q1",
+          "question": "Nghe Ryo. Anh ấy để quên ô ở đâu?",
+          "options": [
+            "Ở ga",
+            "Trong lớp",
+            "Ở nhà"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja08-q2",
+          "question": "Miki đề nghị chia ô đến đâu?",
+          "options": [
+            "Đến trường",
+            "Đến ga",
+            "Đến bưu điện"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja08-q3",
+          "question": "Lời nào thể hiện sự cảm kích khi được giúp?",
+          "options": [
+            "助かります。",
+            "遅くなります。",
+            "雨が降ります。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja08-q4",
+          "question": "Trong bài, “傘” có nghĩa là gì?",
+          "options": [
+            "nhà",
+            "cùng nhau",
+            "ô che mưa"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja08-q5",
+          "question": "Câu nào diễn đạt đúng ý “Ô to nên không sao đâu.”?",
+          "options": [
+            "ありがとうございます。では、行きましょう。",
+            "大きい傘だから、大丈夫ですよ。",
+            "ええ。傘を家に忘れました。"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "9": {
+      "id": "ja09",
+      "day": 9,
+      "title": "Xem chung sách trong lớp",
+      "learning_goal": "Mượn sách lịch sự và xác định trang cần mở.",
+      "scene_alt": "Hai học sinh xem chung một quyển sách đang mở trên bàn.",
+      "roles": [
+        "Emi",
+        "Ken"
+      ],
+      "turns": [
+        {
+          "speaker": "Emi",
+          "line_target": "教科書を忘れちゃった。見せてくれる？",
+          "line_vi": "Mình quên mang sách giáo khoa mất rồi. Cho mình xem cùng nhé?"
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "いいよ。一緒に見よう。",
+          "line_vi": "Được chứ. Cùng xem nhé."
+        },
+        {
+          "speaker": "Emi",
+          "line_target": "ありがとう。何ページ？",
+          "line_vi": "Cảm ơn bạn. Trang mấy vậy?"
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "十二ページ。上の絵を見て。",
+          "line_vi": "Trang mười hai. Nhìn hình phía trên này."
+        },
+        {
+          "speaker": "Emi",
+          "line_target": "この山の絵？",
+          "line_vi": "Hình ngọn núi này à?"
+        },
+        {
+          "speaker": "Ken",
+          "line_target": "そう。先生が今、説明しているよ。",
+          "line_vi": "Đúng rồi. Thầy đang giải thích đấy."
+        }
+      ],
+      "focus": [
+        {
+          "word": "教科書",
+          "reading": "きょうかしょ",
+          "meaning": "sách giáo khoa"
+        },
+        {
+          "word": "先生",
+          "reading": "せんせい",
+          "meaning": "giáo viên"
+        },
+        {
+          "word": "絵",
+          "reading": "え",
+          "meaning": "bức tranh"
+        },
+        {
+          "word": "山",
+          "reading": "やま",
+          "meaning": "núi"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja09-q1",
+          "question": "Nghe Ken. Cần mở trang nào?",
+          "options": [
+            "Trang 12",
+            "Trang 20",
+            "Trang 2"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja09-q2",
+          "question": "Trong hình Emi nhìn thấy gì?",
+          "options": [
+            "Dòng sông",
+            "Trường học",
+            "Ngọn núi"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja09-q3",
+          "question": "Bạn muốn rủ bạn học xem chung sách. Nói gì?",
+          "options": [
+            "家に帰ろう。",
+            "一緒に見よう。",
+            "先生を呼ぼう。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja09-q4",
+          "question": "Trong bài, “絵” có nghĩa là gì?",
+          "options": [
+            "bức tranh",
+            "núi",
+            "sách giáo khoa"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja09-q5",
+          "question": "Câu nào diễn đạt đúng ý “Mình quên mang sách giáo khoa mất rồi. Cho mình xem cùng nhé?”?",
+          "options": [
+            "いいよ。一緒に見よう。",
+            "十二ページ。上の絵を見て。",
+            "教科書を忘れちゃった。見せてくれる？"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "10": {
+      "id": "ja10",
+      "day": 10,
+      "title": "Hỏi mật khẩu Wi-Fi ở quán",
+      "learning_goal": "Xin phép dùng Wi-Fi và hỏi chỗ ghi mật khẩu.",
+      "scene_alt": "Ở quán cà phê, nhân viên chỉ cho khách tấm thẻ trên bàn.",
+      "roles": [
+        "Khách",
+        "Nhân viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "すみません。ここでワイファイは使えますか。",
+          "line_vi": "Xin hỏi, ở đây dùng Wi-Fi được không ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。パスワードはテーブルのカードに書いてあります。",
+          "line_vi": "Được ạ. Mật khẩu ghi trên tấm thẻ ở bàn."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "この青いカードですか。",
+          "line_vi": "Tấm thẻ màu xanh dương này ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "そうです。最後は数字のゼロです。",
+          "line_vi": "Đúng rồi. Ký tự cuối là số không."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "あ、スマホがつながりました。ありがとうございます。",
+          "line_vi": "À, điện thoại của tôi kết nối được rồi. Cảm ơn anh."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "よかったです。ごゆっくりどうぞ。",
+          "line_vi": "Tốt quá. Mời chị cứ thong thả nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "スマホ",
+          "reading": "スマホ",
+          "meaning": "điện thoại thông minh"
+        },
+        {
+          "word": "パスワード",
+          "reading": "パスワード",
+          "meaning": "mật khẩu"
+        },
+        {
+          "word": "最後",
+          "reading": "さいご",
+          "meaning": "cuối cùng"
+        },
+        {
+          "word": "青い",
+          "reading": "あおい",
+          "meaning": "màu xanh dương"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja10-q1",
+          "question": "Nghe nhân viên. Ký tự cuối của mật khẩu là gì?",
+          "options": [
+            "Chữ số 6",
+            "Chữ số 0",
+            "Chữ cái O"
+          ],
+          "answer_index": 1,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja10-q2",
+          "question": "Mật khẩu được ghi ở đâu?",
+          "options": [
+            "Trên thẻ ở bàn",
+            "Dưới đáy cốc",
+            "Trên hóa đơn"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja10-q3",
+          "question": "Câu nào báo rằng điện thoại đã kết nối thành công?",
+          "options": [
+            "忘れました。",
+            "閉めました。",
+            "つながりました。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja10-q4-v2",
+          "question": "Khách báo thiết bị nào đã kết nối được Wi-Fi?",
+          "options": [
+            "スマホ",
+            "ビデオカメラ",
+            "パソコン"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja10-q5",
+          "question": "Câu nào diễn đạt đúng ý “Xin hỏi, ở đây dùng Wi-Fi được không ạ?”?",
+          "options": [
+            "すみません。ここでワイファイは使えますか。",
+            "はい。パスワードはテーブルのカードに書いてあります。",
+            "そうです。最後は数字のゼロです。"
+          ],
+          "answer_index": 0
+        }
+      ],
+      "quiz_revision": "ja10-v2"
+    },
+    "11": {
+      "id": "ja11",
+      "day": 11,
+      "title": "Phân loại chai sau buổi dọn công viên",
+      "learning_goal": "Hỏi bỏ đồ tái chế vào đâu và tách nắp chai.",
+      "scene_alt": "Hai tình nguyện viên đứng cạnh thùng phân loại với một chai nhựa và nắp rời.",
+      "roles": [
+        "Nao",
+        "Shun"
+      ],
+      "turns": [
+        {
+          "speaker": "Nao",
+          "line_target": "このペットボトルはどこに入れますか。",
+          "line_vi": "Chai nhựa này bỏ vào đâu ạ?"
+        },
+        {
+          "speaker": "Shun",
+          "line_target": "リサイクル用の青い箱です。先にキャップを外してください。",
+          "line_vi": "Cho vào thùng xanh dành cho đồ tái chế. Trước hết hãy tháo nắp chai nhé."
+        },
+        {
+          "speaker": "Nao",
+          "line_target": "キャップも同じ箱ですか。",
+          "line_vi": "Nắp cũng bỏ chung thùng đó ạ?"
+        },
+        {
+          "speaker": "Shun",
+          "line_target": "いいえ、キャップは隣の小さい箱です。",
+          "line_vi": "Không, nắp bỏ vào thùng nhỏ bên cạnh."
+        },
+        {
+          "speaker": "Nao",
+          "line_target": "分かりました。これでいいですか。",
+          "line_vi": "Tôi hiểu rồi. Thế này được chưa ạ?"
+        },
+        {
+          "speaker": "Shun",
+          "line_target": "はい、ありがとうございます。公園がきれいになりましたね。",
+          "line_vi": "Được rồi, cảm ơn chị. Công viên sạch hơn rồi nhỉ."
+        }
+      ],
+      "focus": [
+        {
+          "word": "箱",
+          "reading": "はこ",
+          "meaning": "thùng"
+        },
+        {
+          "word": "先に",
+          "reading": "さきに",
+          "meaning": "trước tiên"
+        },
+        {
+          "word": "外す",
+          "reading": "はずす",
+          "meaning": "tháo ra"
+        },
+        {
+          "word": "リサイクル",
+          "reading": "リサイクル",
+          "meaning": "tái chế"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja11-q1",
+          "question": "Nghe Shun. Nắp chai bỏ vào đâu?",
+          "options": [
+            "Thùng xanh lớn",
+            "Trong chai",
+            "Thùng nhỏ bên cạnh"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja11-q2",
+          "question": "Việc cần làm trước khi bỏ chai là gì?",
+          "options": [
+            "Đổ đầy nước",
+            "Tháo nắp",
+            "Bóp nát nắp"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja11-q3",
+          "question": "Bạn muốn hỏi hai vật có cùng cho vào một thùng không. Nói gì?",
+          "options": [
+            "同じ箱ですか。",
+            "新しい公園ですか。",
+            "小さい木ですか。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja11-q4-v2",
+          "question": "Chữ リサイクル cho biết thùng xanh dùng để làm gì?",
+          "options": [
+            "Đựng nước uống",
+            "Đựng đồ để tái chế",
+            "Cất đồ thất lạc"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja11-q5",
+          "question": "Câu nào diễn đạt đúng ý “Chai nhựa này bỏ vào đâu ạ?”?",
+          "options": [
+            "青い箱です。先にキャップを外してください。",
+            "このペットボトルはどこに入れますか。",
+            "いいえ、キャップは隣の小さい箱です。"
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "ja11-v2"
+    },
+    "12": {
+      "id": "ja12",
+      "day": 12,
+      "title": "Uống trà dưới hoa anh đào",
+      "learning_goal": "Nhận lời mời và trao đổi khi đi ngắm hoa.",
+      "scene_alt": "Hai người rót trà trên tấm thảm dã ngoại dưới cây anh đào nở hoa.",
+      "roles": [
+        "Saki",
+        "Ren"
+      ],
+      "turns": [
+        {
+          "speaker": "Saki",
+          "line_target": "桜がきれいだね。ここに座ろうか。",
+          "line_vi": "Hoa anh đào đẹp nhỉ. Mình ngồi đây nhé?"
+        },
+        {
+          "speaker": "Ren",
+          "line_target": "うん。抹茶を持ってきたよ。飲む？",
+          "line_vi": "Ừ. Mình mang trà matcha đến này. Bạn uống nhé?"
+        },
+        {
+          "speaker": "Saki",
+          "line_target": "ありがとう。少しだけお願い。",
+          "line_vi": "Cảm ơn bạn. Cho mình một chút thôi nhé."
+        },
+        {
+          "speaker": "Ren",
+          "line_target": "はい、どうぞ。熱いから気をつけて。",
+          "line_vi": "Đây, mời bạn. Trà nóng nên cẩn thận nhé."
+        },
+        {
+          "speaker": "Saki",
+          "line_target": "いい香り。外で飲むとおいしいね。",
+          "line_vi": "Thơm quá. Uống ngoài trời ngon thật nhỉ."
+        },
+        {
+          "speaker": "Ren",
+          "line_target": "本当だね。また花見に来よう。",
+          "line_vi": "Đúng vậy. Lần sau mình lại đi ngắm hoa nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "桜",
+          "reading": "さくら",
+          "meaning": "hoa anh đào"
+        },
+        {
+          "word": "抹茶",
+          "reading": "まっちゃ",
+          "meaning": "trà matcha"
+        },
+        {
+          "word": "香り",
+          "reading": "かおり",
+          "meaning": "hương thơm"
+        },
+        {
+          "word": "花見",
+          "reading": "はなみ",
+          "meaning": "việc đi ngắm hoa"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja12-q1",
+          "question": "Nghe Ren. Anh nhắc bạn cẩn thận vì sao?",
+          "options": [
+            "Trà còn nóng",
+            "Cành cây thấp",
+            "Trời sắp mưa"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja12-q2",
+          "question": "Saki muốn uống bao nhiêu trà?",
+          "options": [
+            "Đầy hai cốc",
+            "Cả bình",
+            "Chỉ một chút"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja12-q3",
+          "question": "Bạn muốn rủ bạn lần sau lại đi ngắm hoa. Nói gì?",
+          "options": [
+            "お茶を買いに行こう。",
+            "また花見に来よう。",
+            "すぐ家に帰ろう。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja12-q4",
+          "question": "Trong bài, “抹茶” có nghĩa là gì?",
+          "options": [
+            "trà matcha",
+            "hương thơm",
+            "việc đi ngắm hoa"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja12-q5",
+          "question": "Câu nào diễn đạt đúng ý “Hoa anh đào đẹp nhỉ. Mình ngồi đây nhé?”?",
+          "options": [
+            "うん。抹茶を持ってきたよ。飲む？",
+            "はい、どうぞ。熱いから気をつけて。",
+            "桜がきれいだね。ここに座ろうか。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "13": {
+      "id": "ja13",
+      "day": 13,
+      "title": "Hỏi về mô hình thành trong bảo tàng",
+      "learning_goal": "Hỏi niên đại và chất liệu của một hiện vật.",
+      "scene_alt": "Khách tham quan và hướng dẫn viên nhìn mô hình thành bằng gỗ trong tủ kính.",
+      "roles": [
+        "Khách",
+        "Hướng dẫn viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "このお城はいつのものですか。",
+          "line_vi": "Tòa thành này có từ thời nào ạ?"
+        },
+        {
+          "speaker": "Hướng dẫn viên",
+          "line_target": "江戸時代のお城です。これはその模型ですよ。",
+          "line_vi": "Đó là thành thời Edo. Đây là mô hình của thành."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "小さいのに、よくできていますね。",
+          "line_vi": "Nhỏ mà làm khéo quá nhỉ."
+        },
+        {
+          "speaker": "Hướng dẫn viên",
+          "line_target": "ええ。全部、木でできています。",
+          "line_vi": "Vâng. Toàn bộ mô hình làm bằng gỗ."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "写真を撮ってもいいですか。",
+          "line_vi": "Tôi chụp ảnh được không ạ?"
+        },
+        {
+          "speaker": "Hướng dẫn viên",
+          "line_target": "はい。フラッシュは使わないでください。",
+          "line_vi": "Được ạ. Xin đừng bật đèn flash."
+        }
+      ],
+      "focus": [
+        {
+          "word": "城",
+          "reading": "しろ",
+          "meaning": "thành cổ"
+        },
+        {
+          "word": "時代",
+          "reading": "じだい",
+          "meaning": "thời đại"
+        },
+        {
+          "word": "模型",
+          "reading": "もけい",
+          "meaning": "mô hình"
+        },
+        {
+          "word": "木",
+          "reading": "き",
+          "meaning": "gỗ"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja13-q1",
+          "question": "Nghe hướng dẫn viên. Mô hình làm bằng gì?",
+          "options": [
+            "Đá",
+            "Gỗ",
+            "Giấy"
+          ],
+          "answer_index": 1,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja13-q2",
+          "question": "Khách được chụp ảnh với điều kiện gì?",
+          "options": [
+            "Tắt đèn flash",
+            "Đứng ngoài cửa",
+            "Mua bưu thiếp"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja13-q3",
+          "question": "Bạn muốn hỏi hiện vật có từ thời nào. Nói gì?",
+          "options": [
+            "いくらですか。",
+            "どなたの写真ですか。",
+            "いつのものですか。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja13-q4",
+          "question": "Trong bài, “模型” có nghĩa là gì?",
+          "options": [
+            "gỗ",
+            "mô hình",
+            "thành cổ"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja13-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tòa thành này có từ thời nào ạ?”?",
+          "options": [
+            "このお城はいつのものですか。",
+            "江戸時代のお城です。これはその模型ですよ。",
+            "ええ。全部、木でできています。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "14": {
+      "id": "ja14",
+      "day": 14,
+      "title": "Trò chuyện về bức tranh biển",
+      "learning_goal": "Mô tả màu sắc và cảm nhận trong phòng tranh.",
+      "scene_alt": "Hai người đứng trước bức tranh biển màu xanh trong phòng trưng bày.",
+      "roles": [
+        "Mei",
+        "Haru"
+      ],
+      "turns": [
+        {
+          "speaker": "Mei",
+          "line_target": "この海の絵、いいですね。",
+          "line_vi": "Bức tranh biển này đẹp nhỉ."
+        },
+        {
+          "speaker": "Haru",
+          "line_target": "そうですね。どこが好きですか。",
+          "line_vi": "Đúng vậy. Chị thích điểm nào?"
+        },
+        {
+          "speaker": "Mei",
+          "line_target": "青い色が好きです。静かな感じがします。",
+          "line_vi": "Tôi thích màu xanh. Nó cho tôi cảm giác yên tĩnh."
+        },
+        {
+          "speaker": "Haru",
+          "line_target": "僕は波の白いところが好きです。この画家のほかの絵も見たいです。",
+          "line_vi": "Tôi thích phần trắng của con sóng. Tôi cũng muốn xem những bức khác của họa sĩ này."
+        },
+        {
+          "speaker": "Mei",
+          "line_target": "この絵のはがきはありますか。",
+          "line_vi": "Có bưu thiếp in bức tranh này không ạ?"
+        },
+        {
+          "speaker": "Haru",
+          "line_target": "はい。出口の売店にありますよ。",
+          "line_vi": "Có. Quầy hàng ở lối ra có bán đấy."
+        }
+      ],
+      "focus": [
+        {
+          "word": "海",
+          "reading": "うみ",
+          "meaning": "biển"
+        },
+        {
+          "word": "画家",
+          "reading": "がか",
+          "meaning": "họa sĩ"
+        },
+        {
+          "word": "静か",
+          "reading": "しずか",
+          "meaning": "yên tĩnh"
+        },
+        {
+          "word": "売店",
+          "reading": "ばいてん",
+          "meaning": "quầy bán hàng"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja14-q1",
+          "question": "Nghe Haru. Có thể mua bưu thiếp ở đâu?",
+          "options": [
+            "Bên cửa sổ",
+            "Bàn tiếp tân ngoài phố",
+            "Quầy hàng ở lối ra"
+          ],
+          "answer_index": 2,
+          "listen_turn": 5
+        },
+        {
+          "item_id": "ja14-q2",
+          "question": "Mei thích điều gì nhất ở bức tranh?",
+          "options": [
+            "Khung tranh bằng vàng",
+            "Màu xanh tạo cảm giác yên tĩnh",
+            "Chữ ký họa sĩ"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja14-q3",
+          "question": "Bạn muốn hỏi người khác thích điểm nào. Nói gì?",
+          "options": [
+            "どこが好きですか。",
+            "何時に開きますか。",
+            "だれが来ましたか。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja14-q4-v2",
+          "question": "Haru muốn xem thêm tranh của ai?",
+          "options": [
+            "Người chụp bưu thiếp",
+            "Người bán hàng",
+            "Họa sĩ đã vẽ bức tranh biển"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja14-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi thích màu xanh. Nó cho tôi cảm giác yên tĩnh.”?",
+          "options": [
+            "僕は波の白いところが好きです。",
+            "青い色が好きです。静かな感じがします。",
+            "はい。出口の売店にありますよ。"
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "ja14-v2"
+    },
+    "15": {
+      "id": "ja15",
+      "day": 15,
+      "title": "Mượn mũ bơi ở bể bơi",
+      "learning_goal": "Hỏi về vật dụng bắt buộc và xin mượn ở quầy.",
+      "scene_alt": "Khách hỏi nhân viên bể bơi về một chiếc mũ bơi xanh.",
+      "roles": [
+        "Khách",
+        "Nhân viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "初めてなんですが、水泳帽は必要ですか。",
+          "line_vi": "Đây là lần đầu tôi đến. Tôi có cần mũ bơi không ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。プールではかぶってください。",
+          "line_vi": "Có ạ. Xin hãy đội mũ khi xuống bể."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "持っていないんですが、借りられますか。",
+          "line_vi": "Tôi không mang theo. Tôi mượn được không ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。この青い帽子をどうぞ。",
+          "line_vi": "Được. Mời chị dùng chiếc mũ xanh này."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "どこに返せばいいですか。",
+          "line_vi": "Tôi trả lại ở đâu ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "泳ぎ終わったら、この受付に返してください。",
+          "line_vi": "Sau khi bơi xong, chị trả lại tại quầy này nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "水泳帽",
+          "reading": "すいえいぼう",
+          "meaning": "mũ bơi"
+        },
+        {
+          "word": "借りる",
+          "reading": "かりる",
+          "meaning": "mượn"
+        },
+        {
+          "word": "返す",
+          "reading": "かえす",
+          "meaning": "trả lại"
+        },
+        {
+          "word": "受付",
+          "reading": "うけつけ",
+          "meaning": "quầy tiếp tân"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja15-q1",
+          "question": "Nghe nhân viên. Khách trả mũ ở đâu?",
+          "options": [
+            "Tại quầy tiếp tân này",
+            "Bên mép bể",
+            "Trong tủ thay đồ"
+          ],
+          "answer_index": 0,
+          "listen_turn": 5
+        },
+        {
+          "item_id": "ja15-q2",
+          "question": "Vì sao khách cần mượn mũ?",
+          "options": [
+            "Mũ cũ quá rộng",
+            "Muốn mua tặng bạn",
+            "Chưa mang mũ bơi"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja15-q3",
+          "question": "Bạn muốn hỏi có thể mượn đồ. Nói gì?",
+          "options": [
+            "売っていますか。",
+            "借りられますか。",
+            "いつ開きますか。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja15-q4",
+          "question": "Trong bài, “水泳帽” có nghĩa là gì?",
+          "options": [
+            "mũ bơi",
+            "mượn",
+            "trả lại"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja15-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi không mang theo. Tôi mượn được không ạ?”?",
+          "options": [
+            "はい。この青い帽子をどうぞ。",
+            "泳ぎ終わったら、この受付に返してください。",
+            "持っていないんですが、借りられますか。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "16": {
+      "id": "ja16",
+      "day": 16,
+      "title": "Chọn ảnh gia đình có nét mặt vui",
+      "learning_goal": "Hiểu cách nói あっかんべー và xin chụp lại một tấm ảnh.",
+      "scene_alt": "Hai người xem ảnh gia đình có em bé làm mặt tinh nghịch.",
+      "roles": [
+        "Yuna",
+        "Sota"
+      ],
+      "turns": [
+        {
+          "speaker": "Yuna",
+          "line_target": "この写真、見て。弟が変な顔をしてる！",
+          "line_vi": "Xem ảnh này đi. Em trai mình đang làm mặt buồn cười kìa!"
+        },
+        {
+          "speaker": "Sota",
+          "line_target": "本当だ。あっかんべーしてるね。",
+          "line_vi": "Đúng thật. Em ấy đang làm mặt trêu, thè lưỡi kìa."
+        },
+        {
+          "speaker": "Yuna",
+          "line_target": "面白いけど、おばあちゃんにはどれを送ろう。",
+          "line_vi": "Vui thật, nhưng nên gửi cho bà tấm nào nhỉ?"
+        },
+        {
+          "speaker": "Sota",
+          "line_target": "みんなが笑っているほうはどう？",
+          "line_vi": "Tấm mà cả nhà đều cười thì sao?"
+        },
+        {
+          "speaker": "Yuna",
+          "line_target": "いいね。変な顔の写真は私がもらう。",
+          "line_vi": "Được đấy. Tấm làm mặt buồn cười thì mình giữ."
+        },
+        {
+          "speaker": "Sota",
+          "line_target": "じゃあ、もう一枚撮ろうか。",
+          "line_vi": "Thế mình chụp thêm một tấm nhé?"
+        }
+      ],
+      "focus": [
+        {
+          "word": "弟",
+          "reading": "おとうと",
+          "meaning": "em trai"
+        },
+        {
+          "word": "変な顔",
+          "reading": "へんなかお",
+          "meaning": "nét mặt buồn cười"
+        },
+        {
+          "word": "笑う",
+          "reading": "わらう",
+          "meaning": "cười"
+        },
+        {
+          "word": "もう一枚",
+          "reading": "もういちまい",
+          "meaning": "thêm một tấm"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja16-q1",
+          "question": "Nghe Sota. Anh gợi ý gửi bà tấm ảnh nào?",
+          "options": [
+            "Tấm chỉ có bà",
+            "Tấm cả nhà đang cười",
+            "Tấm em trai quay lưng"
+          ],
+          "answer_index": 1,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja16-q2",
+          "question": "Ai làm mặt tinh nghịch trong ảnh?",
+          "options": [
+            "Em trai của Yuna",
+            "Bà của Yuna",
+            "Người chụp ảnh"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja16-q3",
+          "question": "Bạn muốn đề nghị chụp thêm một tấm. Nói gì?",
+          "options": [
+            "一枚だけ送ったよ。",
+            "もう写真はないよ。",
+            "もう一枚撮ろうか。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja16-q4",
+          "question": "Trong bài, “変な顔” có nghĩa là gì?",
+          "options": [
+            "cười",
+            "nét mặt buồn cười",
+            "thêm một tấm"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja16-q5",
+          "question": "Câu nào diễn đạt đúng ý “Xem ảnh này đi. Em trai mình đang làm mặt buồn cười kìa!”?",
+          "options": [
+            "この写真、見て。弟が変な顔をしてる！",
+            "本当だ。あっかんべーしてるね。",
+            "みんなが笑っているほうはどう？"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "17": {
+      "id": "ja17",
+      "day": 17,
+      "title": "Gọi thêm cơm nắm ở quán mì",
+      "learning_goal": "Đặt thêm một món và chọn nhân ở quầy ăn.",
+      "scene_alt": "Khách ngồi trước bát mì ramen, đầu bếp đưa một phần cơm nắm.",
+      "roles": [
+        "Khách",
+        "Đầu bếp"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "すみません。おにぎりを一つ追加できますか。",
+          "line_vi": "Xin hỏi, cho tôi gọi thêm một cơm nắm được không ạ?"
+        },
+        {
+          "speaker": "Đầu bếp",
+          "line_target": "はい。鮭と梅があります。",
+          "line_vi": "Được. Có nhân cá hồi và nhân mơ muối."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "鮭をお願いします。",
+          "line_vi": "Cho tôi nhân cá hồi nhé."
+        },
+        {
+          "speaker": "Đầu bếp",
+          "line_target": "かしこまりました。ラーメンと一緒でいいですか。",
+          "line_vi": "Vâng ạ. Tôi mang ra cùng mì ramen nhé?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "はい、一緒にお願いします。",
+          "line_vi": "Vâng, cho tôi lấy cùng lúc."
+        },
+        {
+          "speaker": "Đầu bếp",
+          "line_target": "お待たせしました。鮭のおにぎりです。",
+          "line_vi": "Để chị chờ rồi. Cơm nắm cá hồi của chị đây."
+        }
+      ],
+      "focus": [
+        {
+          "word": "おにぎり",
+          "reading": "おにぎり",
+          "meaning": "cơm nắm"
+        },
+        {
+          "word": "追加",
+          "reading": "ついか",
+          "meaning": "gọi thêm"
+        },
+        {
+          "word": "鮭",
+          "reading": "さけ",
+          "meaning": "cá hồi"
+        },
+        {
+          "word": "梅",
+          "reading": "うめ",
+          "meaning": "quả mơ Nhật"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja17-q1",
+          "question": "Nghe đầu bếp. Quán có hai loại nhân nào?",
+          "options": [
+            "Tôm và trứng",
+            "Thịt bò và rong biển",
+            "Cá hồi và mơ muối"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja17-q2",
+          "question": "Khách muốn cơm nắm được mang ra lúc nào?",
+          "options": [
+            "Sau khi ăn xong",
+            "Cùng lúc với ramen",
+            "Mang về cuối bữa"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja17-q3",
+          "question": "Muốn gọi thêm một cơm nắm, chọn câu nào?",
+          "options": [
+            "おにぎりを一つ追加できますか。",
+            "おにぎりを一つ返します。",
+            "おにぎりはどこで作りましたか。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja17-q4",
+          "question": "Trong bài, “鮭” có nghĩa là gì?",
+          "options": [
+            "quả mơ Nhật",
+            "cơm nắm",
+            "cá hồi"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja17-q5",
+          "question": "Câu nào diễn đạt đúng ý “Vâng, cho tôi lấy cùng lúc.”?",
+          "options": [
+            "お待たせしました。鮭のおにぎりです。",
+            "はい、一緒にお願いします。",
+            "はい。鮭と梅があります。"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "18": {
+      "id": "ja18",
+      "day": 18,
+      "title": "Thử áo sơ mi lớn hơn",
+      "learning_goal": "Yêu cầu đổi cỡ và hỏi vị trí phòng thử.",
+      "scene_alt": "Khách cầm áo xanh, nhân viên lấy một chiếc áo cỡ lớn hơn.",
+      "roles": [
+        "Khách",
+        "Nhân viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "この青いシャツ、試着してもいいですか。",
+          "line_vi": "Tôi thử chiếc sơ mi xanh này được không ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "もちろんです。試着室は右側です。",
+          "line_vi": "Tất nhiên ạ. Phòng thử ở bên phải."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "少し小さいです。もう少し大きいのはありますか。",
+          "line_vi": "Hơi nhỏ. Có chiếc nào lớn hơn chút không ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。一つ上のサイズをお持ちします。",
+          "line_vi": "Có ạ. Tôi sẽ mang cho chị cỡ lớn hơn một nấc."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "ありがとう。今度はちょうどいいです。",
+          "line_vi": "Cảm ơn anh. Lần này vừa rồi."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "よくお似合いです。",
+          "line_vi": "Chiếc áo rất hợp với chị."
+        }
+      ],
+      "focus": [
+        {
+          "word": "シャツ",
+          "reading": "しゃつ",
+          "meaning": "áo sơ mi"
+        },
+        {
+          "word": "試着室",
+          "reading": "しちゃくしつ",
+          "meaning": "phòng thử đồ"
+        },
+        {
+          "word": "右側",
+          "reading": "みぎがわ",
+          "meaning": "bên phải"
+        },
+        {
+          "word": "ちょうどいい",
+          "reading": "ちょうどいい",
+          "meaning": "vừa vặn"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja18-q1",
+          "question": "Nghe nhân viên. Phòng thử ở phía nào?",
+          "options": [
+            "Bên phải",
+            "Bên trái",
+            "Dưới tầng hầm"
+          ],
+          "answer_index": 0,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja18-q2",
+          "question": "Tại sao khách muốn đổi cỡ?",
+          "options": [
+            "Khách muốn áo đỏ",
+            "Áo quá dài",
+            "Áo đầu tiên hơi nhỏ"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja18-q3",
+          "question": "Muốn hỏi có cỡ lớn hơn một chút không, bạn nói gì?",
+          "options": [
+            "もっと安い店はどこですか。",
+            "もう少し大きいのはありますか。",
+            "別の色を着ていますか。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja18-q4",
+          "question": "Trong bài, “ちょうどいい” có nghĩa là gì?",
+          "options": [
+            "vừa vặn",
+            "áo sơ mi",
+            "phòng thử đồ"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja18-q5",
+          "question": "Câu nào diễn đạt đúng ý “Cảm ơn anh. Lần này vừa rồi.”?",
+          "options": [
+            "よくお似合いです。",
+            "もちろんです。試着室は右側です。",
+            "ありがとう。今度はちょうどいいです。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "19": {
+      "id": "ja19",
+      "day": 19,
+      "title": "Nhận phòng khách sạn ở Nhật",
+      "learning_goal": "Xác nhận tên đặt phòng và giờ trả phòng.",
+      "scene_alt": "Khách kéo vali đưa hộ chiếu cho lễ tân khách sạn.",
+      "roles": [
+        "Mori",
+        "Lễ tân"
+      ],
+      "turns": [
+        {
+          "speaker": "Mori",
+          "line_target": "チェックインをお願いします。森で予約しています。",
+          "line_vi": "Tôi muốn nhận phòng. Tôi đã đặt dưới tên Mori."
+        },
+        {
+          "speaker": "Lễ tân",
+          "line_target": "森様ですね。パスポートを拝見できますか。",
+          "line_vi": "Chị Mori phải không ạ? Tôi xem hộ chiếu của chị được chứ?"
+        },
+        {
+          "speaker": "Mori",
+          "line_target": "はい、どうぞ。チェックアウトは何時ですか。",
+          "line_vi": "Vâng, đây ạ. Mấy giờ phải trả phòng ạ?"
+        },
+        {
+          "speaker": "Lễ tân",
+          "line_target": "明日の午前十時です。",
+          "line_vi": "Mười giờ sáng mai ạ."
+        },
+        {
+          "speaker": "Mori",
+          "line_target": "分かりました。鍵はこれですか。",
+          "line_vi": "Tôi hiểu rồi. Đây là chìa khóa phải không ạ?"
+        },
+        {
+          "speaker": "Lễ tân",
+          "line_target": "はい。お部屋は三階です。",
+          "line_vi": "Đúng ạ. Phòng của chị ở tầng ba."
+        }
+      ],
+      "focus": [
+        {
+          "word": "予約",
+          "reading": "よやく",
+          "meaning": "đặt trước"
+        },
+        {
+          "word": "鍵",
+          "reading": "かぎ",
+          "meaning": "chìa khóa"
+        },
+        {
+          "word": "明日",
+          "reading": "あした",
+          "meaning": "ngày mai"
+        },
+        {
+          "word": "三階",
+          "reading": "さんがい",
+          "meaning": "tầng ba"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja19-q1",
+          "question": "Nghe lễ tân. Giờ trả phòng là khi nào?",
+          "options": [
+            "3 giờ chiều nay",
+            "10 giờ sáng mai",
+            "12 giờ trưa mai"
+          ],
+          "answer_index": 1,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja19-q2",
+          "question": "Lễ tân xin xem giấy tờ gì?",
+          "options": [
+            "Hộ chiếu",
+            "Vé tàu",
+            "Giấy phép lái xe"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja19-q3",
+          "question": "Bạn đã đặt phòng dưới tên Mori. Nói gì?",
+          "options": [
+            "森に電話します。",
+            "森まで歩きます。",
+            "森で予約しています。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja19-q4",
+          "question": "Trong bài, “予約” có nghĩa là gì?",
+          "options": [
+            "chìa khóa",
+            "đặt trước",
+            "ngày mai"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja19-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi muốn nhận phòng. Tôi đã đặt dưới tên Mori.”?",
+          "options": [
+            "チェックインをお願いします。森で予約しています。",
+            "森様ですね。パスポートを拝見できますか。",
+            "明日の午前十時です。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "20": {
+      "id": "ja20",
+      "day": 20,
+      "title": "Tìm đúng phòng họp ở công ty",
+      "learning_goal": "Xác nhận địa điểm, giờ họp và vật cần mang theo.",
+      "scene_alt": "Hai đồng nghiệp cầm tài liệu đứng ở hành lang có các phòng họp.",
+      "roles": [
+        "Aya",
+        "Tanaka"
+      ],
+      "turns": [
+        {
+          "speaker": "Aya",
+          "line_target": "田中さん、会議はどの部屋ですか。",
+          "line_vi": "Anh Tanaka, cuộc họp ở phòng nào ạ?"
+        },
+        {
+          "speaker": "Tanaka",
+          "line_target": "二階の会議室です。階段のすぐ横ですよ。",
+          "line_vi": "Phòng họp ở tầng hai. Ngay cạnh cầu thang ấy."
+        },
+        {
+          "speaker": "Aya",
+          "line_target": "十時からですね。資料は要りますか。",
+          "line_vi": "Bắt đầu lúc mười giờ nhỉ. Có cần mang tài liệu không ạ?"
+        },
+        {
+          "speaker": "Tanaka",
+          "line_target": "はい。昨日の資料を持ってきてください。",
+          "line_vi": "Có. Chị mang tài liệu hôm qua đến nhé."
+        },
+        {
+          "speaker": "Aya",
+          "line_target": "分かりました。今、取りに行きます。",
+          "line_vi": "Tôi hiểu rồi. Giờ tôi đi lấy đây."
+        },
+        {
+          "speaker": "Tanaka",
+          "line_target": "では、会議室で会いましょう。",
+          "line_vi": "Vậy gặp nhau ở phòng họp nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "会議",
+          "reading": "かいぎ",
+          "meaning": "cuộc họp"
+        },
+        {
+          "word": "会議室",
+          "reading": "かいぎしつ",
+          "meaning": "phòng họp"
+        },
+        {
+          "word": "階段",
+          "reading": "かいだん",
+          "meaning": "cầu thang"
+        },
+        {
+          "word": "資料",
+          "reading": "しりょう",
+          "meaning": "tài liệu"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja20-q1",
+          "question": "Nghe Tanaka. Phòng họp nằm cạnh đâu?",
+          "options": [
+            "Thang máy",
+            "Cửa chính",
+            "Cầu thang"
+          ],
+          "answer_index": 2,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja20-q2",
+          "question": "Aya cần lấy gì trước khi họp?",
+          "options": [
+            "Chìa khóa nhà",
+            "Tài liệu hôm qua",
+            "Bảng tên mới"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja20-q3",
+          "question": "Bạn muốn xác nhận cuộc họp bắt đầu lúc mười giờ. Nói gì?",
+          "options": [
+            "十時からですね。",
+            "二階までですね。",
+            "昨日からですね。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja20-q4",
+          "question": "Trong bài, “会議室” có nghĩa là gì?",
+          "options": [
+            "cầu thang",
+            "tài liệu",
+            "phòng họp"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja20-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi hiểu rồi. Giờ tôi đi lấy đây.”?",
+          "options": [
+            "では、会議室で会いましょう。",
+            "分かりました。今、取りに行きます。",
+            "二階の会議室です。階段のすぐ横ですよ。"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "21": {
+      "id": "ja21",
+      "day": 21,
+      "title": "Chào đồng nghiệp khi ra về trước",
+      "learning_goal": "Dùng lời chào phù hợp khi rời văn phòng cuối ngày.",
+      "scene_alt": "Một nhân viên đeo túi cúi chào đồng nghiệp còn ngồi làm việc.",
+      "roles": [
+        "Aoi",
+        "Kato"
+      ],
+      "turns": [
+        {
+          "speaker": "Aoi",
+          "line_target": "加藤さん、お先に失礼します。",
+          "line_vi": "Anh Kato, tôi xin phép về trước ạ."
+        },
+        {
+          "speaker": "Kato",
+          "line_target": "お疲れさまでした。もう帰るんですね。",
+          "line_vi": "Chị vất vả rồi. Chị về rồi nhỉ."
+        },
+        {
+          "speaker": "Aoi",
+          "line_target": "はい。明日もよろしくお願いします。",
+          "line_vi": "Vâng. Ngày mai mong anh tiếp tục giúp đỡ."
+        },
+        {
+          "speaker": "Kato",
+          "line_target": "こちらこそ。明日は九時に会いましょう。",
+          "line_vi": "Tôi cũng vậy. Ngày mai gặp nhau lúc chín giờ nhé."
+        },
+        {
+          "speaker": "Aoi",
+          "line_target": "九時ですね。では、また明日。",
+          "line_vi": "Chín giờ nhé. Hẹn gặp anh ngày mai."
+        },
+        {
+          "speaker": "Kato",
+          "line_target": "はい。気をつけて帰ってください。",
+          "line_vi": "Vâng. Chị về cẩn thận nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "お先に",
+          "reading": "おさきに",
+          "meaning": "xin phép đi trước"
+        },
+        {
+          "word": "明日",
+          "reading": "あした",
+          "meaning": "ngày mai"
+        },
+        {
+          "word": "九時",
+          "reading": "くじ",
+          "meaning": "chín giờ"
+        },
+        {
+          "word": "帰る",
+          "reading": "かえる",
+          "meaning": "trở về"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja21-q1",
+          "question": "Nghe Kato. Hôm sau hai người gặp lúc mấy giờ?",
+          "options": [
+            "9 giờ",
+            "7 giờ",
+            "10 giờ"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja21-q2",
+          "question": "Aoi đang làm gì khi nói お先に失礼します?",
+          "options": [
+            "Bắt đầu ca sáng",
+            "Đến nhà người khác",
+            "Rời nơi làm việc trước"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja21-q3",
+          "question": "Lời đáp tự nhiên khi đồng nghiệp xin về trước là gì?",
+          "options": [
+            "いただきます。",
+            "お疲れさまでした。",
+            "いらっしゃいませ。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja21-q4",
+          "question": "Trong bài, “九時” có nghĩa là gì?",
+          "options": [
+            "chín giờ",
+            "trở về",
+            "xin phép đi trước"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja21-q5",
+          "question": "Câu nào diễn đạt đúng ý “Anh Kato, tôi xin phép về trước ạ.”?",
+          "options": [
+            "お疲れさまでした。もう帰るんですね。",
+            "こちらこそ。明日は九時に会いましょう。",
+            "加藤さん、お先に失礼します。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "22": {
+      "id": "ja22",
+      "day": 22,
+      "title": "Kể về bố trong ảnh gia đình",
+      "learning_goal": "Phân biệt 父 khi nói về bố mình và お父さん khi nhắc bố người khác.",
+      "scene_alt": "Hai người xem ảnh một người cha đang nấu ăn trong bếp.",
+      "roles": [
+        "Rina",
+        "Daichi"
+      ],
+      "turns": [
+        {
+          "speaker": "Rina",
+          "line_target": "この写真、見て。父が料理しているところ。",
+          "line_vi": "Xem tấm ảnh này đi. Đây là lúc bố mình đang nấu ăn."
+        },
+        {
+          "speaker": "Daichi",
+          "line_target": "りなさんのお父さん、料理が上手なんだね。",
+          "line_vi": "Bố của Rina nấu ăn giỏi nhỉ."
+        },
+        {
+          "speaker": "Rina",
+          "line_target": "うん。日曜日はいつも父が作るの。",
+          "line_vi": "Ừ. Chủ nhật lúc nào bố mình cũng nấu."
+        },
+        {
+          "speaker": "Daichi",
+          "line_target": "何が得意なの？",
+          "line_vi": "Bố bạn nấu món gì giỏi nhất?"
+        },
+        {
+          "speaker": "Rina",
+          "line_target": "カレーだよ。母も私も大好き。",
+          "line_vi": "Cà ri đấy. Cả mẹ và mình đều rất thích."
+        },
+        {
+          "speaker": "Daichi",
+          "line_target": "いいな。いつか食べてみたいな。",
+          "line_vi": "Thích nhỉ. Mình muốn được ăn thử món đó một hôm."
+        }
+      ],
+      "focus": [
+        {
+          "word": "父",
+          "reading": "ちち",
+          "meaning": "bố mình"
+        },
+        {
+          "word": "お父さん",
+          "reading": "おとうさん",
+          "meaning": "bố của người đối diện"
+        },
+        {
+          "word": "母",
+          "reading": "はは",
+          "meaning": "mẹ mình"
+        },
+        {
+          "word": "日曜日",
+          "reading": "にちようび",
+          "meaning": "Chủ nhật"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja22-q1",
+          "question": "Nghe Rina. Bố cô ấy thường nấu ăn vào ngày nào?",
+          "options": [
+            "Thứ Sáu",
+            "Chủ nhật",
+            "Thứ Hai"
+          ],
+          "answer_index": 1,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "ja22-q2",
+          "question": "Món sở trường của bố Rina là gì?",
+          "options": [
+            "Cà ri",
+            "Sushi",
+            "Mì lạnh"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja22-q3",
+          "question": "Nói với người ngoài về bố mình, Rina dùng từ nào trong bài?",
+          "options": [
+            "先生",
+            "弟",
+            "父"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja22-q4",
+          "question": "Trong bài, “日曜日” có nghĩa là gì?",
+          "options": [
+            "bố mình",
+            "Chủ nhật",
+            "bố của người đối diện"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja22-q5",
+          "question": "Câu nào diễn đạt đúng ý “Thích nhỉ. Mình muốn được ăn thử món đó một hôm.”?",
+          "options": [
+            "いいな。いつか食べてみたいな。",
+            "この写真、見て。父が料理しているところ。",
+            "うん。日曜日はいつも父が作るの。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "23": {
+      "id": "ja23",
+      "day": 23,
+      "title": "Tìm trưởng nhóm trong ngày đầu đi làm",
+      "learning_goal": "Tự giới thiệu với đồng nghiệp và xác định người cần gặp.",
+      "scene_alt": "Một nhân viên mới hỏi đồng nghiệp, anh chỉ về phía cửa sổ văn phòng.",
+      "roles": [
+        "Suzuki",
+        "Okada"
+      ],
+      "turns": [
+        {
+          "speaker": "Suzuki",
+          "line_target": "今日からこちらで働く鈴木です。よろしくお願いします。",
+          "line_vi": "Tôi là Suzuki, từ hôm nay tôi làm việc ở đây. Mong anh giúp đỡ."
+        },
+        {
+          "speaker": "Okada",
+          "line_target": "岡田です。よろしくお願いします。",
+          "line_vi": "Tôi là Okada. Rất vui được làm việc cùng chị."
+        },
+        {
+          "speaker": "Suzuki",
+          "line_target": "チームリーダーにご挨拶したいのですが。",
+          "line_vi": "Tôi muốn đến chào trưởng nhóm ạ."
+        },
+        {
+          "speaker": "Okada",
+          "line_target": "私たちの上司の山本さんですね。窓のそばにいますよ。",
+          "line_vi": "Chị muốn gặp anh Yamamoto, cấp trên của chúng ta, đúng không? Anh ấy đang ở cạnh cửa sổ."
+        },
+        {
+          "speaker": "Suzuki",
+          "line_target": "あの白いシャツの方ですか。",
+          "line_vi": "Có phải người mặc áo sơ mi trắng kia không ạ?"
+        },
+        {
+          "speaker": "Okada",
+          "line_target": "はい。ご紹介しますね。",
+          "line_vi": "Đúng rồi. Để tôi giới thiệu chị nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "働く",
+          "reading": "はたらく",
+          "meaning": "làm việc"
+        },
+        {
+          "word": "上司",
+          "reading": "じょうし",
+          "meaning": "cấp trên"
+        },
+        {
+          "word": "窓",
+          "reading": "まど",
+          "meaning": "cửa sổ"
+        },
+        {
+          "word": "紹介",
+          "reading": "しょうかい",
+          "meaning": "sự giới thiệu"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja23-q1",
+          "question": "Nghe Okada. Trưởng nhóm đang ở đâu?",
+          "options": [
+            "Trong thang máy",
+            "Ngoài bãi xe",
+            "Gần cửa sổ"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja23-q2",
+          "question": "Okada đề nghị giúp Suzuki việc gì?",
+          "options": [
+            "In hợp đồng",
+            "Giới thiệu cô với trưởng nhóm",
+            "Tìm chìa khóa"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja23-q3",
+          "question": "Bạn mới bắt đầu làm việc ở đây hôm nay. Nói thế nào?",
+          "options": [
+            "今日からこちらで働きます。",
+            "昨日ここを出ました。",
+            "来週ここに泊まります。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja23-q4-v2",
+          "question": "Okada nói Yamamoto là 上司. Quan hệ giữa họ là gì?",
+          "options": [
+            "Yamamoto là cấp trên",
+            "Yamamoto là khách hàng",
+            "Yamamoto là nhân viên mới"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja23-q5",
+          "question": "Câu nào diễn đạt đúng ý “Tôi là Suzuki, từ hôm nay tôi làm việc ở đây. Mong anh giúp đỡ.”?",
+          "options": [
+            "岡田です。よろしくお願いします。",
+            "今日からこちらで働く鈴木です。よろしくお願いします。",
+            "リーダーは山本さんです。窓のそばにいますよ。"
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "ja23-v2"
+    },
+    "24": {
+      "id": "ja24",
+      "day": 24,
+      "title": "Tìm ví lúc thanh toán tiền giày",
+      "learning_goal": "Nói về ví, túi và cách thanh toán tại cửa hàng.",
+      "scene_alt": "Khách mua giày nâu tìm thấy ví trong túi vải ở quầy.",
+      "roles": [
+        "Khách",
+        "Thu ngân"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "この茶色の靴をお願いします。",
+          "line_vi": "Cho tôi mua đôi giày nâu này."
+        },
+        {
+          "speaker": "Thu ngân",
+          "line_target": "ありがとうございます。お支払いはどうしますか。",
+          "line_vi": "Xin cảm ơn. Chị muốn thanh toán thế nào ạ?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "現金で。あれ、財布がない。",
+          "line_vi": "Tôi trả tiền mặt. Ơ, không thấy ví đâu."
+        },
+        {
+          "speaker": "Thu ngân",
+          "line_target": "かばんの中をもう一度見てみますか。",
+          "line_vi": "Chị thử xem lại trong túi một lần nữa nhé?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "ありました！内側のポケットに入っていました。",
+          "line_vi": "Thấy rồi! Ví ở trong ngăn phía trong."
+        },
+        {
+          "speaker": "Thu ngân",
+          "line_target": "よかったですね。では、お預かりします。",
+          "line_vi": "May quá. Vậy tôi xin nhận tiền ạ."
+        }
+      ],
+      "focus": [
+        {
+          "word": "靴",
+          "reading": "くつ",
+          "meaning": "giày"
+        },
+        {
+          "word": "現金",
+          "reading": "げんきん",
+          "meaning": "tiền mặt"
+        },
+        {
+          "word": "財布",
+          "reading": "さいふ",
+          "meaning": "ví tiền"
+        },
+        {
+          "word": "内側",
+          "reading": "うちがわ",
+          "meaning": "phía trong"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja24-q1",
+          "question": "Nghe khách. Cuối cùng ví nằm ở đâu?",
+          "options": [
+            "Ngăn phía trong",
+            "Trong hộp giày",
+            "Trên quầy thu ngân"
+          ],
+          "answer_index": 0,
+          "listen_turn": 4
+        },
+        {
+          "item_id": "ja24-q2",
+          "question": "Khách chọn trả bằng cách nào?",
+          "options": [
+            "Thẻ tín dụng",
+            "Điện thoại",
+            "Tiền mặt"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja24-q3",
+          "question": "Bạn muốn mua đôi giày nâu. Chọn câu nào?",
+          "options": [
+            "この白いかばんをお願いします。",
+            "この茶色の靴をお願いします。",
+            "この赤い財布をお願いします。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja24-q4",
+          "question": "Trong bài, “現金” có nghĩa là gì?",
+          "options": [
+            "tiền mặt",
+            "ví tiền",
+            "phía trong"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja24-q5",
+          "question": "Câu nào diễn đạt đúng ý “Xin cảm ơn. Chị muốn thanh toán thế nào ạ?”?",
+          "options": [
+            "現金で。あれ、財布がない。",
+            "ありました！内側のポケットに入っていました。",
+            "ありがとうございます。お支払いはどうしますか。"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    "25": {
+      "id": "ja25",
+      "day": 25,
+      "title": "Xin bớt cơm khi gọi bữa trưa",
+      "learning_goal": "Yêu cầu khẩu phần nhỏ và chọn đồ uống ở quầy cơm.",
+      "scene_alt": "Khách gọi một bát cơm nhỏ và nước lạnh trong quán ăn.",
+      "roles": [
+        "Khách",
+        "Nhân viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "焼き魚の定食を一つお願いします。",
+          "line_vi": "Cho tôi một suất cơm cá nướng."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。ご飯の量は普通でいいですか。",
+          "line_vi": "Vâng. Chị lấy lượng cơm như bình thường ạ?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "少なめでお願いします。",
+          "line_vi": "Cho tôi ít cơm một chút nhé."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "分かりました。お飲み物はお茶にしますか。",
+          "line_vi": "Tôi hiểu rồi. Đồ uống chị chọn trà ạ?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "冷たい水をお願いします。",
+          "line_vi": "Cho tôi nước lạnh nhé."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "はい。お水を先にお持ちします。",
+          "line_vi": "Vâng. Tôi sẽ mang nước ra trước."
+        }
+      ],
+      "focus": [
+        {
+          "word": "焼き魚",
+          "reading": "やきざかな",
+          "meaning": "cá nướng"
+        },
+        {
+          "word": "定食",
+          "reading": "ていしょく",
+          "meaning": "suất ăn theo phần"
+        },
+        {
+          "word": "少なめ",
+          "reading": "すくなめ",
+          "meaning": "ít hơn bình thường"
+        },
+        {
+          "word": "冷たい水",
+          "reading": "つめたいみず",
+          "meaning": "nước lạnh"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja25-q1",
+          "question": "Nghe khách. Khách muốn lượng cơm như thế nào?",
+          "options": [
+            "Nhiều gấp đôi",
+            "Ít hơn bình thường",
+            "Không lấy cơm"
+          ],
+          "answer_index": 1,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "ja25-q2",
+          "question": "Nhân viên sẽ mang món gì ra trước?",
+          "options": [
+            "Nước uống",
+            "Cá nướng",
+            "Canh"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja25-q3",
+          "question": "Bạn muốn gọi một suất cơm cá nướng. Nói gì?",
+          "options": [
+            "魚の写真を一枚ください。",
+            "お茶を二つください。",
+            "焼き魚の定食を一つお願いします。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja25-q4",
+          "question": "Trong bài, “少なめ” có nghĩa là gì?",
+          "options": [
+            "nước lạnh",
+            "ít hơn bình thường",
+            "cá nướng"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja25-q5",
+          "question": "Câu nào diễn đạt đúng ý “Vâng. Tôi sẽ mang nước ra trước.”?",
+          "options": [
+            "はい。お水を先にお持ちします。",
+            "焼き魚の定食を一つお願いします。",
+            "少なめでお願いします。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "26": {
+      "id": "ja26",
+      "day": 26,
+      "title": "Mua vé một chiều tới Kyoto",
+      "learning_goal": "Phân biệt vé một chiều và khứ hồi khi mua vé tàu.",
+      "scene_alt": "Hành khách kéo vali mua vé tại một quầy ga tàu Nhật Bản.",
+      "roles": [
+        "Khách",
+        "Nhân viên"
+      ],
+      "turns": [
+        {
+          "speaker": "Khách",
+          "line_target": "京都までの切符を一枚ください。",
+          "line_vi": "Cho tôi một vé đi Kyoto ạ."
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "片道ですか、往復ですか。",
+          "line_vi": "Chị mua vé một chiều hay khứ hồi ạ?"
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "片道でお願いします。次の電車は何時ですか。",
+          "line_vi": "Một chiều ạ. Chuyến tàu tiếp theo lúc mấy giờ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "十一時十分発です。",
+          "line_vi": "Tàu khởi hành lúc mười một giờ mười phút."
+        },
+        {
+          "speaker": "Khách",
+          "line_target": "どのホームから出ますか。",
+          "line_vi": "Tàu xuất phát từ sân ga nào ạ?"
+        },
+        {
+          "speaker": "Nhân viên",
+          "line_target": "三番ホームです。こちらが切符です。",
+          "line_vi": "Sân ga số ba. Đây là vé của chị."
+        }
+      ],
+      "focus": [
+        {
+          "word": "切符",
+          "reading": "きっぷ",
+          "meaning": "vé"
+        },
+        {
+          "word": "片道",
+          "reading": "かたみち",
+          "meaning": "một chiều"
+        },
+        {
+          "word": "往復",
+          "reading": "おうふく",
+          "meaning": "khứ hồi"
+        },
+        {
+          "word": "電車",
+          "reading": "でんしゃ",
+          "meaning": "tàu điện"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja26-q1",
+          "question": "Nghe nhân viên. Chuyến tàu kế tiếp khởi hành lúc nào?",
+          "options": [
+            "10 giờ 11",
+            "11 giờ 30",
+            "11 giờ 10"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja26-q2",
+          "question": "Khách cần đến sân ga số mấy?",
+          "options": [
+            "Số 1",
+            "Số 3",
+            "Số 11"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja26-q3",
+          "question": "Bạn chỉ đi một lượt. Trả lời nhân viên thế nào?",
+          "options": [
+            "片道でお願いします。",
+            "往復でお願いします。",
+            "二人でお願いします。"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja26-q4",
+          "question": "Trong bài, “電車” có nghĩa là gì?",
+          "options": [
+            "vé",
+            "một chiều",
+            "tàu điện"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja26-q5",
+          "question": "Câu nào diễn đạt đúng ý “Cho tôi một vé đi Kyoto ạ.”?",
+          "options": [
+            "片道ですか、往復ですか。",
+            "京都までの切符を一枚ください。",
+            "十一時十分発です。"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    "27": {
+      "id": "ja27",
+      "day": 27,
+      "title": "Báo đau họng ở quầy khám",
+      "learning_goal": "Mô tả triệu chứng và hỏi cách làm thủ tục khám.",
+      "scene_alt": "Khách bị đau họng nhận bảng điền thông tin tại quầy chờ của phòng khám.",
+      "roles": [
+        "Người khám",
+        "Lễ tân"
+      ],
+      "turns": [
+        {
+          "speaker": "Người khám",
+          "line_target": "すみません。のどが痛くて、診ていただきたいのですが。",
+          "line_vi": "Xin hỏi, tôi đau họng và muốn được khám ạ."
+        },
+        {
+          "speaker": "Lễ tân",
+          "line_target": "いつから痛みますか。",
+          "line_vi": "Chị đau từ khi nào ạ?"
+        },
+        {
+          "speaker": "Người khám",
+          "line_target": "今朝からです。熱も少しあります。予約はしていません。",
+          "line_vi": "Từ sáng nay ạ. Tôi còn hơi sốt nữa. Tôi chưa đặt lịch."
+        },
+        {
+          "speaker": "Lễ tân",
+          "line_target": "大丈夫です。この用紙にお名前を書いてください。",
+          "line_vi": "Được ạ. Chị ghi tên vào tờ này nhé."
+        },
+        {
+          "speaker": "Người khám",
+          "line_target": "書きました。ここで待てばいいですか。",
+          "line_vi": "Tôi ghi xong rồi. Tôi chờ ở đây được không ạ?"
+        },
+        {
+          "speaker": "Lễ tân",
+          "line_target": "はい。順番が来たらお呼びします。",
+          "line_vi": "Vâng. Đến lượt chúng tôi sẽ gọi chị."
+        }
+      ],
+      "focus": [
+        {
+          "word": "のど",
+          "reading": "のど",
+          "meaning": "cổ họng"
+        },
+        {
+          "word": "痛い",
+          "reading": "いたい",
+          "meaning": "đau"
+        },
+        {
+          "word": "今朝",
+          "reading": "けさ",
+          "meaning": "sáng nay"
+        },
+        {
+          "word": "熱",
+          "reading": "ねつ",
+          "meaning": "cơn sốt"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja27-q1",
+          "question": "Nghe người khám. Cơn đau bắt đầu khi nào?",
+          "options": [
+            "Sáng nay",
+            "Tối hôm qua",
+            "Tuần trước"
+          ],
+          "answer_index": 0,
+          "listen_turn": 2
+        },
+        {
+          "item_id": "ja27-q2",
+          "question": "Lễ tân yêu cầu người khám ghi gì?",
+          "options": [
+            "Tên thuốc",
+            "Địa chỉ công ty",
+            "Tên của mình"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja27-q3",
+          "question": "Bạn muốn cho biết mình bị đau họng. Nói gì?",
+          "options": [
+            "足が重いです。",
+            "のどが痛いです。",
+            "目がかゆいです。"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja27-q4-v2",
+          "question": "Ngoài đau họng, người khám còn báo triệu chứng nào?",
+          "options": [
+            "Đau đầu",
+            "Hơi sốt",
+            "Đau bụng"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja27-q5",
+          "question": "Câu nào diễn đạt đúng ý “Vâng. Đến lượt chúng tôi sẽ gọi chị.”?",
+          "options": [
+            "すみません。のどが痛くて、診ていただきたいのですが。",
+            "今朝からです。予約はしていません。",
+            "はい。順番が来たらお呼びします。"
+          ],
+          "answer_index": 2
+        }
+      ],
+      "quiz_revision": "ja27-v2"
+    },
+    "28": {
+      "id": "ja28",
+      "day": 28,
+      "title": "Đổi kế hoạch dã ngoại theo dự báo",
+      "learning_goal": "Dùng các từ chỉ nắng, mưa và dự báo để đổi giờ hẹn.",
+      "scene_alt": "Hai người xem thời tiết trên điện thoại bên giỏ đồ dã ngoại.",
+      "roles": [
+        "Mina",
+        "Taku"
+      ],
+      "turns": [
+        {
+          "speaker": "Mina",
+          "line_target": "今日は晴れてるね。午後、公園に行かない？",
+          "line_vi": "Hôm nay trời nắng nhỉ. Chiều mình đi công viên nhé?"
+        },
+        {
+          "speaker": "Taku",
+          "line_target": "天気予報を見て。午後は雨らしいよ。",
+          "line_vi": "Xem dự báo này. Hình như buổi chiều sẽ mưa đấy."
+        },
+        {
+          "speaker": "Mina",
+          "line_target": "そうなの？じゃあ、午前中に行こうか。",
+          "line_vi": "Vậy à? Thế mình đi trong buổi sáng nhé?"
+        },
+        {
+          "speaker": "Taku",
+          "line_target": "いいね。十時ならまだ晴れだよ。",
+          "line_vi": "Được đấy. Mười giờ trời vẫn còn nắng."
+        },
+        {
+          "speaker": "Mina",
+          "line_target": "お弁当は家で食べよう。",
+          "line_vi": "Mình ăn cơm hộp ở nhà nhé."
+        },
+        {
+          "speaker": "Taku",
+          "line_target": "うん。雨が降る前に帰ろう。",
+          "line_vi": "Ừ. Mình về trước khi trời mưa nhé."
+        }
+      ],
+      "focus": [
+        {
+          "word": "晴れ",
+          "reading": "はれ",
+          "meaning": "trời nắng"
+        },
+        {
+          "word": "天気予報",
+          "reading": "てんきよほう",
+          "meaning": "dự báo thời tiết"
+        },
+        {
+          "word": "午前中",
+          "reading": "ごぜんちゅう",
+          "meaning": "trong buổi sáng"
+        },
+        {
+          "word": "午後",
+          "reading": "ごご",
+          "meaning": "buổi chiều"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja28-q1",
+          "question": "Nghe Taku. Dự báo buổi chiều thế nào?",
+          "options": [
+            "Có tuyết",
+            "Có mưa",
+            "Trời nắng cả buổi"
+          ],
+          "answer_index": 1,
+          "listen_turn": 1
+        },
+        {
+          "item_id": "ja28-q2",
+          "question": "Hai người quyết định ăn cơm hộp ở đâu?",
+          "options": [
+            "Ở nhà",
+            "Ở công viên",
+            "Ở nhà ga"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja28-q3",
+          "question": "Bạn muốn đề nghị đi buổi sáng. Chọn câu nào?",
+          "options": [
+            "夜まで待とうか。",
+            "午後から働こうか。",
+            "午前中に行こうか。"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja28-q4",
+          "question": "Trong bài, “天気予報” có nghĩa là gì?",
+          "options": [
+            "trong buổi sáng",
+            "dự báo thời tiết",
+            "buổi chiều"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja28-q5",
+          "question": "Câu nào diễn đạt đúng ý “Mình ăn cơm hộp ở nhà nhé.”?",
+          "options": [
+            "お弁当は家で食べよう。",
+            "うん。雨が降る前に帰ろう。",
+            "天気予報を見て。午後は雨らしいよ。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    "29": {
+      "id": "ja29",
+      "day": 29,
+      "title": "Học viết chữ 山 cùng bạn",
+      "learning_goal": "Hỏi cách đọc chữ và xác nhận thứ tự nét khi học cùng bạn.",
+      "scene_alt": "Hai học sinh xem chữ chỉ ngọn núi trong vở tập viết.",
+      "roles": [
+        "Yuki",
+        "Ren"
+      ],
+      "turns": [
+        {
+          "speaker": "Yuki",
+          "line_target": "この漢字、どう読むの？",
+          "line_vi": "Chữ Hán này đọc thế nào?"
+        },
+        {
+          "speaker": "Ren",
+          "line_target": "「やま」だよ。山の形に似ているでしょう。",
+          "line_vi": "Đọc là yama. Trông giống hình ngọn núi nhỉ."
+        },
+        {
+          "speaker": "Yuki",
+          "line_target": "本当だ。最初はどこから書くの？",
+          "line_vi": "Đúng thật. Đầu tiên viết từ đâu vậy?"
+        },
+        {
+          "speaker": "Ren",
+          "line_target": "真ん中の縦の線から書くよ。",
+          "line_vi": "Bắt đầu từ nét dọc ở giữa."
+        },
+        {
+          "speaker": "Yuki",
+          "line_target": "鉛筆でこう書くのかな。もう一回書いてみるね。",
+          "line_vi": "Mình dùng bút chì viết thế này nhỉ? Để mình thử viết lại lần nữa."
+        },
+        {
+          "speaker": "Ren",
+          "line_target": "うん、今のは上手に書けたね。",
+          "line_vi": "Ừ, lần này bạn viết đẹp rồi đấy."
+        }
+      ],
+      "focus": [
+        {
+          "word": "漢字",
+          "reading": "かんじ",
+          "meaning": "chữ Hán"
+        },
+        {
+          "word": "山",
+          "reading": "やま",
+          "meaning": "ngọn núi"
+        },
+        {
+          "word": "真ん中",
+          "reading": "まんなか",
+          "meaning": "chính giữa"
+        },
+        {
+          "word": "鉛筆",
+          "reading": "えんぴつ",
+          "meaning": "bút chì"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja29-q1",
+          "question": "Nghe Ren. Nét đầu tiên nằm ở đâu?",
+          "options": [
+            "Ngoài cùng bên phải",
+            "Dưới cùng",
+            "Chính giữa"
+          ],
+          "answer_index": 2,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja29-q2",
+          "question": "Chữ bạn Yuki đang viết được đọc là gì?",
+          "options": [
+            "かわ",
+            "やま",
+            "そら"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja29-q3",
+          "question": "Bạn muốn hỏi cách đọc chữ này. Nói gì?",
+          "options": [
+            "この漢字、どう読むの？",
+            "この山、どこにあるの？",
+            "この紙、いくらなの？"
+          ],
+          "answer_index": 0
+        },
+        {
+          "item_id": "ja29-q4-v2",
+          "question": "Yuki dùng vật gì để thử viết lại chữ 山?",
+          "options": [
+            "辞書",
+            "教科書",
+            "鉛筆"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja29-q5",
+          "question": "Câu nào diễn đạt đúng ý “Chữ Hán này đọc thế nào?”?",
+          "options": [
+            "「やま」だよ。山の形に似ているでしょう。",
+            "この漢字、どう読むの？",
+            "真ん中の縦の線から書くよ。"
+          ],
+          "answer_index": 1
+        }
+      ],
+      "quiz_revision": "ja29-v2"
+    },
+    "30": {
+      "id": "ja30",
+      "day": 30,
+      "title": "Gửi ảnh cho bạn qua điện thoại",
+      "learning_goal": "Hỏi cách gửi ảnh và xác nhận rằng người kia đã nhận được.",
+      "scene_alt": "Hai người bạn nhìn vào điện thoại để gửi ảnh con mèo qua thư điện tử.",
+      "roles": [
+        "ミカ",
+        "タロウ"
+      ],
+      "turns": [
+        {
+          "speaker": "ミカ",
+          "line_target": "この写真、メールで送れる？",
+          "line_vi": "Ảnh này gửi qua email được không?"
+        },
+        {
+          "speaker": "タロウ",
+          "line_target": "うん。スマホでメールを開いて。",
+          "line_vi": "Được. Mở email trên điện thoại đi."
+        },
+        {
+          "speaker": "ミカ",
+          "line_target": "開いたよ。次は？",
+          "line_vi": "Mình mở rồi. Tiếp theo làm gì?"
+        },
+        {
+          "speaker": "タロウ",
+          "line_target": "写真を選んで、送信ボタンを押して。",
+          "line_vi": "Chọn ảnh rồi bấm nút gửi."
+        },
+        {
+          "speaker": "ミカ",
+          "line_target": "送ったよ。届いた？",
+          "line_vi": "Mình gửi rồi. Bạn nhận được chưa?"
+        },
+        {
+          "speaker": "タロウ",
+          "line_target": "うん、届いたよ。かわいい猫だね。",
+          "line_vi": "Ừ, mình nhận được rồi. Con mèo dễ thương nhỉ."
+        }
+      ],
+      "focus": [
+        {
+          "word": "写真",
+          "reading": "しゃしん",
+          "meaning": "ảnh"
+        },
+        {
+          "word": "メール",
+          "reading": "mēru",
+          "meaning": "thư điện tử"
+        },
+        {
+          "word": "送る",
+          "reading": "おくる",
+          "meaning": "gửi"
+        },
+        {
+          "word": "届く",
+          "reading": "とどく",
+          "meaning": "đến nơi, được chuyển tới"
+        }
+      ],
+      "quiz": [
+        {
+          "item_id": "ja30-q1",
+          "question": "Nghe Taro. Sau khi chọn ảnh, Mika làm gì?",
+          "options": [
+            "Bấm nút gửi",
+            "Tắt điện thoại",
+            "Gọi lại"
+          ],
+          "answer_index": 0,
+          "listen_turn": 3
+        },
+        {
+          "item_id": "ja30-q2",
+          "question": "Mika gửi ảnh bằng cách nào?",
+          "options": [
+            "Thư giấy",
+            "Email",
+            "Cuộc gọi"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja30-q3",
+          "question": "Mika hỏi đã nhận được chưa bằng câu nào?",
+          "options": [
+            "次は？",
+            "開いた？",
+            "届いた？"
+          ],
+          "answer_index": 2
+        },
+        {
+          "item_id": "ja30-q4",
+          "question": "Trong ảnh có con gì?",
+          "options": [
+            "Chó",
+            "Mèo",
+            "Thỏ"
+          ],
+          "answer_index": 1
+        },
+        {
+          "item_id": "ja30-q5",
+          "question": "Bạn đã nhận được thư. Bạn nói gì?",
+          "options": [
+            "届いたよ。",
+            "送れる？",
+            "選んで。"
+          ],
+          "answer_index": 0
+        }
+      ]
+    }
+  }
+}

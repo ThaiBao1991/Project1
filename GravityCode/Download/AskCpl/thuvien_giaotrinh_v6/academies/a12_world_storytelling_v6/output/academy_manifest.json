@@ -1,0 +1,622 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a12_world_storytelling_v6",
+  "academy_title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
+  "archetype": "research_humanities_lang",
+  "legacy_sources": [
+    "Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Giáo trình V6 biên soạn mới 14 quyển)"
+  ],
+  "rationale": "Xây dựng Học Viện V6 Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây gồm 14 quyển chuyên đề (860 ngày học nguyên tử), áp dụng Khung Giải Phẫu Đa Tầng 5 lớp (Cốt truyện sống động & câu thoại bất hủ – Ý nghĩa triết lý/tâm lý – Góc phản biện hiện đại – Đối chiếu Đông–Tây – Ứng dụng giao tiếp uyên bác, dí dỏm, hùng biện & thiết kế Game/Phim): từ Xuân Thu–Chiến Quốc & Sử Ký (*Kê minh cẩu đạo*, *Nhị đào sát tam sĩ*, *Khuất Nguyên & Ngư Phủ*), Hiền triết Bách gia (không trùng `a07`), *Nhị Thập Tứ Hiếu* kèm phản biện nhân văn & *Thế Thuyết Tân Ngữ*, Hán–Đường–Tống–Minh–Tam Quốc, Sử Việt & Danh nhân Việt Nam, Triết gia Phương Tây (*Ba cái sàng Socrates*, *Descartes*), Điển tích Hy–La, Khoảnh khắc Eureka nhà bác học, Thần thoại Toàn cầu, Cổ tích–Dân gian, Tiếu lâm–Châm biếm trí tuệ, Ngụ ngôn–Truyền thuyết–Điển tích Kinh Thánh, Văn nghệ sĩ–Kinh thương–Nghịch lý tư duy đến Đại Đồ Án Dẫn Chuyện 30 giây.",
+  "latest_trends": [
+    "Giải phẫu tự sự 5 tầng (Five-Layer Story Anatomy): kết hợp văn bản học, tâm lý học nhận thức, phản biện hiện đại & đối chiếu liên văn hóa Đông–Tây",
+    "Đóng khung học thuật Văn hóa – Lịch sử – Văn học dân gian cho các mô-típ cổ điển nhạy cảm, bảo đảm an toàn giáo dục và chiều sâu nhân văn",
+    "Ứng dụng điển tích thực chiến: dẫn chuyện 30 giây theo nguyên tắc hợp tác Grice, Ethos–Pathos–Logos, hài hước tự trào & thiết kế Worldbuilding Game/Phim"
+  ],
+  "hardware_or_legal_notes": [
+    "Toàn bộ bài học được đóng khung học thuật Văn hóa – Lịch sử – Văn học so sánh – Triết học nhân văn; phân tích bi kịch hay xung đột cổ đại như tư liệu lịch sử và bài học ứng xử, tuyệt đối không cổ súy tự hại, bạo lực hay cực đoan.",
+    "Văn phong thanh lịch, châm biếm trí tuệ, tránh thô tục và kiểm chứng dị bản/ngữ cảnh nguồn trước khi vận dụng vào giao tiếp thực tế."
+  ],
+  "total_courses": 14,
+  "total_days": 860,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "world_storytelling_complete_860d",
+    "title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
+    "total_days": 860,
+    "chapters": 35,
+    "modules": 14,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 106,
+        "2": 436,
+        "3": 288,
+        "4": 30,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 126,
+        "worked_example": 167,
+        "lab_practice": 264,
+        "pitfalls_debug": 118,
+        "review": 60,
+        "capstone": 125
+      },
+      "beginner_l1_l2_pct": 63.0,
+      "hands_on_pct": 63.8
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "world_storytelling_complete_860d.v6.json",
+    "markdown_md": "world_storytelling_complete_860d.md",
+    "toc_md": "world_storytelling_complete_860d.toc.md",
+    "audit_md": "world_storytelling_complete_860d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "ws01_chunqiu_zhanguo_shiji",
+      "title": "Quyển 1: Điển Tích Xuân Thu – Chiến Quốc & Sử Ký Tư Mã Thiên Trong Giao Tiếp & Kể Chuyện",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 65,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 6,
+          "2": 33,
+          "3": 23,
+          "4": 3,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 11,
+          "lab_practice": 21,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 60.0,
+        "hands_on_pct": 64.6
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws01_chunqiu_zhanguo_shiji.v6.json",
+      "markdown_md": "ws01_chunqiu_zhanguo_shiji.md",
+      "toc_md": "ws01_chunqiu_zhanguo_shiji.toc.md",
+      "audit_md": "ws01_chunqiu_zhanguo_shiji.audit.md"
+    },
+    {
+      "course_id": "ws02_eastern_sages_parables",
+      "title": "Quyển 2: Đối Thoại Hiền Triết & Ngụ Ngôn Bách Gia Chư Tử Trong Phản Biện & Giao Tiếp",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 60,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 17,
+          "2": 30,
+          "3": 11,
+          "4": 2,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 20,
+          "pitfalls_debug": 8,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 78.3,
+        "hands_on_pct": 65.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws02_eastern_sages_parables.v6.json",
+      "markdown_md": "ws02_eastern_sages_parables.md",
+      "toc_md": "ws02_eastern_sages_parables.toc.md",
+      "audit_md": "ws02_eastern_sages_parables.audit.md"
+    },
+    {
+      "course_id": "ws03_filial_piety_shishuo",
+      "title": "Quyển 3: Nhị Thập Tứ Hiếu (Kèm Phản Biện Hiện Đại) & Thế Thuyết Tân Ngữ (Phong Thái Ngụy Tấn)",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 60,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 12,
+          "2": 32,
+          "3": 14,
+          "4": 2,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 10,
+          "lab_practice": 20,
+          "pitfalls_debug": 8,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 73.3,
+        "hands_on_pct": 63.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws03_filial_piety_shishuo.v6.json",
+      "markdown_md": "ws03_filial_piety_shishuo.md",
+      "toc_md": "ws03_filial_piety_shishuo.toc.md",
+      "audit_md": "ws03_filial_piety_shishuo.audit.md"
+    },
+    {
+      "course_id": "ws04_han_tang_song_three_kingdoms",
+      "title": "Quyển 4: Điển Tích Hán – Đường – Tống – Minh – Tam Quốc & Mưu Kế Trị Quốc, Kinh Thương",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 65,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 11,
+          "2": 31,
+          "3": 22,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 11,
+          "lab_practice": 22,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 64.6,
+        "hands_on_pct": 66.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws04_han_tang_song_three_kingdoms.v6.json",
+      "markdown_md": "ws04_han_tang_song_three_kingdoms.md",
+      "toc_md": "ws04_han_tang_song_three_kingdoms.toc.md",
+      "audit_md": "ws04_han_tang_song_three_kingdoms.audit.md"
+    },
+    {
+      "course_id": "ws05_vietnam_history_luminaries",
+      "title": "Quyển 5: Giai Thoại Sử Việt & Danh Nhân Văn Hóa – Trí Thức Việt Nam",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 65,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 9,
+          "2": 40,
+          "3": 15,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 22,
+          "pitfalls_debug": 11,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 75.4,
+        "hands_on_pct": 67.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws05_vietnam_history_luminaries.v6.json",
+      "markdown_md": "ws05_vietnam_history_luminaries.md",
+      "toc_md": "ws05_vietnam_history_luminaries.toc.md",
+      "audit_md": "ws05_vietnam_history_luminaries.audit.md"
+    },
+    {
+      "course_id": "ws06_western_philosophers_maxims",
+      "title": "Quyển 6: Giai Thoại & Mệnh Đề Triết Gia Phương Tây — Từ Socrates, Descartes Đến Karl Popper",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 65,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 11,
+          "2": 33,
+          "3": 19,
+          "4": 2,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 22,
+          "pitfalls_debug": 11,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 67.7,
+        "hands_on_pct": 67.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws06_western_philosophers_maxims.v6.json",
+      "markdown_md": "ws06_western_philosophers_maxims.md",
+      "toc_md": "ws06_western_philosophers_maxims.toc.md",
+      "audit_md": "ws06_western_philosophers_maxims.audit.md"
+    },
+    {
+      "course_id": "ws07_greco_roman_allusions",
+      "title": "Quyển 7: Điển Tích Hy Lạp – La Mã & Ẩn Dụ Quốc Tế Trong Giao Tiếp, Báo Chí & Văn Hóa",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [],
+      "total_days": 55,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 14,
+          "2": 27,
+          "3": 13,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 11,
+          "worked_example": 11,
+          "lab_practice": 17,
+          "pitfalls_debug": 6,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 74.5,
+        "hands_on_pct": 61.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws07_greco_roman_allusions.v6.json",
+      "markdown_md": "ws07_greco_roman_allusions.md",
+      "toc_md": "ws07_greco_roman_allusions.toc.md",
+      "audit_md": "ws07_greco_roman_allusions.audit.md"
+    },
+    {
+      "course_id": "ws08_eureka_scientists",
+      "title": "Khóa 8: Khoảnh Khắc 'Eureka!' & Giai Thoại Nhà Bác Học Đông – Tây",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws07_greco_roman_allusions"
+      ],
+      "total_days": 60,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 32,
+          "3": 26,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 14,
+          "lab_practice": 18,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 6
+        },
+        "beginner_l1_l2_pct": 56.7,
+        "hands_on_pct": 68.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws08_eureka_scientists.v6.json",
+      "markdown_md": "ws08_eureka_scientists.md",
+      "toc_md": "ws08_eureka_scientists.toc.md",
+      "audit_md": "ws08_eureka_scientists.audit.md"
+    },
+    {
+      "course_id": "ws09_global_mythology",
+      "title": "Khóa 9: Thần Thoại Toàn Cầu — Sáng Thế, Chư Thần & Anh Hùng Khai Mở Văn Hóa",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws08_eureka_scientists"
+      ],
+      "total_days": 65,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 4,
+          "2": 34,
+          "3": 25,
+          "4": 2,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 14,
+          "lab_practice": 21,
+          "pitfalls_debug": 8,
+          "review": 4,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 58.5,
+        "hands_on_pct": 66.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws09_global_mythology.v6.json",
+      "markdown_md": "ws09_global_mythology.md",
+      "toc_md": "ws09_global_mythology.toc.md",
+      "audit_md": "ws09_global_mythology.audit.md"
+    },
+    {
+      "course_id": "ws10_world_fairytales_folklore",
+      "title": "Khóa 10: Truyện Cổ Tích & Dân Gian Thế Giới — Bản Gốc, Hình Thái Học Propp & Văn Hóa So Sánh",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws09_global_mythology"
+      ],
+      "total_days": 60,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 5,
+          "2": 36,
+          "3": 17,
+          "4": 2,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 13,
+          "lab_practice": 18,
+          "pitfalls_debug": 8,
+          "review": 4,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 68.3,
+        "hands_on_pct": 65.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws10_world_fairytales_folklore.v6.json",
+      "markdown_md": "ws10_world_fairytales_folklore.md",
+      "toc_md": "ws10_world_fairytales_folklore.toc.md",
+      "audit_md": "ws10_world_fairytales_folklore.audit.md"
+    },
+    {
+      "course_id": "ws11_intellectual_wit_satire",
+      "title": "Khóa 11: Truyện Hài, Tiếu Lâm Trí Tuệ & Châm Biếm Thanh Lịch Đông – Tây",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws10_world_fairytales_folklore"
+      ],
+      "total_days": 55,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 5,
+          "2": 31,
+          "3": 18,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 14,
+          "lab_practice": 17,
+          "pitfalls_debug": 8,
+          "review": 3,
+          "capstone": 6
+        },
+        "beginner_l1_l2_pct": 65.5,
+        "hands_on_pct": 70.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws11_intellectual_wit_satire.v6.json",
+      "markdown_md": "ws11_intellectual_wit_satire.md",
+      "toc_md": "ws11_intellectual_wit_satire.toc.md",
+      "audit_md": "ws11_intellectual_wit_satire.audit.md"
+    },
+    {
+      "course_id": "ws12_fables_legends_cultural_biblical",
+      "title": "Khóa 12: Ngụ Ngôn Thế Giới, Truyền Thuyết Dân Gian & Điển Tích Văn Hóa – Kinh Thánh",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws11_intellectual_wit_satire"
+      ],
+      "total_days": 60,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 5,
+          "2": 31,
+          "3": 21,
+          "4": 3,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 10,
+          "lab_practice": 14,
+          "pitfalls_debug": 9,
+          "review": 3,
+          "capstone": 18
+        },
+        "beginner_l1_l2_pct": 60.0,
+        "hands_on_pct": 55.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws12_fables_legends_cultural_biblical.v6.json",
+      "markdown_md": "ws12_fables_legends_cultural_biblical.md",
+      "toc_md": "ws12_fables_legends_cultural_biblical.toc.md",
+      "audit_md": "ws12_fables_legends_cultural_biblical.audit.md"
+    },
+    {
+      "course_id": "ws13_artists_merchants_paradoxes",
+      "title": "Khóa 13: Giai Thoại Văn Nghệ Sĩ, Danh Nhân Kinh Thương & Nghịch Lý Tư Duy Đông – Tây",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws12_fables_legends_cultural_biblical"
+      ],
+      "total_days": 60,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 23,
+          "3": 31,
+          "4": 4,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 4,
+          "worked_example": 13,
+          "lab_practice": 12,
+          "pitfalls_debug": 6,
+          "review": 3,
+          "capstone": 22
+        },
+        "beginner_l1_l2_pct": 41.7,
+        "hands_on_pct": 51.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws13_artists_merchants_paradoxes.v6.json",
+      "markdown_md": "ws13_artists_merchants_paradoxes.md",
+      "toc_md": "ws13_artists_merchants_paradoxes.toc.md",
+      "audit_md": "ws13_artists_merchants_paradoxes.audit.md"
+    },
+    {
+      "course_id": "ws14_eloquent_storytelling_capstone",
+      "title": "Khóa 14: Nghệ Thuật Dẫn Chuyện Giao Tiếp Uyên Bác, Hùng Biện, Game/Phim & Đại Đồ Án Tổng Hợp Toàn Học Viện",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "ws13_artists_merchants_paradoxes"
+      ],
+      "total_days": 65,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 23,
+          "3": 33,
+          "4": 6,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 2,
+          "worked_example": 13,
+          "lab_practice": 20,
+          "pitfalls_debug": 6,
+          "review": 4,
+          "capstone": 20
+        },
+        "beginner_l1_l2_pct": 40.0,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "ws14_eloquent_storytelling_capstone.v6.json",
+      "markdown_md": "ws14_eloquent_storytelling_capstone.md",
+      "toc_md": "ws14_eloquent_storytelling_capstone.toc.md",
+      "audit_md": "ws14_eloquent_storytelling_capstone.audit.md"
+    }
+  ]
+}

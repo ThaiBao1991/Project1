@@ -1,0 +1,2051 @@
+{
+  "schema_version": 6,
+  "course": {
+    "course_id": "cul5_western_artisan_patisserie",
+    "title": "Khóa 5: Ẩm Thực Âu – Địa Trung Hải, Sous-Vide, Bánh Mì Men Tự Nhiên Sourdough, Patisserie Pháp & Pha Chế Đặc Sản",
+    "domain": "Classic French Mother Sauces, Steak & Sous-Vide, Authentic Italian Pasta & Neapolitan Pizza, Artisan Sourdough, Laminated Viennoiserie & Patisserie",
+    "archetype": "engineering_diy",
+    "category": "specialized",
+    "prerequisites_courses": [
+      "cul1_food_science_knife_heat"
+    ],
+    "minutes_per_day": 60,
+    "summary": "Chinh phục chuẩn mực tinh tế của bếp Âu – Địa Trung Hải và nghệ thuật bánh ngọt Pháp: từ 5 sốt mẹ kinh điển, bò bít-tết Reverse Sear & nấu chậm Sous-Vide, mì tươi nhũ hóa chuẩn Ý & đế Pizza ủ lạnh 48 giờ, đến nuôi men Sourdough, cán bơ 27 lớp Croissant, bánh Choux/Mousse/Tempering Chocolate và pha chế cà phê đặc sản.",
+    "learning_outcomes": [
+      "Thực hiện thành thạo 5 Mother Sauces Pháp, sốt bơ nhũ tương và kiểm soát chính xác độ chín tâm thịt bò, vịt, cá hồi.",
+      "Tự cán mì trứng tươi, nhũ hóa sốt Pasta chuẩn La Mã không tách dầu, nấu Risotto gợn sóng và nướng Pizza ủ lạnh.",
+      "Làm chủ Baker's Percentage, bánh mì vỏ giòn Việt Nam, bánh mì men tự nhiên Sourdough và bánh ngàn lớp Croissant.",
+      "Chế biến chuẩn xác cốt bánh Meringue, Choux au Craquelin, Tiramisu tiệt trùng, thuần hóa Sô-cô-la và chiết xuất cà phê đặc sản."
+    ],
+    "hardware_notes": [
+      "Thực hành ngay trong gian bếp gia đình với lò nướng phổ thông có nhiệt kế lò rời và cân điện tử chính xác đến từng gram."
+    ],
+    "prerequisites": [],
+    "total_days": 29
+  },
+  "domain_profile": {
+    "title": "Khóa 5: Ẩm Thực Âu – Địa Trung Hải, Sous-Vide, Bánh Mì Men Tự Nhiên Sourdough, Patisserie Pháp & Pha Chế Đặc Sản",
+    "domain": "Classic French Mother Sauces, Steak & Sous-Vide, Authentic Italian Pasta & Neapolitan Pizza, Artisan Sourdough, Laminated Viennoiserie & Patisserie",
+    "archetype": "engineering_diy",
+    "total_days": 29,
+    "persona": "Chuyên gia Sư phạm & Thực chiến — Khóa 5: Ẩm Thực Âu – Địa Trung Hải, Sous-Vide, Bánh Mì Men Tự Nhiên Sourdough, Patisserie Pháp & Pha Chế Đặc Sản"
+  },
+  "coverage": [
+    {
+      "area": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+      "required": true
+    },
+    {
+      "area": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+      "required": true
+    },
+    {
+      "area": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+      "required": true
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+      "chapter_num": 1,
+      "title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+      "goal": "Làm chủ hệ thống sốt mẹ kinh điển của Escoffier, kiểm soát chính xác từng độ C tâm thịt bò/cừu/vịt/cá hồi và kỹ thuật lấy cặn đáy chảo tạo sốt.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "cul5_u01_mirepoix_stocks_five_mother_sauces",
+          "title": "Bộ ba hương vị `Mirepoix`, `Roux` 3 cấp độ màu & Hệ thống `5 Mother Sauces` + Sốt dẫn xuất Pháp",
+          "goal": "Nắm vững kiến trúc làm đặc và nhũ tương của ẩm thực Pháp làm gốc cho hàng trăm loại sốt Âu hiện đại.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ không khuấy đục.",
+            "Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt tinh bột hồ hóa mượt như nhung.",
+            "Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun tạo độ sánh bọc lưng thìa (Nappe).",
+            "Kiểm soát nhiệt độ bát cách thủy không vượt 65°C để lòng đỏ trứng không chín vón mà ôm chặt từng giọt bơ gạn trong (Clarified Butter).",
+            "Tắt lửa hoặc hạ lửa cực thấp rồi lắc chảo liên tục với từng viên bơ lạnh cắt khối để nhũ hóa dịch chua rượu vang trắng không tách váng dầu."
+          ],
+          "days": [
+            {
+              "day": 1,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u01_mirepoix_stocks_five_mother_sauces",
+              "unit_title": "Bộ ba hương vị `Mirepoix`, `Roux` 3 cấp độ màu & Hệ thống `5 Mother Sauces` + Sốt dẫn xuất Pháp",
+              "topic_id": "cul5_mirepoix_fond_blanc_brun",
+              "title": "Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương",
+              "topic": "Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ không khuấy đục.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 2: Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay` (Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt tinh bột hồ hóa mượt )",
+              "core_concepts": [
+                "mirepoix_2_1_1_ratio",
+                "fond_brun_roasted_stock",
+                "bouquet_garni_herbs"
+              ],
+              "concrete_example": "Chiết xuất 2 lít nước dùng nâu Fond Brun sánh gelatin tự nhiên và 1.5 lít Fond Blanc gà thanh sáng",
+              "concrete_project": "Chiết xuất 2 lít nước dùng nâu Fond Brun sánh gelatin tự nhiên và 1.5 lít Fond Blanc gà thanh sáng",
+              "deliverable": "Chiết xuất 2 lít nước dùng nâu Fond Brun sánh gelatin tự nhiên và 1.5 lít Fond Blanc gà thanh sáng",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chiết xuất 2 lít nước dùng nâu Fond Brun sánh gelatin tự nhiên và 1.5 lít Fond Blanc gà thanh sáng",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8"
+              ],
+              "details": [
+                "Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ không khuấy đục.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chiết xuất 2 lít nước dùng nâu Fond Brun sánh gelatin tự nhiên và 1.5 lít Fond Blanc gà thanh sáng"
+              ],
+              "keywords": [
+                "mirepoix_2_1_1_ratio",
+                "fond_brun_roasted_stock",
+                "bouquet_garni_herbs"
+              ],
+              "prerequisites": [],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương",
+                "queries": [
+                  "mirepoix_2_1_1_ratio fond_brun_roasted_stock bouquet_garni_herbs diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 2,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u01_mirepoix_stocks_five_mother_sauces",
+              "unit_title": "Bộ ba hương vị `Mirepoix`, `Roux` 3 cấp độ màu & Hệ thống `5 Mother Sauces` + Sốt dẫn xuất Pháp",
+              "topic_id": "cul5_roux_chemistry_bechamel_mornay",
+              "title": "Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay`",
+              "topic": "Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay`",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt tinh bột hồ hóa mượt như nhung.",
+              "already_covered_in_unit": [
+                "Day 1 (Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương): Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ "
+              ],
+              "next_day_preview": "Day 3: Sốt Mượt `Velouté` Gia Cầm/Hải Sản, Sốt Nâu `Espagnole` & Cô Đặc Tinh Hoa Sốt Bán Tuyết `Demi-Glace` Bóng Gương (Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun tạo độ sánh bọc lưng thì)",
+              "core_concepts": [
+                "roux_starch_gelatinization",
+                "lump_free_bechamel",
+                "gruyere_mornay_gratin"
+              ],
+              "concrete_example": "Nấu 600ml sốt Béchamel bóng mịn và biến tấu thành sốt phô mai Gruyère Mornay đút lò súp lơ / nui bỏ lò Gratin",
+              "concrete_project": "Nấu 600ml sốt Béchamel bóng mịn và biến tấu thành sốt phô mai Gruyère Mornay đút lò súp lơ / nui bỏ lò Gratin",
+              "deliverable": "Nấu 600ml sốt Béchamel bóng mịn và biến tấu thành sốt phô mai Gruyère Mornay đút lò súp lơ / nui bỏ lò Gratin",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Nấu 600ml sốt Béchamel bóng mịn và biến tấu thành sốt phô mai Gruyère Mornay đút lò súp lơ / nui bỏ lò Gratin",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để"
+              ],
+              "details": [
+                "Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt tinh bột hồ hóa mượt như nhung.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Nấu 600ml sốt Béchamel bóng mịn và biến tấu thành sốt phô mai Gruyère Mornay đút lò súp lơ / nui bỏ lò Gratin"
+              ],
+              "keywords": [
+                "roux_starch_gelatinization",
+                "lump_free_bechamel",
+                "gruyere_mornay_gratin"
+              ],
+              "prerequisites": [
+                "cul5_mirepoix_fond_blanc_brun"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay`",
+                "queries": [
+                  "roux_starch_gelatinization lump_free_bechamel gruyere_mornay_gratin diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 3,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u01_mirepoix_stocks_five_mother_sauces",
+              "unit_title": "Bộ ba hương vị `Mirepoix`, `Roux` 3 cấp độ màu & Hệ thống `5 Mother Sauces` + Sốt dẫn xuất Pháp",
+              "topic_id": "cul5_veloute_espagnole_demi_glace",
+              "title": "Sốt Mượt `Velouté` Gia Cầm/Hải Sản, Sốt Nâu `Espagnole` & Cô Đặc Tinh Hoa Sốt Bán Tuyết `Demi-Glace` Bóng Gương",
+              "topic": "Sốt Mượt `Velouté` Gia Cầm/Hải Sản, Sốt Nâu `Espagnole` & Cô Đặc Tinh Hoa Sốt Bán Tuyết `Demi-Glace` Bóng Gương",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun tạo độ sánh bọc lưng thìa (Nappe).",
+              "already_covered_in_unit": [
+                "Day 1 (Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương): Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ ",
+                "Day 2 (Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay`): Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt t"
+              ],
+              "next_day_preview": "Day 4: Sốt Cà Chua Cổ Điển Pháp & Đỉnh Cao Nhũ Tương Ấm Lòng Đỏ–Bơ Trong `Hollandaise` / `Béarnaise` Cách Thủy `62°C` (Kiểm soát nhiệt độ bát cách thủy không vượt 65°C để lòng đỏ trứng không chín vón mà ôm chặt từng giọt bơ gạn trong (Clar)",
+              "core_concepts": [
+                "classic_veloute_sauce",
+                "espagnole_brown_roux",
+                "glossy_demi_glace_nappe"
+              ],
+              "concrete_example": "Hoàn thiện hũ cốt sốt Demi-Glace đậm đà bảo quản đông lạnh chia viên phục vụ các món bò bít-tết cao cấp",
+              "concrete_project": "Hoàn thiện hũ cốt sốt Demi-Glace đậm đà bảo quản đông lạnh chia viên phục vụ các món bò bít-tết cao cấp",
+              "deliverable": "Hoàn thiện hũ cốt sốt Demi-Glace đậm đà bảo quản đông lạnh chia viên phục vụ các món bò bít-tết cao cấp",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện hũ cốt sốt Demi-Glace đậm đà bảo quản đông lạnh chia viên phục vụ các món bò bít-tết cao cấp",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun"
+              ],
+              "details": [
+                "Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun tạo độ sánh bọc lưng thìa (Nappe).",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện hũ cốt sốt Demi-Glace đậm đà bảo quản đông lạnh chia viên phục vụ các món bò bít-tết cao cấp"
+              ],
+              "keywords": [
+                "classic_veloute_sauce",
+                "espagnole_brown_roux",
+                "glossy_demi_glace_nappe"
+              ],
+              "prerequisites": [
+                "cul5_roux_chemistry_bechamel_mornay"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Sốt Mượt `Velouté` Gia Cầm/Hải Sản, Sốt Nâu `Espagnole` & Cô Đặc Tinh Hoa Sốt Bán Tuyết `Demi-Glace` Bóng Gương",
+                "queries": [
+                  "classic_veloute_sauce espagnole_brown_roux glossy_demi_glace_nappe diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 4,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u01_mirepoix_stocks_five_mother_sauces",
+              "unit_title": "Bộ ba hương vị `Mirepoix`, `Roux` 3 cấp độ màu & Hệ thống `5 Mother Sauces` + Sốt dẫn xuất Pháp",
+              "topic_id": "cul5_sauce_tomate_hollandaise_bearnaise",
+              "title": "Sốt Cà Chua Cổ Điển Pháp & Đỉnh Cao Nhũ Tương Ấm Lòng Đỏ–Bơ Trong `Hollandaise` / `Béarnaise` Cách Thủy `62°C`",
+              "topic": "Sốt Cà Chua Cổ Điển Pháp & Đỉnh Cao Nhũ Tương Ấm Lòng Đỏ–Bơ Trong `Hollandaise` / `Béarnaise` Cách Thủy `62°C`",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Kiểm soát nhiệt độ bát cách thủy không vượt 65°C để lòng đỏ trứng không chín vón mà ôm chặt từng giọt bơ gạn trong (Clarified Butter).",
+              "already_covered_in_unit": [
+                "Day 1 (Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương): Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ ",
+                "Day 2 (Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay`): Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt t",
+                "Day 3 (Sốt Mượt `Velouté` Gia Cầm/Hải Sản, Sốt Nâu `Espagnole` & Cô Đặc Tinh Hoa Sốt Bán Tuyết `Demi-Glace` Bóng Gương): Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun tạo "
+              ],
+              "next_day_preview": "Day 5: Kỹ Thuật Tráng Đáy Chảo `Deglazing` Lấy Lớp Cặn Vàng `Fond` & Lắc Bơ Lạnh Tạo Nhũ Tương `Beurre Blanc / Beurre Monté` (Tắt lửa hoặc hạ lửa cực thấp rồi lắc chảo liên tục với từng viên bơ lạnh cắt khối để nhũ hóa dịch chua rượu vang trắng k)",
+              "core_concepts": [
+                "warm_emulsion_hollandaise",
+                "clarified_butter_ghee",
+                "tarragon_bearnaise"
+              ],
+              "concrete_example": "Đánh thành công sốt Hollandaise ăn kèm Trứng chần lòng đào Eggs Benedict và sốt Béarnaise thơm ngải giấm cho bò nướng",
+              "concrete_project": "Đánh thành công sốt Hollandaise ăn kèm Trứng chần lòng đào Eggs Benedict và sốt Béarnaise thơm ngải giấm cho bò nướng",
+              "deliverable": "Đánh thành công sốt Hollandaise ăn kèm Trứng chần lòng đào Eggs Benedict và sốt Béarnaise thơm ngải giấm cho bò nướng",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Đánh thành công sốt Hollandaise ăn kèm Trứng chần lòng đào Eggs Benedict và sốt Béarnaise thơm ngải giấm cho bò nướng",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Kiểm soát nhiệt độ bát cách thủy không vượt 65°C để lòng đỏ trứng không chín vón mà ôm chặt từn"
+              ],
+              "details": [
+                "Kiểm soát nhiệt độ bát cách thủy không vượt 65°C để lòng đỏ trứng không chín vón mà ôm chặt từng giọt bơ gạn trong (Clarified Butter).",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Đánh thành công sốt Hollandaise ăn kèm Trứng chần lòng đào Eggs Benedict và sốt Béarnaise thơm ngải giấm cho bò nướng"
+              ],
+              "keywords": [
+                "warm_emulsion_hollandaise",
+                "clarified_butter_ghee",
+                "tarragon_bearnaise"
+              ],
+              "prerequisites": [
+                "cul5_veloute_espagnole_demi_glace"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Sốt Cà Chua Cổ Điển Pháp & Đỉnh Cao Nhũ Tương Ấm Lòng Đỏ–Bơ Trong `Hollandaise` / `Béarnaise` Cách Thủy `62°C`",
+                "queries": [
+                  "warm_emulsion_hollandaise clarified_butter_ghee tarragon_bearnaise diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 5,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u01_mirepoix_stocks_five_mother_sauces",
+              "unit_title": "Bộ ba hương vị `Mirepoix`, `Roux` 3 cấp độ màu & Hệ thống `5 Mother Sauces` + Sốt dẫn xuất Pháp",
+              "topic_id": "cul5_pan_deglazing_beurre_blanc_jus",
+              "title": "Kỹ Thuật Tráng Đáy Chảo `Deglazing` Lấy Lớp Cặn Vàng `Fond` & Lắc Bơ Lạnh Tạo Nhũ Tương `Beurre Blanc / Beurre Monté`",
+              "topic": "Kỹ Thuật Tráng Đáy Chảo `Deglazing` Lấy Lớp Cặn Vàng `Fond` & Lắc Bơ Lạnh Tạo Nhũ Tương `Beurre Blanc / Beurre Monté`",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tắt lửa hoặc hạ lửa cực thấp rồi lắc chảo liên tục với từng viên bơ lạnh cắt khối để nhũ hóa dịch chua rượu vang trắng không tách váng dầu.",
+              "already_covered_in_unit": [
+                "Day 1 (Tỷ Lệ Vàng `Mirepoix (2 Hành Tây : 1 Cà Rốt : 1 Cần Tây)`, Bó Thảo Mộc `Bouquet Garni` & Ninh Nước Dùng Nâu `Fond Brun` Nướng Xương): Nướng xương bê/bò cùng pasta cà chua ở 200°C tạo phản ứng Maillard sâu trước khi ninh liu riu 8 giờ ",
+                "Day 2 (Hóa Học Hỗn Hợp Bơ–Bột Mì `Roux` (`White / Blond / Brown Roux`): Sốt Trắng `Béchamel` Không Vón Cục & Sốt Phô Mai `Mornay`): Nguyên tắc phối lỏng ngược chiều nhiệt độ (Roux nóng + sữa ấm vừa khuấy phới lồng liên tục) để hạt t",
+                "Day 3 (Sốt Mượt `Velouté` Gia Cầm/Hải Sản, Sốt Nâu `Espagnole` & Cô Đặc Tinh Hoa Sốt Bán Tuyết `Demi-Glace` Bóng Gương): Hớt bọt chất béo kiên nhẫn trong quá trình thu nhỏ thể tích một nửa giữa Espagnole và Fond Brun tạo ",
+                "Day 4 (Sốt Cà Chua Cổ Điển Pháp & Đỉnh Cao Nhũ Tương Ấm Lòng Đỏ–Bơ Trong `Hollandaise` / `Béarnaise` Cách Thủy `62°C`): Kiểm soát nhiệt độ bát cách thủy không vượt 65°C để lòng đỏ trứng không chín vón mà ôm chặt từng giọ"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "fond_pan_deglazing",
+                "cold_butter_beurre_monté",
+                "beurre_blanc_emulsion"
+              ],
+              "concrete_example": "Thực hiện sốt rượu vang trắng chanh hành tím Beurre Blanc rưới lên phi-lê cá áp chảo và sốt tiêu xanh nấm kem",
+              "concrete_project": "Thực hiện sốt rượu vang trắng chanh hành tím Beurre Blanc rưới lên phi-lê cá áp chảo và sốt tiêu xanh nấm kem",
+              "deliverable": "Thực hiện sốt rượu vang trắng chanh hành tím Beurre Blanc rưới lên phi-lê cá áp chảo và sốt tiêu xanh nấm kem",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện sốt rượu vang trắng chanh hành tím Beurre Blanc rưới lên phi-lê cá áp chảo và sốt tiêu xanh nấm kem",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tắt lửa hoặc hạ lửa cực thấp rồi lắc chảo liên tục với từng viên bơ lạnh cắt khối để nhũ hóa dị"
+              ],
+              "details": [
+                "Tắt lửa hoặc hạ lửa cực thấp rồi lắc chảo liên tục với từng viên bơ lạnh cắt khối để nhũ hóa dịch chua rượu vang trắng không tách váng dầu.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện sốt rượu vang trắng chanh hành tím Beurre Blanc rưới lên phi-lê cá áp chảo và sốt tiêu xanh nấm kem"
+              ],
+              "keywords": [
+                "fond_pan_deglazing",
+                "cold_butter_beurre_monté",
+                "beurre_blanc_emulsion"
+              ],
+              "prerequisites": [
+                "cul5_sauce_tomate_hollandaise_bearnaise"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Kỹ Thuật Tráng Đáy Chảo `Deglazing` Lấy Lớp Cặn Vàng `Fond` & Lắc Bơ Lạnh Tạo Nhũ Tương `Beurre Blanc / Beurre Monté`",
+                "queries": [
+                  "fond_pan_deglazing cold_butter_beurre_monté beurre_blanc_emulsion diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        },
+        {
+          "unit_id": "cul5_u02_steak_sousvide_french_classics",
+          "title": "Độ chín tâm thịt `Steak`, Rưới bơ `Arrosé`, Nấu chậm chân không `Sous-Vide` & Các món chính Pháp kinh điển",
+          "goal": "Chấm dứt hoàn toàn cảnh cắt miếng thịt ra bị sống lạnh hoặc chín xám khô bã nhờ kiểm soát gradient nhiệt.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 giây mỗi mặt đạt chuẩn Medium-Rare 54°C viền xám mỏng <1mm.",
+            "Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: không bao giờ ủ vùng nguy hiểm 4°C–54°C quá 2 giờ).",
+            "Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới da giòn rụm kèm sốt cam Chua Ngọt Bigarade.",
+            "Dùng xẻng đè nhẹ 15 giây đầu tiên khi đặt mặt da cá khô ráo xuống chảo nóng để da phẳng tắp giòn rụm như bánh phồng mà thịt cá vừa chín tới.",
+            "Hệ thống hóa nguyên lý xây dựng tầng vị trong một đĩa món chính kiểu Pháp từ đạm chủ đạo, sốt nhũ tương đến rau củ ăn kèm."
+          ],
+          "days": [
+            {
+              "day": 6,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u02_steak_sousvide_french_classics",
+              "unit_title": "Độ chín tâm thịt `Steak`, Rưới bơ `Arrosé`, Nấu chậm chân không `Sous-Vide` & Các món chính Pháp kinh điển",
+              "topic_id": "cul5_steak_cuts_reverse_sear_arrose",
+              "title": "Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé",
+              "topic": "Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 giây mỗi mặt đạt chuẩn Medium-Rare 54°C viền xám mỏng <1mm.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 7: Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C` (Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: không bao giờ ủ vùng n)",
+              "core_concepts": [
+                "reverse_sear_gradient",
+                "butter_basting_arrose",
+                "medium_rare_54c_core"
+              ],
+              "concrete_example": "Chế biến 2 phần Ribeye Steak dày 3.5cm chín hồng đều từ mép vào tâm kèm khoai tây nghiền mịn Pommes Purée",
+              "concrete_project": "Chế biến 2 phần Ribeye Steak dày 3.5cm chín hồng đều từ mép vào tâm kèm khoai tây nghiền mịn Pommes Purée",
+              "deliverable": "Chế biến 2 phần Ribeye Steak dày 3.5cm chín hồng đều từ mép vào tâm kèm khoai tây nghiền mịn Pommes Purée",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chế biến 2 phần Ribeye Steak dày 3.5cm chín hồng đều từ mép vào tâm kèm khoai tây nghiền mịn Pommes Purée",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói"
+              ],
+              "details": [
+                "Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 giây mỗi mặt đạt chuẩn Medium-Rare 54°C viền xám mỏng <1mm.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chế biến 2 phần Ribeye Steak dày 3.5cm chín hồng đều từ mép vào tâm kèm khoai tây nghiền mịn Pommes Purée"
+              ],
+              "keywords": [
+                "reverse_sear_gradient",
+                "butter_basting_arrose",
+                "medium_rare_54c_core"
+              ],
+              "prerequisites": [
+                "cul5_pan_deglazing_beurre_blanc_jus"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé",
+                "queries": [
+                  "reverse_sear_gradient butter_basting_arrose medium_rare_54c_core diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 7,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u02_steak_sousvide_french_classics",
+              "unit_title": "Độ chín tâm thịt `Steak`, Rưới bơ `Arrosé`, Nấu chậm chân không `Sous-Vide` & Các món chính Pháp kinh điển",
+              "topic_id": "cul5_sous_vide_time_temp_pasteurization",
+              "title": "Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C`",
+              "topic": "Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C`",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: không bao giờ ủ vùng nguy hiểm 4°C–54°C quá 2 giờ).",
+              "already_covered_in_unit": [
+                "Day 6 (Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé): Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 g"
+              ],
+              "next_day_preview": "Day 8: Ức Vịt Áp Chảo Từ Chảo Nguội Chảy Mỡ Giòn Da (`Magret de Canard`), Đùi Vịt Nấu Chậm Trong Mỡ `Confit` & Gà Hầm Vang Đỏ `Coq au Vin` (Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới da giòn rụm kèm sốt cam )",
+              "core_concepts": [
+                "sous_vide_pasteurization",
+                "juicy_63c_chicken_breast",
+                "thermal_equilibrium_cooking"
+              ],
+              "concrete_example": "Thực hiện ức gà mọng nước mềm như bơ ở 63.5°C/90 phút áp chảo da giòn và cá hồi cấu trúc tan chảy Mi-Cuit",
+              "concrete_project": "Thực hiện ức gà mọng nước mềm như bơ ở 63.5°C/90 phút áp chảo da giòn và cá hồi cấu trúc tan chảy Mi-Cuit",
+              "deliverable": "Thực hiện ức gà mọng nước mềm như bơ ở 63.5°C/90 phút áp chảo da giòn và cá hồi cấu trúc tan chảy Mi-Cuit",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện ức gà mọng nước mềm như bơ ở 63.5°C/90 phút áp chảo da giòn và cá hồi cấu trúc tan chảy Mi-Cuit",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sin"
+              ],
+              "details": [
+                "Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: không bao giờ ủ vùng nguy hiểm 4°C–54°C quá 2 giờ).",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện ức gà mọng nước mềm như bơ ở 63.5°C/90 phút áp chảo da giòn và cá hồi cấu trúc tan chảy Mi-Cuit"
+              ],
+              "keywords": [
+                "sous_vide_pasteurization",
+                "juicy_63c_chicken_breast",
+                "thermal_equilibrium_cooking"
+              ],
+              "prerequisites": [
+                "cul5_steak_cuts_reverse_sear_arrose"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C`",
+                "queries": [
+                  "sous_vide_pasteurization juicy_63c_chicken_breast thermal_equilibrium_cooking diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 8,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u02_steak_sousvide_french_classics",
+              "unit_title": "Độ chín tâm thịt `Steak`, Rưới bơ `Arrosé`, Nấu chậm chân không `Sous-Vide` & Các món chính Pháp kinh điển",
+              "topic_id": "cul5_duck_magret_confit_coq_au_vin",
+              "title": "Ức Vịt Áp Chảo Từ Chảo Nguội Chảy Mỡ Giòn Da (`Magret de Canard`), Đùi Vịt Nấu Chậm Trong Mỡ `Confit` & Gà Hầm Vang Đỏ `Coq au Vin`",
+              "topic": "Ức Vịt Áp Chảo Từ Chảo Nguội Chảy Mỡ Giòn Da (`Magret de Canard`), Đùi Vịt Nấu Chậm Trong Mỡ `Confit` & Gà Hầm Vang Đỏ `Coq au Vin`",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới da giòn rụm kèm sốt cam Chua Ngọt Bigarade.",
+              "already_covered_in_unit": [
+                "Day 6 (Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé): Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 g",
+                "Day 7 (Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C`): Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: kh"
+              ],
+              "next_day_preview": "Day 9: Phi-Lê Cá Chẽm/Cá Hồi Áp Chảo `90% Thời Gian Bên Mặt Da` Chống Cong Co, Vẹm Xanh Hấp Vang Trắng `Moules Marinières` & Súp Hải Sản Pháp (Dùng xẻng đè nhẹ 15 giây đầu tiên khi đặt mặt da cá khô ráo xuống chảo nóng để da phẳng tắp giòn rụm như bánh phồng mà t)",
+              "core_concepts": [
+                "cold_pan_duck_breast",
+                "duck_confit_preservation",
+                "boeuf_bourguignon_braise"
+              ],
+              "concrete_example": "Hoàn thiện đĩa Ức vịt áp chảo hồng đào sốt cam và nồi Bò hầm rượu vang đỏ kiểu Bourgogne (Boeuf Bourguignon) mềm rục",
+              "concrete_project": "Hoàn thiện đĩa Ức vịt áp chảo hồng đào sốt cam và nồi Bò hầm rượu vang đỏ kiểu Bourgogne (Boeuf Bourguignon) mềm rục",
+              "deliverable": "Hoàn thiện đĩa Ức vịt áp chảo hồng đào sốt cam và nồi Bò hầm rượu vang đỏ kiểu Bourgogne (Boeuf Bourguignon) mềm rục",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện đĩa Ức vịt áp chảo hồng đào sốt cam và nồi Bò hầm rượu vang đỏ kiểu Bourgogne (Boeuf Bourguignon) mềm rục",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới"
+              ],
+              "details": [
+                "Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới da giòn rụm kèm sốt cam Chua Ngọt Bigarade.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện đĩa Ức vịt áp chảo hồng đào sốt cam và nồi Bò hầm rượu vang đỏ kiểu Bourgogne (Boeuf Bourguignon) mềm rục"
+              ],
+              "keywords": [
+                "cold_pan_duck_breast",
+                "duck_confit_preservation",
+                "boeuf_bourguignon_braise"
+              ],
+              "prerequisites": [
+                "cul5_sous_vide_time_temp_pasteurization"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ức Vịt Áp Chảo Từ Chảo Nguội Chảy Mỡ Giòn Da (`Magret de Canard`), Đùi Vịt Nấu Chậm Trong Mỡ `Confit` & Gà Hầm Vang Đỏ `Coq au Vin`",
+                "queries": [
+                  "cold_pan_duck_breast duck_confit_preservation boeuf_bourguignon_braise diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 9,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u02_steak_sousvide_french_classics",
+              "unit_title": "Độ chín tâm thịt `Steak`, Rưới bơ `Arrosé`, Nấu chậm chân không `Sous-Vide` & Các món chính Pháp kinh điển",
+              "topic_id": "cul5_crispy_skin_fish_moules_bouillabaisse",
+              "title": "Phi-Lê Cá Chẽm/Cá Hồi Áp Chảo `90% Thời Gian Bên Mặt Da` Chống Cong Co, Vẹm Xanh Hấp Vang Trắng `Moules Marinières` & Súp Hải Sản Pháp",
+              "topic": "Phi-Lê Cá Chẽm/Cá Hồi Áp Chảo `90% Thời Gian Bên Mặt Da` Chống Cong Co, Vẹm Xanh Hấp Vang Trắng `Moules Marinières` & Súp Hải Sản Pháp",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Dùng xẻng đè nhẹ 15 giây đầu tiên khi đặt mặt da cá khô ráo xuống chảo nóng để da phẳng tắp giòn rụm như bánh phồng mà thịt cá vừa chín tới.",
+              "already_covered_in_unit": [
+                "Day 6 (Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé): Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 g",
+                "Day 7 (Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C`): Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: kh",
+                "Day 8 (Ức Vịt Áp Chảo Từ Chảo Nguội Chảy Mỡ Giòn Da (`Magret de Canard`), Đùi Vịt Nấu Chậm Trong Mỡ `Confit` & Gà Hầm Vang Đỏ `Coq au Vin`): Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới da g"
+              ],
+              "next_day_preview": "Day 10: Ôn Tập Chương 1: Kiểm Tra Nhũ Tương `Mother Sauces`, Độ Chín Tâm Thịt & Kỹ Thuật Tách – Kết Nền Hương Vị Bếp Âu (Hệ thống hóa nguyên lý xây dựng tầng vị trong một đĩa món chính kiểu Pháp từ đạm chủ đạo, sốt nhũ tương đến rau củ ăn kè)",
+              "core_concepts": [
+                "crispy_fish_skin_press",
+                "moules_marinieres_wine",
+                "provencal_seafood_soup"
+              ],
+              "concrete_example": "Chế biến đĩa Cá chẽm da giòn trên nền đậu lăng hầm và thố Vẹm hấp rượu vang trắng hành tỏi bơ mùi tây",
+              "concrete_project": "Chế biến đĩa Cá chẽm da giòn trên nền đậu lăng hầm và thố Vẹm hấp rượu vang trắng hành tỏi bơ mùi tây",
+              "deliverable": "Chế biến đĩa Cá chẽm da giòn trên nền đậu lăng hầm và thố Vẹm hấp rượu vang trắng hành tỏi bơ mùi tây",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chế biến đĩa Cá chẽm da giòn trên nền đậu lăng hầm và thố Vẹm hấp rượu vang trắng hành tỏi bơ mùi tây",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Dùng xẻng đè nhẹ 15 giây đầu tiên khi đặt mặt da cá khô ráo xuống chảo nóng để da phẳng tắp giò"
+              ],
+              "details": [
+                "Dùng xẻng đè nhẹ 15 giây đầu tiên khi đặt mặt da cá khô ráo xuống chảo nóng để da phẳng tắp giòn rụm như bánh phồng mà thịt cá vừa chín tới.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chế biến đĩa Cá chẽm da giòn trên nền đậu lăng hầm và thố Vẹm hấp rượu vang trắng hành tỏi bơ mùi tây"
+              ],
+              "keywords": [
+                "crispy_fish_skin_press",
+                "moules_marinieres_wine",
+                "provencal_seafood_soup"
+              ],
+              "prerequisites": [
+                "cul5_duck_magret_confit_coq_au_vin"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Phi-Lê Cá Chẽm/Cá Hồi Áp Chảo `90% Thời Gian Bên Mặt Da` Chống Cong Co, Vẹm Xanh Hấp Vang Trắng `Moules Marinières` & Súp Hải Sản Pháp",
+                "queries": [
+                  "crispy_fish_skin_press moules_marinieres_wine provencal_seafood_soup diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 10,
+              "chapter_id": "cul5_ch01_french_mother_sauces_western_proteins",
+              "chapter_title": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "unit_id": "cul5_u02_steak_sousvide_french_classics",
+              "unit_title": "Độ chín tâm thịt `Steak`, Rưới bơ `Arrosé`, Nấu chậm chân không `Sous-Vide` & Các món chính Pháp kinh điển",
+              "topic_id": "cul5_ch01_review",
+              "title": "Ôn Tập Chương 1: Kiểm Tra Nhũ Tương `Mother Sauces`, Độ Chín Tâm Thịt & Kỹ Thuật Tách – Kết Nền Hương Vị Bếp Âu",
+              "topic": "Ôn Tập Chương 1: Kiểm Tra Nhũ Tương `Mother Sauces`, Độ Chín Tâm Thịt & Kỹ Thuật Tách – Kết Nền Hương Vị Bếp Âu",
+              "phase": "Chương 1: Nền Tảng Bếp Âu Cổ Điển — `5 Mother Sauces` Pháp, Kỹ Thuật Áp Chảo `Steak / Sous-Vide` & Món Hầm Rượu Vang",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Hệ thống hóa nguyên lý xây dựng tầng vị trong một đĩa món chính kiểu Pháp từ đạm chủ đạo, sốt nhũ tương đến rau củ ăn kèm.",
+              "already_covered_in_unit": [
+                "Day 6 (Giải Phẫu Các Phần Cắt Bò (`Ribeye`, `Striploin`, `Tenderloin`), Kỹ Thuật `Reverse Sear` & Rưới Bơ Bọt Tỏi Hương Thảo Arrosé): Sấy khô bề mặt trong tủ mát qua đêm, nướng chậm lò 110°C đến 48°C tâm rồi áp chảo gang bốc khói 60 g",
+                "Day 7 (Khoa Học Nấu Chậm Nhiệt Độ Chính Xác `Sous-Vide`: Bảng Thời Gian Tiệt Trùng Thanh Trùng Cho Ức Gà `63°C`, Thăn Heo & Cá Hồi `50°C`): Phương án dùng máy Sous-Vide hoặc nồi cách thủy kiểm soát bằng nhiệt kế điện tử (an toàn vệ sinh: kh",
+                "Day 8 (Ức Vịt Áp Chảo Từ Chảo Nguội Chảy Mỡ Giòn Da (`Magret de Canard`), Đùi Vịt Nấu Chậm Trong Mỡ `Confit` & Gà Hầm Vang Đỏ `Coq au Vin`): Khứa caro lớp mỡ ức vịt không phạm thịt, đặt vào chảo lạnh tăng nhiệt từ từ rút hết 80% mỡ dưới da g",
+                "Day 9 (Phi-Lê Cá Chẽm/Cá Hồi Áp Chảo `90% Thời Gian Bên Mặt Da` Chống Cong Co, Vẹm Xanh Hấp Vang Trắng `Moules Marinières` & Súp Hải Sản Pháp): Dùng xẻng đè nhẹ 15 giây đầu tiên khi đặt mặt da cá khô ráo xuống chảo nóng để da phẳng tắp giòn rụm"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "review",
+                "french_mother_sauces",
+                "reverse_sear_steak",
+                "pan_sauce_emulsion"
+              ],
+              "concrete_example": "Thực hành set thực đơn Pháp 3 món (Súp hành tây đút lò Phô mai + Steak/Vịt áp chảo sốt tiêu Demi-Glace + Rau củ Glacé)",
+              "concrete_project": "Thực hành set thực đơn Pháp 3 món (Súp hành tây đút lò Phô mai + Steak/Vịt áp chảo sốt tiêu Demi-Glace + Rau củ Glacé)",
+              "deliverable": "Thực hành set thực đơn Pháp 3 món (Súp hành tây đút lò Phô mai + Steak/Vịt áp chảo sốt tiêu Demi-Glace + Rau củ Glacé)",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hành set thực đơn Pháp 3 món (Súp hành tây đút lò Phô mai + Steak/Vịt áp chảo sốt tiêu Demi-Glace + Rau củ Glacé)",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hệ thống hóa nguyên lý xây dựng tầng vị trong một đĩa món chính kiểu Pháp từ đạm chủ đạo, sốt n"
+              ],
+              "details": [
+                "Hệ thống hóa nguyên lý xây dựng tầng vị trong một đĩa món chính kiểu Pháp từ đạm chủ đạo, sốt nhũ tương đến rau củ ăn kèm.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hành set thực đơn Pháp 3 món (Súp hành tây đút lò Phô mai + Steak/Vịt áp chảo sốt tiêu Demi-Glace + Rau củ Glacé)"
+              ],
+              "keywords": [
+                "review",
+                "french_mother_sauces",
+                "reverse_sear_steak",
+                "pan_sauce_emulsion"
+              ],
+              "prerequisites": [
+                "cul5_crispy_skin_fish_moules_bouillabaisse"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Chương 1: Kiểm Tra Nhũ Tương `Mother Sauces`, Độ Chín Tâm Thịt & Kỹ Thuật Tách – Kết Nền Hương Vị Bếp Âu",
+                "queries": [
+                  "review french_mother_sauces reverse_sear_steak diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+      "chapter_num": 2,
+      "title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+      "goal": "Nắm bắt linh hồn tối giản nhưng chuẩn xác tuyệt đối của bếp Ý: nhũ hóa tinh bột nước luộc mì với phô mai/dầu ô-liu và ủ bột Pizza lên men chậm 48 giờ.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+          "title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+          "goal": "Biến nước luộc mì giàu tinh bột thành chất kết dính tạo sốt kem sánh mượt tự nhiên không cần dùng kem béo.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà không co rúm hay rách vỏ khi bọc nhân phô mai Ricotta.",
+            "Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòng đỏ trứng để sốt bóng mượt ôm từng sợi mì mà không biến thành trứng bác.",
+            "Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit, và chần nhanh lá húng tây qua nước sôi ngâm đá giữ màu xanh ngọc bích cho Pesto.",
+            "Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài lửa tạo độ chảy gợn sóng All'Onda khi nghiêng đĩa.",
+            "Mở rộng phồng viền bánh rỗng tổ ong nhẹ tiêu hóa (Cornicione) bằng phương pháp gấp bột Stretch & Fold không nhào nặng tay và nướng trên tấm thép làm nóng trước 45 phút trong lò gia đình.",
+            "Tuyệt đối không đảo cơm Paella sau khi đã dàn đều nước dùng nghệ tây để hình thành lớp cháy giòn thơm phức dưới đáy chảo rộng mà không khét."
+          ],
+          "days": [
+            {
+              "day": 11,
+              "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+              "chapter_title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+              "unit_title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+              "topic_id": "cul5_fresh_egg_pasta_dough_ravioli",
+              "title": "Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`",
+              "topic": "Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`",
+              "phase": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà không co rúm hay rách vỏ khi bọc nhân phô mai Ricotta.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 12: Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi (Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòng đỏ trứng để sốt bó)",
+              "core_concepts": [
+                "egg_pasta_100g_1egg",
+                "gluten_relaxation_rest",
+                "ricotta_spinach_ravioli"
+              ],
+              "concrete_example": "Tự nhào cán 400g mì sợi Tagliatelle và 20 viên bánh gối Ravioli nhân Ricotta cải bó xôi sốt bơ xô thơm nâu (Brown Butter Sage)",
+              "concrete_project": "Tự nhào cán 400g mì sợi Tagliatelle và 20 viên bánh gối Ravioli nhân Ricotta cải bó xôi sốt bơ xô thơm nâu (Brown Butter Sage)",
+              "deliverable": "Tự nhào cán 400g mì sợi Tagliatelle và 20 viên bánh gối Ravioli nhân Ricotta cải bó xôi sốt bơ xô thơm nâu (Brown Butter Sage)",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Tự nhào cán 400g mì sợi Tagliatelle và 20 viên bánh gối Ravioli nhân Ricotta cải bó xôi sốt bơ xô thơm nâu (Brown Butter Sage)",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay"
+              ],
+              "details": [
+                "Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà không co rúm hay rách vỏ khi bọc nhân phô mai Ricotta.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Tự nhào cán 400g mì sợi Tagliatelle và 20 viên bánh gối Ravioli nhân Ricotta cải bó xôi sốt bơ xô thơm nâu (Brown Butter Sage)"
+              ],
+              "keywords": [
+                "egg_pasta_100g_1egg",
+                "gluten_relaxation_rest",
+                "ricotta_spinach_ravioli"
+              ],
+              "prerequisites": [
+                "cul5_ch01_review"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`",
+                "queries": [
+                  "egg_pasta_100g_1egg gluten_relaxation_rest ricotta_spinach_ravioli diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 12,
+              "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+              "chapter_title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+              "unit_title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+              "topic_id": "cul5_roman_pasta_emulsion_carbonara_cacio",
+              "title": "Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi",
+              "topic": "Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi",
+              "phase": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòng đỏ trứng để sốt bóng mượt ôm từng sợi mì mà không biến thành trứng bác.",
+              "already_covered_in_unit": [
+                "Day 11 (Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`): Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà k"
+              ],
+              "next_day_preview": "Day 13: Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese` (Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit, và chần nhanh lá hú)",
+              "core_concepts": [
+                "starchy_pasta_water_emulsion",
+                "authentic_carbonara_no_cream",
+                "cacio_e_pepe_temp_control"
+              ],
+              "concrete_example": "Thực hiện 2 đĩa Spaghetti Carbonara lườn heo muối lòng đỏ vàng óng và Cacio e Pepe tiêu đen rang giã dập",
+              "concrete_project": "Thực hiện 2 đĩa Spaghetti Carbonara lườn heo muối lòng đỏ vàng óng và Cacio e Pepe tiêu đen rang giã dập",
+              "deliverable": "Thực hiện 2 đĩa Spaghetti Carbonara lườn heo muối lòng đỏ vàng óng và Cacio e Pepe tiêu đen rang giã dập",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện 2 đĩa Spaghetti Carbonara lườn heo muối lòng đỏ vàng óng và Cacio e Pepe tiêu đen rang giã dập",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp vớ"
+              ],
+              "details": [
+                "Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòng đỏ trứng để sốt bóng mượt ôm từng sợi mì mà không biến thành trứng bác.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện 2 đĩa Spaghetti Carbonara lườn heo muối lòng đỏ vàng óng và Cacio e Pepe tiêu đen rang giã dập"
+              ],
+              "keywords": [
+                "starchy_pasta_water_emulsion",
+                "authentic_carbonara_no_cream",
+                "cacio_e_pepe_temp_control"
+              ],
+              "prerequisites": [
+                "cul5_fresh_egg_pasta_dough_ravioli"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi",
+                "queries": [
+                  "starchy_pasta_water_emulsion authentic_carbonara_no_cream cacio_e_pepe_temp_control diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 13,
+              "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+              "chapter_title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+              "unit_title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+              "topic_id": "cul5_bolognese_ragu_lasagna_pesto",
+              "title": "Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese`",
+              "topic": "Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese`",
+              "phase": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit, và chần nhanh lá húng tây qua nước sôi ngâm đá giữ màu xanh ngọc bích cho Pesto.",
+              "already_covered_in_unit": [
+                "Day 11 (Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`): Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà k",
+                "Day 12 (Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi): Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòn"
+              ],
+              "next_day_preview": "Day 14: Kỹ Thuật Nấu Cơm Ý `Risotto` Hạt Gạo `Arborio / Carnaroli`: Châm Nước Dùng Nóng Từng Muôi & Lắc Bơ Lạnh Phô Mai Cuối Cùng `Mantecatura` (Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài lửa tạo độ chảy gợn sóng )",
+              "core_concepts": [
+                "ragu_alla_bolognese_milk",
+                "layered_lasagna_al_forno",
+                "vibrant_green_pesto"
+              ],
+              "concrete_example": "Nướng khay Lasagna 5 lớp sốt Ragù – Béchamel vàng xém và làm hũ sốt Pesto hạt thông phô mai xanh mướt",
+              "concrete_project": "Nướng khay Lasagna 5 lớp sốt Ragù – Béchamel vàng xém và làm hũ sốt Pesto hạt thông phô mai xanh mướt",
+              "deliverable": "Nướng khay Lasagna 5 lớp sốt Ragù – Béchamel vàng xém và làm hũ sốt Pesto hạt thông phô mai xanh mướt",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Nướng khay Lasagna 5 lớp sốt Ragù – Béchamel vàng xém và làm hũ sốt Pesto hạt thông phô mai xanh mướt",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu"
+              ],
+              "details": [
+                "Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit, và chần nhanh lá húng tây qua nước sôi ngâm đá giữ màu xanh ngọc bích cho Pesto.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Nướng khay Lasagna 5 lớp sốt Ragù – Béchamel vàng xém và làm hũ sốt Pesto hạt thông phô mai xanh mướt"
+              ],
+              "keywords": [
+                "ragu_alla_bolognese_milk",
+                "layered_lasagna_al_forno",
+                "vibrant_green_pesto"
+              ],
+              "prerequisites": [
+                "cul5_roman_pasta_emulsion_carbonara_cacio"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese`",
+                "queries": [
+                  "ragu_alla_bolognese_milk layered_lasagna_al_forno vibrant_green_pesto diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 14,
+              "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+              "chapter_title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+              "unit_title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+              "topic_id": "cul5_risotto_carnaroli_mantecatura_wave",
+              "title": "Kỹ Thuật Nấu Cơm Ý `Risotto` Hạt Gạo `Arborio / Carnaroli`: Châm Nước Dùng Nóng Từng Muôi & Lắc Bơ Lạnh Phô Mai Cuối Cùng `Mantecatura`",
+              "topic": "Kỹ Thuật Nấu Cơm Ý `Risotto` Hạt Gạo `Arborio / Carnaroli`: Châm Nước Dùng Nóng Từng Muôi & Lắc Bơ Lạnh Phô Mai Cuối Cùng `Mantecatura`",
+              "phase": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài lửa tạo độ chảy gợn sóng All'Onda khi nghiêng đĩa.",
+              "already_covered_in_unit": [
+                "Day 11 (Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`): Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà k",
+                "Day 12 (Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi): Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòn",
+                "Day 13 (Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese`): Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit,"
+              ],
+              "next_day_preview": "Day 15: Khoa Học Bột `Pizza Neapolitan / Roman Pinsa` Độ Ẩm Cao `68%–75%`: Gây Men Đầu `Poolish`, Ủ Lạnh `48 Giờ` & Nướng Tấm Thép Nóng Cực Đại (Mở rộng phồng viền bánh rỗng tổ ong nhẹ tiêu hóa (Cornicione) bằng phương pháp gấp bột Stretch & Fold không nhào nặng ta)",
+              "core_concepts": [
+                "risotto_all_onda_wave",
+                "mantecatura_butter_cheese",
+                "carnaroli_starch_release"
+              ],
+              "concrete_example": "Chế biến Risotto nấm thông Porcini / nấm hương thơm lừng và Risotto nghệ tây vàng Milanese",
+              "concrete_project": "Chế biến Risotto nấm thông Porcini / nấm hương thơm lừng và Risotto nghệ tây vàng Milanese",
+              "deliverable": "Chế biến Risotto nấm thông Porcini / nấm hương thơm lừng và Risotto nghệ tây vàng Milanese",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chế biến Risotto nấm thông Porcini / nấm hương thơm lừng và Risotto nghệ tây vàng Milanese",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài"
+              ],
+              "details": [
+                "Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài lửa tạo độ chảy gợn sóng All'Onda khi nghiêng đĩa.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chế biến Risotto nấm thông Porcini / nấm hương thơm lừng và Risotto nghệ tây vàng Milanese"
+              ],
+              "keywords": [
+                "risotto_all_onda_wave",
+                "mantecatura_butter_cheese",
+                "carnaroli_starch_release"
+              ],
+              "prerequisites": [
+                "cul5_bolognese_ragu_lasagna_pesto"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Kỹ Thuật Nấu Cơm Ý `Risotto` Hạt Gạo `Arborio / Carnaroli`: Châm Nước Dùng Nóng Từng Muôi & Lắc Bơ Lạnh Phô Mai Cuối Cùng `Mantecatura`",
+                "queries": [
+                  "risotto_all_onda_wave mantecatura_butter_cheese carnaroli_starch_release diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 15,
+              "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+              "chapter_title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+              "unit_title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+              "topic_id": "cul5_neapolitan_pizza_poolish_72h_cold",
+              "title": "Khoa Học Bột `Pizza Neapolitan / Roman Pinsa` Độ Ẩm Cao `68%–75%`: Gây Men Đầu `Poolish`, Ủ Lạnh `48 Giờ` & Nướng Tấm Thép Nóng Cực Đại",
+              "topic": "Khoa Học Bột `Pizza Neapolitan / Roman Pinsa` Độ Ẩm Cao `68%–75%`: Gây Men Đầu `Poolish`, Ủ Lạnh `48 Giờ` & Nướng Tấm Thép Nóng Cực Đại",
+              "phase": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Mở rộng phồng viền bánh rỗng tổ ong nhẹ tiêu hóa (Cornicione) bằng phương pháp gấp bột Stretch & Fold không nhào nặng tay và nướng trên tấm thép làm nóng trước 45 phút trong lò gia đình.",
+              "already_covered_in_unit": [
+                "Day 11 (Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`): Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà k",
+                "Day 12 (Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi): Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòn",
+                "Day 13 (Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese`): Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit,",
+                "Day 14 (Kỹ Thuật Nấu Cơm Ý `Risotto` Hạt Gạo `Arborio / Carnaroli`: Châm Nước Dùng Nóng Từng Muôi & Lắc Bơ Lạnh Phô Mai Cuối Cùng `Mantecatura`): Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài lửa t"
+              ],
+              "next_day_preview": "Day 16: Cơm Hải Sản Nghệ Tây Tây Ban Nha `Paella` Lớp Cơm Cháy Vàng Đáy Chảo `Socarrat` & Đĩa Khai Vị Địa Trung Hải (`Hummus` Siêu Mịn, `Tzatziki`, Ceviche) (Tuyệt đối không đảo cơm Paella sau khi đã dàn đều nước dùng nghệ tây để hình thành lớp cháy giòn thơm phức dưới đáy chảo)",
+              "core_concepts": [
+                "poolish_cold_ferment_pizza",
+                "baking_steel_home_oven",
+                "alveoli_cornicione_crumb"
+              ],
+              "concrete_example": "Nướng 4 chiếc Pizza Margherita sốt cà chua San Marzano tươi, Mozzarella và lá húng quế có viền nổ đốm hổ đẹp mắt",
+              "concrete_project": "Nướng 4 chiếc Pizza Margherita sốt cà chua San Marzano tươi, Mozzarella và lá húng quế có viền nổ đốm hổ đẹp mắt",
+              "deliverable": "Nướng 4 chiếc Pizza Margherita sốt cà chua San Marzano tươi, Mozzarella và lá húng quế có viền nổ đốm hổ đẹp mắt",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Nướng 4 chiếc Pizza Margherita sốt cà chua San Marzano tươi, Mozzarella và lá húng quế có viền nổ đốm hổ đẹp mắt",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Mở rộng phồng viền bánh rỗng tổ ong nhẹ tiêu hóa (Cornicione) bằng phương pháp gấp bột Stretch"
+              ],
+              "details": [
+                "Mở rộng phồng viền bánh rỗng tổ ong nhẹ tiêu hóa (Cornicione) bằng phương pháp gấp bột Stretch & Fold không nhào nặng tay và nướng trên tấm thép làm nóng trước 45 phút trong lò gia đình.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Nướng 4 chiếc Pizza Margherita sốt cà chua San Marzano tươi, Mozzarella và lá húng quế có viền nổ đốm hổ đẹp mắt"
+              ],
+              "keywords": [
+                "poolish_cold_ferment_pizza",
+                "baking_steel_home_oven",
+                "alveoli_cornicione_crumb"
+              ],
+              "prerequisites": [
+                "cul5_risotto_carnaroli_mantecatura_wave"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Khoa Học Bột `Pizza Neapolitan / Roman Pinsa` Độ Ẩm Cao `68%–75%`: Gây Men Đầu `Poolish`, Ủ Lạnh `48 Giờ` & Nướng Tấm Thép Nóng Cực Đại",
+                "queries": [
+                  "poolish_cold_ferment_pizza baking_steel_home_oven alveoli_cornicione_crumb diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 16,
+              "chapter_id": "cul5_ch02_italian_pasta_pizza_mediterranean",
+              "chapter_title": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "unit_id": "cul5_u03_fresh_pasta_emulsion_risotto_pizza",
+              "unit_title": "Cán mì trứng tươi `Tagliatelle / Ravioli`, 4 tứ trụ Pasta La Mã, khuấy `Risotto Mantecatura` & Đế `Pizza` ủ lạnh",
+              "topic_id": "cul5_paella_socarrat_tapas_mediterranean",
+              "title": "Cơm Hải Sản Nghệ Tây Tây Ban Nha `Paella` Lớp Cơm Cháy Vàng Đáy Chảo `Socarrat` & Đĩa Khai Vị Địa Trung Hải (`Hummus` Siêu Mịn, `Tzatziki`, Ceviche)",
+              "topic": "Cơm Hải Sản Nghệ Tây Tây Ban Nha `Paella` Lớp Cơm Cháy Vàng Đáy Chảo `Socarrat` & Đĩa Khai Vị Địa Trung Hải (`Hummus` Siêu Mịn, `Tzatziki`, Ceviche)",
+              "phase": "Chương 2: Tinh Hoa Ẩm Thực Ý & Địa Trung Hải — Mì Tươi `Pasta` Nhũ Hóa Nước Luộc, `Risotto`, Đế `Pizza Neapolitan` Ủ Lạnh",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tuyệt đối không đảo cơm Paella sau khi đã dàn đều nước dùng nghệ tây để hình thành lớp cháy giòn thơm phức dưới đáy chảo rộng mà không khét.",
+              "already_covered_in_unit": [
+                "Day 11 (Công Thức Vàng Mì Tươi Trứng Ý (`100g Bột 00 / Semolina : 1 Trứng`): Nhào Phát Triển Gluten, Ủ Nghỉ Giãn Mạng & Cán Cắt `Tagliatelle / Ravioli`): Để khối bột nghỉ bọc kín 30 phút cho mạng gluten thư giãn giúp cán mỏng nhìn xuyên thấu bàn tay mà k",
+                "Day 12 (Khoa Học Nhũ Hóa Nước Luộc Mì (`Pasta Water Starch`): Tứ Trụ La Mã `Cacio e Pepe` & `Carbonara` Chuẩn Ý Tuyệt Đối Không Kem Tươi): Trộn phô mai Pecorino/Parmesan bào mịn với nước luộc mì ấm 65°C tạo hồ kem rồi lắc ngoài bếp với lòn",
+                "Day 13 (Ninh Chậm Sốt Bò Bằm Sữa Tươi – Rượu Vang `Ragù alla Bolognese` `3 Giờ`, Xếp Lớp `Lasagna` & Giã Lạnh Sốt Húng Tây `Pesto Genovese`): Tại sao thêm sữa tươi nguyên kem vào thịt bò hầm trước cà chua giúp bảo vệ sợi cơ mềm ngọt dịu axit,",
+                "Day 14 (Kỹ Thuật Nấu Cơm Ý `Risotto` Hạt Gạo `Arborio / Carnaroli`: Châm Nước Dùng Nóng Từng Muôi & Lắc Bơ Lạnh Phô Mai Cuối Cùng `Mantecatura`): Giải phóng amylopectin bề mặt hạt gạo trong khi tâm hạt vẫn săn nhẹ (Al Dente), kết thúc ngoài lửa t",
+                "Day 15 (Khoa Học Bột `Pizza Neapolitan / Roman Pinsa` Độ Ẩm Cao `68%–75%`: Gây Men Đầu `Poolish`, Ủ Lạnh `48 Giờ` & Nướng Tấm Thép Nóng Cực Đại): Mở rộng phồng viền bánh rỗng tổ ong nhẹ tiêu hóa (Cornicione) bằng phương pháp gấp bột Stretch & Fol"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "spanish_paella_socarrat",
+                "ice_whipped_tahini_hummus",
+                "mediterranean_mezze"
+              ],
+              "concrete_example": "Thực hiện chảo Paella tôm mực nghêu thơm lừng lớp Socarrat và bộ 3 món chấm bánh mì dẹt Pita Địa Trung Hải",
+              "concrete_project": "Thực hiện chảo Paella tôm mực nghêu thơm lừng lớp Socarrat và bộ 3 món chấm bánh mì dẹt Pita Địa Trung Hải",
+              "deliverable": "Thực hiện chảo Paella tôm mực nghêu thơm lừng lớp Socarrat và bộ 3 món chấm bánh mì dẹt Pita Địa Trung Hải",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện chảo Paella tôm mực nghêu thơm lừng lớp Socarrat và bộ 3 món chấm bánh mì dẹt Pita Địa Trung Hải",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tuyệt đối không đảo cơm Paella sau khi đã dàn đều nước dùng nghệ tây để hình thành lớp cháy giò"
+              ],
+              "details": [
+                "Tuyệt đối không đảo cơm Paella sau khi đã dàn đều nước dùng nghệ tây để hình thành lớp cháy giòn thơm phức dưới đáy chảo rộng mà không khét.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện chảo Paella tôm mực nghêu thơm lừng lớp Socarrat và bộ 3 món chấm bánh mì dẹt Pita Địa Trung Hải"
+              ],
+              "keywords": [
+                "spanish_paella_socarrat",
+                "ice_whipped_tahini_hummus",
+                "mediterranean_mezze"
+              ],
+              "prerequisites": [
+                "cul5_neapolitan_pizza_poolish_72h_cold"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Cơm Hải Sản Nghệ Tây Tây Ban Nha `Paella` Lớp Cơm Cháy Vàng Đáy Chảo `Socarrat` & Đĩa Khai Vị Địa Trung Hải (`Hummus` Siêu Mịn, `Tzatziki`, Ceviche)",
+                "queries": [
+                  "spanish_paella_socarrat ice_whipped_tahini_hummus mediterranean_mezze diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+      "chapter_num": 3,
+      "title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+      "goal": "Bước sang thế giới chính xác như hóa học của tiệm bánh Pháp: nuôi men tự nhiên, cán lớp bơ Croissant, đánh bông Meringue, thuần hóa Sô-cô-la và chiết xuất Espresso.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "cul5_u04_bakers_percentage_sourdough_viennoiserie",
+          "title": "Phần trăm thợ bánh `Baker's Percentage`, Bánh mì vỏ giòn ruột xốp Việt Nam, Nuôi men tự nhiên `Sourdough` & Cán bơ ngàn lớp `Croissant`",
+          "goal": "Đọc và tự cân chỉnh bất kỳ công thức bánh mì nào theo độ hút nước của bột mì thực tế tại Việt Nam.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring) trước khi đóng vỏ vàng giòn rạn vảy cá.",
+            "Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấp đôi và rạch hoa văn nghệ thuật trên ổ bánh tròn Country Boule.",
+            "Tại sao cho chất béo quá sớm bọc kín hạt bột ngăn tạo sợi dai; kiểm soát nhiệt độ khối bột dưới 26°C để bơ không tách chảy dầu.",
+            "Giữ độ dẻo đồng nhất giữa tấm bột và tấm bơ để các lớp bơ không vỡ vụn hay chảy lẫn vào bột khi ủ ở dưới 27°C."
+          ],
+          "days": [
+            {
+              "day": 17,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u04_bakers_percentage_sourdough_viennoiserie",
+              "unit_title": "Phần trăm thợ bánh `Baker's Percentage`, Bánh mì vỏ giòn ruột xốp Việt Nam, Nuôi men tự nhiên `Sourdough` & Cán bơ ngàn lớp `Croissant`",
+              "topic_id": "cul5_bakers_math_windowpane_baguette",
+              "title": "Toán Học Ngành Bánh `Baker's Percentage` (Bột = `100%`), Kiểm Tra Màng Mỏng `Windowpane Test`, Tạo Hơi Nước Trong Lò & Bánh Mì Việt Nam Vỏ Mỏng Giòn Rụm",
+              "topic": "Toán Học Ngành Bánh `Baker's Percentage` (Bột = `100%`), Kiểm Tra Màng Mỏng `Windowpane Test`, Tạo Hơi Nước Trong Lò & Bánh Mì Việt Nam Vỏ Mỏng Giòn Rụm",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring) trước khi đóng vỏ vàng giòn rạn vảy cá.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 18: Nuôi Men Tự Nhiên `Levain / Sourdough Starter` Từ Bột & Nước, Kỹ Thuật Thủy Phân `Autolyse`, Gấp Cuộn `Coil Fold` & Nướng Trong Nồi Gang Đậy Nắp (Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấp đôi và rạch hoa văn ngh)",
+              "core_concepts": [
+                "bakers_percentage_math",
+                "gluten_windowpane_test",
+                "steam_oven_spring_crust"
+              ],
+              "concrete_example": "Nướng mẻ 6 ổ Bánh mì Việt Nam đặc ruột nhẹ bẫng vỏ mỏng giòn tan và 3 thanh Baguette Pháp rạch tai sắc nét",
+              "concrete_project": "Nướng mẻ 6 ổ Bánh mì Việt Nam đặc ruột nhẹ bẫng vỏ mỏng giòn tan và 3 thanh Baguette Pháp rạch tai sắc nét",
+              "deliverable": "Nướng mẻ 6 ổ Bánh mì Việt Nam đặc ruột nhẹ bẫng vỏ mỏng giòn tan và 3 thanh Baguette Pháp rạch tai sắc nét",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Nướng mẻ 6 ổ Bánh mì Việt Nam đặc ruột nhẹ bẫng vỏ mỏng giòn tan và 3 thanh Baguette Pháp rạch tai sắc nét",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring)"
+              ],
+              "details": [
+                "Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring) trước khi đóng vỏ vàng giòn rạn vảy cá.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Nướng mẻ 6 ổ Bánh mì Việt Nam đặc ruột nhẹ bẫng vỏ mỏng giòn tan và 3 thanh Baguette Pháp rạch tai sắc nét"
+              ],
+              "keywords": [
+                "bakers_percentage_math",
+                "gluten_windowpane_test",
+                "steam_oven_spring_crust"
+              ],
+              "prerequisites": [
+                "cul5_paella_socarrat_tapas_mediterranean"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Toán Học Ngành Bánh `Baker's Percentage` (Bột = `100%`), Kiểm Tra Màng Mỏng `Windowpane Test`, Tạo Hơi Nước Trong Lò & Bánh Mì Việt Nam Vỏ Mỏng Giòn Rụm",
+                "queries": [
+                  "bakers_percentage_math gluten_windowpane_test steam_oven_spring_crust diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 18,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u04_bakers_percentage_sourdough_viennoiserie",
+              "unit_title": "Phần trăm thợ bánh `Baker's Percentage`, Bánh mì vỏ giòn ruột xốp Việt Nam, Nuôi men tự nhiên `Sourdough` & Cán bơ ngàn lớp `Croissant`",
+              "topic_id": "cul5_sourdough_starter_autolyse_boule",
+              "title": "Nuôi Men Tự Nhiên `Levain / Sourdough Starter` Từ Bột & Nước, Kỹ Thuật Thủy Phân `Autolyse`, Gấp Cuộn `Coil Fold` & Nướng Trong Nồi Gang Đậy Nắp",
+              "topic": "Nuôi Men Tự Nhiên `Levain / Sourdough Starter` Từ Bột & Nước, Kỹ Thuật Thủy Phân `Autolyse`, Gấp Cuộn `Coil Fold` & Nướng Trong Nồi Gang Đậy Nắp",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấp đôi và rạch hoa văn nghệ thuật trên ổ bánh tròn Country Boule.",
+              "already_covered_in_unit": [
+                "Day 17 (Toán Học Ngành Bánh `Baker's Percentage` (Bột = `100%`), Kiểm Tra Màng Mỏng `Windowpane Test`, Tạo Hơi Nước Trong Lò & Bánh Mì Việt Nam Vỏ Mỏng Giòn Rụm): Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring) trước"
+              ],
+              "next_day_preview": "Day 19: Bột Mì Giàu Bơ Trứng `Enriched Dough`: Thứ Tự Nhào Bơ Mềm Sau Khi Đã Có Mạng Gluten Cho Bánh Mì Hoa Cúc `Brioche` Xé Thớ Sợi Tơ (Tại sao cho chất béo quá sớm bọc kín hạt bột ngăn tạo sợi dai; kiểm soát nhiệt độ khối bột dưới 26°C để bơ không tách ch)",
+              "core_concepts": [
+                "wild_yeast_sourdough",
+                "autolyse_coil_folds",
+                "dutch_oven_artisan_bread"
+              ],
+              "concrete_example": "Nuôi hũ men cái khỏe mạnh và nướng ổ bánh mì Sourdough độ ẩm 75% lỗ khí mở đều trong nồi gang (Dutch Oven)",
+              "concrete_project": "Nuôi hũ men cái khỏe mạnh và nướng ổ bánh mì Sourdough độ ẩm 75% lỗ khí mở đều trong nồi gang (Dutch Oven)",
+              "deliverable": "Nuôi hũ men cái khỏe mạnh và nướng ổ bánh mì Sourdough độ ẩm 75% lỗ khí mở đều trong nồi gang (Dutch Oven)",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Nuôi hũ men cái khỏe mạnh và nướng ổ bánh mì Sourdough độ ẩm 75% lỗ khí mở đều trong nồi gang (Dutch Oven)",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấ"
+              ],
+              "details": [
+                "Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấp đôi và rạch hoa văn nghệ thuật trên ổ bánh tròn Country Boule.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Nuôi hũ men cái khỏe mạnh và nướng ổ bánh mì Sourdough độ ẩm 75% lỗ khí mở đều trong nồi gang (Dutch Oven)"
+              ],
+              "keywords": [
+                "wild_yeast_sourdough",
+                "autolyse_coil_folds",
+                "dutch_oven_artisan_bread"
+              ],
+              "prerequisites": [
+                "cul5_bakers_math_windowpane_baguette"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Nuôi Men Tự Nhiên `Levain / Sourdough Starter` Từ Bột & Nước, Kỹ Thuật Thủy Phân `Autolyse`, Gấp Cuộn `Coil Fold` & Nướng Trong Nồi Gang Đậy Nắp",
+                "queries": [
+                  "wild_yeast_sourdough autolyse_coil_folds dutch_oven_artisan_bread diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 19,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u04_bakers_percentage_sourdough_viennoiserie",
+              "unit_title": "Phần trăm thợ bánh `Baker's Percentage`, Bánh mì vỏ giòn ruột xốp Việt Nam, Nuôi men tự nhiên `Sourdough` & Cán bơ ngàn lớp `Croissant`",
+              "topic_id": "cul5_brioche_enriched_dough_cinnamon",
+              "title": "Bột Mì Giàu Bơ Trứng `Enriched Dough`: Thứ Tự Nhào Bơ Mềm Sau Khi Đã Có Mạng Gluten Cho Bánh Mì Hoa Cúc `Brioche` Xé Thớ Sợi Tơ",
+              "topic": "Bột Mì Giàu Bơ Trứng `Enriched Dough`: Thứ Tự Nhào Bơ Mềm Sau Khi Đã Có Mạng Gluten Cho Bánh Mì Hoa Cúc `Brioche` Xé Thớ Sợi Tơ",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tại sao cho chất béo quá sớm bọc kín hạt bột ngăn tạo sợi dai; kiểm soát nhiệt độ khối bột dưới 26°C để bơ không tách chảy dầu.",
+              "already_covered_in_unit": [
+                "Day 17 (Toán Học Ngành Bánh `Baker's Percentage` (Bột = `100%`), Kiểm Tra Màng Mỏng `Windowpane Test`, Tạo Hơi Nước Trong Lò & Bánh Mì Việt Nam Vỏ Mỏng Giòn Rụm): Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring) trước",
+                "Day 18 (Nuôi Men Tự Nhiên `Levain / Sourdough Starter` Từ Bột & Nước, Kỹ Thuật Thủy Phân `Autolyse`, Gấp Cuộn `Coil Fold` & Nướng Trong Nồi Gang Đậy Nắp): Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấp đôi"
+              ],
+              "next_day_preview": "Day 20: Đỉnh Cao Cán Bơ Ngàn Lớp `Viennoiserie (Lamination)`: Khóa Khối Bơ Lạnh Dẻo `14°C` Cán Gập `27 Lớp` Tạo Tổ Ong `Croissant` & Pain au Chocolat (Giữ độ dẻo đồng nhất giữa tấm bột và tấm bơ để các lớp bơ không vỡ vụn hay chảy lẫn vào bột khi ủ ở dưới 27°C.)",
+              "core_concepts": [
+                "brioche_butter_emulsion",
+                "delayed_fat_incorporation",
+                "braided_crumb_shred"
+              ],
+              "concrete_example": "Thực hiện 2 ổ Bánh mì hoa cúc Brioche thắt bím 3 dải thơm bơ hoa cam xé sợi mềm ẩm giữ 3 ngày không khô",
+              "concrete_project": "Thực hiện 2 ổ Bánh mì hoa cúc Brioche thắt bím 3 dải thơm bơ hoa cam xé sợi mềm ẩm giữ 3 ngày không khô",
+              "deliverable": "Thực hiện 2 ổ Bánh mì hoa cúc Brioche thắt bím 3 dải thơm bơ hoa cam xé sợi mềm ẩm giữ 3 ngày không khô",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện 2 ổ Bánh mì hoa cúc Brioche thắt bím 3 dải thơm bơ hoa cam xé sợi mềm ẩm giữ 3 ngày không khô",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tại sao cho chất béo quá sớm bọc kín hạt bột ngăn tạo sợi dai; kiểm soát nhiệt độ khối bột dưới"
+              ],
+              "details": [
+                "Tại sao cho chất béo quá sớm bọc kín hạt bột ngăn tạo sợi dai",
+                "kiểm soát nhiệt độ khối bột dưới 26°C để bơ không tách chảy dầu."
+              ],
+              "keywords": [
+                "brioche_butter_emulsion",
+                "delayed_fat_incorporation",
+                "braided_crumb_shred"
+              ],
+              "prerequisites": [
+                "cul5_sourdough_starter_autolyse_boule"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Bột Mì Giàu Bơ Trứng `Enriched Dough`: Thứ Tự Nhào Bơ Mềm Sau Khi Đã Có Mạng Gluten Cho Bánh Mì Hoa Cúc `Brioche` Xé Thớ Sợi Tơ",
+                "queries": [
+                  "brioche_butter_emulsion delayed_fat_incorporation braided_crumb_shred diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 20,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u04_bakers_percentage_sourdough_viennoiserie",
+              "unit_title": "Phần trăm thợ bánh `Baker's Percentage`, Bánh mì vỏ giòn ruột xốp Việt Nam, Nuôi men tự nhiên `Sourdough` & Cán bơ ngàn lớp `Croissant`",
+              "topic_id": "cul5_laminated_dough_croissant_danish",
+              "title": "Đỉnh Cao Cán Bơ Ngàn Lớp `Viennoiserie (Lamination)`: Khóa Khối Bơ Lạnh Dẻo `14°C` Cán Gập `27 Lớp` Tạo Tổ Ong `Croissant` & Pain au Chocolat",
+              "topic": "Đỉnh Cao Cán Bơ Ngàn Lớp `Viennoiserie (Lamination)`: Khóa Khối Bơ Lạnh Dẻo `14°C` Cán Gập `27 Lớp` Tạo Tổ Ong `Croissant` & Pain au Chocolat",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Giữ độ dẻo đồng nhất giữa tấm bột và tấm bơ để các lớp bơ không vỡ vụn hay chảy lẫn vào bột khi ủ ở dưới 27°C.",
+              "already_covered_in_unit": [
+                "Day 17 (Toán Học Ngành Bánh `Baker's Percentage` (Bột = `100%`), Kiểm Tra Màng Mỏng `Windowpane Test`, Tạo Hơi Nước Trong Lò & Bánh Mì Việt Nam Vỏ Mỏng Giòn Rụm): Hiểu vai trò của phun sương / khay đá sôi 10 phút đầu giữ vỏ bánh giãn nở tối đa (Oven Spring) trước",
+                "Day 18 (Nuôi Men Tự Nhiên `Levain / Sourdough Starter` Từ Bột & Nước, Kỹ Thuật Thủy Phân `Autolyse`, Gấp Cuộn `Coil Fold` & Nướng Trong Nồi Gang Đậy Nắp): Quản lý cân bằng nấm men hoang dã và vi khuẩn lactic tạo hương chua thanh dễ tiêu, chỉ số nở gấp đôi",
+                "Day 19 (Bột Mì Giàu Bơ Trứng `Enriched Dough`: Thứ Tự Nhào Bơ Mềm Sau Khi Đã Có Mạng Gluten Cho Bánh Mì Hoa Cúc `Brioche` Xé Thớ Sợi Tơ): Tại sao cho chất béo quá sớm bọc kín hạt bột ngăn tạo sợi dai; kiểm soát nhiệt độ khối bột dưới 26°C"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "croissant_27_layers",
+                "butter_plasticity_14c",
+                "honeycomb_viennoiserie"
+              ],
+              "concrete_example": "Cán tạo hình và nướng mẻ 8 bánh sừng bò Croissant vàng óng cắt ngang hiện rõ vòng xoắn tổ ong đều tăm tắp",
+              "concrete_project": "Cán tạo hình và nướng mẻ 8 bánh sừng bò Croissant vàng óng cắt ngang hiện rõ vòng xoắn tổ ong đều tăm tắp",
+              "deliverable": "Cán tạo hình và nướng mẻ 8 bánh sừng bò Croissant vàng óng cắt ngang hiện rõ vòng xoắn tổ ong đều tăm tắp",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Cán tạo hình và nướng mẻ 8 bánh sừng bò Croissant vàng óng cắt ngang hiện rõ vòng xoắn tổ ong đều tăm tắp",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Giữ độ dẻo đồng nhất giữa tấm bột và tấm bơ để các lớp bơ không vỡ vụn hay chảy lẫn vào bột khi"
+              ],
+              "details": [
+                "Giữ độ dẻo đồng nhất giữa tấm bột và tấm bơ để các lớp bơ không vỡ vụn hay chảy lẫn vào bột khi ủ ở dưới 27°C.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Cán tạo hình và nướng mẻ 8 bánh sừng bò Croissant vàng óng cắt ngang hiện rõ vòng xoắn tổ ong đều tăm tắp"
+              ],
+              "keywords": [
+                "croissant_27_layers",
+                "butter_plasticity_14c",
+                "honeycomb_viennoiserie"
+              ],
+              "prerequisites": [
+                "cul5_brioche_enriched_dough_cinnamon"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Đỉnh Cao Cán Bơ Ngàn Lớp `Viennoiserie (Lamination)`: Khóa Khối Bơ Lạnh Dẻo `14°C` Cán Gập `27 Lớp` Tạo Tổ Ong `Croissant` & Pain au Chocolat",
+                "queries": [
+                  "croissant_27_layers butter_plasticity_14c honeycomb_viennoiserie diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        },
+        {
+          "unit_id": "cul5_u05_patisserie_chocolate_specialty_drinks",
+          "title": "Cốt bánh `Sponge / Chiffon`, Vỏ `Pâte Sucrée` Tart, Bánh su `Choux`, `Mousse / Tiramisu`, Thuần hóa `Chocolate` & Cà phê – Trà đặc sản",
+          "goal": "Làm chủ trọn bộ kỹ thuật nền tảng của bếp bánh ngọt nhà hàng 5 sao và quầy pha chế hiện đại.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ trọn bọt khí nâng nở bánh không dùng bột nổi hóa học.",
+            "Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bánh su phồng tròn rỗng ruột không xẹp khi ra lò.",
+            "Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và cân đối tỷ lệ lá Gelatin 200 Bloom cho bánh Mousse đứng sắc cạnh.",
+            "Điều khiển đường cong nhiệt sô-cô-la đen (45°C → 27°C → 31.5°C) chống hiện tượng mốc trắng chất béo và kiểm soát cỡ xay – tỷ lệ nước 92°C cho ly cà phê cân bằng.",
+            "Đối chiếu toàn bộ các ngưỡng nhiệt độ sống còn trong bếp Âu và bếp bánh từ 14°C (bơ cán) đến 250°C (đá nướng bánh mì)."
+          ],
+          "days": [
+            {
+              "day": 21,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u05_patisserie_chocolate_specialty_drinks",
+              "unit_title": "Cốt bánh `Sponge / Chiffon`, Vỏ `Pâte Sucrée` Tart, Bánh su `Choux`, `Mousse / Tiramisu`, Thuần hóa `Chocolate` & Cà phê – Trà đặc sản",
+              "topic_id": "cul5_meringue_sponge_chiffon_macaron",
+              "title": "3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều",
+              "topic": "3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ trọn bọt khí nâng nở bánh không dùng bột nổi hóa học.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 22: Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière` (Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bánh su phồng tròn rỗng)",
+              "core_concepts": [
+                "french_italian_meringue",
+                "ribbon_stage_folding",
+                "macaronage_feet_baking"
+              ],
+              "concrete_example": "Nướng khuôn Chiffon trà xanh/vani bông mềm đàn hồi và mẻ 20 chiếc Macaron nhân Ganache sô-cô-la chanh dây",
+              "concrete_project": "Nướng khuôn Chiffon trà xanh/vani bông mềm đàn hồi và mẻ 20 chiếc Macaron nhân Ganache sô-cô-la chanh dây",
+              "deliverable": "Nướng khuôn Chiffon trà xanh/vani bông mềm đàn hồi và mẻ 20 chiếc Macaron nhân Ganache sô-cô-la chanh dây",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Nướng khuôn Chiffon trà xanh/vani bông mềm đàn hồi và mẻ 20 chiếc Macaron nhân Ganache sô-cô-la chanh dây",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold g"
+              ],
+              "details": [
+                "Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ trọn bọt khí nâng nở bánh không dùng bột nổi hóa học.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Nướng khuôn Chiffon trà xanh/vani bông mềm đàn hồi và mẻ 20 chiếc Macaron nhân Ganache sô-cô-la chanh dây"
+              ],
+              "keywords": [
+                "french_italian_meringue",
+                "ribbon_stage_folding",
+                "macaronage_feet_baking"
+              ],
+              "prerequisites": [
+                "cul5_laminated_dough_croissant_danish"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: 3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều",
+                "queries": [
+                  "french_italian_meringue ribbon_stage_folding macaronage_feet_baking diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 22,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u05_patisserie_chocolate_specialty_drinks",
+              "unit_title": "Cốt bánh `Sponge / Chiffon`, Vỏ `Pâte Sucrée` Tart, Bánh su `Choux`, `Mousse / Tiramisu`, Thuần hóa `Chocolate` & Cà phê – Trà đặc sản",
+              "topic_id": "cul5_pate_sucree_tart_choux_craquelin",
+              "title": "Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière`",
+              "topic": "Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière`",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bánh su phồng tròn rỗng ruột không xẹp khi ra lò.",
+              "already_covered_in_unit": [
+                "Day 21 (3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều): Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ tr"
+              ],
+              "next_day_preview": "Day 23: Tráng Miệng Kinh Điển & Bánh Lạnh Đa Tầng (`Crème Brûlée` Khò Đường Kính, `Tiramisu` Mascarpone Tiệt Trùng Cách Thủy `Pâte à Bombe` & `Mousse` Gelatin) (Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và cân đối tỷ lệ lá Gelatin)",
+              "core_concepts": [
+                "choux_pastry_gelatinization",
+                "craquelin_crispy_top",
+                "creme_patissiere_vanilla"
+              ],
+              "concrete_example": "Hoàn thiện 12 bánh Choux mũ giòn Craquelin bơm đầy nhân kem vani mát lạnh và bánh Tart trái cây tươi bóng đẹp",
+              "concrete_project": "Hoàn thiện 12 bánh Choux mũ giòn Craquelin bơm đầy nhân kem vani mát lạnh và bánh Tart trái cây tươi bóng đẹp",
+              "deliverable": "Hoàn thiện 12 bánh Choux mũ giòn Craquelin bơm đầy nhân kem vani mát lạnh và bánh Tart trái cây tươi bóng đẹp",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện 12 bánh Choux mũ giòn Craquelin bơm đầy nhân kem vani mát lạnh và bánh Tart trái cây tươi bóng đẹp",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy v"
+              ],
+              "details": [
+                "Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bánh su phồng tròn rỗng ruột không xẹp khi ra lò.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện 12 bánh Choux mũ giòn Craquelin bơm đầy nhân kem vani mát lạnh và bánh Tart trái cây tươi bóng đẹp"
+              ],
+              "keywords": [
+                "choux_pastry_gelatinization",
+                "craquelin_crispy_top",
+                "creme_patissiere_vanilla"
+              ],
+              "prerequisites": [
+                "cul5_meringue_sponge_chiffon_macaron"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière`",
+                "queries": [
+                  "choux_pastry_gelatinization craquelin_crispy_top creme_patissiere_vanilla diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 23,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u05_patisserie_chocolate_specialty_drinks",
+              "unit_title": "Cốt bánh `Sponge / Chiffon`, Vỏ `Pâte Sucrée` Tart, Bánh su `Choux`, `Mousse / Tiramisu`, Thuần hóa `Chocolate` & Cà phê – Trà đặc sản",
+              "topic_id": "cul5_creme_brulee_tiramisu_entremet_mousse",
+              "title": "Tráng Miệng Kinh Điển & Bánh Lạnh Đa Tầng (`Crème Brûlée` Khò Đường Kính, `Tiramisu` Mascarpone Tiệt Trùng Cách Thủy `Pâte à Bombe` & `Mousse` Gelatin)",
+              "topic": "Tráng Miệng Kinh Điển & Bánh Lạnh Đa Tầng (`Crème Brûlée` Khò Đường Kính, `Tiramisu` Mascarpone Tiệt Trùng Cách Thủy `Pâte à Bombe` & `Mousse` Gelatin)",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và cân đối tỷ lệ lá Gelatin 200 Bloom cho bánh Mousse đứng sắc cạnh.",
+              "already_covered_in_unit": [
+                "Day 21 (3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều): Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ tr",
+                "Day 22 (Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière`): Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bán"
+              ],
+              "next_day_preview": "Day 24: Kết Tinh Bơ Ca Cao `Tempering Chocolate` (`Tinh Thể Beta V` Bóng Giòn Gãy Tách) & Khoa Học Chiết Xuất Cà Phê Phin Việt / `Pour-Over V60` / Đánh Sữa `Latte Art` (Điều khiển đường cong nhiệt sô-cô-la đen (45°C → 27°C → 31.5°C) chống hiện tượng mốc trắng chất béo và kiểm soát cỡ xay )",
+              "core_concepts": [
+                "pate_a_bombe_tiramisu",
+                "gelatin_bloom_mousse",
+                "caramelized_creme_brulee"
+              ],
+              "concrete_example": "Chế biến 4 khuôn Crème Brûlée mặt đường giòn gõ kêu, hộp Tiramisu chuẩn Ý và bánh Mousse xoài chanh dây 3 tầng",
+              "concrete_project": "Chế biến 4 khuôn Crème Brûlée mặt đường giòn gõ kêu, hộp Tiramisu chuẩn Ý và bánh Mousse xoài chanh dây 3 tầng",
+              "deliverable": "Chế biến 4 khuôn Crème Brûlée mặt đường giòn gõ kêu, hộp Tiramisu chuẩn Ý và bánh Mousse xoài chanh dây 3 tầng",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chế biến 4 khuôn Crème Brûlée mặt đường giòn gõ kêu, hộp Tiramisu chuẩn Ý và bánh Mousse xoài chanh dây 3 tầng",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và"
+              ],
+              "details": [
+                "Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và cân đối tỷ lệ lá Gelatin 200 Bloom cho bánh Mousse đứng sắc cạnh.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chế biến 4 khuôn Crème Brûlée mặt đường giòn gõ kêu, hộp Tiramisu chuẩn Ý và bánh Mousse xoài chanh dây 3 tầng"
+              ],
+              "keywords": [
+                "pate_a_bombe_tiramisu",
+                "gelatin_bloom_mousse",
+                "caramelized_creme_brulee"
+              ],
+              "prerequisites": [
+                "cul5_pate_sucree_tart_choux_craquelin"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tráng Miệng Kinh Điển & Bánh Lạnh Đa Tầng (`Crème Brûlée` Khò Đường Kính, `Tiramisu` Mascarpone Tiệt Trùng Cách Thủy `Pâte à Bombe` & `Mousse` Gelatin)",
+                "queries": [
+                  "pate_a_bombe_tiramisu gelatin_bloom_mousse caramelized_creme_brulee diagram"
+                ]
+              },
+              "risk_flags": [],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 24,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u05_patisserie_chocolate_specialty_drinks",
+              "unit_title": "Cốt bánh `Sponge / Chiffon`, Vỏ `Pâte Sucrée` Tart, Bánh su `Choux`, `Mousse / Tiramisu`, Thuần hóa `Chocolate` & Cà phê – Trà đặc sản",
+              "topic_id": "cul5_chocolate_tempering_specialty_coffee",
+              "title": "Kết Tinh Bơ Ca Cao `Tempering Chocolate` (`Tinh Thể Beta V` Bóng Giòn Gãy Tách) & Khoa Học Chiết Xuất Cà Phê Phin Việt / `Pour-Over V60` / Đánh Sữa `Latte Art`",
+              "topic": "Kết Tinh Bơ Ca Cao `Tempering Chocolate` (`Tinh Thể Beta V` Bóng Giòn Gãy Tách) & Khoa Học Chiết Xuất Cà Phê Phin Việt / `Pour-Over V60` / Đánh Sữa `Latte Art`",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Điều khiển đường cong nhiệt sô-cô-la đen (45°C → 27°C → 31.5°C) chống hiện tượng mốc trắng chất béo và kiểm soát cỡ xay – tỷ lệ nước 92°C cho ly cà phê cân bằng.",
+              "already_covered_in_unit": [
+                "Day 21 (3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều): Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ tr",
+                "Day 22 (Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière`): Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bán",
+                "Day 23 (Tráng Miệng Kinh Điển & Bánh Lạnh Đa Tầng (`Crème Brûlée` Khò Đường Kính, `Tiramisu` Mascarpone Tiệt Trùng Cách Thủy `Pâte à Bombe` & `Mousse` Gelatin)): Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và cân "
+              ],
+              "next_day_preview": "Day 25: Ôn Tập Khóa 5: Tổng Kết Khoa Học Nhũ Tương Âu, Lên Men Bột Mì, Cán Bơ Lớp & Cân Bằng Nhiệt Độ Patisserie (Đối chiếu toàn bộ các ngưỡng nhiệt độ sống còn trong bếp Âu và bếp bánh từ 14°C (bơ cán) đến 250°C (đá nướng bánh mì).)",
+              "core_concepts": [
+                "beta_crystal_tempering",
+                "coffee_extraction_yield",
+                "velvety_microfoam_milk"
+              ],
+              "concrete_example": "Đổ kẹo sô-cô-la tươi nhân hạt bóng gương không chảy tay ở nhiệt độ phòng và pha 2 ly Cà phê trứng / Latte tạo bọt sữa vi mịn Microfoam",
+              "concrete_project": "Đổ kẹo sô-cô-la tươi nhân hạt bóng gương không chảy tay ở nhiệt độ phòng và pha 2 ly Cà phê trứng / Latte tạo bọt sữa vi mịn Microfoam",
+              "deliverable": "Đổ kẹo sô-cô-la tươi nhân hạt bóng gương không chảy tay ở nhiệt độ phòng và pha 2 ly Cà phê trứng / Latte tạo bọt sữa vi mịn Microfoam",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Đổ kẹo sô-cô-la tươi nhân hạt bóng gương không chảy tay ở nhiệt độ phòng và pha 2 ly Cà phê trứng / Latte tạo bọt sữa vi mịn Microfoam",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Điều khiển đường cong nhiệt sô-cô-la đen (45°C → 27°C → 31.5°C) chống hiện tượng mốc trắng chất"
+              ],
+              "details": [
+                "Điều khiển đường cong nhiệt sô-cô-la đen (45°C → 27°C → 31.5°C) chống hiện tượng mốc trắng chất béo và kiểm soát cỡ xay – tỷ lệ nước 92°C cho ly cà phê cân bằng.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Đổ kẹo sô-cô-la tươi nhân hạt bóng gương không chảy tay ở nhiệt độ phòng và pha 2 ly Cà phê trứng / Latte tạo bọt sữa vi mịn Microfoam"
+              ],
+              "keywords": [
+                "beta_crystal_tempering",
+                "coffee_extraction_yield",
+                "velvety_microfoam_milk"
+              ],
+              "prerequisites": [
+                "cul5_creme_brulee_tiramisu_entremet_mousse"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Kết Tinh Bơ Ca Cao `Tempering Chocolate` (`Tinh Thể Beta V` Bóng Giòn Gãy Tách) & Khoa Học Chiết Xuất Cà Phê Phin Việt / `Pour-Over V60` / Đánh Sữa `Latte Art`",
+                "queries": [
+                  "beta_crystal_tempering coffee_extraction_yield velvety_microfoam_milk diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 25,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u05_patisserie_chocolate_specialty_drinks",
+              "unit_title": "Cốt bánh `Sponge / Chiffon`, Vỏ `Pâte Sucrée` Tart, Bánh su `Choux`, `Mousse / Tiramisu`, Thuần hóa `Chocolate` & Cà phê – Trà đặc sản",
+              "topic_id": "cul5_ch03_review",
+              "title": "Ôn Tập Khóa 5: Tổng Kết Khoa Học Nhũ Tương Âu, Lên Men Bột Mì, Cán Bơ Lớp & Cân Bằng Nhiệt Độ Patisserie",
+              "topic": "Ôn Tập Khóa 5: Tổng Kết Khoa Học Nhũ Tương Âu, Lên Men Bột Mì, Cán Bơ Lớp & Cân Bằng Nhiệt Độ Patisserie",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Đối chiếu toàn bộ các ngưỡng nhiệt độ sống còn trong bếp Âu và bếp bánh từ 14°C (bơ cán) đến 250°C (đá nướng bánh mì).",
+              "already_covered_in_unit": [
+                "Day 21 (3 Kiểu Đánh Lòng Trắng Trứng `Meringue` (Pháp, Thụy Sĩ, Ý Siêu Bền), Cốt Bánh `Chiffon / Genoise` Không Xẹp Lõm & Vỏ Bánh `Macaron` Có Chân Đều): Nhận biết chính xác chóp mềm (Soft Peak) vs chóp cứng ngoặt đầu và kỹ thuật trộn vét bột Fold giữ tr",
+                "Day 22 (Vỏ Bánh `Tart` Giòn Xốp (`Sablage`), Bánh Su Kem Giòn `Choux au Craquelin` Nở Rỗng Ruột & Kem Trứng Truyền Thống `Crème Pâtissière`): Hồ hóa bột mì trong nồi nước bơ sôi trước khi đánh từng quả trứng tạo độ dẻo giữ hơi nước đẩy vỏ bán",
+                "Day 23 (Tráng Miệng Kinh Điển & Bánh Lạnh Đa Tầng (`Crème Brûlée` Khò Đường Kính, `Tiramisu` Mascarpone Tiệt Trùng Cách Thủy `Pâte à Bombe` & `Mousse` Gelatin)): Đánh lòng đỏ trứng với si-rô đường sôi 118°C tiệt trùng an toàn cho món Tiramisu không nướng và cân ",
+                "Day 24 (Kết Tinh Bơ Ca Cao `Tempering Chocolate` (`Tinh Thể Beta V` Bóng Giòn Gãy Tách) & Khoa Học Chiết Xuất Cà Phê Phin Việt / `Pour-Over V60` / Đánh Sữa `Latte Art`): Điều khiển đường cong nhiệt sô-cô-la đen (45°C → 27°C → 31.5°C) chống hiện tượng mốc trắng chất béo "
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "review",
+                "artisan_sourdough",
+                "patisserie_precision",
+                "italian_pasta_emulsion"
+              ],
+              "concrete_example": "Thực hiện bảng đối chiếu ngưỡng nhiệt độ và kiểm tra chất lượng cảm quan bánh mì – bánh ngọt Pháp",
+              "concrete_project": "Thực hiện bảng đối chiếu ngưỡng nhiệt độ và kiểm tra chất lượng cảm quan bánh mì – bánh ngọt Pháp",
+              "deliverable": "Thực hiện bảng đối chiếu ngưỡng nhiệt độ và kiểm tra chất lượng cảm quan bánh mì – bánh ngọt Pháp",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hiện bảng đối chiếu ngưỡng nhiệt độ và kiểm tra chất lượng cảm quan bánh mì – bánh ngọt Pháp",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đối chiếu toàn bộ các ngưỡng nhiệt độ sống còn trong bếp Âu và bếp bánh từ 14°C (bơ cán) đến 25"
+              ],
+              "details": [
+                "Đối chiếu toàn bộ các ngưỡng nhiệt độ sống còn trong bếp Âu và bếp bánh từ 14°C (bơ cán) đến 250°C (đá nướng bánh mì).",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hiện bảng đối chiếu ngưỡng nhiệt độ và kiểm tra chất lượng cảm quan bánh mì – bánh ngọt Pháp"
+              ],
+              "keywords": [
+                "review",
+                "artisan_sourdough",
+                "patisserie_precision",
+                "italian_pasta_emulsion"
+              ],
+              "prerequisites": [
+                "cul5_chocolate_tempering_specialty_coffee"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Khóa 5: Tổng Kết Khoa Học Nhũ Tương Âu, Lên Men Bột Mì, Cán Bơ Lớp & Cân Bằng Nhiệt Độ Patisserie",
+                "queries": [
+                  "review artisan_sourdough patisserie_precision diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        },
+        {
+          "unit_id": "cul5_u06_western_patisserie_capstone",
+          "title": "Capstone Khóa 5 (4 Ngày): Tiệm Bánh Nghệ Nhân & Thực Đơn Bistro Âu–Ý Cuối Tuần",
+          "goal": "Kết hợp trọn vẹn kỹ năng làm bánh lên men tự nhiên, mì tươi/Steak chuẩn nhiệt và tráng miệng Patisserie.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng giờ phục vụ.",
+            "Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art vi bọt mịn.",
+            "Điều phối hai chảo nóng ra món nối tiếp nhau: đĩa mì tươi nóng bóng mượt mở màn rồi đến phần Steak tâm hồng 54°C nghỉ đủ giờ.",
+            "Lắp ráp cốt bánh mềm, lớp giòn Feuilletine, kem Mousse trái cây chua thanh và phụ kiện sô-cô-la kết tinh chuẩn giòn tan."
+          ],
+          "days": [
+            {
+              "day": 26,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u06_western_patisserie_capstone",
+              "unit_title": "Capstone Khóa 5 (4 Ngày): Tiệm Bánh Nghệ Nhân & Thực Đơn Bistro Âu–Ý Cuối Tuần",
+              "topic_id": "cul5_cap_d1_levain_croissant_prep",
+              "title": "Capstone Khóa 5 (Ngày 1/4): Gây Men `Levain` Sống Động, Gấp Ủ Lạnh Ổ `Country Sourdough` & Cán Khóa Bơ Khối Bột `Croissant` Qua Đêm",
+              "topic": "Capstone Khóa 5 (Ngày 1/4): Gây Men `Levain` Sống Động, Gấp Ủ Lạnh Ổ `Country Sourdough` & Cán Khóa Bơ Khối Bột `Croissant` Qua Đêm",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng giờ phục vụ.",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 27: Capstone Khóa 5 (Ngày 2/4): Nướng Sáng Tiệm Bánh Nghệ Nhân (`Sourdough` Nổ Tai + `Croissant` Tổ Ong) & Chiết Xuất Cà Phê Đặc Sản Đánh Bọt Sữa (Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art vi bọt mịn.)",
+              "core_concepts": [
+                "capstone",
+                "boulangerie_prep_day",
+                "overnight_retard_dough"
+              ],
+              "concrete_example": "Hoàn thiện khối bột Sourdough tạo hình trong rổ Banneton và các cuộn bánh sừng bò sẵn sàng lên men cuối",
+              "concrete_project": "Hoàn thiện khối bột Sourdough tạo hình trong rổ Banneton và các cuộn bánh sừng bò sẵn sàng lên men cuối",
+              "deliverable": "Hoàn thiện khối bột Sourdough tạo hình trong rổ Banneton và các cuộn bánh sừng bò sẵn sàng lên men cuối",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện khối bột Sourdough tạo hình trong rổ Banneton và các cuộn bánh sừng bò sẵn sàng lên men cuối",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng g"
+              ],
+              "details": [
+                "Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng giờ phục vụ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện khối bột Sourdough tạo hình trong rổ Banneton và các cuộn bánh sừng bò sẵn sàng lên men cuối"
+              ],
+              "keywords": [
+                "capstone",
+                "boulangerie_prep_day",
+                "overnight_retard_dough"
+              ],
+              "prerequisites": [
+                "cul5_ch03_review"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 5 (Ngày 1/4): Gây Men `Levain` Sống Động, Gấp Ủ Lạnh Ổ `Country Sourdough` & Cán Khóa Bơ Khối Bột `Croissant` Qua Đêm",
+                "queries": [
+                  "capstone boulangerie_prep_day overnight_retard_dough diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 27,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u06_western_patisserie_capstone",
+              "unit_title": "Capstone Khóa 5 (4 Ngày): Tiệm Bánh Nghệ Nhân & Thực Đơn Bistro Âu–Ý Cuối Tuần",
+              "topic_id": "cul5_cap_d2_morning_bake_coffee",
+              "title": "Capstone Khóa 5 (Ngày 2/4): Nướng Sáng Tiệm Bánh Nghệ Nhân (`Sourdough` Nổ Tai + `Croissant` Tổ Ong) & Chiết Xuất Cà Phê Đặc Sản Đánh Bọt Sữa",
+              "topic": "Capstone Khóa 5 (Ngày 2/4): Nướng Sáng Tiệm Bánh Nghệ Nhân (`Sourdough` Nổ Tai + `Croissant` Tổ Ong) & Chiết Xuất Cà Phê Đặc Sản Đánh Bọt Sữa",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art vi bọt mịn.",
+              "already_covered_in_unit": [
+                "Day 26 (Capstone Khóa 5 (Ngày 1/4): Gây Men `Levain` Sống Động, Gấp Ủ Lạnh Ổ `Country Sourdough` & Cán Khóa Bơ Khối Bột `Croissant` Qua Đêm): Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng giờ ph"
+              ],
+              "next_day_preview": "Day 28: Capstone Khóa 5 (Ngày 3/4): Bữa Tối `Bistro` Âu–Ý — Mì Tươi Nhũ Hóa Khai Vị & Thăn Bò `Reverse Sear` Rưới Bơ Thảo Mộc Sốt `Demi-Glace` (Điều phối hai chảo nóng ra món nối tiếp nhau: đĩa mì tươi nóng bóng mượt mở màn rồi đến phần Steak tâm hồng 54°C nghỉ đủ)",
+              "core_concepts": [
+                "capstone",
+                "morning_boulangerie_bake",
+                "specialty_latte_pairing"
+              ],
+              "concrete_example": "Bàn bữa sáng kiểu Pháp hoàn chỉnh với bánh mì men tự nhiên, bánh ngàn lớp và cà phê pha thủ công",
+              "concrete_project": "Bàn bữa sáng kiểu Pháp hoàn chỉnh với bánh mì men tự nhiên, bánh ngàn lớp và cà phê pha thủ công",
+              "deliverable": "Bàn bữa sáng kiểu Pháp hoàn chỉnh với bánh mì men tự nhiên, bánh ngàn lớp và cà phê pha thủ công",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bàn bữa sáng kiểu Pháp hoàn chỉnh với bánh mì men tự nhiên, bánh ngàn lớp và cà phê pha thủ công",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art v"
+              ],
+              "details": [
+                "Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art vi bọt mịn.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bàn bữa sáng kiểu Pháp hoàn chỉnh với bánh mì men tự nhiên, bánh ngàn lớp và cà phê pha thủ công"
+              ],
+              "keywords": [
+                "capstone",
+                "morning_boulangerie_bake",
+                "specialty_latte_pairing"
+              ],
+              "prerequisites": [
+                "cul5_cap_d1_levain_croissant_prep"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 5 (Ngày 2/4): Nướng Sáng Tiệm Bánh Nghệ Nhân (`Sourdough` Nổ Tai + `Croissant` Tổ Ong) & Chiết Xuất Cà Phê Đặc Sản Đánh Bọt Sữa",
+                "queries": [
+                  "capstone morning_boulangerie_bake specialty_latte_pairing diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 28,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u06_western_patisserie_capstone",
+              "unit_title": "Capstone Khóa 5 (4 Ngày): Tiệm Bánh Nghệ Nhân & Thực Đơn Bistro Âu–Ý Cuối Tuần",
+              "topic_id": "cul5_cap_d3_bistro_pasta_steak_dinner",
+              "title": "Capstone Khóa 5 (Ngày 3/4): Bữa Tối `Bistro` Âu–Ý — Mì Tươi Nhũ Hóa Khai Vị & Thăn Bò `Reverse Sear` Rưới Bơ Thảo Mộc Sốt `Demi-Glace`",
+              "topic": "Capstone Khóa 5 (Ngày 3/4): Bữa Tối `Bistro` Âu–Ý — Mì Tươi Nhũ Hóa Khai Vị & Thăn Bò `Reverse Sear` Rưới Bơ Thảo Mộc Sốt `Demi-Glace`",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Điều phối hai chảo nóng ra món nối tiếp nhau: đĩa mì tươi nóng bóng mượt mở màn rồi đến phần Steak tâm hồng 54°C nghỉ đủ giờ.",
+              "already_covered_in_unit": [
+                "Day 26 (Capstone Khóa 5 (Ngày 1/4): Gây Men `Levain` Sống Động, Gấp Ủ Lạnh Ổ `Country Sourdough` & Cán Khóa Bơ Khối Bột `Croissant` Qua Đêm): Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng giờ ph",
+                "Day 27 (Capstone Khóa 5 (Ngày 2/4): Nướng Sáng Tiệm Bánh Nghệ Nhân (`Sourdough` Nổ Tai + `Croissant` Tổ Ong) & Chiết Xuất Cà Phê Đặc Sản Đánh Bọt Sữa): Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art vi bọt"
+              ],
+              "next_day_preview": "Day 29: Capstone Khóa 5 (Ngày 4/4): Hoàn Thiện Bánh Lạnh Đa Tầng `Entremet Mousse` Trang Trí `Chocolate Tempered` Bóng Gương & Nghiệm Thu Khóa 5 (Lắp ráp cốt bánh mềm, lớp giòn Feuilletine, kem Mousse trái cây chua thanh và phụ kiện sô-cô-la kết tinh chuẩn giòn tan.)",
+              "core_concepts": [
+                "capstone",
+                "french_italian_bistro",
+                "steak_and_fresh_pasta"
+              ],
+              "concrete_example": "Hoàn thiện thực đơn chính Bistro Âu–Ý 2 chặng cho 4 thực khách đúng chuẩn độ chín",
+              "concrete_project": "Hoàn thiện thực đơn chính Bistro Âu–Ý 2 chặng cho 4 thực khách đúng chuẩn độ chín",
+              "deliverable": "Hoàn thiện thực đơn chính Bistro Âu–Ý 2 chặng cho 4 thực khách đúng chuẩn độ chín",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hoàn thiện thực đơn chính Bistro Âu–Ý 2 chặng cho 4 thực khách đúng chuẩn độ chín",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Điều phối hai chảo nóng ra món nối tiếp nhau: đĩa mì tươi nóng bóng mượt mở màn rồi đến phần St"
+              ],
+              "details": [
+                "Điều phối hai chảo nóng ra món nối tiếp nhau: đĩa mì tươi nóng bóng mượt mở màn rồi đến phần Steak tâm hồng 54°C nghỉ đủ giờ.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hoàn thiện thực đơn chính Bistro Âu–Ý 2 chặng cho 4 thực khách đúng chuẩn độ chín"
+              ],
+              "keywords": [
+                "capstone",
+                "french_italian_bistro",
+                "steak_and_fresh_pasta"
+              ],
+              "prerequisites": [
+                "cul5_cap_d2_morning_bake_coffee"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 5 (Ngày 3/4): Bữa Tối `Bistro` Âu–Ý — Mì Tươi Nhũ Hóa Khai Vị & Thăn Bò `Reverse Sear` Rưới Bơ Thảo Mộc Sốt `Demi-Glace`",
+                "queries": [
+                  "capstone french_italian_bistro steak_and_fresh_pasta diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            },
+            {
+              "day": 29,
+              "chapter_id": "cul5_ch03_artisan_bread_french_patisserie_drinks",
+              "chapter_title": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "unit_id": "cul5_u06_western_patisserie_capstone",
+              "unit_title": "Capstone Khóa 5 (4 Ngày): Tiệm Bánh Nghệ Nhân & Thực Đơn Bistro Âu–Ý Cuối Tuần",
+              "topic_id": "cul5_cap_d4_entremet_chocolate_finale",
+              "title": "Capstone Khóa 5 (Ngày 4/4): Hoàn Thiện Bánh Lạnh Đa Tầng `Entremet Mousse` Trang Trí `Chocolate Tempered` Bóng Gương & Nghiệm Thu Khóa 5",
+              "topic": "Capstone Khóa 5 (Ngày 4/4): Hoàn Thiện Bánh Lạnh Đa Tầng `Entremet Mousse` Trang Trí `Chocolate Tempered` Bóng Gương & Nghiệm Thu Khóa 5",
+              "phase": "Chương 3: Bánh Mì Nghệ Nhân `Sourdough`, Bánh Ngọt Pháp `Patisserie` Chuẩn Tỷ Lệ Cân Gram & Pha Chế Đồ Uống Đặc Sản",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Lắp ráp cốt bánh mềm, lớp giòn Feuilletine, kem Mousse trái cây chua thanh và phụ kiện sô-cô-la kết tinh chuẩn giòn tan.",
+              "already_covered_in_unit": [
+                "Day 26 (Capstone Khóa 5 (Ngày 1/4): Gây Men `Levain` Sống Động, Gấp Ủ Lạnh Ổ `Country Sourdough` & Cán Khóa Bơ Khối Bột `Croissant` Qua Đêm): Lập lịch ủ lạnh song song hai dòng bột lên men dài để sáng hôm sau nướng ra lò thơm phức đúng giờ ph",
+                "Day 27 (Capstone Khóa 5 (Ngày 2/4): Nướng Sáng Tiệm Bánh Nghệ Nhân (`Sourdough` Nổ Tai + `Croissant` Tổ Ong) & Chiết Xuất Cà Phê Đặc Sản Đánh Bọt Sữa): Kiểm soát hơi nước lò nướng gia đình cho mẻ bánh sáng vàng ươm giòn rụm phục vụ kèm Latte Art vi bọt",
+                "Day 28 (Capstone Khóa 5 (Ngày 3/4): Bữa Tối `Bistro` Âu–Ý — Mì Tươi Nhũ Hóa Khai Vị & Thăn Bò `Reverse Sear` Rưới Bơ Thảo Mộc Sốt `Demi-Glace`): Điều phối hai chảo nóng ra món nối tiếp nhau: đĩa mì tươi nóng bóng mượt mở màn rồi đến phần Steak t"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "capstone",
+                "entremet_patisserie_showpiece",
+                "tempered_chocolate_garnish"
+              ],
+              "concrete_example": "Chiếc bánh Entremet hoàn chỉnh cắt lát sắc nét các tầng cấu trúc khép lại trọn vẹn Khóa 5",
+              "concrete_project": "Chiếc bánh Entremet hoàn chỉnh cắt lát sắc nét các tầng cấu trúc khép lại trọn vẹn Khóa 5",
+              "deliverable": "Chiếc bánh Entremet hoàn chỉnh cắt lát sắc nét các tầng cấu trúc khép lại trọn vẹn Khóa 5",
+              "materials": [
+                "Chảo gang đúc / Inox 3 đáy dày, lò nướng đối lưu có nhiệt kế lò độc lập, cân tiểu ly điện tử 0.1g, phới lồng & nhiệt kế thăm tâm thịt",
+                "Bơ lạt động vật 82% béo, kem tươi Whipping Cream, bột mì số 13 (Bread Flour) & số 8 (Cake Flour), dầu Ô-liu Extra Virgin, phô mai & sô-cô-la Couverture"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Chiếc bánh Entremet hoàn chỉnh cắt lát sắc nét các tầng cấu trúc khép lại trọn vẹn Khóa 5",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Lắp ráp cốt bánh mềm, lớp giòn Feuilletine, kem Mousse trái cây chua thanh và phụ kiện sô-cô-la"
+              ],
+              "details": [
+                "Lắp ráp cốt bánh mềm, lớp giòn Feuilletine, kem Mousse trái cây chua thanh và phụ kiện sô-cô-la kết tinh chuẩn giòn tan.",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Chiếc bánh Entremet hoàn chỉnh cắt lát sắc nét các tầng cấu trúc khép lại trọn vẹn Khóa 5"
+              ],
+              "keywords": [
+                "capstone",
+                "entremet_patisserie_showpiece",
+                "tempered_chocolate_garnish"
+              ],
+              "prerequisites": [
+                "cul5_cap_d3_bistro_pasta_steak_dinner"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone Khóa 5 (Ngày 4/4): Hoàn Thiện Bánh Lạnh Đa Tầng `Entremet Mousse` Trang Trí `Chocolate Tempered` Bóng Gương & Nghiệm Thu Khóa 5",
+                "queries": [
+                  "capstone entremet_patisserie_showpiece tempered_chocolate_garnish diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo an toàn: tuân thủ bảo hộ PPE, kiểm tra chống chỉ định, thông gió và giám sát người lớn khi thực hành"
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

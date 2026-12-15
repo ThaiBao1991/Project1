@@ -1,0 +1,401 @@
+{
+  "schema_version": 6,
+  "academy_title": "Học Viện Python Toàn Diện 2026 — Từ Con Số 0 Đến Mọi Lĩnh Vực & Tự Xây AI/LLM",
+  "archetype": "software_it",
+  "rationale": "Tách thành 9 Khóa học độc lập liên thông (755 ngày học chuyên sâu cô đặc, 0% trùng lặp, 100/100 điểm sức khỏe dưới chế độ strict_pacing) để người chưa biết gì xây nền CS0 + Python 3.14/3.15 vững chắc ở Khóa 1 (120 ngày), sau đó rẽ nhánh tự do sang Khóa 2 (186 ngày Tự xây & Train AI/LLM 2025–2026) hoặc bất kỳ khóa chuyên ngành nào (Web Phân tán, App Xem phim/Nghe nhạc, Game 2D/3D/Multiplayer, Blockchain/ZK từ 0, Automation/IoT/VLA/Compiler, Big Data Lakehouse/Quant/GIS/Quantum/Siêu Đồ Án, và Khóa 9 Agentic AI PydanticAI/DSPy/FastMCP + Temporal.io + Python Web Dashboards + Sổ cái FinTech/VietQR/pyHanko). Mỗi khóa gọn 54–186 ngày để nạp trực tiếp vào AskCpl 0-API Web Gemini/Grok và mở Offline Knowledge Studio siêu mượt.",
+  "latest_trends": [
+    "Python 3.14 / 3.15: Free-Threaded No-GIL (PEP 779), t-strings (PEP 750), Subinterpreters (PEP 734), Experimental JIT, lazy import, frozendict, uv & ruff",
+    "LLM Frontier 2025–2026: MLA (Multi-Head Latent Attention), Fine-grained MoE, Multi-Token Prediction (MTP), FP8, FlashAttention-3, Triton GPU Kernels",
+    "Post-Training & Alignment: SFT, LoRA/QLoRA, Unsloth, DPO, GRPO / RLVR (Reasoning RL kiểu DeepSeek-R1), Synthetic Data & Knowledge Distillation",
+    "Interpretability & Beyond Transformers: Mechanistic Interpretability (TransformerLens, Sparse Autoencoders), Mamba / State Space Models (SSM), Flow Matching",
+    "Agentic Production & Durable Systems 2026: PydanticAI Typed Agents, DSPy MIPROv2 Compilation, Python mcp SDK (FastMCP), OpenTelemetry GenAI & Temporal.io Durable Workflows",
+    "Modern Python Web UI, Lakehouse & FinTech: Streamlit Fragments/AppTest, Gradio 5 Queue, NiceGUI, Reflex, FastHTML+HTMX, DuckDB + Apache Iceberg, Double-Entry Ledger, VietQR EMVCo & pyHanko PAdES"
+  ],
+  "hardware_or_legal_notes": [
+    "Mọi bài thực hành Khóa 1, 3, 4, 5, 6, 7, 8, 9 chạy hoàn toàn trên máy cá nhân thông thường (CPU/RAM 8–16GB).",
+    "Khóa 2 (Train AI/LLM): các bài micrograd, makemore, BPE, mini-Transformer (1M–15M tham số) chạy được trên CPU/GPU 6–8GB hoặc Google Colab miễn phí; các bài Distributed FSDP/FP8/DeepSpeed có ghi chú rõ tùy chọn Cloud GPU.",
+    "Khóa 6 (Blockchain), Khóa 7 (Bảo mật mạng) & Khóa 9 (FinTech/Chữ ký số): giữ nguyên tắc 100% phòng thủ & phòng lab cục bộ (localhost/testnet/chứng thư tự ký, tham chiếu chuẩn TT200 & Nghị định 70/2025/NĐ-CP), tuyệt đối không áp dụng trái phép lên hệ thống bên ngoài."
+  ],
+  "total_courses": 9,
+  "total_days": 755,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "python_complete_755d",
+    "title": "Học Viện Python Toàn Diện 2026 — Từ Con Số 0 Đến Mọi Lĩnh Vực & Tự Xây AI/LLM",
+    "total_days": 755,
+    "chapters": 50,
+    "modules": 9,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 19,
+        "2": 143,
+        "3": 273,
+        "4": 260,
+        "5": 60
+      },
+      "lesson_type_distribution": {
+        "concept": 159,
+        "worked_example": 139,
+        "lab_practice": 240,
+        "pitfalls_debug": 78,
+        "review": 45,
+        "capstone": 94
+      },
+      "beginner_l1_l2_pct": 21.5,
+      "hands_on_pct": 60.5
+    },
+    "v6_json": "python_complete_755d.v6.json",
+    "markdown_md": "python_complete_755d.md",
+    "toc_md": "python_complete_755d.toc.md",
+    "audit_md": "python_complete_755d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "k1_core_library",
+      "title": "Khóa 1: CS0 Từ Số 0 + Python 3.14/3.15 Lõi, DSA, OOP, Internals & Tự Tạo Thư Viện C/Rust",
+      "category": "core",
+      "prerequisites_courses": [],
+      "total_days": 120,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 18,
+          "2": 31,
+          "3": 41,
+          "4": 30,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 29,
+          "worked_example": 25,
+          "lab_practice": 40,
+          "pitfalls_debug": 14,
+          "review": 5,
+          "capstone": 7
+        },
+        "beginner_l1_l2_pct": 40.8,
+        "hands_on_pct": 65.8
+      },
+      "v6_json": "k1_core_library.v6.json",
+      "markdown_md": "k1_core_library.md",
+      "toc_md": "k1_core_library.toc.md",
+      "audit_md": "k1_core_library.audit.md"
+    },
+    {
+      "course_id": "k2_ai_llm_scratch",
+      "title": "Khóa 2 ★ TRỌNG TÂM: Toán AI + ML/DL + Tự Xây, Train, Distill, Align & Triển Khai AI/LLM (2025–2026) Từ Số 0",
+      "category": "flagship",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 186,
+      "chapters": 10,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 28,
+          "3": 34,
+          "4": 66,
+          "5": 58
+        },
+        "lesson_type_distribution": {
+          "concept": 42,
+          "worked_example": 36,
+          "lab_practice": 61,
+          "pitfalls_debug": 24,
+          "review": 9,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 15.1,
+        "hands_on_pct": 65.1
+      },
+      "v6_json": "k2_ai_llm_scratch.v6.json",
+      "markdown_md": "k2_ai_llm_scratch.md",
+      "toc_md": "k2_ai_llm_scratch.toc.md",
+      "audit_md": "k2_ai_llm_scratch.audit.md"
+    },
+    {
+      "course_id": "k3_web_distributed",
+      "title": "Khóa 3: Web Full-Stack, API Hiện Đại, Database, Hệ Thống Phân Tán & DevOps",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 74,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 21,
+          "3": 32,
+          "4": 20,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 16,
+          "worked_example": 14,
+          "lab_practice": 23,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 29.7,
+        "hands_on_pct": 62.2
+      },
+      "v6_json": "k3_web_distributed.v6.json",
+      "markdown_md": "k3_web_distributed.md",
+      "toc_md": "k3_web_distributed.toc.md",
+      "audit_md": "k3_web_distributed.audit.md"
+    },
+    {
+      "course_id": "k4_apps_multimedia",
+      "title": "Khóa 4: App Đa Nền Tảng (Desktop/Mobile/TUI) + Xem Phim, Nghe Nhạc, Streaming & Đồ Họa Video",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 69,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 13,
+          "3": 24,
+          "4": 32,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 12,
+          "lab_practice": 23,
+          "review": 4,
+          "pitfalls_debug": 7,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 18.8,
+        "hands_on_pct": 60.9
+      },
+      "v6_json": "k4_apps_multimedia.v6.json",
+      "markdown_md": "k4_apps_multimedia.md",
+      "toc_md": "k4_apps_multimedia.toc.md",
+      "audit_md": "k4_apps_multimedia.audit.md"
+    },
+    {
+      "course_id": "k5_game_dev",
+      "title": "Khóa 5: Lập Trình Game 2D, 3D, Shaders (`ModernGL`/`wgpu-py`), Visual Novel, Multiplayer & AI Bot",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 61,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 12,
+          "3": 31,
+          "4": 18,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 10,
+          "lab_practice": 19,
+          "pitfalls_debug": 6,
+          "review": 4,
+          "capstone": 9
+        },
+        "beginner_l1_l2_pct": 19.7,
+        "hands_on_pct": 57.4
+      },
+      "v6_json": "k5_game_dev.v6.json",
+      "markdown_md": "k5_game_dev.md",
+      "toc_md": "k5_game_dev.toc.md",
+      "audit_md": "k5_game_dev.audit.md"
+    },
+    {
+      "course_id": "k6_blockchain_web3",
+      "title": "Khóa 6: Mật Mã Học Thực Chiến, Tự Xây Blockchain Từ Con Số 0, ZK-SNARK & Web3/Vyper Python",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 54,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 7,
+          "3": 21,
+          "4": 25,
+          "5": 1
+        },
+        "lesson_type_distribution": {
+          "concept": 12,
+          "worked_example": 9,
+          "lab_practice": 16,
+          "pitfalls_debug": 5,
+          "review": 4,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 13.0,
+        "hands_on_pct": 55.6
+      },
+      "v6_json": "k6_blockchain_web3.v6.json",
+      "markdown_md": "k6_blockchain_web3.md",
+      "toc_md": "k6_blockchain_web3.toc.md",
+      "audit_md": "k6_blockchain_web3.audit.md"
+    },
+    {
+      "course_id": "k7_auto_iot_compiler",
+      "title": "Khóa 7: Tự Động Hóa Văn Phòng/Browser, Mạng & Bảo Mật Phòng Thủ, IoT/Robotics (`ROS 2`+`LeRobot` VLA), Compiler Từ 0 & WASM",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 58,
+      "chapters": 6,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 11,
+          "3": 34,
+          "4": 12,
+          "5": 1
+        },
+        "lesson_type_distribution": {
+          "concept": 13,
+          "worked_example": 11,
+          "lab_practice": 17,
+          "pitfalls_debug": 4,
+          "review": 5,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 19.0,
+        "hands_on_pct": 55.2
+      },
+      "v6_json": "k7_auto_iot_compiler.v6.json",
+      "markdown_md": "k7_auto_iot_compiler.md",
+      "toc_md": "k7_auto_iot_compiler.toc.md",
+      "audit_md": "k7_auto_iot_compiler.audit.md"
+    },
+    {
+      "course_id": "k8_data_quant_capstone",
+      "title": "Khóa 8: Kỹ Thuật Dữ Liệu Lớn & Lakehouse (`Polars`/`DuckDB`/`Iceberg`/`PySpark`), Tài Chính Định Lượng, GIS, Khoa Học/Lượng Tử & Siêu Đồ Án Toàn Học Viện",
+      "category": "capstone",
+      "prerequisites_courses": [
+        "k1_core_library"
+      ],
+      "total_days": 57,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 8,
+          "3": 16,
+          "4": 33,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 7,
+          "lab_practice": 12,
+          "pitfalls_debug": 4,
+          "review": 3,
+          "capstone": 25
+        },
+        "beginner_l1_l2_pct": 14.0,
+        "hands_on_pct": 40.4
+      },
+      "v6_json": "k8_data_quant_capstone.v6.json",
+      "markdown_md": "k8_data_quant_capstone.md",
+      "toc_md": "k8_data_quant_capstone.toc.md",
+      "audit_md": "k8_data_quant_capstone.audit.md"
+    },
+    {
+      "course_id": "k9_modern_2026_agents_fintech",
+      "title": "Khóa 9: Agentic Frameworks (`PydanticAI`/`DSPy`/`FastMCP`), Hệ Thống Bền Vững `Temporal.io`, Python Web Dashboards & Kỹ Thuật Sổ Cái FinTech",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "k1_core_library",
+        "k3_web_distributed"
+      ],
+      "total_days": 76,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 12,
+          "3": 40,
+          "4": 24,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 15,
+          "worked_example": 15,
+          "lab_practice": 29,
+          "pitfalls_debug": 5,
+          "review": 7,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 15.8,
+        "hands_on_pct": 64.5
+      },
+      "v6_json": "k9_modern_2026_agents_fintech.v6.json",
+      "markdown_md": "k9_modern_2026_agents_fintech.md",
+      "toc_md": "k9_modern_2026_agents_fintech.toc.md",
+      "audit_md": "k9_modern_2026_agents_fintech.audit.md"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a03_intramart_enterprise_v6",
+  "academy_title": "Học Viện NTT Data intra-mart (WebPlatform Ver.7.2 → iAP Accel Platform) Thực Chiến",
+  "archetype": "software_it",
+  "legacy_sources": [
+    "roadmap_intramart_72.md"
+  ],
+  "rationale": "Nâng cấp toàn diện lộ trình `roadmap_intramart_72.md` (169 ngày cũ lặp khung 1..15) thành Học viện Thực chiến V6 gồm 5 Khóa học độc lập liên thông (0% trùng lặp, 100% nguyên tử, Điểm sức khỏe 100/100) bao phủ trọn vẹn cả hệ thống bảo trì `WebPlatform / AppFramework Ver.7.2` lẫn nền tảng hiện hành `iAP Accel Platform 2025–2026`: từ kiến trúc 3 tầng, dựng môi trường Docker, cấu hình Logging/JIS2004, Portal/ViewCreator, Access Security và `Application Common Master` đa thời điểm – kiêm nhiệm, tiến lên `Script Development Model (SSJS)`, `JavaEE / SAStruts + S2JDBC`, `TERASOLUNA Spring MVC + MyBatis3`, `Jobnet`, trái tim phê duyệt `IM-Workflow` + Plugin + `IM-FormaDesigner` + `IM-BIS` + `IM-LogicDesigner`, giao diện đa tầng `iframe` chuẩn `CSP`, biểu mẫu chứng từ Nhật `Chohyo PDF / POI SXSSF`, `SSO (SAML/OIDC)`, kiểm thử `Playwright`, tối ưu `JVM/Deadlock`, đóng gói `.imm`, chiến lược di trú `Ver.7.2 → iAP` và Đại Đồ Án 10 ngày Hệ Thống Phê Duyệt Nhân Sự – Mua Sắm Đa Pháp Nhân.",
+  "latest_trends": [
+    "Đối chiếu song song intra-mart WebPlatform/AppFramework Ver.7.2 (bảo trì & nâng cấp) với iAP Accel Platform 2025–2026",
+    "Kiến trúc chuẩn TERASOLUNA Server Framework (Spring MVC + MyBatis3 + REST OpenAPI) song hành cùng Script Development Model (SSJS)",
+    "Tự động hóa quy trình phê duyệt điện tử Ringisho với IM-Workflow Plugin, IM-FormaDesigner, IM-BIS & IM-LogicDesigner",
+    "Xử lý chuẩn ký tự Kanji mở rộng JIS2004 / MS932, biểu mẫu Chohyo PDF có khung dấu Hanko (IM-PDFDesigner) & Apache POI SXSSF",
+    "Giao tiếp an toàn xuyên đa tầng iframe tuân thủ Content-Security-Policy (CSP), tích hợp OIDC/SAML 2.0 SSO & kiểm thử tự động Playwright sinh UAT Evidence",
+    "Đóng gói mô-đun .imm chuẩn eBuilder/Maven, khử Deadlock giờ cao điểm chốt sổ và đường ống di trú In-Flight Matters từ Ver.7.2 sang iAP"
+  ],
+  "hardware_or_legal_notes": [
+    "Thực hành mượt trên máy tính cá nhân phổ thông (RAM 8–16GB) qua môi trường Docker Compose mô phỏng cục bộ (Tomcat/Resin + PostgreSQL UTF-8 + Keycloak).",
+    "Không sử dụng địa chỉ máy chủ nội bộ hay tài khoản quản trị riêng của khách hàng; mọi cấu hình đều dùng biến môi trường và dữ liệu mẫu độc lập.",
+    "Các nghiệp vụ hợp đồng nhân sự, hóa đơn và lưu trữ chứng từ đối chiếu rõ quy định kiểm soát nội bộ và chuẩn mực kế toán hiệu lực 2025–2026."
+  ],
+  "total_courses": 5,
+  "total_days": 219,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "intramart_complete_219d",
+    "title": "Học Viện NTT Data intra-mart (WebPlatform Ver.7.2 → iAP Accel Platform) Thực Chiến",
+    "total_days": 219,
+    "chapters": 18,
+    "modules": 5,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 7,
+        "2": 70,
+        "3": 77,
+        "4": 53,
+        "5": 12
+      },
+      "lesson_type_distribution": {
+        "concept": 19,
+        "worked_example": 44,
+        "lab_practice": 86,
+        "pitfalls_debug": 25,
+        "review": 17,
+        "capstone": 28
+      },
+      "beginner_l1_l2_pct": 35.2,
+      "hands_on_pct": 70.8
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "intramart_complete_219d.v6.json",
+    "markdown_md": "intramart_complete_219d.md",
+    "toc_md": "intramart_complete_219d.toc.md",
+    "audit_md": "intramart_complete_219d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "im1_arch_setup_security_master",
+      "title": "Khóa 1: Kiến Trúc intra-mart Ver.7.2 & iAP, Cài Đặt Môi Trường, Cấu Hình Hệ Thống, Access Security & Application Common Master",
+      "archetype": "software_it",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 50,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 7,
+          "2": 25,
+          "3": 17,
+          "4": 1,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 5,
+          "worked_example": 11,
+          "lab_practice": 19,
+          "pitfalls_debug": 7,
+          "review": 4,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 64.0,
+        "hands_on_pct": 74.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "im1_arch_setup_security_master.v6.json",
+      "markdown_md": "im1_arch_setup_security_master.md",
+      "toc_md": "im1_arch_setup_security_master.toc.md",
+      "audit_md": "im1_arch_setup_security_master.audit.md"
+    },
+    {
+      "course_id": "im2_script_java_frameworks",
+      "title": "Khóa 2: Script Development Model, JavaEE (Seasar2/SAStruts/S2JDBC), iAP TERASOLUNA Spring MVC + MyBatis3 & Batch Jobnet",
+      "archetype": "software_it",
+      "category": "core_development",
+      "prerequisites_courses": [
+        "im1_arch_setup_security_master"
+      ],
+      "total_days": 50,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 12,
+          "3": 20,
+          "4": 16,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 4,
+          "worked_example": 11,
+          "lab_practice": 20,
+          "pitfalls_debug": 6,
+          "review": 4,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 24.0,
+        "hands_on_pct": 74.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "im2_script_java_frameworks.v6.json",
+      "markdown_md": "im2_script_java_frameworks.md",
+      "toc_md": "im2_script_java_frameworks.toc.md",
+      "audit_md": "im2_script_java_frameworks.audit.md"
+    },
+    {
+      "course_id": "im3_workflow_forma_bis_logic",
+      "title": "Khóa 3: IM-Workflow Chuyên Sâu, Plugin Xử Lý Duyệt, FormatCreator / IM-FormaDesigner, IM-BIS & IM-LogicDesigner",
+      "archetype": "software_it",
+      "category": "workflow_lowcode",
+      "prerequisites_courses": [
+        "im1_arch_setup_security_master",
+        "im2_script_java_frameworks"
+      ],
+      "total_days": 45,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 13,
+          "3": 17,
+          "4": 14,
+          "5": 1
+        },
+        "lesson_type_distribution": {
+          "concept": 5,
+          "worked_example": 9,
+          "lab_practice": 17,
+          "pitfalls_debug": 5,
+          "review": 4,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 28.9,
+        "hands_on_pct": 68.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "im3_workflow_forma_bis_logic.v6.json",
+      "markdown_md": "im3_workflow_forma_bis_logic.md",
+      "toc_md": "im3_workflow_forma_bis_logic.toc.md",
+      "audit_md": "im3_workflow_forma_bis_logic.audit.md"
+    },
+    {
+      "course_id": "im4_ui_iframe_integration_qa",
+      "title": "Khóa 4: Giao Diện UI/CSJS, Đa Tầng iframe & CSP, Xuất Biểu Mẫu Excel/PDF Chuẩn Nhật, SSO/ERP & Kiểm Thử Playwright",
+      "archetype": "software_it",
+      "category": "ui_integration_qa",
+      "prerequisites_courses": [
+        "im1_arch_setup_security_master",
+        "im2_script_java_frameworks",
+        "im3_workflow_forma_bis_logic"
+      ],
+      "total_days": 34,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 10,
+          "3": 13,
+          "4": 10,
+          "5": 1
+        },
+        "lesson_type_distribution": {
+          "concept": 3,
+          "worked_example": 7,
+          "lab_practice": 13,
+          "pitfalls_debug": 4,
+          "review": 3,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 29.4,
+        "hands_on_pct": 70.6
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "im4_ui_iframe_integration_qa.v6.json",
+      "markdown_md": "im4_ui_iframe_integration_qa.md",
+      "toc_md": "im4_ui_iframe_integration_qa.toc.md",
+      "audit_md": "im4_ui_iframe_integration_qa.audit.md"
+    },
+    {
+      "course_id": "im5_ops_migration_erp_capstone",
+      "title": "Khóa 5: Tối Ưu JVM/DB/Deadlock, Đóng Gói eBuilder/imm, Di Trú Ver.7.2 Lên iAP Accel Platform & Đại Đồ Án Đa Pháp Nhân 10 Ngày",
+      "archetype": "software_it",
+      "category": "frontier_capstone",
+      "prerequisites_courses": [
+        "im1_arch_setup_security_master",
+        "im2_script_java_frameworks",
+        "im3_workflow_forma_bis_logic",
+        "im4_ui_iframe_integration_qa"
+      ],
+      "total_days": 40,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 10,
+          "3": 10,
+          "4": 12,
+          "5": 8
+        },
+        "lesson_type_distribution": {
+          "concept": 2,
+          "worked_example": 6,
+          "lab_practice": 17,
+          "pitfalls_debug": 3,
+          "review": 2,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 25.0,
+        "hands_on_pct": 65.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "im5_ops_migration_erp_capstone.v6.json",
+      "markdown_md": "im5_ops_migration_erp_capstone.md",
+      "toc_md": "im5_ops_migration_erp_capstone.toc.md",
+      "audit_md": "im5_ops_migration_erp_capstone.audit.md"
+    }
+  ]
+}

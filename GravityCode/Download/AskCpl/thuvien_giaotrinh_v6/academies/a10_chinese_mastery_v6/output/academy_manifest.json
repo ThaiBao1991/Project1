@@ -1,0 +1,269 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a10_chinese_mastery_v6",
+  "academy_title": "Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch)",
+  "archetype": "research_humanities_lang",
+  "legacy_sources": [
+    "roadmap_chinese_2500_v2.md",
+    "roadmap_chinese_1000.md"
+  ],
+  "rationale": "Nâng cấp toàn diện lộ trình `roadmap_chinese_2500_v2.md` (vốn nhân khuôn mẫu 7 ngày máy móc) thành Học viện Tiếng Trung Thực chiến 5 Khóa học liên thông (0% lặp khuôn, mỗi ngày giải quyết trọn vẹn 1 hiện tượng ngữ âm/chiết tự/ngữ pháp/tình huống thương mại thật): từ chuẩn hóa `Pinyin` biến điệu & 214 Bộ thủ `HSK 1–3`, tiến lên `HSK 4–5` Thành ngữ & đời sống số hiện đại, đi sâu vào Tiếng Trung Ngoại thương `1688/OEM/Incoterms/C/O Form E` & Công nghệ cao (AI, Bán dẫn, Xe điện), chinh phục văn ngôn học thuật `HSK 6 / HSK 7–9` và khép lại bằng Kỹ nghệ Biên phiên dịch Hợp đồng – Nhà máy – Hội đồng quản trị.",
+  "latest_trends": [
+    "Phương pháp chiết tự 214 Bộ thủ kết hợp đối chiếu âm Hán–Việt có kiểm soát chống bẫy từ đồng hình lệch nghĩa",
+    "Tiếng Trung thương mại thực chiến 2026: Thẩm định xưởng OEM/ODM, WeChat/DingTalk nghiệp vụ, TMĐT xuyên biên giới & thuật ngữ AI/Bán dẫn/EV",
+    "Đón đầu khung năng lực cao cấp mới HSK 7–9 (Bậc 3): Hư từ văn ngôn sống trong báo chí, phân tích 病句, viết 缩写 & tiểu luận số liệu",
+    "Biên phiên dịch chuyên gia Trung–Việt: Tháo gỡ định ngữ dài nhiều tầng, hợp đồng pháp lý (定金 vs 订金), báo cáo tài chính & tốc ký phiên dịch đuổi"
+  ],
+  "hardware_or_legal_notes": [
+    "Học và tra cứu hoàn toàn offline kết hợp luyện phát âm, viết chữ Hán và hệ thống thẻ nhớ ngắt quãng SM-2 trong Offline Knowledge Studio.",
+    "Các bài hợp đồng ngoại thương, hải quan C/O Form E và báo cáo tài chính đối chiếu quy chuẩn Incoterms 2020 và chuẩn mực kế toán hiệu lực 2025–2026."
+  ],
+  "total_courses": 5,
+  "total_days": 345,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "chinese_complete_345d",
+    "title": "Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch)",
+    "total_days": 345,
+    "chapters": 19,
+    "modules": 5,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 15,
+        "2": 75,
+        "3": 97,
+        "4": 122,
+        "5": 36
+      },
+      "lesson_type_distribution": {
+        "concept": 63,
+        "worked_example": 60,
+        "lab_practice": 108,
+        "pitfalls_debug": 50,
+        "review": 23,
+        "capstone": 41
+      },
+      "beginner_l1_l2_pct": 26.1,
+      "hands_on_pct": 63.2
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "chinese_complete_345d.v6.json",
+    "markdown_md": "chinese_complete_345d.md",
+    "toc_md": "chinese_complete_345d.toc.md",
+    "audit_md": "chinese_complete_345d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "zh1_pinyin_radicals_hsk1_3",
+      "title": "Khóa 1: Ngữ Âm Pinyin Bắc Kinh, Chiết Tự 214 Bộ Thủ & Giao Tiếp Cốt Lõi HSK 1–3",
+      "archetype": "research_humanities_lang",
+      "category": "core",
+      "prerequisites_courses": [],
+      "total_days": 81,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 15,
+          "2": 43,
+          "3": 23,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 16,
+          "worked_example": 14,
+          "lab_practice": 28,
+          "pitfalls_debug": 13,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 71.6,
+        "hands_on_pct": 67.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "zh1_pinyin_radicals_hsk1_3.v6.json",
+      "markdown_md": "zh1_pinyin_radicals_hsk1_3.md",
+      "toc_md": "zh1_pinyin_radicals_hsk1_3.toc.md",
+      "audit_md": "zh1_pinyin_radicals_hsk1_3.audit.md"
+    },
+    {
+      "course_id": "zh2_hsk4_5_chengyu_modern_life",
+      "title": "Khóa 2: Ngữ Pháp Trung – Cao Cấp HSK 4–5, Bẫy Hán-Việt, Thành Ngữ (成语) & Đời Sống Số Hiện Đại",
+      "archetype": "research_humanities_lang",
+      "category": "flagship",
+      "prerequisites_courses": [
+        "zh1_pinyin_radicals_hsk1_3"
+      ],
+      "total_days": 75,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 16,
+          "3": 34,
+          "4": 25,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 14,
+          "worked_example": 14,
+          "lab_practice": 27,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 21.3,
+        "hands_on_pct": 68.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "zh2_hsk4_5_chengyu_modern_life.v6.json",
+      "markdown_md": "zh2_hsk4_5_chengyu_modern_life.md",
+      "toc_md": "zh2_hsk4_5_chengyu_modern_life.toc.md",
+      "audit_md": "zh2_hsk4_5_chengyu_modern_life.audit.md"
+    },
+    {
+      "course_id": "zh3_trade_supply_chain_tech_mandarin",
+      "title": "Khóa 3: Tiếng Trung Thương Mại, Chuỗi Cung Ứng – Logistics, TMĐT Xuyên Biên Giới & Công Nghệ Cao",
+      "archetype": "research_humanities_lang",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "zh1_pinyin_radicals_hsk1_3"
+      ],
+      "total_days": 75,
+      "chapters": 5,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 16,
+          "3": 28,
+          "4": 31,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 14,
+          "worked_example": 14,
+          "lab_practice": 27,
+          "pitfalls_debug": 10,
+          "review": 5,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 21.3,
+        "hands_on_pct": 68.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "zh3_trade_supply_chain_tech_mandarin.v6.json",
+      "markdown_md": "zh3_trade_supply_chain_tech_mandarin.md",
+      "toc_md": "zh3_trade_supply_chain_tech_mandarin.toc.md",
+      "audit_md": "zh3_trade_supply_chain_tech_mandarin.audit.md"
+    },
+    {
+      "course_id": "zh4_hsk6_hsk7_9_classical_discourse",
+      "title": "Khóa 4: Đỉnh Cao Học Thuật HSK 6 & HSK 7–9 — Hư Từ Văn Ngôn, Phẫu Thuật Câu Bệnh (病句), Báo Chí Vĩ Mô & Viết 缩写/Chuyên Luận",
+      "archetype": "research_humanities_lang",
+      "category": "advanced",
+      "prerequisites_courses": [
+        "zh2_hsk4_5_chengyu_modern_life",
+        "zh3_trade_supply_chain_tech_mandarin"
+      ],
+      "total_days": 58,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 8,
+          "4": 34,
+          "5": 16
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 10,
+          "lab_practice": 16,
+          "pitfalls_debug": 8,
+          "review": 4,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 58.6
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "zh4_hsk6_hsk7_9_classical_discourse.v6.json",
+      "markdown_md": "zh4_hsk6_hsk7_9_classical_discourse.md",
+      "toc_md": "zh4_hsk6_hsk7_9_classical_discourse.toc.md",
+      "audit_md": "zh4_hsk6_hsk7_9_classical_discourse.audit.md"
+    },
+    {
+      "course_id": "zh5_translation_interpretation_capstone",
+      "title": "Khóa 5: Kỹ Nghệ Biên Dịch Pháp Lý – Tài Chính – Nhà Máy, Phiên Dịch Đuổi/Cabin & Đại Đồ Án Dự Án FDI Trung – Việt",
+      "archetype": "research_humanities_lang",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "zh3_trade_supply_chain_tech_mandarin",
+        "zh4_hsk6_hsk7_9_classical_discourse"
+      ],
+      "total_days": 56,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 4,
+          "4": 32,
+          "5": 20
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 8,
+          "lab_practice": 10,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 16
+        },
+        "beginner_l1_l2_pct": 0.0,
+        "hands_on_pct": 48.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "zh5_translation_interpretation_capstone.v6.json",
+      "markdown_md": "zh5_translation_interpretation_capstone.md",
+      "toc_md": "zh5_translation_interpretation_capstone.toc.md",
+      "audit_md": "zh5_translation_interpretation_capstone.audit.md"
+    }
+  ]
+}

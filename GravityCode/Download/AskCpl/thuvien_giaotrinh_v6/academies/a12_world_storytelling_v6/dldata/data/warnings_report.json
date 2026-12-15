@@ -1,0 +1,1154 @@
+{
+  "summary": {
+    "course_title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
+    "archetype": "research_humanities_lang",
+    "archetype_label": "Ngoại ngữ, Lịch sử, Nghiên cứu & Bách khoa",
+    "total_chapters": 35,
+    "total_units": 75,
+    "total_days": 860,
+    "errors": 0,
+    "warnings": 39,
+    "infos": 0,
+    "health_score": 99,
+    "pass_gate": true,
+    "by_code": {
+      "W_JURISDICTION_DATE": 35,
+      "W_SAFETY_RISK": 4
+    },
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 106,
+        "2": 436,
+        "3": 288,
+        "4": 30,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 126,
+        "worked_example": 167,
+        "lab_practice": 264,
+        "pitfalls_debug": 118,
+        "review": 60,
+        "capstone": 125
+      },
+      "beginner_l1_l2_pct": 63.0,
+      "hands_on_pct": 63.8
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+      "unit_count": 2,
+      "day_count": 24,
+      "day_range": [
+        1,
+        24
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "ws01_ch02_shiji_sima_qian_han_dynasty",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Sử Ký Tư Mã Thiên — Tiệc Hồng Môn, Hạng Vũ – Lưu Bang, Hàn Tín & Những Tấm Gương Đầu Hán",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        25,
+        46
+      ],
+      "errors": 0,
+      "warnings": 3,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 3
+      }
+    },
+    {
+      "chapter_id": "ws01_ch03_shiji_comparative_rhetoric_capstone",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Tổng Hợp Tư Duy Sử Ký, Đối Chiếu Đông–Tây, Hùng Biện Hiện Đại & Capstone Quyển 1 (65 ngày)",
+      "unit_count": 2,
+      "day_count": 19,
+      "day_range": [
+        47,
+        65
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws02_ch01_confucius_mencius_xunzi_dialogues",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Đối Thoại Khổng Tử – Mạnh Tử – Tuân Tử & Nghệ Thuật Biện Luận Nhân Bản",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        66,
+        85
+      ],
+      "errors": 0,
+      "warnings": 3,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 3
+      }
+    },
+    {
+      "chapter_id": "ws02_ch02_daoist_legalist_parables",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Trang Tử – Liệt Tử – Hoài Nam Tử – Mặc Tử – Hàn Phi Tử & Kho Tàng Ngụ Ngôn Chiến Quốc",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        86,
+        107
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws02_ch03_buddhist_zen_synthesis_capstone",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Ngụ Ngôn Lã Thị – Kinh Bách Dụ – Thiền Tông, Đối Chiếu Kahneman & Capstone Quyển 2 (60 ngày)",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        108,
+        125
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws03_ch01_twenty_four_filial_exemplars",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Trọn Bộ `Nhị Thập Tứ Hiếu` (24 Tích Trọng Tâm) & Lăng Kính Phản Biện Nhân Văn Hiện Đại",
+      "unit_count": 2,
+      "day_count": 24,
+      "day_range": [
+        126,
+        149
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws03_ch02_shishuo_xinyu_wei_jin_wit",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: *Thế Thuyết Tân Ngữ* — Ngụy Tấn Phong Lưu, Tài Nữ Tạ Đạo Uẩn & Nghệ Thuật Đối Đáp Cực Ngắn",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        150,
+        170
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws03_ch03_qingtan_salons_adaptation_capstone",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Thanh Đàm Ngụy Tấn, Salon Văn Học Pháp, Ứng Dụng Phim/Game & Capstone Quyển 3 (60 ngày)",
+      "unit_count": 2,
+      "day_count": 15,
+      "day_range": [
+        171,
+        185
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws04_ch01_three_kingdoms_strategy_psychology",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Tam Quốc Chí – Tam Quốc Diễn Nghĩa & Trí Tuệ Đấu Trí Tâm Lý Chiến Lược",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        186,
+        207
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws04_ch02_han_tang_song_ming_luminaries",
+      "chapter_num": 11,
+      "chapter_title": "Chương 11: Hán – Đường – Tống – Minh: Minh Quân Hiền Thần, Tô Đông Pha, Bao Công & Vương Dương Minh",
+      "unit_count": 2,
+      "day_count": 23,
+      "day_range": [
+        208,
+        230
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws04_ch03_merchants_36_stratagems_capstone",
+      "chapter_num": 12,
+      "chapter_title": "Chương 12: Tấn–Huy Thương Đạo, Tam Thập Lục Kế Kinh Thương, Đối Chiếu Machiavelli & Capstone Quyển 4 (65 ngày)",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        231,
+        250
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws05_ch01_ngo_ly_tran_dynasties_statecraft",
+      "chapter_num": 13,
+      "chapter_title": "Chương 13: Hào Khí Ngô – Đinh – Tiền Lê – Lý – Trần: Trí Tuệ Ngoại Giao, Dùng Người & Đông A",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        251,
+        272
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "ws05_ch02_le_mac_tay_son_nguyen_luminaries",
+      "chapter_num": 14,
+      "chapter_title": "Chương 14: Lê Sơ – Mạc – Tây Sơn – Cận Đại: Nguyễn Trãi, Lê Thánh Tông, Lương Thế Vinh, Lê Quý Đôn & Hồ Xuân Hương",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        273,
+        294
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws05_ch03_modern_enlightenment_scholars_capstone",
+      "chapter_num": 15,
+      "chapter_title": "Chương 15: Sĩ Phu Canh Tân, Học Giả Thế Kỷ XX, Đối Chiếu Ngoại Giao & Capstone Quyển 5 (65 ngày)",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        295,
+        315
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws06_ch01_ancient_greek_roman_philosophy",
+      "chapter_num": 16,
+      "chapter_title": "Chương 16: Triết Học Hy–La Cổ Đại — Ba Cái Sàng Socrates, Chén Độc Cần, Hang Động Plato, Aristotle & Khắc Kỷ",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        316,
+        337
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws06_ch02_modern_enlightenment_19th_century",
+      "chapter_num": 17,
+      "chapter_title": "Chương 17: Trung Cổ – Khai Sáng – Thế Kỷ XIX: Ockham, Descartes *Cogito*, Pascal, Spinoza, Kant, Schopenhauer & Nietzsche",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        338,
+        359
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws06_ch03_20th_century_popper_capstone",
+      "chapter_num": 18,
+      "chapter_title": "Chương 18: Triết Học Thế Kỷ XX, Karl Popper, John Rawls, Đối Chiếu Đông–Tây & Capstone Quyển 6 (65 ngày)",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        360,
+        380
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "ws07_ch01_trojan_cycle_and_symbolic_metaphors",
+      "chapter_num": 19,
+      "chapter_title": "Chương 19: Chu Kỳ Thành Troy & Ẩn Dụ Biểu Tượng Hy Lạp Trong Ngôn Ngữ Toàn Cầu",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        381,
+        398
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws07_ch02_classical_greco_roman_politics_history",
+      "chapter_num": 20,
+      "chapter_title": "Chương 20: Điển Tích Lịch Sử – Chính Trị Hy Lạp & La Mã: Damocles, Gordian Knot, Pyrrhic, Rubicon & Bánh Mì Rạp Xiếc",
+      "unit_count": 2,
+      "day_count": 19,
+      "day_range": [
+        399,
+        417
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws07_ch03_latin_phrases_pop_culture_capstone",
+      "chapter_num": 21,
+      "chapter_title": "Chương 21: Di Sản Ngôn Ngữ Latin Trong Giao Tiếp Toàn Cầu, Đối Chiếu Đông–Tây & Capstone Quyển 7 (55 ngày)",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        418,
+        435
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws08_ch01_classical_eureka_to_modern_physics",
+      "chapter_num": 22,
+      "chapter_title": "Chương 22: Từ Tiếng Hét `Eureka!` Cổ Đại Đến Cách Mạng Vật Lý – Hóa Học – Sinh Học Cổ Điển",
+      "unit_count": 2,
+      "day_count": 24,
+      "day_range": [
+        436,
+        459
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_SAFETY_RISK": 1,
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws08_ch02_modern_physics_computing_vietnam_capstone",
+      "chapter_num": 23,
+      "chapter_title": "Chương 23: Einstein, Feynman, Kỷ Nguyên Máy Tính, Khoa Học Việt Nam & Nghệ Thuật Kể Chuyện Bác Học",
+      "unit_count": 2,
+      "day_count": 36,
+      "day_range": [
+        460,
+        495
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_SAFETY_RISK": 2
+      }
+    },
+    {
+      "chapter_id": "ws09_ch01_mediterranean_nordic_near_east_myths",
+      "chapter_num": 24,
+      "chapter_title": "Chương 24: Thần Thoại Hy Lạp (Sáng Thế & Chư Thần Olympus), Bắc Âu, Ai Cập & Lưỡng Hà",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        496,
+        515
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_SAFETY_RISK": 1
+      }
+    },
+    {
+      "chapter_id": "ws09_ch02_asian_vietnam_indigenous_myths_capstone",
+      "chapter_num": 25,
+      "chapter_title": "Chương 25: Thần Thoại Ấn Độ, Trung Hoa, Nhật Bản, Việt Nam, Celtic–Châu Mỹ & Capstone",
+      "unit_count": 3,
+      "day_count": 45,
+      "day_range": [
+        516,
+        560
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws10_ch01_morphology_grimm_andersen_arabian",
+      "chapter_num": 26,
+      "chapter_title": "Chương 26: Hình Thái Học Cổ Tích, Dị Bản Anh Em Nhà Grimm, Hans Christian Andersen & Nghìn Lẻ Một Đêm",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        561,
+        581
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws10_ch02_vietnam_asia_europe_folktales_capstone",
+      "chapter_num": 27,
+      "chapter_title": "Chương 27: Kho Tàng Cổ Tích Việt Nam, Á – Âu Đa Quốc Gia & Nghệ Thuật Ứng Dụng Dân Gian",
+      "unit_count": 3,
+      "day_count": 39,
+      "day_range": [
+        582,
+        620
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws11_ch01_vietnamese_asian_intellectual_wit",
+      "chapter_num": 28,
+      "chapter_title": "Chương 28: Tiếng Cười Trí Tuệ Việt Nam (Trạng Quỳnh, Ba Giai – Tú Xuất, Xiển Bột) & Tiếu Lâm Bác Học Á Đông – Trung Á",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        621,
+        642
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws11_ch02_western_satire_epigrams_eloquent_wit_capstone",
+      "chapter_num": 29,
+      "chapter_title": "Chương 29: Châm Biếm Phương Tây (Cervantes, Voltaire, Swift, Austen, Twain, Wilde, Shaw, Churchill) & Nghệ Thuật Hài Thanh Lịch",
+      "unit_count": 2,
+      "day_count": 33,
+      "day_range": [
+        643,
+        675
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws12_ch01_world_fables_and_legends",
+      "chapter_num": 30,
+      "chapter_title": "Chương 30: Ngụ Ngôn Thế Giới (Aesop, La Fontaine, Panchatantra, Krylov) & Truyền Thuyết Đông – Tây",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        676,
+        693
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "ws12_ch02_cultural_biblical_allusions_capstone",
+      "chapter_num": 31,
+      "chapter_title": "Chương 31: Điển Tích Văn Hóa – Kinh Thánh Trong Giao Tiếp Quốc Tế & Capstone Khóa 12",
+      "unit_count": 3,
+      "day_count": 42,
+      "day_range": [
+        694,
+        735
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_num": 32,
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        736,
+        753
+      ],
+      "errors": 0,
+      "warnings": 6,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 6
+      }
+    },
+    {
+      "chapter_id": "ws13_ch02_thinking_paradoxes_synthesis_capstone",
+      "chapter_num": 33,
+      "chapter_title": "Chương 33: Nghịch Lý Tư Duy Kinh Điển (Zeno, Theseus, Schrödinger, Game Theory, Braess) & Capstone Khóa 13",
+      "unit_count": 3,
+      "day_count": 42,
+      "day_range": [
+        754,
+        795
+      ],
+      "errors": 0,
+      "warnings": 2,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 2
+      }
+    },
+    {
+      "chapter_id": "ws14_ch01_eloquent_rhetoric_grice_conversational_craft",
+      "chapter_num": 34,
+      "chapter_title": "Chương 34: Kiến Trúc Dẫn Chuyện 30 Giây, Nguyên Tắc Grice, Ethos–Pathos–Logos & Nghệ Thuật Giữ Nhịp Đối Thoại",
+      "unit_count": 2,
+      "day_count": 24,
+      "day_range": [
+        796,
+        819
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "infos": 0,
+      "status": "warn",
+      "top_issues": {
+        "W_JURISDICTION_DATE": 1
+      }
+    },
+    {
+      "chapter_id": "ws14_ch02_cross_volume_synthesis_and_grand_capstone",
+      "chapter_num": 35,
+      "chapter_title": "Chương 35: Ôn Tập Liên Quyển Toàn Bộ 14 Khóa & Đại Đồ Án Tổng Hợp Bách Khoa Câu Chuyện Đông – Tây (20 Ngày)",
+      "unit_count": 3,
+      "day_count": 41,
+      "day_range": [
+        820,
+        860
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    }
+  ],
+  "warnings": [
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+      "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+      "unit_id": "ws01_u02_zhanguo_strategists_qu_yuan",
+      "day": 13,
+      "day_title": "`Thương Ưởng 'Dời Cây Gỗ Giữ Chữ Tín'`: Thiết Lập Niềm Tin Thể Chế Từ Một Giao Kèo Nhỏ",
+      "message": "Day 13 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+      "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+      "unit_id": "ws01_u02_zhanguo_strategists_qu_yuan",
+      "day": 17,
+      "day_title": "`Phùng Huyên Đốt Văn Tự Nợ Cho Mạnh Thường Quân`: Khái Niệm Đầu Tư 'Mua Nghĩa' Tạo Mạng Lưới An Toàn",
+      "message": "Day 17 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws01_ch02_shiji_sima_qian_han_dynasty",
+      "chapter_title": "Chương 2: Sử Ký Tư Mã Thiên — Tiệc Hồng Môn, Hạng Vũ – Lưu Bang, Hàn Tín & Những Tấm Gương Đầu Hán",
+      "unit_id": "ws01_u03_sima_qian_chu_han_contention",
+      "day": 31,
+      "day_title": "`Tiêu Hà Đuổi Theo Hàn Tín Dưới Trăng`: Con Mắt Nhận Diện Nhân Tài Vượt Trên Quy Trình Hành Chính",
+      "message": "Day 31 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws01_ch02_shiji_sima_qian_han_dynasty",
+      "chapter_title": "Chương 2: Sử Ký Tư Mã Thiên — Tiệc Hồng Môn, Hạng Vũ – Lưu Bang, Hàn Tín & Những Tấm Gương Đầu Hán",
+      "unit_id": "ws01_u04_early_han_figures_court_wit",
+      "day": 42,
+      "day_title": "`Hoắc Khứ Bệnh 'Hung Nô Vị Diệt, Hà Dĩ Gia Vi'`: Nhiệt Huyết Dấn Thân & Cân Bằng Đời Sống",
+      "message": "Day 42 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws01_ch02_shiji_sima_qian_han_dynasty",
+      "chapter_title": "Chương 2: Sử Ký Tư Mã Thiên — Tiệc Hồng Môn, Hạng Vũ – Lưu Bang, Hàn Tín & Những Tấm Gương Đầu Hán",
+      "unit_id": "ws01_u04_early_han_figures_court_wit",
+      "day": 45,
+      "day_title": "`Tư Mã Tương Như & Trác Văn Quân` ('Phượng Cầu Hoàng'): Ngôn Ngữ Âm Nhạc & Bản Lĩnh Tự Lập",
+      "message": "Day 45 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws01_ch03_shiji_comparative_rhetoric_capstone",
+      "chapter_title": "Chương 3: Tổng Hợp Tư Duy Sử Ký, Đối Chiếu Đông–Tây, Hùng Biện Hiện Đại & Capstone Quyển 1 (65 ngày)",
+      "unit_id": "ws01_u05_late_shiji_east_west_eloquence",
+      "day": 53,
+      "day_title": "`Đại Tướng Quân Vệ Thanh Không Nuôi Môn Khách`: Bảo Toàn Danh Dự Trong Môi Trường Nhạy Cảm",
+      "message": "Day 53 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws02_ch01_confucius_mencius_xunzi_dialogues",
+      "chapter_title": "Chương 4: Đối Thoại Khổng Tử – Mạnh Tử – Tuân Tử & Nghệ Thuật Biện Luận Nhân Bản",
+      "unit_id": "ws02_u01_analects_vivid_dialogues",
+      "day": 68,
+      "day_title": "`Nhan Hồi Bốc Cơm Cháy Bị Hiểu Lầm`: Giới Hạn Của 'Mắt Thấy Tai Nghe' Trong Phán Xét",
+      "message": "Day 68 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws02_ch01_confucius_mencius_xunzi_dialogues",
+      "chapter_title": "Chương 4: Đối Thoại Khổng Tử – Mạnh Tử – Tuân Tử & Nghệ Thuật Biện Luận Nhân Bản",
+      "unit_id": "ws02_u01_analects_vivid_dialogues",
+      "day": 74,
+      "day_title": "`Tăng Tử Giết Lợn Giữ Lời Hứa Với Con Trẻ`: Niềm Tin Gia Đình Xây Từ Việc Nhỏ",
+      "message": "Day 74 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws02_ch01_confucius_mencius_xunzi_dialogues",
+      "chapter_title": "Chương 4: Đối Thoại Khổng Tử – Mạnh Tử – Tuân Tử & Nghệ Thuật Biện Luận Nhân Bản",
+      "unit_id": "ws02_u01_analects_vivid_dialogues",
+      "day": 75,
+      "day_title": "Ôn Tập Chuỗi 1: Trí Tuệ Đối Thoại `Luận Ngữ` (Tử Cống, Nhan Hồi, Tử Lộ, Tăng Tử)",
+      "message": "Day 75 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws02_ch03_buddhist_zen_synthesis_capstone",
+      "chapter_title": "Chương 6: Ngụ Ngôn Lã Thị – Kinh Bách Dụ – Thiền Tông, Đối Chiếu Kahneman & Capstone Quyển 2 (60 ngày)",
+      "unit_id": "ws02_u05_lushi_buddhist_zen_modern",
+      "day": 108,
+      "day_title": "'`Quất Sinh Hoài Nam Tắc Vi Quất`' (Quýt Qua Sông Hoài Thành Chỉ): Thể Chế Quyết Định Kết Quả",
+      "message": "Day 108 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws04_ch01_three_kingdoms_strategy_psychology",
+      "chapter_title": "Chương 10: Tam Quốc Chí – Tam Quốc Diễn Nghĩa & Trí Tuệ Đấu Trí Tâm Lý Chiến Lược",
+      "unit_id": "ws04_u01_sanguo_alliances_zhuge_liang",
+      "day": 194,
+      "day_title": "`Khổng Minh 'Khóc Chém Mã Tắc'` Tại Nhai Đình: Ranh Giới Giữa Tình Thân Và Kỷ Luật Tổ Chức",
+      "message": "Day 194 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws04_ch02_han_tang_song_ming_luminaries",
+      "chapter_title": "Chương 11: Hán – Đường – Tống – Minh: Minh Quân Hiền Thần, Tô Đông Pha, Bao Công & Vương Dương Minh",
+      "unit_id": "ws04_u03_han_tang_governance_courage",
+      "day": 212,
+      "day_title": "`Lâu Sư Đức 'Thóa Diện Tự Can'` (Nước Bọt Vào Mặt Để Tự Khô): Nhẫn Nhịn Hay Giới Hạn Tự Trọng?",
+      "message": "Day 212 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws04_ch03_merchants_36_stratagems_capstone",
+      "chapter_title": "Chương 12: Tấn–Huy Thương Đạo, Tam Thập Lục Kế Kinh Thương, Đối Chiếu Machiavelli & Capstone Quyển 4 (65 ngày)",
+      "unit_id": "ws04_u05_jin_hui_merchants_36_stratagems",
+      "day": 233,
+      "day_title": "Giải Mã '`Tam Thập Lục Kế`' Dưới Góc Nhìn Đàm Phán & Phòng Thủ Kinh Doanh: Ranh Giới Mưu Lược",
+      "message": "Day 233 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws05_ch01_ngo_ly_tran_dynasties_statecraft",
+      "chapter_title": "Chương 13: Hào Khí Ngô – Đinh – Tiền Lê – Lý – Trần: Trí Tuệ Ngoại Giao, Dùng Người & Đông A",
+      "unit_id": "ws05_u01_early_independence_ly_dynasty",
+      "day": 257,
+      "day_title": "`Tô Hiến Thành Từ Chối Vàng Bạc Bảo Vệ Di Chiếu`: Công Tâm Chọn Người Tài Vượt Lợi Ích Riêng",
+      "message": "Day 257 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws05_ch01_ngo_ly_tran_dynasties_statecraft",
+      "chapter_title": "Chương 13: Hào Khí Ngô – Đinh – Tiền Lê – Lý – Trần: Trí Tuệ Ngoại Giao, Dùng Người & Đông A",
+      "unit_id": "ws05_u02_dong_a_spirit_tran_dynasty",
+      "day": 264,
+      "day_title": "`Trần Hưng Đạo Hỏi Yết Kiêu – Dã Tượng` & Di Ngôn '`Khoan Thư Sức Dân Làm Kế Sâu Rễ Bền Gốc`'",
+      "message": "Day 264 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws05_ch02_le_mac_tay_son_nguyen_luminaries",
+      "chapter_title": "Chương 14: Lê Sơ – Mạc – Tây Sơn – Cận Đại: Nguyễn Trãi, Lê Thánh Tông, Lương Thế Vinh, Lê Quý Đôn & Hồ Xuân Hương",
+      "unit_id": "ws05_u03_le_so_mac_luminaries",
+      "day": 276,
+      "day_title": "`Lê Thánh Tông` & Tao Đàn Nhị Thập Bát Tú: Hoàng Đế – Thi Sĩ Mở Kỷ Nguyên `*Luật Hồng Đức*` Tiến Bộ",
+      "message": "Day 276 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws05_ch03_modern_enlightenment_scholars_capstone",
+      "chapter_title": "Chương 15: Sĩ Phu Canh Tân, Học Giả Thế Kỷ XX, Đối Chiếu Ngoại Giao & Capstone Quyển 5 (65 ngày)",
+      "unit_id": "ws05_u05_reformers_modern_scholars",
+      "day": 300,
+      "day_title": "`Phan Châu Trinh` ('Khai Dân Trí, Chấn Dân Khí, Hậu Dân Sinh'): Tư Tưởng Khai Phóng Dân Chủ",
+      "message": "Day 300 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws06_ch01_ancient_greek_roman_philosophy",
+      "chapter_title": "Chương 16: Triết Học Hy–La Cổ Đại — Ba Cái Sàng Socrates, Chén Độc Cần, Hang Động Plato, Aristotle & Khắc Kỷ",
+      "unit_id": "ws06_u01_presocratics_socrates_diogenes",
+      "day": 322,
+      "day_title": "`Ba Cái Sàng Của Socrates` (Sự Thật – Tốt Đẹp – Hữu Ích): Bộ Lọc Vàng Hóa Giải Tin Đồn Hiện Đại",
+      "message": "Day 322 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws06_ch03_20th_century_popper_capstone",
+      "chapter_title": "Chương 18: Triết Học Thế Kỷ XX, Karl Popper, John Rawls, Đối Chiếu Đông–Tây & Capstone Quyển 6 (65 ngày)",
+      "unit_id": "ws06_u05_20th_century_popper_modern_rhetoric",
+      "day": 367,
+      "day_title": "`Simone de Beauvoir` & '`Đạo Đức Của Sự Mơ Hồ`': Tự Do Của Tôi Cần Tự Do Của Người Khác",
+      "message": "Day 367 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws06_ch03_20th_century_popper_capstone",
+      "chapter_title": "Chương 18: Triết Học Thế Kỷ XX, Karl Popper, John Rawls, Đối Chiếu Đông–Tây & Capstone Quyển 6 (65 ngày)",
+      "unit_id": "ws06_u05_20th_century_popper_modern_rhetoric",
+      "day": 368,
+      "day_title": "`John Rawls` & '`Bức Màn Vô Minh`' (*Veil of Ignorance*): Thiết Kế Luật Chơi Công Bằng Tuyệt Đối",
+      "message": "Day 368 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_SAFETY_RISK",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws08_ch01_classical_eureka_to_modern_physics",
+      "chapter_title": "Chương 22: Từ Tiếng Hét `Eureka!` Cổ Đại Đến Cách Mạng Vật Lý – Hóa Học – Sinh Học Cổ Điển",
+      "unit_id": "ws08_u02_chemistry_math_discoveries_nineteenth_century",
+      "day": 458,
+      "day_title": "Đồ U U & Câu Chữ Cổ Trong Sách Cát Hồng Đánh Thức Thuốc Chống Sốt Rét Toàn Cầu",
+      "message": "Day 458 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
+      "evidence": "",
+      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws08_ch01_classical_eureka_to_modern_physics",
+      "chapter_title": "Chương 22: Từ Tiếng Hét `Eureka!` Cổ Đại Đến Cách Mạng Vật Lý – Hóa Học – Sinh Học Cổ Điển",
+      "unit_id": "ws08_u02_chemistry_math_discoveries_nineteenth_century",
+      "day": 459,
+      "day_title": "Ôn Tập Chặng 2: Trực Giác Hệ Thống, Đạo Đức Ghi Công & Cầu Nối Tri Thức Cổ – Kim",
+      "message": "Day 459 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_SAFETY_RISK",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws08_ch02_modern_physics_computing_vietnam_capstone",
+      "chapter_title": "Chương 23: Einstein, Feynman, Kỷ Nguyên Máy Tính, Khoa Học Việt Nam & Nghệ Thuật Kể Chuyện Bác Học",
+      "unit_id": "ws08_u03_einstein_feynman_quantum_wonder",
+      "day": 464,
+      "day_title": "Feynman & Ly Nước Đá Trong Phiên Điều Trần Tàu Con Thoi Challenger Năm 1986",
+      "message": "Day 464 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
+      "evidence": "",
+      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
+    },
+    {
+      "code": "W_SAFETY_RISK",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws08_ch02_modern_physics_computing_vietnam_capstone",
+      "chapter_title": "Chương 23: Einstein, Feynman, Kỷ Nguyên Máy Tính, Khoa Học Việt Nam & Nghệ Thuật Kể Chuyện Bác Học",
+      "unit_id": "ws08_u04_computing_pioneers_and_vietnamese_scientists",
+      "day": 485,
+      "day_title": "Ivanovsky – Beijerinck & Việc Phát Hiện Thứ Nhỏ Hơn Mọi Bộ Lọc Thời Bấy Giờ",
+      "message": "Day 485 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
+      "evidence": "",
+      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
+    },
+    {
+      "code": "W_SAFETY_RISK",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws09_ch01_mediterranean_nordic_near_east_myths",
+      "chapter_title": "Chương 24: Thần Thoại Hy Lạp (Sáng Thế & Chư Thần Olympus), Bắc Âu, Ai Cập & Lưỡng Hà",
+      "unit_id": "ws09_u01_greek_cosmogony_olympians_heroes",
+      "day": 501,
+      "day_title": "Dionysus: Thần Rượu Nho, Lễ Hội Kịch Trường & Thanh Lọc Tâm Hồn (Catharsis)",
+      "message": "Day 501 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
+      "evidence": "",
+      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws10_ch01_morphology_grimm_andersen_arabian",
+      "chapter_title": "Chương 26: Hình Thái Học Cổ Tích, Dị Bản Anh Em Nhà Grimm, Hans Christian Andersen & Nghìn Lẻ Một Đêm",
+      "unit_id": "ws10_u01_folklore_morphology_and_grimm_originals",
+      "day": 568,
+      "day_title": "Ông Lão Đánh Cá Và Con Cá Vàng (Bản Grimm – Ilsebill): Đường Cong Lòng Tham Vô Đáy",
+      "message": "Day 568 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws12_ch01_world_fables_and_legends",
+      "chapter_title": "Chương 30: Ngụ Ngôn Thế Giới (Aesop, La Fontaine, Panchatantra, Krylov) & Truyền Thuyết Đông – Tây",
+      "unit_id": "ws12_u01_world_fables_aesop_to_krylov",
+      "day": 679,
+      "day_title": "Aesop: 'Sư Tử Và Chuột Nhắt' Cùng 'Kiến Và Ve Sầu' — Mạng Lưới Ân Nghĩa & Dự Phòng Chu Kỳ",
+      "message": "Day 679 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws12_ch01_world_fables_and_legends",
+      "chapter_title": "Chương 30: Ngụ Ngôn Thế Giới (Aesop, La Fontaine, Panchatantra, Krylov) & Truyền Thuyết Đông – Tây",
+      "unit_id": "ws12_u02_world_and_vietnamese_folk_legends",
+      "day": 686,
+      "day_title": "Robin Hood & Rừng Sherwood: Truyền Thuyết 'Lấy Của Người Giàu Chia Cho Người Nghèo'",
+      "message": "Day 686 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws12_ch02_cultural_biblical_allusions_capstone",
+      "chapter_title": "Chương 31: Điển Tích Văn Hóa – Kinh Thánh Trong Giao Tiếp Quốc Tế & Capstone Khóa 12",
+      "unit_id": "ws12_u03_old_testament_cultural_allusions",
+      "day": 697,
+      "day_title": "Jacob – Esau & 'Đổi Quyền Trưởng Nam Lấy Bát Cháo Đậu': Cái Giá Của Cơn Đói Ngắn Hạn",
+      "message": "Day 697 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws12_ch02_cultural_biblical_allusions_capstone",
+      "chapter_title": "Chương 31: Điển Tích Văn Hóa – Kinh Thánh Trong Giao Tiếp Quốc Tế & Capstone Khóa 12",
+      "unit_id": "ws12_u04_new_testament_allusions_and_global_literacy",
+      "day": 702,
+      "day_title": "Người Con Hoang Đàng Trở Về (Prodigal Son): Lòng Bao Dung Của Cha & Cơn Giận Của Người Anh Cả",
+      "message": "Day 702 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_id": "ws13_u01_eastern_western_artists_and_writers",
+      "day": 739,
+      "day_title": "Mozart: Chép Lại Bản Nhạc Mật 'Miserere' Sau Một Lần Nghe & Lao Động Đằng Sau Huyền Thoại",
+      "message": "Day 739 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_id": "ws13_u01_eastern_western_artists_and_writers",
+      "day": 740,
+      "day_title": "Beethoven, Bức Thư Heiligenstadt & Cú Xé Trang Đề Tặng Giao Hưởng Số 3 (Eroica)",
+      "message": "Day 740 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_id": "ws13_u02_eastern_western_vietnam_merchants",
+      "day": 748,
+      "day_title": "John D. Rockefeller & Andrew Carnegie: Chuẩn Hóa Hệ Thống Đường Ống, Thư Viện Miễn Phí & Luật Chống Độc Quyền",
+      "message": "Day 748 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_id": "ws13_u02_eastern_western_vietnam_merchants",
+      "day": 749,
+      "day_title": "Konosuke Matsushita ('Triết Lý Nguồn Nước') & Shibusawa Eiichi ('Luận Ngữ Và Bàn Tính')",
+      "message": "Day 749 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_id": "ws13_u02_eastern_western_vietnam_merchants",
+      "day": 751,
+      "day_title": "Lương Văn Can ('Thương Đức & Thương Tài') & Doanh Nhân Nguyễn Sơn Hà: Gốc Đạo Đức Của Giới Kinh Doanh Việt",
+      "message": "Day 751 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_id": "ws13_u02_eastern_western_vietnam_merchants",
+      "day": 752,
+      "day_title": "Henry Ford & 'Ngày Công 5 Đô-la': Trả Lương Đủ Để Chính Công Nhân Mua Được Chiếc Xe Họ Làm Ra",
+      "message": "Day 752 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch02_thinking_paradoxes_synthesis_capstone",
+      "chapter_title": "Chương 33: Nghịch Lý Tư Duy Kinh Điển (Zeno, Theseus, Schrödinger, Game Theory, Braess) & Capstone Khóa 13",
+      "unit_id": "ws13_u05_ws13_synthesis_and_capstone",
+      "day": 780,
+      "day_title": "Capstone Khóa 13 (7/22): Hồ Sơ Hai Mặt Của Rockefeller, Carnegie, Ford & Matsushita",
+      "message": "Day 780 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws13_ch02_thinking_paradoxes_synthesis_capstone",
+      "chapter_title": "Chương 33: Nghịch Lý Tư Duy Kinh Điển (Zeno, Theseus, Schrödinger, Game Theory, Braess) & Capstone Khóa 13",
+      "unit_id": "ws13_u05_ws13_synthesis_and_capstone",
+      "day": 784,
+      "day_title": "Capstone Khóa 13 (11/22): Quản Trị Tài Nguyên Chung (Ostrom – Jevons) & Giao Tiếp Chống Abilene",
+      "message": "Day 784 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    },
+    {
+      "code": "W_JURISDICTION_DATE",
+      "severity": "warn",
+      "stage": "lesson_generation",
+      "chapter_id": "ws14_ch01_eloquent_rhetoric_grice_conversational_craft",
+      "chapter_title": "Chương 34: Kiến Trúc Dẫn Chuyện 30 Giây, Nguyên Tắc Grice, Ethos–Pathos–Logos & Nghệ Thuật Giữ Nhịp Đối Thoại",
+      "unit_id": "ws14_u01_30s_storytelling_and_grice_maxims",
+      "day": 804,
+      "day_title": "Hài Hước Tự Trào & Nghệ Thuật Hóa Giải Bầu Không Khí Căng Thẳng ('Save the Room')",
+      "message": "Day 804 nêu quy định kế toán/thuế/pháp lý nhưng không ghi năm hiệu lực và không có nguồn gốc đối chiếu.",
+      "evidence": "",
+      "suggested_action": "Gắn nhãn [Kiểm tra hiệu lực hiện hành] và đối chiếu văn bản luật mới nhất."
+    }
+  ]
+}

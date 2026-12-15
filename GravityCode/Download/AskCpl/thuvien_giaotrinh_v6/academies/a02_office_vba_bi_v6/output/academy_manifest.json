@@ -1,0 +1,315 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a02_office_vba_bi_v6",
+  "academy_title": "Học Viện Tự Động Hóa Office, Power Query/BI, Excel VBA & Access ERP Doanh Nghiệp",
+  "archetype": "software_it",
+  "legacy_sources": [
+    "roadmap_excel_vba_1000.md",
+    "roadmap_excel_vba_365.md",
+    "roadmap_access_vba_600.md",
+    "roadmap_access_vba.md",
+    "roadmap_power_query.md"
+  ],
+  "rationale": "Hợp nhất và nâng cấp toàn diện 5 lộ trình Office cũ (`excel_vba_1000`, `excel_vba_365`, `access_vba_600`, `access_vba`, `power_query`) vốn bị nhân bản `Phần 1/30..30/30` thành một Học viện Kỹ nghệ Tự động hóa Doanh nghiệp 6 Khóa liên thông (0% trùng lặp, 100% nguyên tử): từ Excel 365 Mảng động (`LET/LAMBDA`) & Mô hình Tài chính, sang đường ống dữ liệu `Power Query M` & `Power Pivot DAX`, tiến sâu vào `Excel VBA` mảng `Variant` tốc độ cao & `UserForm`, xây dựng CSDL quan hệ `Access 3NF` đa người dùng mạng `LAN`, di trú lên `SQL Server / PostgreSQL`, và đón đầu kỷ nguyên `Office Scripts`, `Python in Excel`, `Office.js`, `VietQR`, hóa đơn điện tử `XML` cùng Đại Đồ Án `OmniOffice Mini-ERP`.",
+  "latest_trends": [
+    "Excel 365 Functional Programming: XLOOKUP, FILTER, VSTACK, LET, LAMBDA, BYROW, SCAN, REDUCE, PIVOTBY & GROUPBY",
+    "Power Query M Engine (Query Folding, REST Pagination, Custom Functions) & Star Schema Power Pivot DAX Time Intelligence",
+    "High-Speed 64-bit Excel VBA: PtrSafe WinAPI, 2D Variant Arrays, Scripting.Dictionary In-Memory Joins, Class Modules & Fluent Ribbon .xlam",
+    "Enterprise Access Architecture: Strict 3NF, DAO Atomic Transactions, Persistent .laccdb LAN Connection & DSN-Less SQL Server / PostgreSQL Upsizing",
+    "Cloud & Modern Extensibility: Office Scripts (TypeScript) + Power Automate, Python in Excel (=PY), Office.js Add-ins, VietQR EMVCo & E-Invoice XML"
+  ],
+  "hardware_or_legal_notes": [
+    "Mọi bài thực hành chạy mượt trên máy tính cá nhân Windows thông thường (RAM 8–16GB) với bộ Microsoft Office / Microsoft 365.",
+    "Các bài nghiệp vụ kế toán, chứng từ kho, sổ quỹ và hóa đơn điện tử tham chiếu chuẩn mực hiện hành (TT200/TT133, IFRS hiệu lực 2025–2026)."
+  ],
+  "total_courses": 6,
+  "total_days": 295,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "office_vba_complete_295d",
+    "title": "Học Viện Tự Động Hóa Office, Power Query/BI, Excel VBA & Access ERP Doanh Nghiệp",
+    "total_days": 295,
+    "chapters": 18,
+    "modules": 6,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 17,
+        "2": 62,
+        "3": 110,
+        "4": 95,
+        "5": 11
+      },
+      "lesson_type_distribution": {
+        "concept": 41,
+        "worked_example": 52,
+        "lab_practice": 82,
+        "pitfalls_debug": 45,
+        "review": 24,
+        "capstone": 51
+      },
+      "beginner_l1_l2_pct": 26.8,
+      "hands_on_pct": 60.7
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "office_vba_complete_295d.v6.json",
+    "markdown_md": "office_vba_complete_295d.md",
+    "toc_md": "office_vba_complete_295d.toc.md",
+    "audit_md": "office_vba_complete_295d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "off1_excel_dynamic_financial",
+      "title": "Khóa 1: Tư Duy Bảng Tính Chuẩn Hóa, XLOOKUP, Mảng Động (LET/LAMBDA), PivotTable & Mô Hình Tài Chính Doanh Nghiệp",
+      "archetype": "software_it",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 50,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 9,
+          "2": 20,
+          "3": 14,
+          "4": 7,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 11,
+          "lab_practice": 17,
+          "pitfalls_debug": 7,
+          "review": 4,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 58.0,
+        "hands_on_pct": 70.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "off1_excel_dynamic_financial.v6.json",
+      "markdown_md": "off1_excel_dynamic_financial.md",
+      "toc_md": "off1_excel_dynamic_financial.toc.md",
+      "audit_md": "off1_excel_dynamic_financial.audit.md"
+    },
+    {
+      "course_id": "off2_power_query_dax_bi",
+      "title": "Khóa 2: Power Query & Ngôn Ngữ M Chuyên Sâu, Query Folding, Mô Hình Star Schema & Power Pivot DAX Business Intelligence",
+      "archetype": "software_it",
+      "category": "data_bi",
+      "prerequisites_courses": [
+        "off1_excel_dynamic_financial"
+      ],
+      "total_days": 46,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 14,
+          "3": 14,
+          "4": 14,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 5,
+          "worked_example": 9,
+          "lab_practice": 15,
+          "pitfalls_debug": 8,
+          "review": 4,
+          "capstone": 5
+        },
+        "beginner_l1_l2_pct": 34.8,
+        "hands_on_pct": 69.6
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "off2_power_query_dax_bi.v6.json",
+      "markdown_md": "off2_power_query_dax_bi.md",
+      "toc_md": "off2_power_query_dax_bi.toc.md",
+      "audit_md": "off2_power_query_dax_bi.audit.md"
+    },
+    {
+      "course_id": "off3_excel_vba_automation",
+      "title": "Khóa 3: Tự Động Hóa Excel VBA Chuyên Nghiệp — Variant Arrays, Dictionary/OOP, UserForm, Word/Outlook/PDF, REST API, WinAPI 64-bit & Add-in .xlam",
+      "archetype": "software_it",
+      "category": "core_development",
+      "prerequisites_courses": [
+        "off1_excel_dynamic_financial"
+      ],
+      "total_days": 53,
+      "chapters": 4,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 13,
+          "3": 22,
+          "4": 13,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 11,
+          "lab_practice": 19,
+          "pitfalls_debug": 7,
+          "review": 4,
+          "capstone": 6
+        },
+        "beginner_l1_l2_pct": 30.2,
+        "hands_on_pct": 69.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "off3_excel_vba_automation.v6.json",
+      "markdown_md": "off3_excel_vba_automation.md",
+      "toc_md": "off3_excel_vba_automation.toc.md",
+      "audit_md": "off3_excel_vba_automation.audit.md"
+    },
+    {
+      "course_id": "off4_access_sql_multiuser_lan",
+      "title": "Khóa 4: Thiết Kế CSDL Quan Hệ 3NF, Access SQL Chuyên Sâu, Form/Report Chứng Từ & Kiến Trúc Mạng LAN Đa Người Dùng",
+      "archetype": "software_it",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "off1_excel_dynamic_financial",
+        "off3_excel_vba_automation"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 9,
+          "3": 28,
+          "4": 10,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 7,
+          "lab_practice": 11,
+          "pitfalls_debug": 9,
+          "review": 4,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 24.0,
+        "hands_on_pct": 54.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "off4_access_sql_multiuser_lan.v6.json",
+      "markdown_md": "off4_access_sql_multiuser_lan.md",
+      "toc_md": "off4_access_sql_multiuser_lan.toc.md",
+      "audit_md": "off4_access_sql_multiuser_lan.audit.md"
+    },
+    {
+      "course_id": "off5_sqlserver_upsizing_hybrid",
+      "title": "Khóa 5: Di Trú Access/Excel Lên SQL Server & PostgreSQL, DSN-Less ODBC, Pass-Through, Stored Procedures & Phục Hồi PITR",
+      "archetype": "software_it",
+      "category": "specialized",
+      "prerequisites_courses": [
+        "off2_power_query_dax_bi",
+        "off4_access_sql_multiuser_lan"
+      ],
+      "total_days": 46,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 2,
+          "3": 17,
+          "4": 25,
+          "5": 2
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "pitfalls_debug": 7,
+          "lab_practice": 10,
+          "worked_example": 7,
+          "review": 4,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 4.3,
+        "hands_on_pct": 52.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "off5_sqlserver_upsizing_hybrid.v6.json",
+      "markdown_md": "off5_sqlserver_upsizing_hybrid.md",
+      "toc_md": "off5_sqlserver_upsizing_hybrid.toc.md",
+      "audit_md": "off5_sqlserver_upsizing_hybrid.audit.md"
+    },
+    {
+      "course_id": "off6_modern_officejs_python_ai_erp",
+      "title": "Khóa 6: Office Scripts, Python in Excel/Polars, Office.js Add-ins, AI/VietQR/XML Hóa Đơn & Đại Đồ Án OmniOffice Mini-ERP",
+      "archetype": "software_it",
+      "category": "frontier",
+      "prerequisites_courses": [
+        "off3_excel_vba_automation",
+        "off5_sqlserver_upsizing_hybrid"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 0,
+          "2": 4,
+          "3": 15,
+          "4": 26,
+          "5": 5
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 10,
+          "pitfalls_debug": 7,
+          "review": 4,
+          "capstone": 15
+        },
+        "beginner_l1_l2_pct": 8.0,
+        "hands_on_pct": 48.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "off6_modern_officejs_python_ai_erp.v6.json",
+      "markdown_md": "off6_modern_officejs_python_ai_erp.md",
+      "toc_md": "off6_modern_officejs_python_ai_erp.toc.md",
+      "audit_md": "off6_modern_officejs_python_ai_erp.audit.md"
+    }
+  ]
+}

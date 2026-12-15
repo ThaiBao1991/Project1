@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AskCpl Offline Editor - {{ day }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='editor_offline.css') }}">
+</head>
+<body>
+
+    <div class="header">
+        <h3>📝 Soạn thảo bài tập / ghi chú: {{ day }}</h3>
+        <div>
+            <span class="status-badge" id="status-label">Đã lưu thành công!</span>
+        </div>
+    </div>
+
+    <div id="toast-container" aria-live="polite"></div>
+
+    <div class="main-container">
+        <!-- EDITOR -->
+        <div class="editor-container">
+            <div id="toolbar-container" role="toolbar" aria-label="Thanh công cụ soạn thảo">
+                <span class="tb-group">
+                    <select id="tb-heading" class="tb-select" title="Kiểu đoạn văn">
+                        <option value="p">Bình thường</option>
+                        <option value="h1">Tiêu đề 1</option>
+                        <option value="h2">Tiêu đề 2</option>
+                        <option value="h3">Tiêu đề 3</option>
+                    </select>
+                </span>
+                <span class="tb-group">
+                    <button type="button" class="tb-btn" data-cmd="bold" title="In đậm (Ctrl+B)"><b>B</b></button>
+                    <button type="button" class="tb-btn" data-cmd="italic" title="In nghiêng (Ctrl+I)"><i>I</i></button>
+                    <button type="button" class="tb-btn" data-cmd="underline" title="Gạch chân (Ctrl+U)"><u>U</u></button>
+                    <button type="button" class="tb-btn" data-cmd="strikeThrough" title="Gạch ngang"><s>S</s></button>
+                </span>
+                <span class="tb-group">
+                    <button type="button" class="tb-btn" data-cmd="insertOrderedList" title="Danh sách số">1. List</button>
+                    <button type="button" class="tb-btn" data-cmd="insertUnorderedList" title="Danh sách chấm">• List</button>
+                    <button type="button" class="tb-btn" data-cmd="removeFormat" title="Xóa định dạng">🧹 Clear</button>
+                </span>
+                <span class="tb-group">
+                    <button type="button" class="tb-btn" data-cmd="createLink" title="Chèn liên kết">🔗 Link</button>
+                    <button type="button" class="tb-btn" id="tb-code-block" title="Chèn khối mã nguồn">&lt;/&gt; Code</button>
+                    <button type="button" class="tb-btn" id="tb-media-btn" title="Chèn ảnh / âm thanh / video">🖼️ Media</button>
+                    <input type="file" id="media-input" accept="image/*,audio/*,video/*" style="display: none;">
+                </span>
+                <span class="tb-group">
+                    <button type="button" class="tb-btn" id="custom-attachment-btn" title="Đính kèm tệp tin (ZIP, RAR, PDF...)">📎 Đính kèm</button>
+                    <input type="file" id="file-input" style="display: none;">
+                </span>
+            </div>
+            <div id="editor" class="ql-editor" contenteditable="true" data-placeholder="Viết nội dung bài tập ở đây... (Ctrl+S để lưu)">{{ existing_content | safe }}</div>
+        </div>
+
+        <!-- PREVIEW -->
+        <div class="preview-container">
+            <div class="preview-header">🖥️ Xem trước (Live Preview — 100% Offline)</div>
+            <div class="preview-content">
+                <div class="exercise-container">
+                    <h2 style="color: #0078d4; margin-top: 0;">Bài Tập &amp; Lời Giải</h2>
+                    <div id="preview-body" class="ql-editor" style="padding: 0;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-bar">
+        <label><input type="checkbox" id="chk-completed"> Xác nhận hoàn thành</label>
+
+        <select class="select-input" id="select-mode">
+            <option value="direct" {% if mode == 'direct' %}selected{% endif %}>Nhúng trực tiếp</option>
+            <option value="archival" {% if mode == 'archival' %}selected{% endif %}>Lưu trữ (Thư mục exercise)</option>
+            {% if mode == 'standalone' %}
+            <option value="standalone" selected>Ghi chú độc lập (Standalone)</option>
+            {% endif %}
+        </select>
+
+        <button type="button" class="btn-primary" id="btn-save">💾 Lưu Bài Tập</button>
+    </div>
+
+    <div id="debug-panel">
+        <div>--- Nhật ký Trình soạn thảo Offline ---</div>
+    </div>
+
+    <script>
+        window.__ASKCPL_EDITOR_CONFIG__ = {
+            day: {{ day | tojson }},
+            targetDir: {{ target_dir | tojson }},
+            mode: {{ mode | tojson }},
+            serverToken: {{ server_token | tojson }}
+        };
+    </script>
+    <script src="{{ url_for('static', filename='editor_offline.js') }}"></script>
+</body>
+</html>
