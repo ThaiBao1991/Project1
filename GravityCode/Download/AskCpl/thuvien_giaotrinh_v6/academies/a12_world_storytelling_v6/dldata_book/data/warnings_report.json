@@ -1,0 +1,598 @@
+{
+  "summary": {
+    "course_title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
+    "archetype": "research_humanities_lang",
+    "archetype_label": "Ngoại ngữ, Lịch sử, Nghiên cứu & Bách khoa",
+    "pedagogy_mode": "literary_anthology",
+    "total_chapters": 35,
+    "total_units": 81,
+    "total_days": 661,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "health_score": 100,
+    "pass_gate": true,
+    "by_code": {},
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 105,
+        "2": 385,
+        "3": 167,
+        "4": 4,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "worked_example": 158,
+        "lab_practice": 249,
+        "pitfalls_debug": 114,
+        "concept": 126,
+        "epilogue": 14
+      },
+      "beginner_l1_l2_pct": 74.1,
+      "hands_on_pct": 78.8
+    }
+  },
+  "by_chapter": [
+    {
+      "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+      "chapter_num": 1,
+      "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        1,
+        21
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws01_ch02_shiji_sima_qian_han_dynasty",
+      "chapter_num": 2,
+      "chapter_title": "Chương 2: Sử Ký Tư Mã Thiên — Tiệc Hồng Môn, Hạng Vũ – Lưu Bang, Hàn Tín & Những Tấm Gương Đầu Hán",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        22,
+        41
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws01_ch03_shiji_comparative_rhetoric_capstone",
+      "chapter_num": 3,
+      "chapter_title": "Chương 3: Tổng Hợp Tư Duy Sử Ký, Đối Chiếu Đông–Tây, Hùng Biện Hiện Đại",
+      "unit_count": 2,
+      "day_count": 14,
+      "day_range": [
+        42,
+        55
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws02_ch01_confucius_mencius_xunzi_dialogues",
+      "chapter_num": 4,
+      "chapter_title": "Chương 4: Đối Thoại Khổng Tử – Mạnh Tử – Tuân Tử & Nghệ Thuật Biện Luận Nhân Bản",
+      "unit_count": 2,
+      "day_count": 18,
+      "day_range": [
+        56,
+        73
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws02_ch02_daoist_legalist_parables",
+      "chapter_num": 5,
+      "chapter_title": "Chương 5: Trang Tử – Liệt Tử – Hoài Nam Tử – Mặc Tử – Hàn Phi Tử & Kho Tàng Ngụ Ngôn Chiến Quốc",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        74,
+        93
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws02_ch03_buddhist_zen_synthesis_capstone",
+      "chapter_num": 6,
+      "chapter_title": "Chương 6: Ngụ Ngôn Lã Thị – Kinh Bách Dụ – Thiền Tông, Đối Chiếu Kahneman",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        94,
+        106
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws03_ch01_twenty_four_filial_exemplars",
+      "chapter_num": 7,
+      "chapter_title": "Chương 7: Trọn Bộ Nhị Thập Tứ Hiếu (24 Tích Trọng Tâm) & Lăng Kính Phản Biện Nhân Văn Hiện Đại",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        107,
+        128
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws03_ch02_shishuo_xinyu_wei_jin_wit",
+      "chapter_num": 8,
+      "chapter_title": "Chương 8: *Thế Thuyết Tân Ngữ* — Ngụy Tấn Phong Lưu, Tài Nữ Tạ Đạo Uẩn & Nghệ Thuật Đối Đáp Cực Ngắn",
+      "unit_count": 2,
+      "day_count": 19,
+      "day_range": [
+        129,
+        147
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws03_ch03_qingtan_salons_adaptation_capstone",
+      "chapter_num": 9,
+      "chapter_title": "Chương 9: Thanh Đàm Ngụy Tấn, Salon Văn Học Pháp, Ứng Dụng Phim/Game",
+      "unit_count": 2,
+      "day_count": 10,
+      "day_range": [
+        148,
+        157
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws04_ch01_three_kingdoms_strategy_psychology",
+      "chapter_num": 10,
+      "chapter_title": "Chương 10: Tam Quốc Chí – Tam Quốc Diễn Nghĩa & Trí Tuệ Đấu Trí Tâm Lý Chiến Lược",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        158,
+        177
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws04_ch02_han_tang_song_ming_luminaries",
+      "chapter_num": 11,
+      "chapter_title": "Chương 11: Hán – Đường – Tống – Minh: Minh Quân Hiền Thần, Tô Đông Pha, Bao Công & Vương Dương Minh",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        178,
+        198
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws04_ch03_merchants_36_stratagems_capstone",
+      "chapter_num": 12,
+      "chapter_title": "Chương 12: Tấn–Huy Thương Đạo, Tam Thập Lục Kế Kinh Thương, Đối Chiếu Machiavelli",
+      "unit_count": 2,
+      "day_count": 15,
+      "day_range": [
+        199,
+        213
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws05_ch01_ngo_ly_tran_dynasties_statecraft",
+      "chapter_num": 13,
+      "chapter_title": "Chương 13: Hào Khí Ngô – Đinh – Tiền Lê – Lý – Trần: Trí Tuệ Ngoại Giao, Dùng Người & Đông A",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        214,
+        233
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws05_ch02_le_mac_tay_son_nguyen_luminaries",
+      "chapter_num": 14,
+      "chapter_title": "Chương 14: Lê Sơ – Mạc – Tây Sơn – Cận Đại: Nguyễn Trãi, Lê Thánh Tông, Lương Thế Vinh, Lê Quý Đôn & Hồ Xuân Hương",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        234,
+        253
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws05_ch03_modern_enlightenment_scholars_capstone",
+      "chapter_num": 15,
+      "chapter_title": "Chương 15: Sĩ Phu Canh Tân, Học Giả Thế Kỷ XX, Đối Chiếu Ngoại Giao",
+      "unit_count": 2,
+      "day_count": 16,
+      "day_range": [
+        254,
+        269
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws06_ch01_ancient_greek_roman_philosophy",
+      "chapter_num": 16,
+      "chapter_title": "Chương 16: Triết Học Hy–La Cổ Đại — Ba Cái Sàng Socrates, Chén Độc Cần, Hang Động Plato, Aristotle & Khắc Kỷ",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        270,
+        289
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws06_ch02_modern_enlightenment_19th_century",
+      "chapter_num": 17,
+      "chapter_title": "Chương 17: Trung Cổ – Khai Sáng – Thế Kỷ XIX: Ockham, Descartes *Cogito*, Pascal, Spinoza, Kant, Schopenhauer & Nietzsche",
+      "unit_count": 2,
+      "day_count": 20,
+      "day_range": [
+        290,
+        309
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws06_ch03_20th_century_popper_capstone",
+      "chapter_num": 18,
+      "chapter_title": "Chương 18: Triết Học Thế Kỷ XX, Karl Popper, John Rawls, Đối Chiếu Đông–Tây",
+      "unit_count": 2,
+      "day_count": 16,
+      "day_range": [
+        310,
+        325
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws07_ch01_trojan_cycle_and_symbolic_metaphors",
+      "chapter_num": 19,
+      "chapter_title": "Chương 19: Chu Kỳ Thành Troy & Ẩn Dụ Biểu Tượng Hy Lạp Trong Ngôn Ngữ Toàn Cầu",
+      "unit_count": 2,
+      "day_count": 16,
+      "day_range": [
+        326,
+        341
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws07_ch02_classical_greco_roman_politics_history",
+      "chapter_num": 20,
+      "chapter_title": "Chương 20: Điển Tích Lịch Sử – Chính Trị Hy Lạp & La Mã: Damocles, Gordian Knot, Pyrrhic, Rubicon & Bánh Mì Rạp Xiếc",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        342,
+        358
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws07_ch03_latin_phrases_pop_culture_capstone",
+      "chapter_num": 21,
+      "chapter_title": "Chương 21: Di Sản Ngôn Ngữ Latin Trong Giao Tiếp Toàn Cầu, Đối Chiếu Đông–Tây",
+      "unit_count": 2,
+      "day_count": 13,
+      "day_range": [
+        359,
+        371
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws08_ch01_classical_eureka_to_modern_physics",
+      "chapter_num": 22,
+      "chapter_title": "Chương 22: Từ Tiếng Hét Eureka! Cổ Đại Đến Cách Mạng Vật Lý – Hóa Học – Sinh Học Cổ Điển",
+      "unit_count": 2,
+      "day_count": 22,
+      "day_range": [
+        372,
+        393
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws08_ch02_modern_physics_computing_vietnam_capstone",
+      "chapter_num": 23,
+      "chapter_title": "Chương 23: Einstein, Feynman, Kỷ Nguyên Máy Tính, Khoa Học Việt Nam & Nghệ Thuật Kể Chuyện Bác Học",
+      "unit_count": 3,
+      "day_count": 29,
+      "day_range": [
+        394,
+        422
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws09_ch01_mediterranean_nordic_near_east_myths",
+      "chapter_num": 24,
+      "chapter_title": "Chương 24: Thần Thoại Hy Lạp (Sáng Thế & Chư Thần Olympus), Bắc Âu, Ai Cập & Lưỡng Hà",
+      "unit_count": 2,
+      "day_count": 19,
+      "day_range": [
+        423,
+        441
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws09_ch02_asian_vietnam_indigenous_myths_capstone",
+      "chapter_num": 25,
+      "chapter_title": "Chương 25: Thần Thoại Ấn Độ, Trung Hoa, Nhật Bản, Việt Nam, Celtic–Châu Mỹ",
+      "unit_count": 4,
+      "day_count": 35,
+      "day_range": [
+        442,
+        476
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws10_ch01_morphology_grimm_andersen_arabian",
+      "chapter_num": 26,
+      "chapter_title": "Chương 26: Hình Thái Học Cổ Tích, Dị Bản Anh Em Nhà Grimm, Hans Christian Andersen & Nghìn Lẻ Một Đêm",
+      "unit_count": 2,
+      "day_count": 19,
+      "day_range": [
+        477,
+        495
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws10_ch02_vietnam_asia_europe_folktales_capstone",
+      "chapter_num": 27,
+      "chapter_title": "Chương 27: Kho Tàng Cổ Tích Việt Nam, Á – Âu Đa Quốc Gia & Nghệ Thuật Ứng Dụng Dân Gian",
+      "unit_count": 4,
+      "day_count": 28,
+      "day_range": [
+        496,
+        523
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws11_ch01_vietnamese_asian_intellectual_wit",
+      "chapter_num": 28,
+      "chapter_title": "Chương 28: Tiếng Cười Trí Tuệ Việt Nam (Trạng Quỳnh, Ba Giai – Tú Xuất, Xiển Bột) & Tiếu Lâm Bác Học Á Đông – Trung Á",
+      "unit_count": 2,
+      "day_count": 21,
+      "day_range": [
+        524,
+        544
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws11_ch02_western_satire_epigrams_eloquent_wit_capstone",
+      "chapter_num": 29,
+      "chapter_title": "Chương 29: Châm Biếm Phương Tây (Cervantes, Voltaire, Swift, Austen, Twain, Wilde, Shaw, Churchill) & Nghệ Thuật Hài Thanh Lịch",
+      "unit_count": 3,
+      "day_count": 26,
+      "day_range": [
+        545,
+        570
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws12_ch01_world_fables_and_legends",
+      "chapter_num": 30,
+      "chapter_title": "Chương 30: Ngụ Ngôn Thế Giới (Aesop, La Fontaine, Panchatantra, Krylov) & Truyền Thuyết Đông – Tây",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        571,
+        587
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws12_ch02_cultural_biblical_allusions_capstone",
+      "chapter_num": 31,
+      "chapter_title": "Chương 31: Điển Tích Văn Hóa – Kinh Thánh Trong Giao Tiếp Quốc Tế",
+      "unit_count": 4,
+      "day_count": 23,
+      "day_range": [
+        588,
+        610
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws13_ch01_artists_luminaries_and_merchants",
+      "chapter_num": 32,
+      "chapter_title": "Chương 32: Giai Thoại Văn Nghệ Sĩ Bất Hủ & Đạo Kinh Thương Của Danh Nhân Đông – Tây",
+      "unit_count": 2,
+      "day_count": 17,
+      "day_range": [
+        611,
+        627
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws13_ch02_thinking_paradoxes_synthesis_capstone",
+      "chapter_num": 33,
+      "chapter_title": "Chương 33: Nghịch Lý Tư Duy Kinh Điển (Zeno, Theseus, Schrödinger, Game Theory, Braess)",
+      "unit_count": 4,
+      "day_count": 19,
+      "day_range": [
+        628,
+        646
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws14_ch01_eloquent_rhetoric_grice_conversational_craft",
+      "chapter_num": 34,
+      "chapter_title": "Chương 34: Kiến Trúc Dẫn Chuyện 30 Giây, Nguyên Tắc Grice, Ethos–Pathos–Logos & Nghệ Thuật Giữ Nhịp Đối Thoại",
+      "unit_count": 2,
+      "day_count": 11,
+      "day_range": [
+        647,
+        657
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    },
+    {
+      "chapter_id": "ws14_ch02_cross_volume_synthesis_and_grand_capstone",
+      "chapter_num": 35,
+      "chapter_title": "Chương 35: Ôn Tập Liên Quyển Toàn Bộ 14 Khóa & Nghệ Thuật Kết Nối Tri Thức",
+      "unit_count": 3,
+      "day_count": 4,
+      "day_range": [
+        658,
+        661
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "status": "clean",
+      "top_issues": {}
+    }
+  ],
+  "warnings": []
+}

@@ -19,7 +19,12 @@ from html import escape as html_escape
 from pathlib import Path
 from typing import Any
 
-from prompt_adapter import END_MARKER, SECTION_MARKERS
+from prompt_adapter import (
+    END_MARKER,
+    ESOTERIC_SECTION_MARKERS,
+    LITERARY_SECTION_MARKERS,
+    SECTION_MARKERS,
+)
 
 LESSON_SCHEMA_VERSION = 2
 _SESSION_META_LOCK = threading.RLock()
@@ -579,14 +584,23 @@ def lesson_markdown_to_html(md_text: str) -> str:
         return f"\n\n{token}\n\n"
 
     stashed = _MERMAID_BLOCK_RE.sub(_stash_mermaid, cleaned)
-    label_map = {key: label for key, _marker, label in SECTION_MARKERS}
+    label_map: dict[str, str] = {}
+    for key, _marker, label in (*SECTION_MARKERS, *LITERARY_SECTION_MARKERS, *ESOTERIC_SECTION_MARKERS):
+        if key not in label_map:
+            label_map[key] = label
+
+    section_order: list[str] = []
 
     def _replace_section(m: re.Match) -> str:
         key = (m.group(1) or m.group(2) or "").strip().lower()
         if key == "visual_queries":
             return ""
         label = label_map.get(key) or (m.group(3) or "").strip()
-        return f"\n\n## {label}\n\n" if label else "\n\n"
+        if not label:
+            return "\n\n"
+        token = f"ASKCPLSECH2_{len(section_order)}_{key.upper()}"
+        section_order.append((token, key, label))
+        return f"\n\n{token}\n\n"
 
     stashed = _SECTION_MARKER_RE.sub(_replace_section, stashed)
 
@@ -595,6 +609,19 @@ def lesson_markdown_to_html(md_text: str) -> str:
         rendered = _md.markdown(stashed, extensions=["tables", "fenced_code"])
     except Exception:
         rendered = "<pre>" + html_escape(stashed) + "</pre>"
+
+    for token, key, label in section_order:
+        h2_html = f'<h2 class="sec-h2 sec-{html_escape(key)}" data-section="{html_escape(key)}">{html_escape(label)}</h2>'
+        rendered = rendered.replace(f"<p>{token}</p>", h2_html).replace(token, h2_html)
+
+    # Wrap literary wisdom body cleanly for Book Mode quote styling when present
+    if '<h2 class="sec-h2 sec-wisdom"' in rendered:
+        rendered = re.sub(
+            r'(<h2 class="sec-h2 sec-wisdom"[^>]*>.*?</h2>)([\s\S]*?)(?=<h2 class="sec-h2|\Z)',
+            r'\1<div class="literary-wisdom">\2</div>',
+            rendered,
+            count=1,
+        )
 
     for token, html_block in mermaid_holders.items():
         rendered = rendered.replace(f"<p>{token}</p>", html_block).replace(token, html_block)
@@ -649,6 +676,10 @@ def parse_structured_lesson(
     html_body = lesson_markdown_to_html(display_md) if display_md else (raw_html or "")
 
     summary_text = sections.get("summary", "").strip()
+    if not summary_text and sections.get("story"):
+        story_plain = re.sub(r"[#*_`>]+", " ", sections["story"])
+        story_plain = re.sub(r"\s+", " ", story_plain).strip()
+        summary_text = story_plain[:240]
     if not summary_text:
         plain = re.sub(r"<[^>]+>", " ", html_body)
         summary_text = re.sub(r"\s+", " ", plain).strip()[:260]
@@ -663,7 +694,7 @@ def parse_structured_lesson(
     if provenance:
         prov.update(provenance)
 
-    return {
+    rec_out = {
         "schema_version": LESSON_SCHEMA_VERSION,
         "day": day_num,
         "chapter_id": str(meta.get("chapter_id") or "ch_01"),
@@ -689,6 +720,9 @@ def parse_structured_lesson(
         "warnings": [],
         "provenance": prov,
     }
+    if meta.get("pedagogy_mode"):
+        rec_out["pedagogy_mode"] = str(meta.get("pedagogy_mode")).strip()
+    return rec_out
 
 
 def recover_lesson_visual_metadata(day_record: dict[str, Any], day_meta: dict[str, Any] | None = None) -> bool:

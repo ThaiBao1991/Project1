@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "exported_at": "2026-12-05T17:55:46",
+  "exported_at": "2026-12-15T19:40:58",
   "course": {
     "course_id": "contemplative_complete_344d",
     "title": "Học Viện Chánh Niệm Khoa Học, Tâm Lý Nhận Thức & Nghiên Cứu Cổ Học Phương Đông",
@@ -38,7 +38,9 @@
       "Nghiên cứu học thuật lịch sử toán học, thiên văn lịch pháp, triết học đạo đức và tư duy phản biện khoa học 100%."
     ],
     "prerequisites": [],
-    "total_days": 344
+    "total_days": 344,
+    "pedagogy_mode": "language_immersion",
+    "book_mode_default": false
   },
   "stats": {
     "total_modules": 5,
@@ -47,9 +49,9 @@
     "generated_days": 344,
     "total_flashcards": 1508,
     "total_glossary": 1589,
-    "health_score": 99,
+    "health_score": 100,
     "errors": 0,
-    "warnings": 9
+    "warnings": 0
   },
   "modules": [
     {

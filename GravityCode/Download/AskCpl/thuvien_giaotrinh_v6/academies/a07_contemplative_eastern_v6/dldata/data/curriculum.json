@@ -26027,5 +26027,57 @@
       "module_id": "con5_iching_bazi_ziwei_symbolic_systems",
       "module_title": "Khóa 5: Toán Nhị Phân Kinh Dịch (64 Quẻ), Thiên Văn Tiết Khí Can Chi, Ký Hiệu Học Cổ Học & Đại Đồ Án"
     }
+  ],
+  "modules": [
+    {
+      "module_id": "con1_mbsr_neuroscience_mindfulness",
+      "module_num": 1,
+      "title": "Khóa 1: Khoa Học Thần Kinh Về Sự Chú Ý, Chương Trình Chuẩn MBSR 8 Tuần & Điều Hòa Cảm Xúc Thực Chứng",
+      "category": "foundation",
+      "day_start": 1,
+      "day_end": 68,
+      "total_days": 68,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "con2_yoga_patanjali_comparative_meditation",
+      "module_num": 2,
+      "title": "Khóa 2: Văn Bản Yoga Sutras Patanjali, Sinh Lý Hô Hấp Pranayama & Tâm Lý Học Thiền Định Đối Chiếu",
+      "category": "core",
+      "day_start": 69,
+      "day_end": 136,
+      "total_days": 68,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "con3_ericksonian_psychology_mentalism",
+      "module_num": 3,
+      "title": "Khóa 3: Tâm Lý Học Nhận Thức, Thiên Kiến Kahneman, Ngôn Ngữ Erickson, Cung Điện Trí Nhớ & Giải Mã Mentalism",
+      "category": "specialized",
+      "day_start": 137,
+      "day_end": 204,
+      "total_days": 68,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "con4_daoist_philosophy_classical_texts",
+      "module_num": 4,
+      "title": "Khóa 4: Triết Học Lão–Trang, Điều Khiển Học Âm Dương – Ngũ Hành & Văn Bản Dưỡng Sinh Cổ Điển Đối Chiếu",
+      "category": "specialized",
+      "day_start": 205,
+      "day_end": 272,
+      "total_days": 68,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "con5_iching_bazi_ziwei_symbolic_systems",
+      "module_num": 5,
+      "title": "Khóa 5: Toán Nhị Phân Kinh Dịch (64 Quẻ), Thiên Văn Tiết Khí Can Chi, Ký Hiệu Học Cổ Học & Đại Đồ Án",
+      "category": "frontier",
+      "day_start": 273,
+      "day_end": 344,
+      "total_days": 72,
+      "chapter_count": 2
+    }
   ]
 }

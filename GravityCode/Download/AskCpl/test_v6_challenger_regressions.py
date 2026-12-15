@@ -67,8 +67,11 @@ class TestV6ChallengerRegressions(unittest.TestCase):
 
     def test_academy_15_no_voltaire_candide_duplication_and_md_only_audit_passes(self):
         base = Path(__file__).resolve().parent / "thuvien_giaotrinh_v6" / "ready_to_load"
-        v6_path = base / "15_world_storytelling_complete_860d.v6.json"
-        md_path = base / "15_world_storytelling_complete_860d.md"
+        v6_cands = sorted(base.glob("15_world_storytelling_complete_*.v6.json"))
+        md_cands = sorted(base.glob("15_world_storytelling_complete_*.md"))
+        self.assertTrue(v6_cands and md_cands, "Missing Academy #15 ready_to_load artifacts")
+        v6_path = v6_cands[-1]
+        md_path = md_cands[-1]
 
         cur_v6 = json.loads(v6_path.read_text(encoding="utf-8"))
         candide_days = [

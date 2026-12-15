@@ -136,8 +136,63 @@ body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
 .lightbox-caption { color: #e2e8f0; margin-top: 10px; font-size: .88rem; }
 .muted { color: var(--muted); font-size: .86rem; }
 
+/* ── Book Mode (Literary & Humanities Reader) ── */
+.reader-controls { display: inline-flex; align-items: center; gap: 4px; background: rgba(15,23,42,.45); padding: 3px 6px; border-radius: 8px; border: 1px solid rgba(255,255,255,.18); }
+.theme-chip { background: transparent; color: #e2e8f0; border: 1px solid rgba(255,255,255,.2); border-radius: 6px; padding: 4px 7px; font-size: .78rem; cursor: pointer; font-weight: 600; }
+.theme-chip.active, .theme-chip:hover { background: #d97706; color: #fff; border-color: #f59e0b; }
+
+body.book-mode { --reader-font-size: 18px; background: #f3ecdc; color: #2c241b; }
+body.book-mode .topbar { background: linear-gradient(135deg, #3e2723, #5d4037); }
+body.book-mode .sidebar { background: #2d241c; border-right-color: #46382c; }
+body.book-mode .ch-group { background: #372c22; border-color: #4b3d30; }
+body.book-mode .ch-header { color: #fde68a; }
+body.book-mode .day-btn { background: #2f261e; border-color: #4b3d30; color: #f5efe6; }
+body.book-mode .day-btn:hover, body.book-mode .day-btn.active { background: #92400e; border-color: #f59e0b; color: #fff; }
+body.book-mode .day-btn-top { color: #fcd34d; }
+body.book-mode .main-pane { max-width: 840px; }
+body.book-mode .lesson-card {
+  background: #fbf7ee; border-color: #e6dac3; box-shadow: 0 8px 28px rgba(62,39,35,.08);
+  padding: 36px 46px; font-family: "Palatino Linotype", Georgia, Cambria, "Times New Roman", serif;
+  font-size: var(--reader-font-size); line-height: 1.9; color: #2c241b;
+}
+body.book-mode .lesson-header { border-bottom-color: #e2d4b8; }
+body.book-mode .lesson-header h1 { color: #3e2723; font-size: 1.72rem; line-height: 1.35; font-family: Georgia, "Times New Roman", serif; }
+body.book-mode .book-breadcrumb { font-family: "Segoe UI", system-ui, sans-serif; font-size: .82rem; color: #92400e; font-weight: 700; letter-spacing: .02em; margin-bottom: 8px; }
+body.book-mode .lesson-body p { margin: 0 0 1.05em; text-align: justify; }
+body.book-mode .lesson-body h2.sec-h2 {
+  color: #7c2d12; border-bottom: 1px solid #e6dac3; padding-bottom: 6px; margin-top: 1.8em;
+  font-size: 1.26rem; font-family: Georgia, "Times New Roman", serif;
+}
+body.book-mode .lesson-body h2.sec-reflection { margin-top: 2.2em; border-top: 2px solid #e6dac3; padding-top: 16px; border-bottom: 0; }
+body.book-mode .literary-wisdom {
+  border-left: 4px solid #b45309; background: #f4ebd6; padding: 14px 20px; border-radius: 0 10px 10px 0;
+  margin: 14px 0 20px; font-style: italic; color: #431407;
+}
+body.book-mode .lesson-body blockquote {
+  border-left: 3px solid #b45309; margin: 14px 0; padding: 6px 16px; background: rgba(180,83,9,.06); color: #451a03;
+}
+
+body.book-mode.theme-light { background: #f8fafc; color: #1e293b; }
+body.book-mode.theme-light .lesson-card { background: #ffffff; border-color: #e2e8f0; color: #1e293b; }
+body.book-mode.theme-light .lesson-header h1, body.book-mode.theme-light .lesson-body h2.sec-h2 { color: #0f172a; }
+body.book-mode.theme-light .literary-wisdom { background: #f1f5f9; color: #1e293b; border-left-color: #334155; }
+
+body.book-mode.theme-dark { background: #161412; color: #e7dfd1; }
+body.book-mode.theme-dark .topbar { background: linear-gradient(135deg, #1c1917, #292524); }
+body.book-mode.theme-dark .lesson-card { background: #201d19; border-color: #3a332c; color: #e7dfd1; box-shadow: 0 8px 28px rgba(0,0,0,.45); }
+body.book-mode.theme-dark .lesson-header { border-bottom-color: #3a332c; }
+body.book-mode.theme-dark .lesson-header h1 { color: #fde68a; }
+body.book-mode.theme-dark .book-breadcrumb { color: #fbbf24; }
+body.book-mode.theme-dark .lesson-body h2.sec-h2 { color: #f59e0b; border-color: #3a332c; }
+body.book-mode.theme-dark .literary-wisdom { background: #2a241e; border-left-color: #d97706; color: #fef3c7; }
+body.book-mode.theme-dark .lesson-body blockquote { background: rgba(245,158,11,.08); color: #fde68a; }
+body.book-mode.theme-dark .notes-box textarea { background: #171411; color: #e7dfd1; border-color: #3a332c; }
+body.book-mode.theme-dark .btn { background: #2c2620; color: #e7dfd1; border-color: #4b4136; }
+body.book-mode.theme-dark .btn.primary { background: #b45309; border-color: #d97706; color: #fff; }
+
 @media (max-width: 860px) {
   .layout { grid-template-columns: 1fr; }
   .sidebar { position: static; max-height: 320px; }
   .main-pane { padding: 12px; }
+  body.book-mode .lesson-card { padding: 20px 18px; }
 }

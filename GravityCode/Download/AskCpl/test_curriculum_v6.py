@@ -953,7 +953,6 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         self.assertTrue(manifest["strict_pacing_verified"])
         self.assertEqual(manifest["total_academies"], 15)
         self.assertEqual(manifest["total_courses"], 103)
-        self.assertEqual(manifest["total_days"], 7082)
         self.assertNotIn("\ufffd", index_path.read_text(encoding="utf-8"))
 
         baseline_items = [a for a in manifest["academies"] if int(a["shelf_order"]) <= 14]
@@ -964,10 +963,10 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         shelf15 = next((a for a in manifest["academies"] if a["shelf_order"] == "15"), None)
         self.assertIsNotNone(shelf15)
         self.assertEqual(shelf15["total_courses"], 14)
-        self.assertGreaterEqual(shelf15["total_days"], 700)
-        self.assertLessEqual(shelf15["total_days"], 1050)
-        self.assertEqual(shelf15["total_days"], 860)
+        self.assertGreaterEqual(shelf15["total_days"], 600)
+        self.assertLessEqual(shelf15["total_days"], 750)
         self.assertEqual(shelf15["archetype"], "research_humanities_lang")
+        self.assertEqual(manifest["total_days"], 6222 + shelf15["total_days"])
 
         summed_days = 0
         for item in manifest["academies"]:
@@ -1005,10 +1004,11 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
             self.assertEqual(rep["summary"]["warnings"], 0, item["unified_course_id"])
             self.assertEqual(rep["summary"]["health_score"], 100, item["unified_course_id"])
 
-        self.assertEqual(summed_days, 7082)
+        self.assertEqual(summed_days, 6222 + shelf15["total_days"])
 
         # Verify Academy #15 cross-library DedupIndex has 0 errors and 0 warnings vs shelves 01..14
         a15_cur = load_curriculum(ready_dir / shelf15["ready_v6_json"])
+        self.assertEqual(a15_cur["course"].get("pedagogy_mode"), "literary_anthology")
         a15_days = flatten_days(a15_cur)
         cross_hits = scan_against_v6_library(
             a15_days,
@@ -1018,19 +1018,23 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         self.assertEqual([h for h in cross_hits if h["severity"] == "error"], [])
         self.assertEqual([h for h in cross_hits if h["severity"] == "warn"], [])
 
-        # Verify Academy #15 sibling dldata exists and is queued by discover_v6_courses_queue()
-        dldata_dir = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a12_world_storytelling_v6" / "dldata"
+        # Verify Academy #15 dldata (v1 backup preserved) and dldata_book (Book Mode V2) exist cleanly
+        a12_root = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a12_world_storytelling_v6"
+        dldata_dir = a12_root / "dldata"
+        dldata_book = a12_root / "dldata_book"
         self.assertTrue((dldata_dir / "data" / "curriculum.json").is_file())
         self.assertTrue((dldata_dir / "index.html").is_file())
+        self.assertTrue((dldata_book / "data" / "curriculum.json").is_file())
+        self.assertTrue((dldata_book / "index.html").is_file())
         queue = aaw.discover_v6_courses_queue(str(askcpl_root))
         self.assertEqual(queue["total_academies"], 15)
-        pending_a15 = next(
-            (c for c in queue["pending_courses"] if c["course_id"] == shelf15["unified_course_id"]),
+        entry_a15 = next(
+            (c for c in queue["all_courses"] if c["course_id"] == shelf15["unified_course_id"]),
             None,
         )
-        self.assertIsNotNone(pending_a15)
-        self.assertTrue(pending_a15["out_dir"].endswith("/a12_world_storytelling_v6/dldata"))
-        self.assertEqual(pending_a15["total_days"], 860)
+        self.assertIsNotNone(entry_a15)
+        self.assertTrue(entry_a15["out_dir"].endswith("/a12_world_storytelling_v6/dldata"))
+        self.assertEqual(entry_a15["total_days"], shelf15["total_days"])
 
     def test_academy_15_world_storytelling_post_gen_dry_run_simulation(self):
         import tempfile
@@ -1063,33 +1067,28 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
             _find_day("Khuất Nguyên"),
             _find_day("chén độc cần"),
             _find_day("Cô Bé Quàng Khăn Đỏ"),
+            _find_day("Mầm Đá"),
         ]
 
-        def _build_5layer_lesson(d: dict) -> str:
+        def _build_literary_lesson(d: dict) -> str:
+            long_prose = (
+                "Đêm ấy, dưới ánh đèn dầu chập chờn bên bờ sông xưa, câu chuyện mở ra chậm rãi với từng nhịp thở "
+                "của lịch sử, những lời đối thoại sắc sảo và nỗi băn khoăn muôn thuở của kiếp người trước danh dự, "
+                "lẽ phải và lòng bao dung. "
+            ) * 18
             return (
-                f"## [SECTION:SUMMARY] Tóm tắt & Mục tiêu\n"
-                f"- Giải phẫu đa tầng điển tích: {d['title']}.\n\n"
                 f"## [SECTION:VISUAL_QUERIES] Từ khóa Ảnh minh họa\n"
-                f"- Classical painting historical scene\n- Cultural literary manuscript\n- Comparative philosophy chart\n\n"
-                f"## [SECTION:CORE] Kiến thức cốt lõi & Bản chất\n"
-                f"Tầng 1 (Cốt truyện & câu thoại bất hủ): {d['in_scope']}. "
-                f"Tầng 2 (Ý nghĩa triết lý & tâm lý): Phân tích động cơ và bối cảnh lịch sử. "
-                f"Tầng 3 (Góc phản biện hiện đại): Tách bạch giá trị nhân văn khỏi chuẩn mực cực đoan cổ đại, không cổ súy tự hại hay bạo lực. "
-                f"Tầng 4 (Đối chiếu Đông – Tây): So sánh mô-típ giữa hai nền văn hóa. "
-                f"Trích dẫn văn học kinh điển trong *Apology*: 'I cannot assist in violating justice' và 'Tôi không thể phản bội chân lý'. "
-                + ("Phân tích văn học so sánh, lịch sử tư tưởng và nghệ thuật giao tiếp uyên bác. " * 12)
-                + f"\n\n## [SECTION:EXAMPLES] Ví dụ Minh họa Thực tế (Input → Output)\n"
-                f"- Tầng 5 (Ứng dụng giao tiếp, hùng biện & Game/Phim): {d['concrete_example']}.\n\n"
-                f"## [SECTION:DIAGRAM] Sơ đồ Trực quan (Mermaid)\n"
-                f"```mermaid\nflowchart TD\nA[Bối cảnh cổ điển]-->B[Phản biện hiện đại]\nB-->C[Giao tiếp uyên bác]\n```\n\n"
-                f"## [SECTION:WARNINGS] Lỗi Thường gặp & Cảnh báo An toàn/Pháp lý\n"
-                f"- Tránh đọc theo nghĩa đen cực đoan; giữ giọng văn học thuật thanh lịch.\n\n"
-                f"## [SECTION:EXERCISES] Bài tập Tự kiểm chứng & Đáp án Mẫu\n"
-                f"- Bài 1: Nén điển tích thành kịch bản nói 30 giây. Đáp án: Hook – Conflict – Shift – Return.\n\n"
-                f"## [SECTION:FLASHCARDS] Thẻ Ghi nhớ nhanh (Flashcards)\n"
-                f"Q: Bài học cốt lõi của {d['title']} là gì? | A: Vận dụng khéo léo trong đối thoại.\n\n"
-                f"## [SECTION:GLOSSARY] Thuật ngữ Cốt lõi (Glossary)\n"
-                f"- **Giải phẫu 5 tầng**: Khung phân tích tự sự văn hóa – triết lý – phản biện – đối chiếu – ứng dụng.\n"
+                f"Classical painting historical scene\nCultural literary manuscript\nAncient philosophical scroll\n\n"
+                f"## [SECTION:STORY] Câu Chuyện Trọn Vẹn\n"
+                f"{d['in_scope']}. {long_prose}\n"
+                f"Nhân vật cất tiếng đáp nhẹ mà vang vọng: 'Tôi không thể phản bội chân lý', dẫu biết trước sóng gió.\n\n"
+                f"## [SECTION:REFLECTION] Lời Bình Bên Bàn Trà\n"
+                f"Ngồi nhấp chén trà ấm nhìn lại câu chuyện cũ, ta thấy rõ giá trị nhân văn vượt thời đại nằm ở sự tỉnh táo "
+                f"trước những định kiến cổ hủ (luôn đặt bi kịch lịch sử trong khung văn hóa để chiêm nghiệm, không cổ súy tự hại).\n\n"
+                f"## [SECTION:WISDOM] Câu Chữ Bất Hủ & Nhịp Cầu Đông – Tây\n"
+                f"> \"Lời ngay dù nghịch nhĩ vẫn sáng hơn ngàn lời tâng bốc.\" — Soi chiếu với điển tích phương Tây đồng vọng tinh thần khí tiết.\n\n"
+                f"## [SECTION:CONVERSATION] Gieo Ý Khi Trò Chuyện\n"
+                f"- Khi bàn chuyện giữ nguyên tắc mà vẫn hòa khí, có thể mỉm cười nhắc nhẹ câu chuyện này như một ẩn dụ thanh lịch.\n"
                 f"{END_MARKER}"
             )
 
@@ -1097,7 +1096,7 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
             d = days_by_num[dn]
             w_direct = audit_lesson_content(
                 dn,
-                {"markdown": _build_5layer_lesson(d), "visual_assets": [{"path": "story.svg"}]},
+                {"markdown": _build_literary_lesson(d), "visual_assets": [], "pedagogy_mode": "literary_anthology"},
                 day_meta=d,
                 archetype=hum_arch,
             )
@@ -1112,15 +1111,18 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
                 self.prompts[dn] = prompt
                 return {
                     "ok": True,
-                    "text": _build_5layer_lesson(days_by_num[dn]),
+                    "text": _build_literary_lesson(days_by_num[dn]),
                     "html": "",
                     "images": [],
                     "backend": "web_addon",
                     "provider": "sim_mock",
                 }
 
+        real_days_dir = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a12_world_storytelling_v6" / "dldata" / "data" / "days"
+        real_before = {p.name: p.stat().st_mtime for p in real_days_dir.glob("day_*.json")} if real_days_dir.is_dir() else {}
+
         with tempfile.TemporaryDirectory() as tmp:
-            sim_out = Path(tmp) / "sim_dldata"
+            sim_out = Path(tmp) / "sim_dldata_book"
             tr = _SimTransport()
             for dn in target_days:
                 res = aaw.run_unified_course_builder(
@@ -1137,6 +1139,8 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
                 self.assertEqual(res["processed"], 1)
                 self.assertEqual(res["errors"], 0)
                 self.assertIn("KHUNG HỌC THUẬT VĂN HÓA – LỊCH SỬ – VĂN HỌC DÂN GIAN", tr.prompts[dn])
+                self.assertIn("[SECTION:STORY]", tr.prompts[dn])
+                self.assertNotIn("[SECTION:DIAGRAM]", tr.prompts[dn])
                 saved = load_canonical_day(sim_out, dn)
                 self.assertIsNotNone(saved)
                 self.assertEqual(saved["provenance"]["status"], "complete")
@@ -1163,10 +1167,9 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
                 self.assertEqual(res2["processed"], 0)
                 self.assertEqual(load_session_meta(sim_out)["days"][str(dn)]["status"], "complete")
 
-        # Confirm real Academy #15 dldata/ was NOT modified by simulation (0 day_*.json files)
-        real_days_dir = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a12_world_storytelling_v6" / "dldata" / "data" / "days"
-        real_day_files = list(real_days_dir.glob("day_*.json")) if real_days_dir.is_dir() else []
-        self.assertEqual(real_day_files, [])
+        # Confirm real Academy #15 dldata/ was NOT touched by simulation
+        real_after = {p.name: p.stat().st_mtime for p in real_days_dir.glob("day_*.json")} if real_days_dir.is_dir() else {}
+        self.assertEqual(real_before, real_after)
 
 
 class TestResumeAndV6BatchQueueV231(unittest.TestCase):

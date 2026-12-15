@@ -1,19 +1,18 @@
 {
   "summary": {
     "course_title": "Học Viện Chánh Niệm Khoa Học, Tâm Lý Nhận Thức & Nghiên Cứu Cổ Học Phương Đông",
-    "archetype": "health_legal_advisory",
-    "archetype_label": "Y tế, Sơ cứu, Dinh dưỡng, Thể chất & Pháp lý",
+    "archetype": "research_humanities_lang",
+    "archetype_label": "Ngoại ngữ, Lịch sử, Nghiên cứu & Bách khoa",
+    "pedagogy_mode": "language_immersion",
     "total_chapters": 10,
     "total_units": 19,
     "total_days": 344,
     "errors": 0,
-    "warnings": 9,
+    "warnings": 0,
     "infos": 0,
-    "health_score": 99,
+    "health_score": 100,
     "pass_gate": true,
-    "by_code": {
-      "W_SAFETY_RISK": 9
-    },
+    "by_code": {},
     "pacing": {
       "difficulty_distribution": {
         "1": 24,
@@ -62,12 +61,10 @@
         68
       ],
       "errors": 0,
-      "warnings": 1,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 1
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "con2_ch01_patanjali_ashtanga_pranayama_physiology",
@@ -96,12 +93,10 @@
         136
       ],
       "errors": 0,
-      "warnings": 1,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 1
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "con3_ch01_cognitive_illusions_ericksonian_language",
@@ -114,12 +109,10 @@
         152
       ],
       "errors": 0,
-      "warnings": 1,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 1
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "con3_ch02_memory_palace_nonverbal_mentalism_capstone",
@@ -132,12 +125,10 @@
         204
       ],
       "errors": 0,
-      "warnings": 2,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 2
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "con4_ch01_laozi_zhuangzi_yinyang_wuxing_philosophy",
@@ -150,12 +141,10 @@
         222
       ],
       "errors": 0,
-      "warnings": 2,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 2
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "con4_ch02_classical_texts_movement_aesthetics_capstone",
@@ -168,12 +157,10 @@
         272
       ],
       "errors": 0,
-      "warnings": 2,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 2
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "con5_ch01_iching_binary_math_64hexagrams_strategy",
@@ -208,123 +195,5 @@
       "top_issues": {}
     }
   ],
-  "warnings": [
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con1_ch02_applied_resilience_sleep_decisions_capstone",
-      "chapter_title": "Chương 2: Hóa Giải Suy Nghĩ Nhai Lại (`Rumination`), Giấc Ngủ Chánh Niệm, Tâm Lý Hiệu Suất Cao & Capstone Khóa 1 (68 ngày)",
-      "unit_id": "con1_u04_mbsr_8week_experiential_lab_and_capstone",
-      "day": 47,
-      "day_title": "Thực Hành Chuyên Sâu 7: Biến Quãng Đường Di Chuyển Đi Làm / Về Nhà Thành Khoảng Đệm Thong Dong Thay Vì Đua Tốc Độ Căng Thẳng Trên Đường",
-      "message": "Day 47 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con2_ch02_buddhist_contemplative_psychology_comparative_capstone",
-      "chapter_title": "Chương 4: Tâm Lý Học Thiền Học Phật Giáo Nguyên Thủy & Đại Thừa Đối Chiếu (`Satipatthana`, `5 Triền Cái`, `Abhidharma`) & Capstone (68 ngày)",
-      "unit_id": "con2_u03_deep_comparative_seminars_and_capstone",
-      "day": 120,
-      "day_title": "Capstone Khóa 2 (Ngày 5/21): Thực Nghiệm Đo Đạc Tác Động Của 3 Giao Thức Thở Êm (`Coherent 5.5`, `Nadi Shodhana`, `Bhramari`) Lên Nhịp Tim Nghỉ & Độ Tĩnh Tâm",
-      "message": "Day 120 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con3_ch01_cognitive_illusions_ericksonian_language",
-      "chapter_title": "Chương 5: Ảo Giác Chú Ý, Hệ Thống `1 & 2 (Kahneman)`, Bản Chất Khoa Học Của Tự Ám Thị & Ngôn Ngữ Giao Tiếp `Milton Erickson`",
-      "unit_id": "con3_u02_meta_model_reframing_mental_rehearsal",
-      "day": 146,
-      "day_title": "Bộ Câu Hỏi Làm Sáng Tỏ Tư Duy (`Meta-Model` Xuất Phát Từ Ngôn Ngữ Học): Bóc Tách Lỗi Khái Quát Hóa Cực Đoan (`Luôn Luôn, Chẳng Ai, Không Thể Nào`)",
-      "message": "Day 146 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con3_ch02_memory_palace_nonverbal_mentalism_capstone",
-      "chapter_title": "Chương 6: Cung Điện Trí Nhớ (`Memory Palace`), Quan Sát Phi Ngôn Từ Thực Chứng, Giải Mã `Cold Reading / Mentalism` & Capstone (68 ngày)",
-      "unit_id": "con3_u04_cognitive_mastery_drills_and_capstone",
-      "day": 168,
-      "day_title": "Nghệ Thuật Đặt `6 Nhóm Câu Hỏi Socratic` Giúp Đồng Nghiệp / Học Trò Tự Khám Phá Ra Lỗ Hổng Lập Luận Mà Không Cần Áp Đặt",
-      "message": "Day 168 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con3_ch02_memory_palace_nonverbal_mentalism_capstone",
-      "chapter_title": "Chương 6: Cung Điện Trí Nhớ (`Memory Palace`), Quan Sát Phi Ngôn Từ Thực Chứng, Giải Mã `Cold Reading / Mentalism` & Capstone (68 ngày)",
-      "unit_id": "con3_u04_cognitive_mastery_drills_and_capstone",
-      "day": 191,
-      "day_title": "Capstone Khóa 3 (Ngày 8/21): Đóng Gói Bộ `20 Câu Hỏi Vàng (Meta-Model + Socratic + Calibrated How)` Dùng Trong Họp Khảo Sát Yêu Cầu & Đàm Phán",
-      "message": "Day 191 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "curriculum",
-      "chapter_id": "con4_ch01_laozi_zhuangzi_yinyang_wuxing_philosophy",
-      "chapter_title": "Chương 7: Triết Học `Đạo Đức Kinh (Lão Tử)`, Tư Tưởng Tự Do Tiêu Dao Của `Trang Tử` & Mô Hình Hệ Thống Động `Âm Dương – Ngũ Hành`",
-      "unit_id": "con4_u02_yinyang_wuxing_cybernetics_hermeneutics",
-      "day": 217,
-      "day_title": "Lịch Sử Tiếp Nhận Đông–Tây: Nghiên Cứu Của Nhà Tâm Lý Học `Carl Gustav Jung & Richard Wilhelm` Về Văn Bản Cổ `Thái Ất Kim Hoa Tông Chỉ (The Secret of the Golden Flower, 1929)`",
-      "message": "Day 217 liên quan yếu tố an toàn/nguy hiểm nhưng chưa ghi chú cảnh báo bảo hộ hoặc giám sát.",
-      "evidence": "",
-      "suggested_action": "Thêm `risk_flags` và yêu cầu hộp cảnh báo an toàn bắt buộc khi sinh tài liệu chi tiết."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con4_ch01_laozi_zhuangzi_yinyang_wuxing_philosophy",
-      "chapter_title": "Chương 7: Triết Học `Đạo Đức Kinh (Lão Tử)`, Tư Tưởng Tự Do Tiêu Dao Của `Trang Tử` & Mô Hình Hệ Thống Động `Âm Dương – Ngũ Hành`",
-      "unit_id": "con4_u02_yinyang_wuxing_cybernetics_hermeneutics",
-      "day": 222,
-      "day_title": "Ôn Tập Chương 1: Hệ Thống Hóa Phương Pháp Đọc Giải Ký Hiệu Học – Lịch Sử Khoa Học Cho Triết Học `Lão–Trang`, `Âm Dương – Ngũ Hành` & Văn Bản Dưỡng Sinh",
-      "message": "Day 222 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con4_ch02_classical_texts_movement_aesthetics_capstone",
-      "chapter_title": "Chương 8: Đọc Sâu Kinh Điển Đông Á, Mỹ Học Tối Giản (Trà Đạo – Vườn Thiền – Thư Pháp), Vận Động Dưỡng Sinh Nhẹ & Capstone Khóa 4 (68 ngày)",
-      "unit_id": "con4_u03_classical_passages_aesthetics_qigong_biomech",
-      "day": 232,
-      "day_title": "Đọc `Tôn Tử Binh Pháp` Dưới Lăng Kính Tư Duy Hệ Thống Đạo Gia (`Bất Chiến Nhi Khuất Nhân Chi Binh` — Thắng Bằng Chuẩn Bị Thế Trận & Tránh Đụng Độ Tiêu Hao Vô Ích!)",
-      "message": "Day 232 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    },
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "con4_ch02_classical_texts_movement_aesthetics_capstone",
-      "chapter_title": "Chương 8: Đọc Sâu Kinh Điển Đông Á, Mỹ Học Tối Giản (Trà Đạo – Vườn Thiền – Thư Pháp), Vận Động Dưỡng Sinh Nhẹ & Capstone Khóa 4 (68 ngày)",
-      "unit_id": "con4_u04_daoist_studies_seminars_and_capstone",
-      "day": 260,
-      "day_title": "Capstone Khóa 4 (Ngày 2/14): Biên Soạn Chương 1 Tuyển Tập — Nhóm Tư Tưởng `Vô Vi, Dòng Chảy Bào Đinh, Thợ Mộc Khánh & Tri Thức Ngầm Polanyi`",
-      "message": "Day 260 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    }
-  ]
+  "warnings": []
 }

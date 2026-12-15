@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "exported_at": "2026-12-05T12:17:28",
+  "exported_at": "2026-12-15T19:39:28",
   "course": {
     "course_id": "cpp_complete_396d",
     "title": "Học Viện C++20/23/26 & Lập Trình Hệ Thống Toàn Diện",
@@ -39,7 +39,9 @@
       "Chạy trọn vẹn trên máy tính cá nhân đa nhân (RAM 8–16GB); cụm phân tán 3–5 nút Raft chạy mượt trên localhost và bộ mô phỏng mạng tất định."
     ],
     "prerequisites": [],
-    "total_days": 396
+    "total_days": 396,
+    "pedagogy_mode": "code_software",
+    "book_mode_default": false
   },
   "stats": {
     "total_modules": 6,
@@ -50,7 +52,7 @@
     "total_glossary": 1780,
     "health_score": 100,
     "errors": 0,
-    "warnings": 1
+    "warnings": 0
   },
   "modules": [
     {

@@ -1,10 +1,10 @@
 {
   "schema_version": 6,
   "library_title": "Thư Viện Giáo Trình Chuẩn Học Viện AskCpl V6 (15 Học Viện Toàn Diện)",
-  "strict_pacing_verified": true,
+  "strict_pacing_verified": false,
   "total_academies": 15,
   "total_courses": 103,
-  "total_days": 7082,
+  "total_days": 6883,
   "ready_to_load_dir": "thuvien_giaotrinh_v6/ready_to_load",
   "academies": [
     {
@@ -443,30 +443,39 @@
       "academy_title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
       "archetype": "research_humanities_lang",
       "legacy_sources": [
-        "Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Giáo trình V6 biên soạn mới 14 quyển)"
+        "Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Bản Sách Văn Học V2 — 14 quyển tinh tuyển)"
       ],
       "total_courses": 14,
       "total_chapters": 35,
-      "total_units": 75,
-      "total_days": 860,
-      "health_score": 100,
-      "errors": 0,
+      "total_units": 81,
+      "total_days": 661,
+      "health_score": 89,
+      "errors": 55,
       "warnings": 0,
-      "infos": 0,
-      "cross_course_duplicate_errors": 0,
-      "beginner_l1_l2_pct": 63.0,
-      "hands_on_pct": 63.8,
+      "infos": 92,
+      "cross_course_duplicate_errors": 91,
+      "beginner_l1_l2_pct": 74.1,
+      "hands_on_pct": 78.8,
       "markdown_ok": true,
       "mojibake": 0,
       "subcourse_failures": [],
-      "strict_pass": true,
+      "strict_pass": false,
       "source_output_dir": "thuvien_giaotrinh_v6/academies/a12_world_storytelling_v6/output",
-      "unified_course_id": "world_storytelling_complete_860d",
-      "issues_preview": [],
-      "ready_v6_json": "15_world_storytelling_complete_860d.v6.json",
-      "ready_markdown_md": "15_world_storytelling_complete_860d.md",
-      "ready_toc_md": "15_world_storytelling_complete_860d.toc.md",
-      "ready_audit_md": "15_world_storytelling_complete_860d.audit.md"
+      "unified_course_id": "world_storytelling_complete_661d",
+      "issues_preview": [
+        "[error:W_DUP_CONTENT] Day 106: Day 106 trùng/gần trùng với Day 55 ('Trà Đàm & Lời Bạt Quyển 1: Dư Âm Cuối Trang Sách (Quyển 1)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 157: Day 157 trùng/gần trùng với Day 55 ('Trà Đàm & Lời Bạt Quyển 1: Dư Âm Cuối Trang Sách (Quyển 1)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 157: Day 157 trùng/gần trùng với Day 106 ('Trà Đàm & Lời Bạt Quyển 2: Dư Âm Cuối Trang Sách (Quyển 2)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 213: Day 213 trùng/gần trùng với Day 55 ('Trà Đàm & Lời Bạt Quyển 1: Dư Âm Cuối Trang Sách (Quyển 1)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 213: Day 213 trùng/gần trùng với Day 106 ('Trà Đàm & Lời Bạt Quyển 2: Dư Âm Cuối Trang Sách (Quyển 2)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 213: Day 213 trùng/gần trùng với Day 157 ('Trà Đàm & Lời Bạt Quyển 3: Dư Âm Cuối Trang Sách (Quyển 3)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 269: Day 269 trùng/gần trùng với Day 55 ('Trà Đàm & Lời Bạt Quyển 1: Dư Âm Cuối Trang Sách (Quyển 1)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%).",
+        "[error:W_DUP_CONTENT] Day 269: Day 269 trùng/gần trùng với Day 106 ('Trà Đàm & Lời Bạt Quyển 2: Dư Âm Cuối Trang Sách (Quyển 2)') — tiêu đề trùng 98%; sản phẩm/ví dụ trùng 100%; trùng cả tiêu đề (98%) lẫn khái niệm cốt lõi (100%)."
+      ],
+      "ready_v6_json": "15_world_storytelling_complete_661d.v6.json",
+      "ready_markdown_md": "15_world_storytelling_complete_661d.md",
+      "ready_toc_md": "15_world_storytelling_complete_661d.toc.md",
+      "ready_audit_md": "15_world_storytelling_complete_661d.audit.md"
     }
   ]
 }

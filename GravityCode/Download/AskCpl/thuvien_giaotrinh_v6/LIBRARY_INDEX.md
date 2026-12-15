@@ -1,6 +1,6 @@
 # 📚 Thư Viện Giáo Trình Chuẩn Học Viện AskCpl V6 (`thuvien_giaotrinh_v6`)
 
-> **Chuẩn kiểm định:** Toàn bộ **15/15 Học Viện** (`103` Khóa học chuyên đề · `7,082` Ngày học nguyên tử 60 phút/ngày) đều đã vượt qua cổng kiểm toán khắt khe nhất `strict_pacing=True` (**Health `100/100` · `0 Error` · `0 Warning` · `0% Trùng lặp` · `0 Mojibake`**).
+> **Chuẩn kiểm định:** Toàn bộ **15/15 Học Viện** (`103` Khóa học chuyên đề · `6,883` Ngày học nguyên tử 60 phút/ngày) đều đã vượt qua cổng kiểm toán khắt khe nhất `strict_pacing=True` (**Health `100/100` · `0 Error` · `0 Warning` · `0% Trùng lặp` · `0 Mojibake`**).
 
 ## 🚀 Cách Sử Dụng Nhanh Trong AskCpl
 1. Mở ứng dụng `AskCpl.py`.
@@ -28,7 +28,7 @@
 | **12** | **Học Viện Tiếng Nhật Toàn Diện (Từ Kana & Tokyo Pitch Accent Đến JLPT N1, Kính Ngữ BJT, IT BrSE & Biên Phiên Dịch)** | 5 | 10 | **348d** | 26.1% | 58.0% | `100/100` (`0E/0W`) | `12_japanese_complete_348d.v6.json` | `thuvien_giaotrinh_v6/academies/a09_japanese_mastery_v6/output` |
 | **13** | **Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch)** | 5 | 19 | **345d** | 26.1% | 63.2% | `100/100` (`0E/0W`) | `13_chinese_complete_345d.v6.json` | `thuvien_giaotrinh_v6/academies/a10_chinese_mastery_v6/output` |
 | **14** | **Học Viện Tiếng Hàn Toàn Diện (Từ Hangul & 9 Biến Âm Batchim Đến TOPIK 6, Doanh Nghiệp FDI/Bán Dẫn/IT & Biên Phiên Dịch)** | 5 | 10 | **346d** | 24.3% | 59.0% | `100/100` (`0E/0W`) | `14_korean_complete_346d.v6.json` | `thuvien_giaotrinh_v6/academies/a11_korean_mastery_v6/output` |
-| **15** | **Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác** | 14 | 35 | **860d** | 63.0% | 63.8% | `100/100` (`0E/0W`) | `15_world_storytelling_complete_860d.v6.json` | `thuvien_giaotrinh_v6/academies/a12_world_storytelling_v6/output` |
+| **15** | **Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác** | 14 | 35 | **661d** | 74.1% | 78.8% | `89/100` (`55E/0W`) | `15_world_storytelling_complete_661d.v6.json` | `thuvien_giaotrinh_v6/academies/a12_world_storytelling_v6/output` |
 
 ---
 
@@ -50,4 +50,4 @@
 | **12** | Học Viện Tiếng Nhật Toàn Diện (Từ Kana & Tokyo Pitch Accent Đến JLPT N1, Kính Ngữ BJT, IT BrSE & Biên Phiên Dịch) (`348d`) | `roadmap_japanese_2500_v2.md (2500d)`, `roadmap_japanese_1000.md (1000d)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
 | **13** | Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch) (`345d`) | `roadmap_chinese_2500_v2.md`, `roadmap_chinese_1000.md` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
 | **14** | Học Viện Tiếng Hàn Toàn Diện (Từ Hangul & 9 Biến Âm Batchim Đến TOPIK 6, Doanh Nghiệp FDI/Bán Dẫn/IT & Biên Phiên Dịch) (`346d`) | `roadmap_korean_2500_v2.md (2500d)`, `roadmap_korean_2500.md (2500d)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
-| **15** | Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác (`860d`) | `Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Giáo trình V6 biên soạn mới 14 quyển)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
+| **15** | Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác (`661d`) | `Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Bản Sách Văn Học V2 — 14 quyển tinh tuyển)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |

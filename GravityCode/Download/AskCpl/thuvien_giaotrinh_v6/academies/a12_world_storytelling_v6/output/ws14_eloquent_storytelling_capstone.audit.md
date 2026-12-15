@@ -1,17 +1,17 @@
-# Báo Cáo Kiểm Định Giáo Trình: Khóa 14: Nghệ Thuật Dẫn Chuyện Giao Tiếp Uyên Bác, Hùng Biện, Game/Phim & Đại Đồ Án Tổng Hợp Toàn Học Viện
+# Báo Cáo Kiểm Định Giáo Trình: Quyển 14: Nghệ Thuật Kể Chuyện Giao Tiếp, Điển Tích Hùng Biện & Lời Bạt Toàn Bộ
 
 - **Trạng thái cổng chất lượng:** ✅ PASS (0 lỗi chặn)
 - **Điểm sức khỏe giáo trình:** **100/100**
 - **Nhóm ngành phát hiện:** Ngoại ngữ, Lịch sử, Nghiên cứu & Bách khoa
-- **Quy mô:** 2 Chương · 5 Học phần (Unit) · 65 Ngày
+- **Quy mô:** 2 Chương · 5 Học phần (Unit) · 15 Ngày
 - **Tổng cảnh báo:** 🔴 Error: **0** | 🟠 Warn: **0** | 🟡 Info: **0**
 
 ## 1. Bảng Sức Khỏe Theo Từng Chương
 
 | # | Chương | Dải ngày | Unit | Trạng thái | 🔴 Lỗi | 🟠 Cảnh báo | Vấn đề nổi bật |
 |---|---|---|---:|---|---:|---:|---|
-| 1 | Chương 1: Kiến Trúc Dẫn Chuyện 30 Giây, Nguyên Tắc Grice, Ethos–Pathos–Logos & Nghệ Thuật Giữ Nhịp Đối Thoại | Day 1–24 | 2 | ✅ Sạch | 0 | 0 | — |
-| 2 | Chương 2: Ôn Tập Liên Quyển Toàn Bộ 14 Khóa & Đại Đồ Án Tổng Hợp Bách Khoa Câu Chuyện Đông – Tây (20 Ngày) | Day 25–65 | 3 | ✅ Sạch | 0 | 0 | — |
+| 1 | Chương 1: Kiến Trúc Dẫn Chuyện 30 Giây, Nguyên Tắc Grice, Ethos–Pathos–Logos & Nghệ Thuật Giữ Nhịp Đối Thoại | Day 1–11 | 2 | ✅ Sạch | 0 | 0 | — |
+| 2 | Chương 2: Ôn Tập Liên Quyển Toàn Bộ 14 Khóa & Nghệ Thuật Kết Nối Tri Thức | Day 12–15 | 3 | ✅ Sạch | 0 | 0 | — |
 
 ## 2. Thống Kê Theo Nhóm Cảnh Báo
 

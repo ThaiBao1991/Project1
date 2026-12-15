@@ -3,6 +3,7 @@
     "course_title": "Học Viện NTT Data intra-mart (WebPlatform Ver.7.2 → iAP Accel Platform) Thực Chiến",
     "archetype": "software_it",
     "archetype_label": "Lập trình, Dữ liệu & Hệ thống CNTT",
+    "pedagogy_mode": "code_software",
     "total_chapters": 18,
     "total_units": 33,
     "total_days": 219,

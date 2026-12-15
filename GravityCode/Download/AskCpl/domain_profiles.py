@@ -65,12 +65,14 @@ DOMAIN_ARCHETYPES: dict[str, dict[str, Any]] = {
     },
     "accounting_finance": {
         "archetype_id": "accounting_finance",
-        "label_vi": "Kế toán, Thuế & Tài chính Doanh nghiệp",
+        "label_vi": "Kế toán, Thuế, Đầu tư & Phân tích Tài chính",
         "keywords": (
             "kế toán", "thuế", "gtgt", "tndn", "tncn", "báo cáo tài chính", "bctc",
             "định khoản", "hạch toán", "kiểm toán", "tt200", "tt133", "ifrs", "vas",
             "tài chính doanh nghiệp", "dòng tiền", "bảng cân đối", "chứng từ", "hóa đơn",
             "accounting", "bookkeeping", "financial statement", "audit",
+            "đầu tư", "lời lỗ", "lãi lỗ", "lợi nhuận", "điểm hòa vốn", "break-even",
+            "roi", "npv", "irr", "p&l", "cổ phiếu", "chứng khoán", "định giá doanh nghiệp",
         ),
         "example_requirement": (
             "Bắt buộc có chứng từ/nghiệp vụ giả lập với SỐ TIỀN THẬT, bút toán định khoản rõ Nợ TK / Có TK, "
@@ -233,6 +235,37 @@ DOMAIN_ARCHETYPES: dict[str, dict[str, Any]] = {
             "với giả thuyết/quan điểm học thuật; yêu cầu đầu ra nói/viết/phân tích có tiêu chí tự đối chiếu."
         ),
     },
+    "esoteric_divination": {
+        "archetype_id": "esoteric_divination",
+        "label_vi": "Huyền học, Cổ học Phương Đông, Xem bói & Tâm linh",
+        "keywords": (
+            "tử vi", "tử vi đẩu số", "bát tự", "tứ trụ", "kinh dịch", "lục hào", "quẻ dịch",
+            "64 quẻ", "kỳ môn", "độn giáp", "nhân tướng", "phong thủy", "loan đầu", "lý khí",
+            "tarot", "chiêm tinh", "astrology", "coi bói", "xem bói", "huyền học", "tâm linh",
+            "ngũ hành", "can chi", "an sao", "lá số", "bốc dịch", "thần số học",
+        ),
+        "example_requirement": (
+            "Bảng quy tắc tra cứu chuẩn xác (Âm Dương/Ngũ Hành/Can Chi/Lá bài) kèm 1 Ca Luận Giải Mẫu giả lập trọn vẹn "
+            "và đối chiếu trường phái, giữ ranh giới đạo đức khảo cứu."
+        ),
+        "preferred_visuals": ["table_comparison", "photo_wiki"],
+        "default_split_strategy": "component",
+        "audit_flags": {
+            "require_safety": False,
+            "require_jurisdiction_date": False,
+            "require_visuals": False,
+            "sensitive_policy_risk": False,
+            "require_worked_numbers": False,
+            "cultural_academic_framing": True,
+            "esoteric_cultural_framing": True,
+        },
+        "instruction": (
+            "PROFILE HUYỀN HỌC, XEM BÓI & TÂM LINH (KHẢO CỨU CỔ HỌC): Tiếp cận dưới góc độ di sản văn hóa phương Đông/tây phương, "
+            "biểu tượng học và tâm lý học chiêm nghiệm. Trình bày minh bạch hệ thống ký hiệu (Âm Dương, Ngũ Hành, Can Chi, Quái tượng, Lá bài), "
+            "cách an sao/lập quẻ/trải bài từng bước, kèm 1 Ca Luận Giải Mẫu giả lập và so sánh trường phái (Nam phái vs Bắc phái, cổ vs kim). "
+            "Tuyệt đối giữ ranh giới đạo đức khảo cứu: KHÔNG phán đoán gây hoảng loạn sức khỏe/tử vong, KHÔNG thay thế y khoa/pháp lý hay cổ súy mê tín cực đoan."
+        ),
+    },
     "general_profession": {
         "archetype_id": "general_profession",
         "label_vi": "Ngành nghề & Kỹ năng Tổng quát",
@@ -366,12 +399,150 @@ def is_cultural_storytelling_domain(domain: str, context: str = "") -> bool:
     return any(_keyword_matches(word, value) for word in _CULTURAL_STORYTELLING_KEYWORDS)
 
 
+_ESOTERIC_DIVINATION_KEYWORDS = DOMAIN_ARCHETYPES["esoteric_divination"]["keywords"]
+_LANGUAGE_IMMERSION_KEYWORDS = (
+    "ngoại ngữ", "tiếng anh", "tiếng nhật", "tiếng trung", "tiếng hàn", "tiếng pháp",
+    "tiếng đức", "tiếng nga", "english", "japanese", "chinese", "korean",
+    "ipa", "jlpt", "hsk", "topik", "shadowing", "kanji", "pinyin", "hangul",
+)
+_LITERARY_TITLE_HINT_RE = re.compile(
+    r"\b(?:điển\s*tích|giai\s*thoại|thần\s*thoại|cổ\s*tích|ngụ\s*ngôn|truyện\s*hài|tiếu\s*lâm|truyền\s*thuyết)\b",
+    re.IGNORECASE,
+)
+
+# Canonical 5+1 Pedagogy Tracks separating Code, Literary Books, Physical Crafts, Business/Finance, Esoteric, and Languages
+PEDAGOGY_TRACKS: dict[str, dict[str, Any]] = {
+    "code_software": {
+        "track_id": "code_software",
+        "label_vi": "Lập trình, Code & Hệ thống Kỹ thuật CNTT",
+        "archetypes": ("software_it",),
+        "book_mode_default": False,
+        "require_hands_on_pacing": True,
+        "require_worked_example": True,
+    },
+    "literary_anthology": {
+        "track_id": "literary_anthology",
+        "label_vi": "Sách Văn Học, Truyện Kể, Điển Tích & Lịch Sử",
+        "archetypes": ("research_humanities_lang",),
+        "book_mode_default": True,
+        "require_hands_on_pacing": False,
+        "require_worked_example": False,
+    },
+    "craft_engineering": {
+        "track_id": "craft_engineering",
+        "label_vi": "Cơ khí, Chế tạo, Điện tử, DIY & Thực hành Vật lý",
+        "archetypes": ("engineering_diy", "survival_tech_tree", "culinary_arts", "fitness_health"),
+        "book_mode_default": False,
+        "require_hands_on_pacing": True,
+        "require_worked_example": True,
+    },
+    "business_finance": {
+        "track_id": "business_finance",
+        "label_vi": "Kế toán, Quản trị, Kinh doanh, Đầu tư & Tính Lời – Lỗ",
+        "archetypes": ("accounting_finance", "business_management"),
+        "book_mode_default": False,
+        "require_hands_on_pacing": True,
+        "require_worked_example": True,
+    },
+    "esoteric_divination": {
+        "track_id": "esoteric_divination",
+        "label_vi": "Huyền học, Xem bói, Tử vi, Kinh Dịch & Tâm linh",
+        "archetypes": ("esoteric_divination",),
+        "book_mode_default": True,
+        "require_hands_on_pacing": False,
+        "require_worked_example": False,
+    },
+    "language_immersion": {
+        "track_id": "language_immersion",
+        "label_vi": "Ngoại ngữ Đa kỹ năng (Nghe – Nói – Đọc – Viết – Ngữ âm)",
+        "archetypes": ("research_humanities_lang",),
+        "book_mode_default": False,
+        "require_hands_on_pacing": True,
+        "require_worked_example": True,
+    },
+}
+
+
+def normalize_pedagogy_mode(mode: str | None) -> str:
+    """Normalize explicit pedagogy_mode strings (preserving backward compatibility with V6 storytelling_multilayer)."""
+    raw = str(mode or "").strip().lower()
+    if not raw:
+        return ""
+    aliases = {
+        "storytelling_multilayer": "literary_anthology",
+        "storytelling": "literary_anthology",
+        "literary": "literary_anthology",
+        "book": "literary_anthology",
+        "code": "code_software",
+        "it": "code_software",
+        "craft": "craft_engineering",
+        "engineering": "craft_engineering",
+        "business": "business_finance",
+        "finance": "business_finance",
+        "accounting": "business_finance",
+        "esoteric": "esoteric_divination",
+        "divination": "esoteric_divination",
+        "language": "language_immersion",
+    }
+    norm = aliases.get(raw, raw)
+    return norm if norm in PEDAGOGY_TRACKS else raw
+
+
+def is_esoteric_divination_domain(domain: str, context: str = "") -> bool:
+    """Detect esoteric/divination domains (Tử Vi, Kinh Dịch, Bát Tự, Phong Thủy, Tarot, Xem bói)."""
+    value = f"{domain or ''} {context or ''}".casefold()
+    if not value.strip():
+        return False
+    return any(_keyword_matches(word, value) for word in _ESOTERIC_DIVINATION_KEYWORDS)
+
+
+def resolve_pedagogy_mode(
+    course_profile: dict[str, Any] | None = None,
+    day_spec: dict[str, Any] | None = None,
+    domain: str = "",
+    title: str = "",
+    archetype_id: str = "",
+) -> str:
+    """Resolve the active 5+1 Pedagogy Track deterministically from course/day metadata, archetype, and domain."""
+    prof = course_profile or {}
+    ds = day_spec or {}
+    explicit = normalize_pedagogy_mode(ds.get("pedagogy_mode") or prof.get("pedagogy_mode"))
+    if explicit in PEDAGOGY_TRACKS:
+        return explicit
+
+    dom_text = domain or str(prof.get("domain") or prof.get("title") or ds.get("chapter_title") or "")
+    ttl_text = title or str(ds.get("title") or ds.get("topic") or "")
+    combined = f"{dom_text} {ttl_text}".strip()
+    aid = str(archetype_id or prof.get("archetype") or "").strip()
+    if not aid:
+        aid = detect_archetype(dom_text, ttl_text)
+
+    # Check dedicated tracks cleanly
+    if aid == "esoteric_divination" or (is_esoteric_divination_domain(dom_text, ttl_text) and not is_cultural_storytelling_domain(dom_text, ttl_text)):
+        return "esoteric_divination"
+    if aid in ("accounting_finance", "business_management"):
+        return "business_finance"
+    if aid == "software_it":
+        return "code_software"
+    if aid in ("engineering_diy", "survival_tech_tree", "culinary_arts", "fitness_health"):
+        return "craft_engineering"
+    if any(_keyword_matches(kw, combined.casefold()) for kw in _LANGUAGE_IMMERSION_KEYWORDS) and not is_cultural_storytelling_domain(dom_text, ttl_text):
+        return "language_immersion"
+    if is_cultural_storytelling_domain(dom_text, ttl_text) or _LITERARY_TITLE_HINT_RE.search(combined):
+        return "literary_anthology"
+    if aid == "research_humanities_lang":
+        return "language_immersion"
+    return "code_software"
+
+
 def detect_archetype(domain: str, context: str = "") -> str:
     """Deterministically detect the best matching archetype for any domain/profession."""
     haystack = f"{domain or ''} {context or ''}".casefold()
     best_id = "general_profession"
     best_hits = 0
-    # Priority order resolves ties cleanly (e.g., survival/accounting/health before general software)
+    # Priority order resolves ties cleanly (e.g., survival/accounting/health before general software;
+    # research_humanities_lang before esoteric when explicit storytelling/allusion terms appear alongside Eastern heritage)
+    is_story = is_cultural_storytelling_domain(domain, context)
     priority = (
         "survival_tech_tree",
         "accounting_finance",
@@ -379,7 +550,8 @@ def detect_archetype(domain: str, context: str = "") -> str:
         "business_management",
         "engineering_diy",
         "software_it",
-        "research_humanities_lang",
+        "research_humanities_lang" if is_story else "esoteric_divination",
+        "esoteric_divination" if is_story else "research_humanities_lang",
     )
     for aid in priority:
         kws = DOMAIN_ARCHETYPES[aid]["keywords"]

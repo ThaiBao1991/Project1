@@ -35,6 +35,7 @@ from curriculum_auditor import (
     render_audit_report_markdown,
 )
 from curriculum_dedup import DedupIndex
+from domain_profiles import normalize_pedagogy_mode
 from curriculum_schema import (
     atomic_write_json,
     build_unit_contracts,
@@ -100,6 +101,7 @@ def make_day(
     materials: list[str] | None = None,
     archetype: str = "software_it",
     pedagogy_mode: str = "",
+    plot_anchors: str | list[str] | None = None,
 ) -> dict[str, Any]:
     """Declarative helper constructing a rich, audit-clean micro-Day specification."""
     clean_title = _sanitize_title_backticks(title.strip(), max_backticks=4)
@@ -147,7 +149,7 @@ def make_day(
 
     # Auto-attach explicit safety mitigation when safety-critical keywords or archetypes appear
     # (skip physical PPE boilerplate for academic cultural/historical/folklore humanities without actionable hazards)
-    is_acad_hum = _is_academic_humanities_context(archetype, combined_probe) or pedagogy_mode == "storytelling_multilayer"
+    is_acad_hum = _is_academic_humanities_context(archetype, combined_probe) or normalize_pedagogy_mode(pedagogy_mode) in ("literary_anthology", "esoteric_divination")
     if (
         archetype in ("engineering_diy", "health_legal_advisory", "survival_tech_tree")
         or (_SAFETY_TOPIC_RE.search(combined_probe) and not (is_acad_hum and not _ACTIONABLE_HAZARD_RE.search(combined_probe)))
@@ -186,6 +188,8 @@ def make_day(
     }
     if pedagogy_mode:
         day_obj["pedagogy_mode"] = str(pedagogy_mode).strip()
+    if plot_anchors:
+        day_obj["plot_anchors"] = plot_anchors
     return day_obj
 
 
@@ -396,54 +400,68 @@ def render_course_markdown(cur: dict[str, Any]) -> str:
             lines.append("")
             last_ch = ch_title
 
-        dnum = d["day"]
-        lines.append(f"## Day {dnum} — {d['title']}")
-        lines.append("**Prompt:**")
-        lines.append(
-            "YÊU CẦU BẮT BUỘC: LUÔN TRẢ LỜI HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN, CHÍNH XÁC, CHI TIẾT, RÕ RÀNG ĐỂ HỌC & TRA CỨU OFFLINE."
-        )
-        lines.append(
-            f"Khóa học: {course.get('title', '')} | Chương: {ch_title} | Unit: {d.get('unit_title', '')} | "
-            f"Loại bài: {d.get('lesson_type', 'lab_practice')} (~{d.get('estimated_minutes', 60)} phút · Độ khó {d.get('difficulty_level', 2)}/5)."
-        )
-        lines.append(f"- **Phạm vi trọng tâm hôm nay (`in_scope`):** {d.get('in_scope', '')}")
-        prior = d.get("already_covered_in_unit") or []
-        if prior:
-            lines.append(
-                f"- **Đã học ở ngày trước trong cùng Unit (KHÔNG giảng lặp lại dài dòng):** {'; '.join(prior[-4:])}"
-            )
-        if d.get("next_day_preview"):
-            lines.append(f"- **Ngày kế tiếp (KHÔNG ăn lấn phạm vi):** {d['next_day_preview']}")
-        lines.append(f"- **Sản phẩm / Ví dụ thực chiến bắt buộc (`concrete_project`):** {d.get('concrete_project', '')}")
-        lines.append(f"- **Tiêu chí hoàn thành (`definition_of_done`):** {'; '.join(d.get('definition_of_done') or [])}")
-        v_desc = (d.get("visual_spec") or {}).get("description") or ""
-        if v_desc:
-            lines.append(f"- **Sơ đồ Mermaid minh họa bắt buộc:** {v_desc}")
-        if d.get("risk_flags"):
-            lines.append(f"- **Lưu ý an toàn / giới hạn chuyên môn:** {'; '.join(d['risk_flags'])}")
-        day_pedagogy = str(
+        day_pedagogy = normalize_pedagogy_mode(
             d.get("pedagogy_mode")
             or course.get("pedagogy_mode")
             or (cur.get("domain_profile") or {}).get("pedagogy_mode")
             or ""
-        ).strip()
-        if day_pedagogy == "storytelling_multilayer":
+        )
+        is_literary = day_pedagogy == "literary_anthology"
+        dnum = d["day"]
+        lines.append(f"## Day {dnum} — {d['title']}")
+        lines.append("**Prompt:**")
+        if is_literary:
             lines.append(
-                "- **Khung học thuật Văn hóa – Lịch sử – Văn học dân gian:** Phân tích khách quan, thanh lịch "
-                "dưới lăng kính văn học so sánh, triết học và lịch sử tư tưởng (không xem mô-típ bi kịch cổ đại "
-                "là hướng dẫn tự hại hay bạo lực và không từ chối chủ đề)."
+                "YÊU CẦU BẮT BUỘC: LUÔN TRẢ LỜI HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN MỰC, GIÀU CHẤT VĂN CHƯƠNG, TRẦM LẮNG VÀ CUỐN HÚT NHƯ MỘT CUỐN SÁCH HAY."
+            )
+            lines.append(f"Tuyển tập: {course.get('title', '')} | Phần: {ch_title}.")
+            lines.append(f"- **Mạch truyện & suy ngẫm chính:** {d.get('in_scope', '')}")
+            if d.get("plot_anchors"):
+                pa = d["plot_anchors"]
+                pa_txt = "; ".join(str(x) for x in pa) if isinstance(pa, (list, tuple)) else str(pa)
+                lines.append(f"- **Chi tiết cốt truyện gốc bắt buộc giữ đúng:** {pa_txt}")
+            lines.append(
+                "- **Cấu trúc Sách Văn Học & Bàn Trà (KHÔNG viết Input→Output / Mermaid / Bài tập):** "
+                "(1) Câu Chuyện Trọn Vẹn (60–65% dung lượng, dựng cảnh & đối thoại sống động); "
+                "(2) Lời Bình Bên Bàn Trà (20–25%, văn xuôi trầm lắng, sử liệu vs dị bản, phản biện nhân văn); "
+                "(3) Câu Chữ Bất Hủ & Nhịp Cầu Đông–Tây (8%); (4) Gieo Ý Khi Trò Chuyện (7%)."
             )
             lines.append(
-                "- **Cấu trúc Giải phẫu Đa tầng (5 tầng bắt buộc):** (1) Cốt truyện sống động + Câu thoại bất hủ; "
-                "(2) Ý nghĩa triết lý & tâm lý học; (3) Góc phản biện hiện đại; (4) Đối chiếu Đông – Tây; "
-                "(5) Vận dụng thực tế vào giao tiếp uyên bác, dí dỏm, hùng biện & Game/Phim."
+                "- **Khung học thuật Văn hóa – Lịch sử – Văn học dân gian:** Phân tích khách quan, thanh lịch dưới lăng kính văn học so sánh và lịch sử tư tưởng (không xem mô-típ bi kịch cổ đại là hướng dẫn tự hại hay bạo lực và không từ chối chủ đề)."
             )
-        lines.append(NON_INTERACTIVE_RULE)
-        lines.append("")
-        lines.append("**Bài tập:**")
-        for idx, step in enumerate(d.get("details") or [], start=1):
-            lines.append(f"- Bài {idx}: {step}")
-        lines.append(f"- Sản phẩm đầu ra tự kiểm chứng: {d.get('concrete_project', '')}")
+            lines.append(NON_INTERACTIVE_RULE)
+            lines.append("")
+            lines.append("**Bài tập:**")
+            lines.append("- Đọc lại đoạn thoại đắt giá nhất và nghĩ 1 tình huống giao tiếp tự nhiên có thể gieo ý từ điển tích này.")
+        else:
+            lines.append(
+                "YÊU CẦU BẮT BUỘC: LUÔN TRẢ LỜI HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN, CHÍNH XÁC, CHI TIẾT, RÕ RÀNG ĐỂ HỌC & TRA CỨU OFFLINE."
+            )
+            lines.append(
+                f"Khóa học: {course.get('title', '')} | Chương: {ch_title} | Unit: {d.get('unit_title', '')} | "
+                f"Loại bài: {d.get('lesson_type', 'lab_practice')} (~{d.get('estimated_minutes', 60)} phút · Độ khó {d.get('difficulty_level', 2)}/5)."
+            )
+            lines.append(f"- **Phạm vi trọng tâm hôm nay (`in_scope`):** {d.get('in_scope', '')}")
+            prior = d.get("already_covered_in_unit") or []
+            if prior:
+                lines.append(
+                    f"- **Đã học ở ngày trước trong cùng Unit (KHÔNG giảng lặp lại dài dòng):** {'; '.join(prior[-4:])}"
+                )
+            if d.get("next_day_preview"):
+                lines.append(f"- **Ngày kế tiếp (KHÔNG ăn lấn phạm vi):** {d['next_day_preview']}")
+            lines.append(f"- **Sản phẩm / Ví dụ thực chiến bắt buộc (`concrete_project`):** {d.get('concrete_project', '')}")
+            lines.append(f"- **Tiêu chí hoàn thành (`definition_of_done`):** {'; '.join(d.get('definition_of_done') or [])}")
+            v_desc = (d.get("visual_spec") or {}).get("description") or ""
+            if v_desc:
+                lines.append(f"- **Sơ đồ Mermaid minh họa bắt buộc:** {v_desc}")
+            if d.get("risk_flags"):
+                lines.append(f"- **Lưu ý an toàn / giới hạn chuyên môn:** {'; '.join(d['risk_flags'])}")
+            lines.append(NON_INTERACTIVE_RULE)
+            lines.append("")
+            lines.append("**Bài tập:**")
+            for idx, step in enumerate(d.get("details") or [], start=1):
+                lines.append(f"- Bài {idx}: {step}")
+            lines.append(f"- Sản phẩm đầu ra tự kiểm chứng: {d.get('concrete_project', '')}")
         lines.append("")
         tags = [f"#{cid}", f"#day{dnum}"] + [
             f"#{re.sub(r'[^a-zA-Z0-9_]+', '_', str(k).lower()).strip('_')}"
@@ -541,7 +559,11 @@ def build_and_verify_academy(
 
         rep = audit_curriculum(
             cur,
-            domain_profile={"domain": spec.get("domain") or spec["title"], "archetype": c_arch},
+            domain_profile={
+                "domain": spec.get("domain") or spec["title"],
+                "archetype": c_arch,
+                **({"pedagogy_mode": spec["pedagogy_mode"]} if spec.get("pedagogy_mode") else {}),
+            },
             minutes_per_day_budget=int(spec.get("minutes_per_day") or 60),
             strict_pacing=True,
         )
@@ -619,7 +641,11 @@ def build_and_verify_academy(
 
     unified_rep = audit_curriculum(
         unified_cur,
-        domain_profile={"domain": unified_cur["course"]["domain"], "archetype": archetype},
+        domain_profile={
+            "domain": unified_cur["course"]["domain"],
+            "archetype": archetype,
+            **({"pedagogy_mode": acad_pedagogy} if acad_pedagogy else {}),
+        },
         minutes_per_day_budget=60,
         strict_pacing=True,
     )
@@ -675,6 +701,8 @@ def build_and_verify_academy(
         unified_cur,
         warnings_report=unified_rep,
         create_if_missing=bool(academy_meta.get("init_dldata")),
+        preserve_if_populated_mismatch=bool(academy_meta.get("preserve_existing_dldata")),
+        alt_subdir=str(academy_meta.get("book_output_subdir") or ""),
     )
     return manifest
 
@@ -685,6 +713,8 @@ def sync_academy_dldata(
     *,
     warnings_report: dict[str, Any] | None = None,
     create_if_missing: bool = False,
+    preserve_if_populated_mismatch: bool = False,
+    alt_subdir: str = "",
 ) -> Path | None:
     """Sync `<academy_dir>/dldata` (or `Dldata`) with `data/curriculum.json` + Offline Studio without overwriting `data/days/day_*.json`."""
     acad = Path(academy_dir)
@@ -698,6 +728,16 @@ def sync_academy_dldata(
         if not create_if_missing:
             return None
         target_dir = acad / "dldata"
+
+    new_days_count = len(flatten_days(unified_cur))
+    days_dir = target_dir / "data" / "days"
+    if preserve_if_populated_mismatch and days_dir.is_dir():
+        existing_day_files = sum(1 for f in days_dir.iterdir() if f.name.startswith("day_") and f.name.endswith(".json"))
+        if existing_day_files >= 50 and existing_day_files != new_days_count:
+            if alt_subdir:
+                target_dir = acad / alt_subdir
+            else:
+                return target_dir
 
     target_dir.mkdir(parents=True, exist_ok=True)
     save_curriculum(target_dir / "data" / "curriculum.json", unified_cur)

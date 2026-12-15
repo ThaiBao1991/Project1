@@ -1133,6 +1133,7 @@ def run_unified_course_builder(
         detect_archetype,
         get_archetype_spec,
         is_cultural_storytelling_domain,
+        resolve_pedagogy_mode,
     )
     from lesson_schema import (
         load_canonical_day,
@@ -1218,6 +1219,7 @@ def _run_unified_course_builder_inner(
         detect_archetype,
         get_archetype_spec,
         is_cultural_storytelling_domain,
+        resolve_pedagogy_mode,
     )
     from lesson_schema import (
         load_canonical_day,
@@ -1256,11 +1258,19 @@ def _run_unified_course_builder_inner(
     explicit_pedagogy = str(course_meta.get("pedagogy_mode") or dp_meta.get("pedagogy_mode") or "").strip()
     if explicit_pedagogy:
         profile["pedagogy_mode"] = explicit_pedagogy
+    resolved_track = resolve_pedagogy_mode(
+        course_profile={**course_meta, **dp_meta, **profile},
+        domain=str(profile.get("domain") or ""),
+        archetype_id=archetype_id,
+    )
+    if not profile.get("pedagogy_mode"):
+        profile["pedagogy_mode"] = resolved_track
+    allow_svg_fallback = resolved_track != "literary_anthology"
     archetype = get_archetype_spec(archetype_id)
 
     log(
         f"✅ Nạp thành công {len(curriculum.get('chapters', []))} Chương · {len(days)} Ngày "
-        f"(Nhóm ngành: {archetype['label_vi']} | Chế độ AI: {transport_mode})."
+        f"(Nhóm ngành: {archetype['label_vi']} | Khuôn: {resolved_track} | Chế độ AI: {transport_mode})."
     )
 
     def _status_cb(key_obj, status, error_msg):
@@ -1390,12 +1400,12 @@ def _run_unified_course_builder_inner(
                         out_dir,
                         existing,
                         enable_wikimedia=enable_wikimedia,
-                        enable_svg_card_fallback=True,
+                        enable_svg_card_fallback=allow_svg_fallback,
                         log_fn=log,
                     )
                     existing.pop("keywords", None)
                 existing["warnings"] = audit_lesson_content(dnum, existing, day_meta=d_spec, archetype=archetype)
-                if not any(w["severity"] == "error" for w in existing["warnings"]):
+                if not any(w["code"] in BROKEN_LESSON_WARNING_CODES for w in existing["warnings"]):
                     existing.setdefault("provenance", {})["status"] = "complete"
                 save_canonical_day(out_dir, existing)
                 processed += 1
@@ -1552,7 +1562,7 @@ def _run_unified_course_builder_inner(
                                 rec,
                                 web_images=tail_res.get("images") or [],
                                 enable_wikimedia=enable_wikimedia,
-                                enable_svg_card_fallback=True,
+                                enable_svg_card_fallback=allow_svg_fallback,
                                 log_fn=log,
                             )
                             rec.pop("keywords", None)
@@ -1837,7 +1847,7 @@ def _run_unified_course_builder_inner(
                     rec,
                     web_images=res.get("images") or [],
                     enable_wikimedia=enable_wikimedia,
-                    enable_svg_card_fallback=True,
+                    enable_svg_card_fallback=allow_svg_fallback,
                     log_fn=log,
                 )
                 rec.pop("keywords", None)

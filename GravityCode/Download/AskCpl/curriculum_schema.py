@@ -33,6 +33,7 @@ LESSON_TYPES = (
     "review",
     "capstone",
     "extraction",
+    "epilogue",
 )
 
 SPLIT_STRATEGIES = (
@@ -365,6 +366,13 @@ def _normalize_day_item(
     }
     if raw.get("pedagogy_mode"):
         item["pedagogy_mode"] = _as_str(raw.get("pedagogy_mode"))
+    if raw.get("plot_anchors"):
+        pa = raw.get("plot_anchors")
+        item["plot_anchors"] = (
+            [str(x).strip() for x in pa if str(x).strip()]
+            if isinstance(pa, (list, tuple))
+            else _as_str(pa)
+        )
     return item
 
 

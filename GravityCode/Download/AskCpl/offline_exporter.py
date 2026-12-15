@@ -22,6 +22,7 @@ from typing import Any
 
 from curriculum_auditor import audit_curriculum
 from curriculum_schema import flatten_days, load_curriculum, normalize_curriculum
+from domain_profiles import resolve_pedagogy_mode
 from lesson_schema import (
     atomic_write_json,
     list_canonical_day_numbers,
@@ -227,10 +228,15 @@ def export_offline_studio(
 
     modules_manifest = [module_acc[mid] for mid in module_order]
 
+    course_meta_out = dict(curr.get("course") or {})
+    ped_mode = resolve_pedagogy_mode(course_profile=course_meta_out, domain=str(course_meta_out.get("domain") or course_meta_out.get("title") or ""))
+    course_meta_out["pedagogy_mode"] = ped_mode
+    course_meta_out["book_mode_default"] = ped_mode in ("literary_anthology", "esoteric_divination")
+
     manifest = {
         "schema_version": 2,
         "exported_at": datetime.now().isoformat(timespec="seconds"),
-        "course": curr.get("course") or {},
+        "course": course_meta_out,
         "stats": {
             "total_modules": len(modules_manifest),
             "total_chapters": len(chapters_manifest),

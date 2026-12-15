@@ -14948,5 +14948,57 @@
       "module_id": "im5_ops_migration_erp_capstone",
       "module_title": "Khóa 5: Tối Ưu JVM/DB/Deadlock, Đóng Gói eBuilder/imm, Di Trú Ver.7.2 Lên iAP Accel Platform & Đại Đồ Án Đa Pháp Nhân 10 Ngày"
     }
+  ],
+  "modules": [
+    {
+      "module_id": "im1_arch_setup_security_master",
+      "module_num": 1,
+      "title": "Khóa 1: Kiến Trúc intra-mart Ver.7.2 & iAP, Cài Đặt Môi Trường, Cấu Hình Hệ Thống, Access Security & Application Common Master",
+      "category": "foundation",
+      "day_start": 1,
+      "day_end": 50,
+      "total_days": 50,
+      "chapter_count": 4
+    },
+    {
+      "module_id": "im2_script_java_frameworks",
+      "module_num": 2,
+      "title": "Khóa 2: Script Development Model, JavaEE (Seasar2/SAStruts/S2JDBC), iAP TERASOLUNA Spring MVC + MyBatis3 & Batch Jobnet",
+      "category": "core_development",
+      "day_start": 51,
+      "day_end": 100,
+      "total_days": 50,
+      "chapter_count": 4
+    },
+    {
+      "module_id": "im3_workflow_forma_bis_logic",
+      "module_num": 3,
+      "title": "Khóa 3: IM-Workflow Chuyên Sâu, Plugin Xử Lý Duyệt, FormatCreator / IM-FormaDesigner, IM-BIS & IM-LogicDesigner",
+      "category": "workflow_lowcode",
+      "day_start": 101,
+      "day_end": 145,
+      "total_days": 45,
+      "chapter_count": 4
+    },
+    {
+      "module_id": "im4_ui_iframe_integration_qa",
+      "module_num": 4,
+      "title": "Khóa 4: Giao Diện UI/CSJS, Đa Tầng iframe & CSP, Xuất Biểu Mẫu Excel/PDF Chuẩn Nhật, SSO/ERP & Kiểm Thử Playwright",
+      "category": "ui_integration_qa",
+      "day_start": 146,
+      "day_end": 179,
+      "total_days": 34,
+      "chapter_count": 3
+    },
+    {
+      "module_id": "im5_ops_migration_erp_capstone",
+      "module_num": 5,
+      "title": "Khóa 5: Tối Ưu JVM/DB/Deadlock, Đóng Gói eBuilder/imm, Di Trú Ver.7.2 Lên iAP Accel Platform & Đại Đồ Án Đa Pháp Nhân 10 Ngày",
+      "category": "frontier_capstone",
+      "day_start": 180,
+      "day_end": 219,
+      "total_days": 40,
+      "chapter_count": 3
+    }
   ]
 }

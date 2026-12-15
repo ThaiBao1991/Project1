@@ -28500,5 +28500,67 @@
       "module_id": "cpp6_network_tooling_llvm_capstone",
       "module_title": "Khóa 6: Mạng Bất Đồng Bộ Asio/io_uring/gRPC, CMake/vcpkg/Conan 2, Fuzzing, Trình Biên Dịch Clang/LLVM & Đại Đồ Án ChronosDB"
     }
+  ],
+  "modules": [
+    {
+      "module_id": "cpp1_foundation_memory",
+      "module_num": 1,
+      "title": "Khóa 1: Kiến Trúc Máy Tính, Chuỗi Biên Dịch, Bộ Nhớ Stack–Heap, RAII, Smart Pointers & Tự Cài Đặt Cấu Trúc Dữ Liệu Hệ Thống",
+      "category": "foundation",
+      "day_start": 1,
+      "day_end": 68,
+      "total_days": 68,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "cpp2_modern_stl_cpp26",
+      "module_num": 2,
+      "title": "Khóa 2: Templates, Concepts, Siêu Lập Trình Biên Dịch, STL PMR, Ranges, Coroutines, Modules & Tinh Hoa C++20/23/26",
+      "category": "core",
+      "day_start": 69,
+      "day_end": 136,
+      "total_days": 68,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "cpp3_systems_concurrency_hft",
+      "module_num": 3,
+      "title": "Khóa 3: Lập Trình Hệ Điều Hành, C++ Memory Model, Lock-Free, Thiết Kế Cache/SIMD & Động Cơ Khớp Lệnh HFT Độ Trễ Thấp",
+      "category": "specialized",
+      "day_start": 137,
+      "day_end": 202,
+      "total_days": 66,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "cpp4_embedded_rtos_robotics",
+      "module_num": 4,
+      "title": "Khóa 4: Lập Trình Nhúng Bare-Metal C++, Thanh Ghi MMIO/DMA, FreeRTOS, MISRA C++ & Điều Khiển Robot Tự Hành (ROS 2)",
+      "category": "specialized",
+      "day_start": 203,
+      "day_end": 266,
+      "total_days": 64,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "cpp5_graphics_game_qt6",
+      "module_num": 5,
+      "title": "Khóa 5: Toán Đồ Họa 3D, OpenGL/Vulkan PBR, Kiến Trúc Game Engine ECS + Vật Lý, Unreal C++ & Phần Mềm Máy Trạm Qt 6",
+      "category": "specialized",
+      "day_start": 267,
+      "day_end": 330,
+      "total_days": 64,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "cpp6_network_tooling_llvm_capstone",
+      "module_num": 6,
+      "title": "Khóa 6: Mạng Bất Đồng Bộ Asio/io_uring/gRPC, CMake/vcpkg/Conan 2, Fuzzing, Trình Biên Dịch Clang/LLVM & Đại Đồ Án ChronosDB",
+      "category": "frontier",
+      "day_start": 331,
+      "day_end": 396,
+      "total_days": 66,
+      "chapter_count": 2
+    }
   ]
 }

@@ -3,17 +3,16 @@
     "course_title": "Học Viện C++20/23/26 & Lập Trình Hệ Thống Toàn Diện",
     "archetype": "software_it",
     "archetype_label": "Lập trình, Dữ liệu & Hệ thống CNTT",
+    "pedagogy_mode": "code_software",
     "total_chapters": 12,
     "total_units": 26,
     "total_days": 396,
     "errors": 0,
-    "warnings": 1,
+    "warnings": 0,
     "infos": 0,
     "health_score": 100,
     "pass_gate": true,
-    "by_code": {
-      "W_SAFETY_RISK": 1
-    },
+    "by_code": {},
     "pacing": {
       "difficulty_distribution": {
         "1": 11,
@@ -142,12 +141,10 @@
         221
       ],
       "errors": 0,
-      "warnings": 1,
+      "warnings": 0,
       "infos": 0,
-      "status": "warn",
-      "top_issues": {
-        "W_SAFETY_RISK": 1
-      }
+      "status": "clean",
+      "top_issues": {}
     },
     {
       "chapter_id": "cpp4_ch02_freertos_misra_control_ros2_capstone",
@@ -230,19 +227,5 @@
       "top_issues": {}
     }
   ],
-  "warnings": [
-    {
-      "code": "W_SAFETY_RISK",
-      "severity": "warn",
-      "stage": "lesson_generation",
-      "chapter_id": "cpp4_ch01_baremetal_mmio_isr_dma_industrial_buses",
-      "chapter_title": "Chương 7: C++ Nhúng Độc Lập (`Freestanding Bare-Metal`), `Linker Script`, Thanh Ghi `MMIO` Kiểu Tĩnh, Ngắt `ISR / DMA` & Giao Thức `UART / SPI / I2C / CAN / Modbus`",
-      "unit_id": "cpp4_u02_industrial_protocols_framing_flash_power",
-      "day": 213,
-      "day_title": "Giao Thức Đóng Khung Gói Tin Nhị Phân Đáng Tin Cậy Trên Đường Truyền `UART`: Mã Hóa Xóa Byte Đánh Dấu `COBS (Consistent Overhead Byte Stuffing)` + Kiểm Tổng `CRC-16`!",
-      "message": "Day 213 có cách diễn đạt khẳng định tuyệt đối về an toàn/chứng nhận (nên giữ ở mức khuyến nghị thực hành).",
-      "evidence": "",
-      "suggested_action": "Hiệu đính bỏ tuyên bố tuyệt đối và giữ khung khuyến cáo an toàn."
-    }
-  ]
+  "warnings": []
 }

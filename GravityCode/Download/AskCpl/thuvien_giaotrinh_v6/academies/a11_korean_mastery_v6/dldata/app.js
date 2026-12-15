@@ -36,6 +36,53 @@
   // Store rendered chapter HTML fragments for lazy DOM mounting on huge courses (6,000+ days)
   let chapterBodyHtmlMap = new Map();
 
+  const READER_PREF_KEY = "askcpl_reader_prefs_" + hashTitle(COURSE_TITLE_RAW);
+  const DEFAULT_BOOK_MODE = Boolean(MANIFEST.course && MANIFEST.course.book_mode_default);
+  let readerPrefs = loadReaderPrefs();
+
+  function loadReaderPrefs() {
+    try {
+      const raw = localStorage.getItem(READER_PREF_KEY);
+      if (raw) {
+        const p = JSON.parse(raw);
+        return {
+          bookMode: typeof p.bookMode === "boolean" ? p.bookMode : DEFAULT_BOOK_MODE,
+          theme: ["light", "sepia", "dark"].includes(p.theme) ? p.theme : "sepia",
+          fontSize: Math.max(14, Math.min(26, Number(p.fontSize) || 18)),
+        };
+      }
+    } catch (e) {}
+    return { bookMode: DEFAULT_BOOK_MODE, theme: "sepia", fontSize: 18 };
+  }
+  function saveReaderPrefs() {
+    try { localStorage.setItem(READER_PREF_KEY, JSON.stringify(readerPrefs)); } catch (e) {}
+  }
+  function applyReaderPrefs() {
+    document.body.classList.toggle("book-mode", !!readerPrefs.bookMode);
+    document.body.classList.remove("theme-light", "theme-sepia", "theme-dark");
+    if (readerPrefs.bookMode) {
+      document.body.classList.add("theme-" + readerPrefs.theme);
+      document.body.style.setProperty("--reader-font-size", readerPrefs.fontSize + "px");
+    } else {
+      document.body.style.removeProperty("--reader-font-size");
+    }
+    const bookBtn = document.getElementById("bookModeBtn");
+    const ctrl = document.getElementById("readerControls");
+    if (bookBtn) bookBtn.classList.toggle("active", !!readerPrefs.bookMode);
+    if (ctrl) ctrl.style.display = readerPrefs.bookMode ? "inline-flex" : "none";
+    document.querySelectorAll(".theme-chip[data-theme]").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.theme === readerPrefs.theme);
+    });
+    const st = MANIFEST.stats || {};
+    const hideEmptyTabs = !!readerPrefs.bookMode;
+    const fcTab = document.getElementById("navTabFlashcards");
+    const warnTab = document.getElementById("navTabWarnings");
+    const glossTab = document.getElementById("navTabGlossary");
+    if (fcTab) fcTab.style.display = (hideEmptyTabs && (st.total_flashcards || 0) === 0) ? "none" : "";
+    if (glossTab) glossTab.style.display = (hideEmptyTabs && (st.total_glossary || 0) === 0) ? "none" : "";
+    if (warnTab) warnTab.style.display = (hideEmptyTabs && (st.errors || 0) === 0 && (st.warnings || 0) === 0) ? "none" : "";
+  }
+
   function debounce(fn, delayMs) {
     let timer = null;
     return function (...args) {
@@ -327,24 +374,28 @@
     const nextDay = idx >= 0 && idx + 1 < allDayOrder.length ? allDayOrder[idx + 1] : null;
     const safeBodyHtml = sanitizeLessonHtml(rec.html || "");
 
-    box.innerHTML = `
-      <div class="lesson-header">
-        <div class="badge-row">
+    const headerMetaHtml = readerPrefs.bookMode
+      ? `<div class="book-breadcrumb">📖 Trang ${rec.day} · ${esc(rec.chapter_title || "")}</div>`
+      : `<div class="badge-row">
           <span class="badge info">Day ${rec.day}</span>
           <span class="badge info">${esc(rec.chapter_title || "")}</span>
           <span class="badge ok">Nguồn: ${esc(prov.provider || prov.backend || "local")}</span>
           ${assets.length || (rec.mermaid_blocks || []).length ? `<span class="badge ok">🖼️ ${assets.length} ảnh · ${(rec.mermaid_blocks || []).length} sơ đồ</span>` : `<span class="badge warn">Chưa có hình minh họa</span>`}
           ${warns.length ? `<span class="badge ${warns.some(w => w.severity === "error") ? "err" : "warn"}">⚠ ${warns.length} cảnh báo</span>` : `<span class="badge ok">✅ Sạch cảnh báo</span>`}
-        </div>
+        </div>`;
+
+    box.innerHTML = `
+      <div class="lesson-header">
+        ${headerMetaHtml}
         <h1>${esc(rec.title)}</h1>
         <div class="action-bar">
-          ${prevDay ? `<button class="btn" id="prevDayBtn">◀ Day ${prevDay}</button>` : ""}
-          <button class="btn done-btn ${isDone ? "is-done" : ""}" id="toggleDoneBtn">${isDone ? "✅ Đã học xong" : "☐ Đánh dấu đã học"}</button>
+          ${prevDay ? `<button class="btn" id="prevDayBtn">◀ ${readerPrefs.bookMode ? "Trang" : "Day"} ${prevDay}</button>` : ""}
+          <button class="btn done-btn ${isDone ? "is-done" : ""}" id="toggleDoneBtn">${isDone ? "✅ Đã đọc xong" : "☐ Đánh dấu đã đọc"}</button>
           <button class="btn" id="toggleBmBtn">${isBm ? "⭐ Đã lưu Bookmark" : "☆ Bookmark"}</button>
-          ${nextDay ? `<button class="btn primary" id="nextDayBtn">Day ${nextDay} ▶</button>` : ""}
+          ${nextDay ? `<button class="btn primary" id="nextDayBtn">${readerPrefs.bookMode ? "Trang" : "Day"} ${nextDay} ▶</button>` : ""}
         </div>
       </div>
-      ${warnHtml}
+      ${readerPrefs.bookMode ? "" : warnHtml}
       ${galleryHtml}
       <div class="lesson-body">${safeBodyHtml}</div>
       <div class="notes-box">
@@ -364,7 +415,9 @@
       userState.done[currentDayNum] = nextVal;
       saveState();
       doneBtn.classList.toggle("is-done", nextVal);
-      doneBtn.textContent = nextVal ? "✅ Đã học xong" : "☐ Đánh dấu đã học";
+      doneBtn.textContent = readerPrefs.bookMode
+        ? (nextVal ? "✅ Đã đọc xong" : "☐ Đánh dấu đã đọc")
+        : (nextVal ? "✅ Đã học xong" : "☐ Đánh dấu đã học");
       if (document.getElementById("filterTodoOnly").checked) {
         renderTree();
       } else {
@@ -548,7 +601,36 @@
     `${modPart}${st.total_chapters || 0} Chương · ${st.generated_days || 0}/${st.total_days || 0} bài đã sinh · Điểm chất lượng: ${st.health_score ?? "—"}/100`;
 
   initModuleFilter();
-  document.querySelectorAll(".nav-btn").forEach(b => b.addEventListener("click", () => switchView(b.dataset.view)));
+  applyReaderPrefs();
+  document.querySelectorAll(".nav-btn[data-view]").forEach(b => b.addEventListener("click", () => switchView(b.dataset.view)));
+  const bookBtn = document.getElementById("bookModeBtn");
+  if (bookBtn) {
+    bookBtn.addEventListener("click", () => {
+      readerPrefs.bookMode = !readerPrefs.bookMode;
+      saveReaderPrefs();
+      applyReaderPrefs();
+      if (currentDayNum) openDay(currentDayNum);
+    });
+  }
+  document.querySelectorAll(".theme-chip[data-theme]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      readerPrefs.theme = btn.dataset.theme;
+      saveReaderPrefs();
+      applyReaderPrefs();
+    });
+  });
+  const decBtn = document.getElementById("fontDecBtn");
+  const incBtn = document.getElementById("fontIncBtn");
+  if (decBtn) decBtn.addEventListener("click", () => {
+    readerPrefs.fontSize = Math.max(14, readerPrefs.fontSize - 1);
+    saveReaderPrefs();
+    applyReaderPrefs();
+  });
+  if (incBtn) incBtn.addEventListener("click", () => {
+    readerPrefs.fontSize = Math.min(26, readerPrefs.fontSize + 1);
+    saveReaderPrefs();
+    applyReaderPrefs();
+  });
   document.getElementById("searchInput").addEventListener("input", debounce(renderTree, 150));
   const filterModEl = document.getElementById("filterModule");
   if (filterModEl) filterModEl.addEventListener("change", () => {

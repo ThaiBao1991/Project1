@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "exported_at": "2026-12-06T20:46:21",
+  "exported_at": "2026-12-15T19:39:57",
   "course": {
     "course_id": "intramart_complete_219d",
     "title": "Học Viện NTT Data intra-mart (WebPlatform Ver.7.2 → iAP Accel Platform) Thực Chiến",
@@ -39,7 +39,9 @@
       "Thực hành trọn vẹn trên máy tính cá nhân RAM 8–16GB với Docker Compose (mô phỏng cụm HA 2 nút + PostgreSQL + k6 + Playwright)."
     ],
     "prerequisites": [],
-    "total_days": 219
+    "total_days": 219,
+    "pedagogy_mode": "code_software",
+    "book_mode_default": false
   },
   "stats": {
     "total_modules": 5,

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "exported_at": "2026-12-07T00:32:22",
+  "exported_at": "2026-12-15T19:42:05",
   "course": {
     "course_id": "korean_complete_346d",
     "title": "Học Viện Tiếng Hàn Toàn Diện (Từ Hangul & 9 Biến Âm Batchim Đến TOPIK 6, Doanh Nghiệp FDI/Bán Dẫn/IT & Biên Phiên Dịch)",
@@ -32,7 +32,9 @@
       "Các bài hợp đồng thương mại 갑・을, bảo mật dữ liệu PIPA và báo cáo tài chính đối chiếu chuẩn mực K-IFRS và Thông tư 200 hiệu lực 2025–2026."
     ],
     "prerequisites": [],
-    "total_days": 346
+    "total_days": 346,
+    "pedagogy_mode": "language_immersion",
+    "book_mode_default": false
   },
   "stats": {
     "total_modules": 5,
@@ -43,7 +45,7 @@
     "total_glossary": 1624,
     "health_score": 100,
     "errors": 0,
-    "warnings": 3
+    "warnings": 0
   },
   "modules": [
     {

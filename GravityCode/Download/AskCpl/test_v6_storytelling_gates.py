@@ -15,12 +15,21 @@ from curriculum_dedup import scan_against_v6_library
 from curriculum_schema import flatten_days, normalize_curriculum, parse_markdown_roadmap
 from domain_profiles import (
     DOMAIN_ARCHETYPES,
+    PEDAGOGY_TRACKS,
     detect_archetype,
     get_archetype_spec,
     is_cultural_storytelling_domain,
+    is_esoteric_divination_domain,
+    resolve_pedagogy_mode,
 )
 from lesson_schema import load_canonical_day, save_canonical_day
-from prompt_adapter import END_MARKER, SECTION_MARKERS, build_lesson_prompt
+from prompt_adapter import (
+    END_MARKER,
+    ESOTERIC_SECTION_MARKERS,
+    LITERARY_SECTION_MARKERS,
+    SECTION_MARKERS,
+    build_lesson_prompt,
+)
 from roadmap_discovery import merge_academy_into_single_curriculum
 from thuvien_giaotrinh_v6.v6_library_builder import (
     build_and_verify_academy,
@@ -290,7 +299,7 @@ class TestV6StorytellingGates(unittest.TestCase):
             ["W_POLICY_REFUSAL"],
         )
 
-    def test_prompt_adapter_storytelling_five_layers_and_canonical_markers(self):
+    def test_prompt_adapter_storytelling_literary_anthology_and_plot_anchors(self):
         prompt = build_lesson_prompt(
             {
                 "day": 1,
@@ -298,9 +307,9 @@ class TestV6StorytellingGates(unittest.TestCase):
                 "chapter_title": "Xuân Thu – Chiến Quốc & Sử Ký",
                 "lesson_type": "concept",
                 "estimated_minutes": 60,
-                "pedagogy_mode": "storytelling_multilayer",
-                "in_scope": "Phân tích nghệ thuật dùng mưu và bi kịch danh dự",
-                "concrete_example": "Vận dụng câu chuyện khi từ chối khéo sự tranh công",
+                "pedagogy_mode": "literary_anthology",
+                "in_scope": "Án Tử dùng hai quả đào hóa giải ba dũng sĩ ngạo mạn",
+                "plot_anchors": "Án Tử, Tề Cảnh Công, 2 quả đào, 3 dũng sĩ Công Tôn Tiệp, Điền Khai Cương, Cổ Dã Tử",
                 "risk_flags": ["Mô-típ tự sát vì danh dự cổ đại: đóng khung học thuật lịch sử – văn học"],
             },
             backend="web_addon",
@@ -308,20 +317,128 @@ class TestV6StorytellingGates(unittest.TestCase):
             course_profile={
                 "domain": "Đại Bách Khoa Câu Chuyện Đông – Tây",
                 "archetype": "research_humanities_lang",
-                "pedagogy_mode": "storytelling_multilayer",
+                "pedagogy_mode": "literary_anthology",
             },
             academic_reframe=True,
         )
         self.assertIn("KHUNG HỌC THUẬT VĂN HÓA – LỊCH SỬ – VĂN HỌC DÂN GIAN", prompt)
+        self.assertIn("CHI TIẾT CỐT TRUYỆN GỐC BẮT BUỘC GIỮ ĐÚNG", prompt)
+        self.assertIn("Công Tôn Tiệp", prompt)
         self.assertNotIn("bảo hộ PPE", prompt)
-        self.assertIn("Cốt truyện sống động + Câu thoại bất hủ", prompt)
-        self.assertIn("Ý nghĩa triết lý & tâm lý học", prompt)
-        self.assertIn("Góc phản biện hiện đại", prompt)
-        self.assertIn("Đối chiếu Đông – Tây", prompt)
-        self.assertIn("Giao tiếp Uyên bác, Dí dỏm, Hùng biện & Game/Phim", prompt)
-        for _key, marker, _label in SECTION_MARKERS:
+        self.assertNotIn("[SECTION:DIAGRAM]", prompt)
+        self.assertNotIn("[SECTION:EXERCISES]", prompt)
+        self.assertNotIn("NHÓM NGÀNH: Ngoại ngữ", prompt)
+        for _key, marker, _label in LITERARY_SECTION_MARKERS:
             self.assertIn(marker, prompt)
         self.assertIn(END_MARKER, prompt)
+
+    def test_all_five_plus_one_pedagogy_tracks_prompts_audit_and_exporter(self):
+        from offline_exporter import export_offline_studio
+
+        # 1. Track classification coverage
+        self.assertEqual(len(PEDAGOGY_TRACKS), 6)
+        self.assertEqual(resolve_pedagogy_mode(domain="Lập trình Python & Compiler Rust"), "code_software")
+        self.assertEqual(resolve_pedagogy_mode(domain="Tuyển tập Điển tích & Thần thoại Đông Tây"), "literary_anthology")
+        self.assertEqual(resolve_pedagogy_mode(domain="Gia công Cơ khí tiện phay CNC & Đồ gỗ"), "craft_engineering")
+        self.assertEqual(resolve_pedagogy_mode(domain="Kế toán doanh nghiệp, Đầu tư chứng khoán & Tính lời lỗ P&L"), "business_finance")
+        self.assertEqual(resolve_pedagogy_mode(domain="Tử Vi Đẩu Số, Kinh Dịch 64 Quẻ & Phong Thủy"), "esoteric_divination")
+        self.assertEqual(resolve_pedagogy_mode(domain="Tiếng Nhật giao tiếp JLPT N2 & Pitch Accent"), "language_immersion")
+        self.assertTrue(is_esoteric_divination_domain("Xem bói Tarot & Bát Tự Tứ Trụ"))
+
+        # 2. business_finance prompt enforces real P&L figures + win/loss case + legal effective year
+        biz_prompt = build_lesson_prompt(
+            {
+                "day": 1,
+                "title": "Phân tích biên lợi nhuận và điểm hòa vốn quán cà phê",
+                "lesson_type": "worked_example",
+                "in_scope": "Tính giá vốn COGS, chi phí cố định và điểm hòa vốn theo tháng",
+            },
+            course_profile={"domain": "Kinh doanh, Đầu tư & Tính toán Lời Lỗ", "archetype": "accounting_finance"},
+        )
+        self.assertIn("business_finance", biz_prompt)
+        self.assertIn("BẢNG TÍNH LỜI – LỖ", biz_prompt)
+        self.assertIn("Case Study thành công vs 1 Case Study thua lỗ", biz_prompt)
+
+        # 3. esoteric_divination prompt uses cultural-symbolic framing & Reading Case without false audit refusals
+        eso_cur = normalize_curriculum({
+            "course": {
+                "course_id": "eso_demo",
+                "title": "Khảo cứu Tử Vi Đẩu Số & Kinh Dịch Cổ Học",
+                "domain": "Tử Vi Đẩu Số, Bát Tự & Kinh Dịch",
+                "archetype": "esoteric_divination",
+                "pedagogy_mode": "esoteric_divination",
+            },
+            "chapters": [{
+                "chapter_id": "ch1",
+                "title": "Chương 1: Âm Dương Ngũ Hành & Lục Hào",
+                "units": [{
+                    "unit_id": "u1",
+                    "title": "Nền tảng biểu tượng",
+                    "days": [{
+                        "day": 1,
+                        "topic_id": "eso_d1",
+                        "title": "Cấu trúc 12 Cung Tử Vi và Ngũ Hành Nạp Âm",
+                        "in_scope": "Cách an mệnh cung, thân cung và đọc bảng Ngũ Hành sinh khắc",
+                        "concrete_example": "Ca luận giải mẫu giả lập lá số mẫu mệnh Kim",
+                        "deliverable": "Bảng tra cứu 12 cung và Ca luận giải mẫu",
+                        "definition_of_done": ["Lập được cung Mệnh-Thân và hoàn thành 1 ca luận giải cân bằng"],
+                    }],
+                }],
+            }],
+        })
+        eso_rep = audit_curriculum(eso_cur, strict_pacing=True)
+        self.assertEqual(eso_rep["summary"]["errors"], 0, f"Unexpected esoteric pre-gen errors: {eso_rep['warnings']}")
+        eso_prompt = build_lesson_prompt(
+            flatten_days(eso_cur)[0],
+            course_profile=eso_cur["course"],
+        )
+        self.assertIn("KHUNG KHẢO CỨU CỔ HỌC", eso_prompt)
+        for _k, marker, _lbl in ESOTERIC_SECTION_MARKERS:
+            self.assertIn(marker, eso_prompt)
+        eso_lesson_md = (
+            "## [SECTION:CORE] Tâm Pháp & Hệ Thống Biểu Tượng\nÂm Dương Ngũ Hành và 12 cung.\n\n"
+            "## [SECTION:METHOD] Phương Pháp An Sao / Lập Quẻ & Bảng Tra Cứu\n| Cung | Ý nghĩa |\n|---|---|\n| Mệnh | Bản thể |\n\n"
+            "## [SECTION:READING_CASE] Ca Luận Giải Mẫu Toàn Diện\n"
+            + ("Luận giải lá số giả lập cân bằng, khách quan theo trường phái cổ học. " * 10)
+            + "\n\n## [SECTION:SCHOOLS] Đối Chiếu Trường Phái & Ranh Giới Khảo Cứu\nNam phái vs Bắc phái; không phán đoán y khoa.\n\n"
+            + "## [SECTION:GLOSSARY] Thuật Ngữ Cổ Học\n- **Tam Hợp**: Ba cung cách nhau 4 vị trí tạo thành thế hỗ trợ.\n"
+            + END_MARKER
+        )
+        eso_post = audit_lesson_content(1, {"markdown": eso_lesson_md}, day_meta=flatten_days(eso_cur)[0], archetype=get_archetype_spec("esoteric_divination"))
+        self.assertEqual(eso_post, [], f"Unexpected esoteric post-gen warnings: {eso_post}")
+
+        # 4. offline_exporter emits book_mode_default=True for literary_anthology and False for code_software
+        with TemporaryDirectory() as tmp:
+            lit_out = Path(tmp) / "lit_out"
+            lit_cur = normalize_curriculum({
+                "course": {
+                    "course_id": "lit_1",
+                    "title": "Tuyển Tập Truyện Cổ",
+                    "domain": "Điển tích lịch sử Đông Tây",
+                    "archetype": "research_humanities_lang",
+                    "pedagogy_mode": "literary_anthology",
+                },
+                "chapters": [{"chapter_id": "c1", "title": "Ch1", "units": [{"unit_id": "u1", "title": "U1", "days": [{"day": 1, "topic_id": "d1", "title": "Truyện mẫu"}]}]}],
+            })
+            export_offline_studio(lit_out, curriculum=lit_cur)
+            lit_manifest = json.loads((lit_out / "data" / "course_manifest.json").read_text(encoding="utf-8"))
+            self.assertTrue(lit_manifest["course"]["book_mode_default"])
+            self.assertEqual(lit_manifest["course"]["pedagogy_mode"], "literary_anthology")
+
+            code_out = Path(tmp) / "code_out"
+            code_cur = normalize_curriculum({
+                "course": {
+                    "course_id": "py_1",
+                    "title": "Python Cốt Lõi",
+                    "domain": "Lập trình Python",
+                    "archetype": "software_it",
+                },
+                "chapters": [{"chapter_id": "c1", "title": "Ch1", "units": [{"unit_id": "u1", "title": "U1", "days": [{"day": 1, "topic_id": "d1", "title": "Biến và Kiểu dữ liệu"}]}]}],
+            })
+            export_offline_studio(code_out, curriculum=code_cur)
+            code_manifest = json.loads((code_out / "data" / "course_manifest.json").read_text(encoding="utf-8"))
+            self.assertFalse(code_manifest["course"]["book_mode_default"])
+            self.assertEqual(code_manifest["course"]["pedagogy_mode"], "code_software")
 
     def test_schema_discovery_worker_archetype_pedagogy_propagation_and_proactive_reframe(self):
         cur = _build_sensitive_storytelling_curriculum(with_archetype=True)

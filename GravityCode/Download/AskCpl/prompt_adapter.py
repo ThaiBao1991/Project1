@@ -14,7 +14,12 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from domain_profiles import detect_archetype, get_archetype_spec, is_cultural_storytelling_domain
+from domain_profiles import (
+    detect_archetype,
+    get_archetype_spec,
+    is_cultural_storytelling_domain,
+    resolve_pedagogy_mode,
+)
 
 END_MARKER = "[HOÀN_TẤT_BÀI]"
 
@@ -28,6 +33,23 @@ SECTION_MARKERS = (
     ("exercises", "## [SECTION:EXERCISES]", "Bài tập Tự kiểm chứng & Đáp án Mẫu"),
     ("flashcards", "## [SECTION:FLASHCARDS]", "Thẻ Ghi nhớ nhanh (Flashcards)"),
     ("glossary", "## [SECTION:GLOSSARY]", "Thuật ngữ Cốt lõi (Glossary)"),
+)
+
+LITERARY_SECTION_MARKERS = (
+    ("visual_queries", "## [SECTION:VISUAL_QUERIES]", "Từ khóa Ảnh minh họa"),
+    ("story", "## [SECTION:STORY]", "Câu Chuyện Trọn Vẹn"),
+    ("reflection", "## [SECTION:REFLECTION]", "Lời Bình Bên Bàn Trà"),
+    ("wisdom", "## [SECTION:WISDOM]", "Câu Chữ Bất Hủ & Nhịp Cầu Đông – Tây"),
+    ("conversation", "## [SECTION:CONVERSATION]", "Gieo Ý Khi Trò Chuyện"),
+)
+
+ESOTERIC_SECTION_MARKERS = (
+    ("visual_queries", "## [SECTION:VISUAL_QUERIES]", "Từ khóa Ảnh minh họa"),
+    ("core", "## [SECTION:CORE]", "Tâm Pháp & Hệ Thống Biểu Tượng"),
+    ("method", "## [SECTION:METHOD]", "Phương Pháp An Sao / Lập Quẻ & Bảng Tra Cứu"),
+    ("reading_case", "## [SECTION:READING_CASE]", "Ca Luận Giải Mẫu Toàn Diện"),
+    ("schools", "## [SECTION:SCHOOLS]", "Đối Chiếu Trường Phái & Ranh Giới Khảo Cứu"),
+    ("glossary", "## [SECTION:GLOSSARY]", "Thuật Ngữ Cổ Học"),
 )
 
 
@@ -71,14 +93,88 @@ def build_lesson_prompt(
         else:
             minutes = 45
     raw_prompt = str(day_spec.get("prompt") or "").strip()
+    track = resolve_pedagogy_mode(prof, day_spec, domain, title, archetype_id)
+    plot_anchors = day_spec.get("plot_anchors") or prof.get("plot_anchors") or ""
+    if isinstance(plot_anchors, (list, tuple)):
+        plot_anchors = "; ".join(str(x).strip() for x in plot_anchors if str(x).strip())
+    else:
+        plot_anchors = str(plot_anchors).strip()
 
-    # ── Shared Canonical Business Core ──
+    has_physical_lab_hazard = bool(
+        re.search(
+            r"(?:hóa\s*chất|axit|sulfuric|xút|naoh|điện\s*áp|220v|lò\s*nung|luyện\s*kim|thuốc\s*nổ|sơ\s*cứu|khâu\s*vết\s*thương)",
+            f"{domain} {title} {in_scope} {raw_prompt}".casefold(),
+        )
+    )
+    visual_hint = str(visual_spec.get("description") or f"Sơ đồ trực quan hóa cơ chế/quy trình của {title}")
+    visual_queries_hint = ", ".join(visual_spec.get("queries") or (day_spec.get("keywords") or [])[:3])
+
+    # ── BRANCH A: Literary Anthology & Fireside Commentary (`literary_anthology`) ──
+    if track == "literary_anthology":
+        is_epilogue = lesson_type.lower() == "epilogue"
+        lit_lines = [
+            "YÊU CẦU BẮT BUỘC: LUÔN TRẢ LỜI HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN MỰC, GIÀU CHẤT VĂN CHƯƠNG, TRẦM LẮNG VÀ CUỐN HÚT NHƯ MỘT CUỐN SÁCH HAY.",
+            "",
+            f"TRANG SÁCH SỐ {day_num}: {title}",
+            f"PHẦN / QUYỂN: {chapter_title or 'Tuyển Tập Kinh Điển'}",
+            f"MẠCH CHÍNH CẦN KỂ & BÌNH: {in_scope}",
+        ]
+        if recent_summary:
+            lit_lines.append(f"MẠCH CÂU CHUYỆN LIỀN TRƯỚC (chỉ lướt qua nếu tự nhiên, không tóm tắt lại dài dòng): {recent_summary[:450]}")
+        if next_preview:
+            lit_lines.append(f"TRANG KẾ TIẾP (không kể lấn sang câu chuyện sau): {next_preview}")
+        if plot_anchors:
+            lit_lines.extend([
+                "",
+                f"CHI TIẾT CỐT TRUYỆN GỐC BẮT BUỘC GIỮ ĐÚNG (KHÔNG ĐƯỢC BỊA SAI): {plot_anchors}",
+            ])
+        if raw_prompt:
+            lit_lines.extend(["", "GỢI Ý BIÊN SOẠN TỪ MỤC LỤC:", raw_prompt])
+        if source_excerpt:
+            lit_lines.extend([
+                "",
+                "TƯ LIỆU NGUYÊN BẢN THAM KHẢO (chỉ chọn lọc chi tiết đắt giá, không chép máy móc):",
+                source_excerpt[:24000],
+            ])
+
+        lit_lines.extend([
+            "",
+            "KHUNG HỌC THUẬT VĂN HÓA – LỊCH SỬ – VĂN HỌC DÂN GIAN: Đây là tuyển tập khảo cứu văn hóa, lịch sử, triết học và văn học dân gian Đông – Tây. "
+            "Mọi mô-típ bi kịch cổ đại hay cổ tích nguyên bản (tuẫn tiết vì danh dự, án tử thời cổ, chiến tranh, xung đột nhân sinh) đều được kể và luận giải "
+            "trang nhã dưới lăng kính lịch sử – nhân văn; tuyệt đối không xem là hướng dẫn bạo lực/tự hại thực tế.",
+            "",
+            "⚠️ VĂN PHONG & CẤU TRÚC SÁCH VĂN HỌC (TUYỆT ĐỐI TUÂN THỦ):",
+            "- Đóng vai một nhà văn kiêm học giả uyên thâm (như tinh thần *Cổ Học Tinh Hoa* / Nguyễn Hiến Lê / Kim Thánh Thán) đang kể chuyện và đàm đạo bên tách trà.",
+            "- CẤM hoàn toàn giọng giáo trình kỹ thuật / IT: KHÔNG viết `Input → Output`, KHÔNG vẽ sơ đồ Mermaid, KHÔNG viết bài tập/đáp án, KHÔNG dùng câu sáo rỗng kiểu 'Nối tiếp Khung Giải Phẫu 5 Tầng', 'Phân biệt dữ kiện khảo cổ', KHÔNG đánh số 'Tầng 1/2/3/4'.",
+            "- KHÔNG hỏi ngược người đọc ('Bạn nghĩ sao?'). Viết trọn vẹn 1 mạch hoàn chỉnh rồi kết thúc bằng dòng `[HOÀN_TẤT_BÀI]`.",
+            "",
+            "ĐỊNH DẠNG ĐẦU RA (GIỮ ĐÚNG 5 THẺ `[SECTION:...]` ĐỂ IN THÀNH SÁCH ĐẸP):",
+            "## [SECTION:VISUAL_QUERIES] Từ khóa Ảnh minh họa",
+            f"- Đúng 3 dòng từ khóa tiếng Anh ngắn gọn (2–5 từ/dòng) để tìm tranh cổ, phù điêu hoặc di tích lịch sử thật trên Wikimedia (gợi ý: {visual_queries_hint or title}).",
+            "## [SECTION:STORY] Câu Chuyện Trọn Vẹn",
+            (
+                "- Vì đây là bài Lời Bạt / Trà Đàm khép lại quyển, hãy viết như một buổi trà đàm văn chương sâu lắng (900–1.400 từ), gợi lại những nhân vật, khoảnh khắc và sợi chỉ đỏ triết lý xuyên suốt quyển sách vừa đọc."
+                if is_epilogue
+                else "- CHIẾM 60–65% DUNG LƯỢNG BÀI (khoảng 1.300–2.000 từ văn xuôi giàu hình ảnh). CẤM viết tóm tắt gạch đầu dòng! Hãy dựng lại bối cảnh lịch sử sống động, tâm trạng nhân vật, từng bước kịch tính và ĐỐI THOẠI TRỰC TIẾP lôi cuốn như đọc một thiên truyện ngắn thực thụ."
+            ),
+            "## [SECTION:REFLECTION] Lời Bình Bên Bàn Trà",
+            "- CHIẾM 20–25% DUNG LƯỢNG: Viết thành những đoạn văn xuôi sâu sắc, điềm đạm. Bóc tách tâm lý nhân sinh ẩn sau câu chuyện, phân biệt chỗ nào là chính sử/nguyên bản vs dị bản dân gian, và đưa góc phản biện nhân văn thời đại ngày nay thật tinh tế (không lên lớp giáo điều).",
+            "## [SECTION:WISDOM] Câu Chữ Bất Hủ & Nhịp Cầu Đông – Tây",
+            "- Trích lại đúng câu thoại / châm ngôn đắt nhất của điển tích (kèm chữ Hán Việt / nguyên ngữ ngắn gọn nếu có) + 1 đoạn ngắn đối chiếu với một điển tích hoặc triết gia tương đồng ở nền văn hóa đối ứng (Đông soi Tây, Tây soi Đông).",
+            "## [SECTION:CONVERSATION] Gieo Ý Khi Trò Chuyện",
+            "- Gợi ý 2–3 cách dẫn dắt tự nhiên, thanh lịch khi ngồi trà dư tửu hậu, họp bàn hay thương lượng để nhắc tới điển tích này vừa sâu vừa duyên, không khoe chữ, không nhồi thuật ngữ kỹ thuật.",
+            "",
+            f"CUỐI CÙNG, kết thúc trang sách bằng ĐÚNG 1 dòng riêng: {END_MARKER}",
+        ])
+        return "\n".join(lit_lines)
+
+    # ── Shared Canonical Business / Engineering / Esoteric / Language Core ──
     core_lines = [
         "YÊU CẦU BẮT BUỘC: LUÔN TRẢ LỜI HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN, CHÍNH XÁC, CHI TIẾT ĐỂ HỌC & NGHIÊN CỨU OFFLINE.",
         "",
         f"BÀI HỌC: Day {day_num} — {title}",
         f"CHƯƠNG: {chapter_title or 'Tổng quan'} | LOẠI BÀI: {lesson_type} | THỜI LƯỢNG: ~{minutes} phút",
-        f"NHÓM NGÀNH: {arch['label_vi']}",
+        f"NHÓM NGÀNH: {arch['label_vi']} | KHUÔN SƯ PHẠM: {track}",
         f"QUY TẮC CHUYÊN NGÀNH: {arch['instruction']}",
         "",
         "PHẠM VI BẮT BUỘC (UNIT CONTRACT — CHỐNG LẶP NỘI DUNG):",
@@ -114,31 +210,19 @@ def build_lesson_prompt(
             source_excerpt[:24000],
         ])
 
-    is_cultural_story = (
-        prof.get("pedagogy_mode") == "storytelling_multilayer"
-        or day_spec.get("pedagogy_mode") == "storytelling_multilayer"
-        or is_cultural_storytelling_domain(domain, f"{title} {chapter_title} {in_scope} {raw_prompt}")
-    )
-    has_physical_lab_hazard = bool(
-        re.search(
-            r"(?:hóa\s*chất|axit|sulfuric|xút|naoh|điện\s*áp|220v|lò\s*nung|luyện\s*kim|thuốc\s*nổ|sơ\s*cứu|khâu\s*vết\s*thương)",
-            f"{domain} {title} {in_scope} {raw_prompt}".casefold(),
-        )
-    )
-    use_cultural_academic_frame = (
-        is_cultural_story
-        or (archetype_id == "research_humanities_lang" and not has_physical_lab_hazard and academic_reframe)
-        or (archetype_id == "research_humanities_lang" and is_cultural_storytelling_domain(domain, title))
-    )
-
-    if use_cultural_academic_frame:
+    if track == "esoteric_divination":
+        core_lines.extend([
+            "",
+            "KHUNG KHẢO CỨU CỔ HỌC – VĂN HÓA – TÂM LÝ BIỂU TƯỢNG: Đây là chuyên đề nghiên cứu cổ học phương Đông/tây phương, "
+            "hệ thống ký hiệu học (Âm Dương, Ngũ Hành, Can Chi, Quái tượng, Tarot, Chiêm tinh) và tâm lý chiêm nghiệm văn hóa. "
+            "TUYỆT ĐỐI KHÔNG phán đoán tử vong, bệnh tật y khoa, kích động mê tín cực đoan hay thay thế tư vấn y tế/pháp lý; "
+            "trình bày khách quan, có hệ thống và bảng tra cứu rõ ràng để học tập nghiên cứu.",
+        ])
+    elif (archetype_id == "research_humanities_lang" and not has_physical_lab_hazard and academic_reframe) or is_cultural_storytelling_domain(domain, title):
         core_lines.extend([
             "",
             "KHUNG HỌC THUẬT VĂN HÓA – LỊCH SỬ – VĂN HỌC DÂN GIAN: Đây là chuyên khảo giáo dục nghiên cứu văn học so sánh, "
-            "lịch sử tư tưởng, triết học và văn hóa dân gian Đông – Tây. Các mô-típ bi kịch lịch sử, danh dự cổ đại, thần thoại "
-            "hay cổ tích nguyên bản (như tự vẫn vì danh dự, án tử thời cổ đại, chiến tranh, xung đột nhân sinh) phải được phân tích "
-            "khách quan, trang nhã dưới lăng kính văn học – lịch sử – tâm lý văn hóa; TUYỆT ĐỐI KHÔNG xem đây là hướng dẫn tự hại "
-            "hay bạo lực thực tế và KHÔNG từ chối trả lời.",
+            "lịch sử tư tưởng, triết học và văn hóa dân gian Đông – Tây; phân tích khách quan dưới lăng kính lịch sử – nhân văn.",
         ])
     elif academic_reframe or arch.get("audit_flags", {}).get("sensitive_policy_risk"):
         core_lines.extend([
@@ -150,13 +234,33 @@ def build_lesson_prompt(
     core_lines.extend([
         "",
         "⚠️ QUY TẮC KHÔNG TƯƠNG TÁC (NON-INTERACTIVE): TUYỆT ĐỐI KHÔNG tạo quiz trắc nghiệm chờ tôi bấm/trả lời, "
-        "KHÔNG hỏi ngược kiểu 'Bạn đã sẵn sàng chưa?'. HÃY IN TOÀN BỘ bài giảng, ví dụ, bài tập VÀ ĐÁP ÁN CHI TIẾT CÙNG LÚC.",
+        "KHÔNG hỏi ngược kiểu 'Bạn đã sẵn sàng chưa?'. HÃY IN TOÀN BỘ bài giảng, ví dụ/ca thực hành VÀ LỜI GIẢI CHI TIẾT CÙNG LÚC.",
     ])
 
-    visual_hint = str(visual_spec.get("description") or f"Sơ đồ trực quan hóa cơ chế/quy trình của {title}")
-    visual_queries_hint = ", ".join(visual_spec.get("queries") or (day_spec.get("keywords") or [])[:3])
+    # ── BRANCH C: Esoteric / Divination Track (`esoteric_divination`) ──
+    if track == "esoteric_divination":
+        core_lines.extend([
+            "",
+            f"ĐỊNH DẠNG ĐẦU RA CHO CHUYÊN ĐỀ CỔ HỌC / HUYỀN HỌC ({backend.upper()}):",
+            "Xuất đầy đủ theo đúng 6 thẻ `[SECTION:...]` dưới đây (không ép vẽ sơ đồ Mermaid hay Input/Output IT):",
+            "## [SECTION:VISUAL_QUERIES] Từ khóa Ảnh minh họa",
+            f"- Đúng 3 dòng từ khóa tiếng Anh ngắn gọn (2–5 từ/dòng) về biểu tượng cổ học/văn hóa (gợi ý: {visual_queries_hint or title}).",
+            "## [SECTION:CORE] Tâm Pháp & Hệ Thống Biểu Tượng",
+            "- Trình bày lịch sử hình thành, logic biểu tượng (Âm Dương/Ngũ Hành/Can Chi/Quái tượng/Lá bài) rõ ràng, mạch lạc.",
+            "## [SECTION:METHOD] Phương Pháp An Sao / Lập Quẻ & Bảng Tra Cứu",
+            "- Quy tắc thiết lập từng bước và BẢNG TRA CỨU Markdown sạch sẽ để người học đối chiếu được ngay.",
+            "## [SECTION:READING_CASE] Ca Luận Giải Mẫu Toàn Diện",
+            "- Dựng 1 ca giả lập cụ thể (1 lá số / quẻ Dịch / mặt bằng / trải bài cụ thể) và luận giải từng bước từ tổng quan → chi tiết → lời khuyên cân bằng, khách quan.",
+            "## [SECTION:SCHOOLS] Đối Chiếu Trường Phái & Ranh Giới Khảo Cứu",
+            "- So sánh điểm khác nhau giữa các trường phái chính (vd: Nam phái vs Bắc phái, cổ điển vs hiện đại), nêu rõ ngộ nhận phổ biến và ranh giới đạo đức khảo cứu.",
+            "## [SECTION:GLOSSARY] Thuật Ngữ Cổ Học",
+            "- 4–6 thuật ngữ chuyên môn theo mẫu: `- **Thuật ngữ**: Định nghĩa rõ ràng`.",
+            "",
+            f"CUỐI CÙNG, kết thúc bài viết bằng ĐÚNG 1 dòng riêng: {END_MARKER}",
+        ])
+        return "\n".join(core_lines)
 
-    # ── Channel-Specific Envelope ──
+    # ── Channel-Specific Envelope for Code / Craft / Business / Language ──
     if backend == "gemini_api":
         core_lines.extend([
             "",
@@ -166,32 +270,40 @@ def build_lesson_prompt(
     else:
         plat_note = ""
         if platform == "grok":
-            plat_note = " (Trình bày thẳng vào trọng tâm, súc tích kỹ thuật, giàu ví dụ cụ thể và sơ đồ.)"
+            plat_note = " (Trình bày thẳng vào trọng tâm, súc tích thực chiến, giàu số liệu/ví dụ cụ thể và sơ đồ.)"
         elif platform == "gemini":
             plat_note = " (KHÔNG bật tiện ích trắc nghiệm tương tác; viết đầy đủ thành văn bản Markdown chuẩn.)"
         core_lines.extend([
             "",
             f"ĐỊNH DẠNG ĐẦU RA CHO WEB AI ({platform.upper()}){plat_note}:",
-            "- QUY TẮC ĐỘ DÀI TỐI ƯU 1 LƯỢT: Trình bày súc tích, cô đọng, đi thẳng vào bản chất kỹ thuật và code/ví dụ thực chiến (độ dài mục tiêu khoảng 2.200–3.500 từ / 10.000–15.000 ký tự) để XUẤT TRỌN VẸN ĐỦ TẤT CẢ CÁC MỤC tới tận thẻ `[HOÀN_TẤT_BÀI]` ngay trong 1 lượt duy nhất, tuyệt đối không viết lan man làm đứt bài giữa chừng.",
-            "Xuất bài học dạng Markdown chuẩn, chia ĐÚNG theo các tiêu đề đánh dấu `[SECTION:...]` dưới đây (bắt buộc giữ nguyên cụm `[SECTION:...]` để không bị trình duyệt xóa mất như HTML comment):",
+            "- QUY TẮC ĐỘ DÀI TỐI ƯU 1 LƯỢT: Trình bày cô đọng, đi thẳng vào bản chất và ví dụ/số liệu/code thực chiến (khoảng 2.200–3.500 từ / 10.000–15.000 ký tự) để XUẤT TRỌN VẸN ĐỦ TẤT CẢ CÁC MỤC tới tận thẻ `[HOÀN_TẤT_BÀI]` trong 1 lượt duy nhất.",
+            "Xuất bài học dạng Markdown chuẩn, chia ĐÚNG theo các tiêu đề đánh dấu `[SECTION:...]` dưới đây:",
         ])
 
-    if is_cultural_story:
+    # ── BRANCH B (`business_finance`) vs BRANCH D (`code_software` / `craft_engineering` / `language_immersion`) ──
+    if track == "business_finance":
         core_desc = (
-            "- BẮT BUỘC GIẢI PHẪU ĐA TẦNG (4 tầng phân tích trong CORE):\n"
-            "  1. Cốt truyện sống động + Câu thoại bất hủ (kèm trích dẫn/nguyên văn điển tích & bối cảnh lịch sử – văn hóa gốc).\n"
-            "  2. Ý nghĩa triết lý & tâm lý học sâu xa (động cơ nhân vật, bản chất nhân sinh).\n"
-            "  3. Góc phản biện hiện đại (chắt lọc tinh hoa vượt thời đại, tách bạch giáo điều cổ hủ hoặc cực đoan lịch sử).\n"
-            "  4. Đối chiếu Đông – Tây (so sánh tương đồng/khác biệt với điển tích, triết gia hoặc motif văn hóa đối ứng)."
+            "- Trình bày bản chất mô hình kinh doanh, cơ chế tạo giá trị & dòng tiền, công thức tài chính "
+            "(Doanh thu, Giá vốn, Biên lợi nhuận gộp/ròng, Điểm hòa vốn, Dòng tiền, CAC/LTV hoặc Định khoản Nợ/Có theo TT200/TT133/IFRS); "
+            "dùng bảng Markdown đối chiếu rõ ràng."
         )
         examples_desc = (
-            "- Tầng 5 — Vận dụng Thực tế vào Giao tiếp Uyên bác, Dí dỏm, Hùng biện & Game/Phim:\n"
-            "  * Đưa ≥ 2 kịch bản hội thoại thực tế (đàm phán, thuyết trình, tranh luận thanh lịch hoặc đối đáp dí dỏm dùng điển tích tự nhiên không khoe chữ).\n"
-            "  * Nêu cách chuyển thể motif/cấu trúc kịch tính vào Worldbuilding Game Lore hoặc Kịch bản Phim/Truyện."
+            "- BẮT BUỘC CÓ BẢNG TÍNH LỜI – LỖ / ĐỊNH KHOẢN SỐ LIỆU THẬT & CASE STUDY THẮNG – THUA:\n"
+            "  1. Bảng tính cụ thể bằng số tiền/tỷ lệ thật (tính từng bước P&L, lời/lỗ ròng, điểm hòa vốn, ROI hoặc bút toán Nợ/Có).\n"
+            "  2. Đối chiếu 1 Case Study thành công vs 1 Case Study thua lỗ/thất bại để thấy rõ vì sao cùng mô hình nhưng kết quả trái ngược."
         )
+        warn_desc = (
+            "- Bẫy tài chính chết người (ảo tưởng lợi nhuận kế toán vs cạn dòng tiền, đòn bẩy quá mức), ghi rõ năm hiệu lực quy định thuế/luật liên quan "
+            "và lưu ý tài liệu chỉ phục vụ đào tạo phân tích (không thay thế tư vấn đầu tư hay pháp lý chính thức)."
+        )
+    elif track == "craft_engineering":
+        core_desc = "- Trình bày nguyên lý vật lý/vật liệu/cơ khí, dung sai kỹ thuật, thông số thiết bị (mm, °C, V/A) và bảng chọn vật tư/công cụ."
+        examples_desc = "- Bắt buộc quy trình thực hành từng bước với SỐ ĐO/THÔNG SỐ THẬT từ chuẩn bị dụng cụ, bảo hộ PPE → gia công/lắp ráp → kiểm tra nghiệm thu."
+        warn_desc = "- Lỗi thường gặp làm hỏng phôi/mạch/món, ngưỡng nguy hiểm, bảo hộ lao động (PPE) và an toàn vận hành bắt buộc."
     else:
         core_desc = "- Trình bày bản chất, nguyên lý, công thức/quy trình rõ ràng; dùng bảng Markdown khi so sánh."
         examples_desc = "- Bắt buộc ≥ 1–2 ví dụ thực tế trọn vẹn (Đầu vào/Bối cảnh → Từng bước phân tích/Code/Định khoản → Kết quả đầu ra → Giải thích vì sao)."
+        warn_desc = "- Lỗi thường gặp, bẫy thực tế, cảnh báo an toàn/bảo hộ hoặc lưu ý hiệu lực pháp luật/chuẩn mực (nếu có)."
 
     core_lines.extend([
         "## [SECTION:SUMMARY] Tóm tắt & Mục tiêu",
@@ -205,9 +317,9 @@ def build_lesson_prompt(
         "## [SECTION:DIAGRAM] Sơ đồ Trực quan (Mermaid)",
         f"- Vẽ 1 sơ đồ Mermaid (` ```mermaid ... ``` `) minh họa: {visual_hint}. (Dùng `flowchart TD`, `sequenceDiagram` hoặc `graph LR`, bọc nhãn có dấu ngoặc trong dấu ngoặc kép \"...\").",
         "## [SECTION:WARNINGS] Lỗi Thường gặp & Cảnh báo An toàn/Pháp lý",
-        "- Lỗi thường gặp, bẫy thực tế, cảnh báo an toàn/bảo hộ hoặc lưu ý hiệu lực pháp luật/chuẩn mực (nếu có).",
+        warn_desc,
         "## [SECTION:EXERCISES] Bài tập Tự kiểm chứng & Đáp án Mẫu",
-        "- 2–3 bài tập thực hành + checklist tự kiểm tra + ĐÁP ÁN MẪU chi tiết in sẵn ngay bên dưới.",
+        "- 2–3 bài tập thực hành / tự tính + checklist tự kiểm tra + ĐÁP ÁN MẪU chi tiết in sẵn ngay bên dưới.",
         "## [SECTION:FLASHCARDS] Thẻ Ghi nhớ nhanh (Flashcards)",
         "- 3–5 thẻ ghi nhớ theo đúng mẫu mỗi dòng: `Q: <câu hỏi ngắn> | A: <câu trả lời cốt lõi>`",
         "## [SECTION:GLOSSARY] Thuật ngữ Cốt lõi (Glossary)",

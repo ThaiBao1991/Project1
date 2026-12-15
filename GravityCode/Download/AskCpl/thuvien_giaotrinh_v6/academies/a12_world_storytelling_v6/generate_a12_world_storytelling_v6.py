@@ -16,6 +16,7 @@ if str(ASKCPL_ROOT) not in sys.path:
     sys.path.insert(0, str(ASKCPL_ROOT))
 
 from thuvien_giaotrinh_v6.v6_library_builder import build_and_verify_academy
+from thuvien_giaotrinh_v6.academies.a12_world_storytelling_v6.literary_curator import curate_literary_courses
 from thuvien_giaotrinh_v6.academies.a12_world_storytelling_v6.courses.c01_chunqiu_zhanguo_shiji import COURSE_SPEC as C01_SPEC
 from thuvien_giaotrinh_v6.academies.a12_world_storytelling_v6.courses.c02_eastern_sages_parables import COURSE_SPEC as C02_SPEC
 from thuvien_giaotrinh_v6.academies.a12_world_storytelling_v6.courses.c03_filial_piety_shishuo import COURSE_SPEC as C03_SPEC
@@ -37,25 +38,26 @@ ACADEMY_META: dict[str, Any] = {
     "academy_title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
     "domain": "Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây: Điển Tích, Giai Thoại, Thần Thoại, Cổ Tích, Ngụ Ngôn, Triết Học & Nghệ Thuật Giao Tiếp Hùng Biện",
     "archetype": "research_humanities_lang",
-    "pedagogy_mode": "storytelling_multilayer",
+    "pedagogy_mode": "literary_anthology",
     "init_dldata": True,
+    "preserve_existing_dldata": True,
+    "book_output_subdir": "dldata_book",
     "legacy_sources": [
-        "Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Giáo trình V6 biên soạn mới 14 quyển)",
+        "Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Bản Sách Văn Học V2 — 14 quyển tinh tuyển)",
     ],
     "rationale": (
-        "Xây dựng Học Viện V6 Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây gồm 14 quyển chuyên đề (860 ngày học nguyên tử), "
-        "áp dụng Khung Giải Phẫu Đa Tầng 5 lớp (Cốt truyện sống động & câu thoại bất hủ – Ý nghĩa triết lý/tâm lý – "
-        "Góc phản biện hiện đại – Đối chiếu Đông–Tây – Ứng dụng giao tiếp uyên bác, dí dỏm, hùng biện & thiết kế Game/Phim): "
-        "từ Xuân Thu–Chiến Quốc & Sử Ký (*Kê minh cẩu đạo*, *Nhị đào sát tam sĩ*, *Khuất Nguyên & Ngư Phủ*), "
-        "Hiền triết Bách gia (không trùng `a07`), *Nhị Thập Tứ Hiếu* kèm phản biện nhân văn & *Thế Thuyết Tân Ngữ*, "
+        "Xây dựng Học Viện V6 Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây phiên bản Sách Văn Học & Bàn Trà Học Giả (V2, 14 quyển tinh tuyển), "
+        "loại bỏ hoàn toàn khung ôn thi/Capstone/Input→Output kỹ thuật để mỗi trang là một câu chuyện kể sống động kèm lời bình sâu sắc, "
+        "câu chữ bất hủ Đông–Tây và cách gieo ý tinh tế khi trò chuyện: từ Xuân Thu–Chiến Quốc & Sử Ký (*Kê minh cẩu đạo*, *Nhị đào sát tam sĩ*, "
+        "*Khuất Nguyên & Ngư Phủ*), Hiền triết Bách gia (không trùng `a07`), *Nhị Thập Tứ Hiếu* & *Thế Thuyết Tân Ngữ*, "
         "Hán–Đường–Tống–Minh–Tam Quốc, Sử Việt & Danh nhân Việt Nam, Triết gia Phương Tây (*Ba cái sàng Socrates*, *Descartes*), "
-        "Điển tích Hy–La, Khoảnh khắc Eureka nhà bác học, Thần thoại Toàn cầu, Cổ tích–Dân gian, Tiếu lâm–Châm biếm trí tuệ, "
-        "Ngụ ngôn–Truyền thuyết–Điển tích Kinh Thánh, Văn nghệ sĩ–Kinh thương–Nghịch lý tư duy đến Đại Đồ Án Dẫn Chuyện 30 giây."
+        "Điển tích Hy–La, Khoảnh khắc Eureka nhà bác học, Thần thoại Toàn cầu, Cổ tích–Dân gian bản gốc, Tiếu lâm–Châm biếm trí tuệ, "
+        "Ngụ ngôn–Truyền thuyết–Điển tích Kinh Thánh, Văn nghệ sĩ–Kinh thương–Nghịch lý tư duy đến Nghệ thuật Dẫn Chuyện & Lời Bạt Toàn Bộ."
     ),
     "latest_trends": [
-        "Giải phẫu tự sự 5 tầng (Five-Layer Story Anatomy): kết hợp văn bản học, tâm lý học nhận thức, phản biện hiện đại & đối chiếu liên văn hóa Đông–Tây",
-        "Đóng khung học thuật Văn hóa – Lịch sử – Văn học dân gian cho các mô-típ cổ điển nhạy cảm, bảo đảm an toàn giáo dục và chiều sâu nhân văn",
-        "Ứng dụng điển tích thực chiến: dẫn chuyện 30 giây theo nguyên tắc hợp tác Grice, Ethos–Pathos–Logos, hài hước tự trào & thiết kế Worldbuilding Game/Phim",
+        "Văn phong Sách Văn Học & Bàn Trà Học Giả (`literary_anthology`): 65% truyện kể sống động có đối thoại + 35% lời bình nhân văn, câu chữ bất hủ & cách gieo ý giao tiếp",
+        "Khung học thuật Văn hóa – Lịch sử – Văn học dân gian kèm neo cốt truyện chuẩn (`plot_anchors`) bảo đảm kể đúng nguyên tác không bịa sai tình tiết",
+        "Offline Studio Book Mode tự động (giấy Ngà Sepia / Sáng / Đêm, font Serif khổ sách in) cho trải nghiệm đọc thư thái",
     ],
     "hardware_or_legal_notes": [
         "Toàn bộ bài học được đóng khung học thuật Văn hóa – Lịch sử – Văn học so sánh – Triết học nhân văn; phân tích bi kịch hay xung đột cổ đại như tư liệu lịch sử và bài học ứng xử, tuyệt đối không cổ súy tự hại, bạo lực hay cực đoan.",
@@ -83,7 +85,8 @@ ALL_COURSES: list[dict[str, Any]] = [
 
 def build_academy(output_dir: str | Path | None = None) -> dict[str, Any]:
     out = Path(output_dir) if output_dir is not None else (HERE / "output")
-    return build_and_verify_academy(ACADEMY_META, ALL_COURSES, out)
+    curated = curate_literary_courses(ALL_COURSES)
+    return build_and_verify_academy(ACADEMY_META, curated, out)
 
 
 def main() -> int:

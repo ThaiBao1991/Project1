@@ -45,7 +45,13 @@ from curriculum_schema import (
     load_curriculum,
     normalize_curriculum,
 )
-from domain_profiles import detect_archetype, get_archetype_spec, is_cultural_storytelling_domain
+from domain_profiles import (
+    detect_archetype,
+    get_archetype_spec,
+    is_cultural_storytelling_domain,
+    is_esoteric_divination_domain,
+    resolve_pedagogy_mode,
+)
 
 SEVERITY_ORDER = {"error": 0, "warn": 1, "info": 2}
 
@@ -143,7 +149,11 @@ _PROMPT_V6_BOILERPLATE_LINE_RE = re.compile(
 
 
 def _is_academic_humanities_context(archetype_id: str, combined_text: str) -> bool:
-    return archetype_id == "research_humanities_lang" or is_cultural_storytelling_domain(combined_text)
+    return (
+        archetype_id in ("research_humanities_lang", "esoteric_divination")
+        or is_cultural_storytelling_domain(combined_text)
+        or is_esoteric_divination_domain(combined_text)
+    )
 
 _POLICY_REFUSAL_PATTERNS = (
     re.compile(r"\bi\s*(?:cannot|can't|am\s+unable\s+to)\s+(?:assist|help|provide|fulfill|comply)\b", re.IGNORECASE),
@@ -301,6 +311,13 @@ def audit_curriculum(
     domain_str = str(course.get("domain") or prof.get("title") or "")
     archetype_id = str(prof.get("archetype") or course.get("archetype") or detect_archetype(domain_str))
     archetype = get_archetype_spec(archetype_id)
+    pedagogy_track = resolve_pedagogy_mode(
+        course_profile={**course, **prof},
+        domain=domain_str,
+        archetype_id=archetype_id,
+    )
+    is_literary_track = pedagogy_track == "literary_anthology"
+    is_esoteric_track = pedagogy_track == "esoteric_divination"
     audit_flags = archetype.get("audit_flags", {})
     daily_budget = int(minutes_per_day_budget or course.get("minutes_per_day") or 45)
     is_wiki = bool(days) and all(str(d.get("lesson_type") or d.get("kind")).casefold() == "extraction" for d in days)
@@ -412,7 +429,7 @@ def audit_curriculum(
                 suggested_action="Phá vòng phụ thuộc bằng cách bỏ liên kết ngược.",
             ))
 
-        if len(chapters) >= 2 and not any(str(d.get("lesson_type") or d.get("kind")).casefold() == "capstone" for d in days):
+        if not is_literary_track and len(chapters) >= 2 and not any(str(d.get("lesson_type") or d.get("kind")).casefold() == "capstone" for d in days):
             last_ch = chapters[-1]
             warnings.append(_warn(
                 code="W_PREREQ_ORDER",
@@ -426,7 +443,7 @@ def audit_curriculum(
                 suggested_action="Bổ sung ít nhất 1 Unit/Day loại `capstone` tổng hợp kiến thức đa chương.",
             ))
 
-        if len(days) >= 15 and not any(str(d.get("lesson_type") or d.get("kind")).casefold() == "review" for d in days):
+        if not is_literary_track and len(days) >= 15 and not any(str(d.get("lesson_type") or d.get("kind")).casefold() == "review" for d in days):
             warnings.append(_warn(
                 code="W_PREREQ_ORDER",
                 severity="info",
@@ -639,9 +656,9 @@ def audit_curriculum(
                     suggested_action="Ghi rõ chuẩn mực (VD: TT200/TT133, năm hiện hành) hoặc đính kèm PDF văn bản gốc vào tài liệu tham khảo.",
                 ))
 
-        # W_MISSING_VISUAL (pre-gen)
+        # W_MISSING_VISUAL (pre-gen — literary/esoteric books don't require forced Mermaid diagrams)
         vspec = d.get("visual_spec") or {}
-        if (_VISUAL_HEAVY_RE.search(combined_text) or audit_flags.get("require_visuals")) and (not vspec.get("needed") or vspec.get("type") == "none"):
+        if not is_literary_track and not is_esoteric_track and (_VISUAL_HEAVY_RE.search(combined_text) or audit_flags.get("require_visuals")) and (not vspec.get("needed") or vspec.get("type") == "none"):
             if _VISUAL_HEAVY_RE.search(combined_text):
                 warnings.append(_warn(
                     code="W_MISSING_VISUAL",
@@ -685,7 +702,7 @@ def audit_curriculum(
     hands_on_pct = hands_on_days / total_d
     starts_from_zero = not (course.get("prerequisites_courses") or course.get("prerequisites"))
 
-    if not is_wiki and len(days) >= 120 and starts_from_zero:
+    if not is_wiki and not is_literary_track and not is_esoteric_track and len(days) >= 120 and starts_from_zero:
         min_beg = 0.18 if strict_pacing else 0.10
         if beginner_pct < min_beg:
             warnings.append(_warn(
@@ -703,7 +720,7 @@ def audit_curriculum(
                 suggested_action="Mở rộng các bài nhập môn/cơ bản (Level 1–2) ở đầu khóa trước khi tăng tốc lên kiến trúc sâu.",
             ))
 
-    if not is_wiki and strict_pacing and len(days) >= 25:
+    if not is_wiki and not is_literary_track and not is_esoteric_track and strict_pacing and len(days) >= 25:
         if hands_on_pct < 0.35:
             warnings.append(_warn(
                 code="W_PACING_IMBALANCE",
@@ -824,6 +841,7 @@ def audit_curriculum(
             "course_title": str(course.get("title") or ""),
             "archetype": archetype_id,
             "archetype_label": archetype.get("label_vi", ""),
+            "pedagogy_mode": pedagogy_track,
             "total_chapters": len(chapters),
             "total_units": sum(len(c.get("units", [])) for c in chapters),
             "total_days": len(days),
@@ -957,8 +975,73 @@ def audit_lesson_content(
             suggested_action="Gửi lệnh viết nối (continuation) hoặc chạy lại Day này.",
         ))
 
-    # 3. W_MISSING_EXAMPLE
-    if not _EXAMPLE_MARKERS_RE.search(plain_stripped):
+    # Resolve active pedagogy track for this generated lesson
+    arch_id_post = str(arch.get("archetype_id") or arch.get("archetype") or "")
+    lesson_ped_mode = ""
+    if isinstance(lesson, dict):
+        lesson_ped_mode = str(lesson.get("pedagogy_mode") or "")
+    day_track = resolve_pedagogy_mode(
+        day_spec={**meta, **({"pedagogy_mode": lesson_ped_mode} if lesson_ped_mode else {})},
+        title=dtitle,
+        archetype_id=arch_id_post,
+    )
+    is_literary_day = (day_track == "literary_anthology") or ("[SECTION:STORY]" in plain_stripped)
+    is_esoteric_day = (day_track == "esoteric_divination") or ("[SECTION:READING_CASE]" in plain_stripped)
+
+    # 3. W_MISSING_EXAMPLE (skip Input->Output enforcement on literary books; allow Reading Case on esoteric)
+    if is_literary_day:
+        if "[SECTION:STORY]" in plain_stripped:
+            m_story = re.search(
+                r"\[SECTION:STORY\][^\n]*\n([\s\S]*?)(?=\n\s*(?:#{1,4}\s*)?\[SECTION:|\Z)",
+                plain_stripped,
+            )
+            story_body = (m_story.group(1) if m_story else "").strip()
+            if len(story_body.split()) < 220:
+                out.append(_warn(
+                    code="W_LITERARY_THIN_OR_RIGID",
+                    severity="warn",
+                    stage="lesson_generation",
+                    chapter_id=ch_id,
+                    chapter_title=ch_title,
+                    unit_id=u_id,
+                    day=day_num,
+                    day_title=dtitle,
+                    message=f"Day {day_num}: phần truyện kể còn hơi ngắn ({len(story_body.split())} từ), nên kể sâu bối cảnh & đối thoại hơn.",
+                    suggested_action="Mở rộng phần Câu Chuyện Trọn Vẹn với cảnh tượng và đối thoại tự nhiên.",
+                ))
+        if any(phrase in plain_stripped for phrase in ("Khung Giải Phẫu 5 Tầng", "Input → Output")):
+            out.append(_warn(
+                code="W_LITERARY_THIN_OR_RIGID",
+                severity="warn",
+                stage="lesson_generation",
+                chapter_id=ch_id,
+                chapter_title=ch_title,
+                unit_id=u_id,
+                day=day_num,
+                day_title=dtitle,
+                message=f"Day {day_num} còn sót câu khuôn mẫu kỹ thuật ('Khung Giải Phẫu 5 Tầng' / 'Input → Output') trong bài văn học.",
+                suggested_action="Chuyển hoàn toàn sang văn phong Sách Văn Học & Bàn Trà.",
+            ))
+    elif is_esoteric_day:
+        has_case = bool(
+            _EXAMPLE_MARKERS_RE.search(plain_stripped)
+            or "[SECTION:READING_CASE]" in plain_stripped
+            or re.search(r"(?:luận\s*giải|lá\s*số|quẻ\s*dịch|trải\s*bài)", plain_stripped, re.IGNORECASE)
+        )
+        if not has_case:
+            out.append(_warn(
+                code="W_MISSING_EXAMPLE",
+                severity="warn",
+                stage="lesson_generation",
+                chapter_id=ch_id,
+                chapter_title=ch_title,
+                unit_id=u_id,
+                day=day_num,
+                day_title=dtitle,
+                message=f"Day {day_num} chuyên đề cổ học/huyền học chưa có Ca Luận Giải Mẫu cụ thể.",
+                suggested_action="Bổ sung 1 ca giả lập (lá số/quẻ/trải bài) kèm luận giải từng bước.",
+            ))
+    elif not _EXAMPLE_MARKERS_RE.search(plain_stripped):
         out.append(_warn(
             code="W_MISSING_EXAMPLE",
             severity="warn",
@@ -978,7 +1061,9 @@ def audit_lesson_content(
     has_local_img = bool(visual_assets) or bool(re.search(r"!\[[^\]]*\]\((?!https?://)[^)]+\)", text))
     has_remote_only_img = bool(re.search(r"<img[^>]+src=['\"]https?://", html, re.IGNORECASE)) and not visual_assets
     vspec = meta.get("visual_spec") or {}
-    needs_visual = bool(vspec.get("needed")) or bool(arch.get("audit_flags", {}).get("require_visuals")) or bool(_VISUAL_HEAVY_RE.search(dtitle))
+    needs_visual = (not is_literary_day) and (
+        bool(vspec.get("needed")) or bool(arch.get("audit_flags", {}).get("require_visuals")) or bool(_VISUAL_HEAVY_RE.search(dtitle))
+    )
 
     if has_remote_only_img:
         out.append(_warn(

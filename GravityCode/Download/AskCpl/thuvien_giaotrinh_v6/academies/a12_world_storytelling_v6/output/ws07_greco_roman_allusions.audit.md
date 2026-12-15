@@ -3,16 +3,16 @@
 - **Trạng thái cổng chất lượng:** ✅ PASS (0 lỗi chặn)
 - **Điểm sức khỏe giáo trình:** **100/100**
 - **Nhóm ngành phát hiện:** Ngoại ngữ, Lịch sử, Nghiên cứu & Bách khoa
-- **Quy mô:** 3 Chương · 6 Học phần (Unit) · 55 Ngày
+- **Quy mô:** 3 Chương · 6 Học phần (Unit) · 46 Ngày
 - **Tổng cảnh báo:** 🔴 Error: **0** | 🟠 Warn: **0** | 🟡 Info: **0**
 
 ## 1. Bảng Sức Khỏe Theo Từng Chương
 
 | # | Chương | Dải ngày | Unit | Trạng thái | 🔴 Lỗi | 🟠 Cảnh báo | Vấn đề nổi bật |
 |---|---|---|---:|---|---:|---:|---|
-| 1 | Chương 1: Chu Kỳ Thành Troy & Ẩn Dụ Biểu Tượng Hy Lạp Trong Ngôn Ngữ Toàn Cầu | Day 1–18 | 2 | ✅ Sạch | 0 | 0 | — |
-| 2 | Chương 2: Điển Tích Lịch Sử – Chính Trị Hy Lạp & La Mã: Damocles, Gordian Knot, Pyrrhic, Rubicon & Bánh Mì Rạp Xiếc | Day 19–37 | 2 | ✅ Sạch | 0 | 0 | — |
-| 3 | Chương 3: Di Sản Ngôn Ngữ Latin Trong Giao Tiếp Toàn Cầu, Đối Chiếu Đông–Tây & Capstone Quyển 7 (55 ngày) | Day 38–55 | 2 | ✅ Sạch | 0 | 0 | — |
+| 1 | Chương 1: Chu Kỳ Thành Troy & Ẩn Dụ Biểu Tượng Hy Lạp Trong Ngôn Ngữ Toàn Cầu | Day 1–16 | 2 | ✅ Sạch | 0 | 0 | — |
+| 2 | Chương 2: Điển Tích Lịch Sử – Chính Trị Hy Lạp & La Mã: Damocles, Gordian Knot, Pyrrhic, Rubicon & Bánh Mì Rạp Xiếc | Day 17–33 | 2 | ✅ Sạch | 0 | 0 | — |
+| 3 | Chương 3: Di Sản Ngôn Ngữ Latin Trong Giao Tiếp Toàn Cầu, Đối Chiếu Đông–Tây | Day 34–46 | 2 | ✅ Sạch | 0 | 0 | — |
 
 ## 2. Thống Kê Theo Nhóm Cảnh Báo
 

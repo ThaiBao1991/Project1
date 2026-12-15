@@ -25878,5 +25878,57 @@
       "module_id": "ko5_interpretation_localization_capstone",
       "module_title": "Khóa 5: Nghệ Thuật Biên Phiên Dịch Chuyên Gia Hàn–Việt (Pháp Lý, Tài Chính, Bán Dẫn–CNTT, Bản Địa Hóa) & Tổng Capstone Toàn Học Viện"
     }
+  ],
+  "modules": [
+    {
+      "module_id": "ko1_hangul_batchim_topik1_2",
+      "module_num": 1,
+      "title": "Khóa 1: Khoa Học Chữ Hangul, 9 Quy Tắc Biến Âm Batchim Chuẩn Seoul, 7 Bất Quy Tắc & Giao Tiếp Nền Tảng (TOPIK I Cấp 1–2)",
+      "category": "foundation",
+      "day_start": 1,
+      "day_end": 72,
+      "total_days": 72,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "ko2_speech_levels_topik3_4_fluency",
+      "module_num": 2,
+      "title": "Khóa 2: Hệ Thống Kính Ngữ 7 Cấp, Mệnh Đề Định Ngữ, Ma Trận Hán–Hàn Đối Chiếu Hán–Việt & Trung Cấp Vững Vàng (TOPIK 3–4)",
+      "category": "core",
+      "day_start": 73,
+      "day_end": 142,
+      "total_days": 70,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "ko3_corporate_fdi_it_manufacturing",
+      "module_num": 3,
+      "title": "Khóa 3: Tiếng Hàn Doanh Nghiệp FDI (Samsung/LG/Hyundai), Phê Duyệt 기안서/품의서, Sản Xuất Bán Dẫn–QA/QC & CNTT Phần Mềm",
+      "category": "professional",
+      "day_start": 143,
+      "day_end": 212,
+      "total_days": 70,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "ko4_topik5_6_academic_essay_media",
+      "module_num": 4,
+      "title": "Khóa 4: Tiếng Hàn Học Thuật Thượng Cấp TOPIK 5–6, Thành Ngữ – Tục Ngữ, Biểu Tượng Âm Thanh & Viết Đại Luận Văn 700 Chữ (Câu 54)",
+      "category": "advanced",
+      "day_start": 213,
+      "day_end": 282,
+      "total_days": 70,
+      "chapter_count": 2
+    },
+    {
+      "module_id": "ko5_interpretation_localization_capstone",
+      "module_num": 5,
+      "title": "Khóa 5: Nghệ Thuật Biên Phiên Dịch Chuyên Gia Hàn–Việt (Pháp Lý, Tài Chính, Bán Dẫn–CNTT, Bản Địa Hóa) & Tổng Capstone Toàn Học Viện",
+      "category": "capstone_mastery",
+      "day_start": 283,
+      "day_end": 346,
+      "total_days": 64,
+      "chapter_count": 2
+    }
   ]
 }

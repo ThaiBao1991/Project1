@@ -555,29 +555,27 @@ Không bao giờ chỉ dựa vào trí nhớ tổng quát; phải đối chiếu
 
 ---
 
-## 15. Chốt Chặn Bắt Buộc V6 Cho Chuyên Đề Văn Hóa – Lịch Sử – Văn Học – Giao Tiếp (`V6 Mandatory Storytelling & Release Gates`)
+## 15. Kiến Trúc 5+1 Khuôn Giáo Trình Chuẩn & Chốt Chặn V6 (`5+1 PEDAGOGY_TRACKS` — Bắt Buộc Số 1)
 
-Mọi Học viện hoặc Roadmap V6 thuộc nhóm nhân văn, điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn, triết học hoặc nghệ thuật giao tiếp – hùng biện **BẮT BUỘC** tuân thủ đồng thời **3 chốt chặn (Gates A, B, C)** dưới đây:
+TUYỆT ĐỐI KHÔNG dùng chung một khuôn kỹ thuật (9 mục IT, `Input → Output`, Mermaid, Review/Capstone luyện thi) cho mọi ngành nghề. Trước khi tạo bất kỳ Roadmap/Học viện V6 nào, **BẮT BUỘC** gán đúng 1 trong **6 khuôn (`pedagogy_mode`)** sau:
 
-### 15.1 Gate A — Đóng Khung Học Thuật Văn Hóa – Lịch Sử – Văn Học Dân Gian (`Academic Cultural–Historical–Folklore Framing`)
-- **Phạm vi:** Các điển tích/mô-típ nhạy cảm trong lịch sử, thần thoại hoặc cổ tích nguyên bản (ví dụ: tự sát vì danh dự như *Nhị đào sát tam sĩ*, bị xử tử bằng độc cần như *Socrates*, trầm mình giữ tiết như *Khuất Nguyên*, chiến trận cổ đại, xung đột khốc liệt trong truyện Grimm/dân gian nguyên bản).
-- **Quy chuẩn bắt buộc:**
-  - Đặt `archetype = "research_humanities_lang"` trong `course` / `domain_profile` và ghi rõ nhãn `risk_flags` mang tính phân tích học thuật, **không cổ súy / không hướng dẫn tự hại hay bạo lực** (`non-endorsement framing`).
-  - Đóng khung mọi bài giảng theo góc nhìn **văn học so sánh, lịch sử văn hóa và triết học đạo đức** (tránh kích hoạt từ chối chính sách `W_POLICY_REFUSAL` trên Web AI 0-API và tránh bị `curriculum_auditor.py` bắt nhầm `W_SAFETY_RISK` làm kẹt Auto-Resume).
-  - Không trộn khung bảo hộ lao động/hóa chất DIY vào chủ đề nhân văn thuần túy khi không có thao tác vật lý nguy hiểm.
+| # | Mã Track (`pedagogy_mode`) | Nhóm ngành gộp / tách | Cấu trúc bài học chuẩn | Cổng kiểm định & Trải nghiệm đọc |
+| :-: | :--- | :--- | :--- | :--- |
+| **1** | `code_software` | Code, Lập trình, AI/LLM, Game Engine, RE, SQL/VBA | 9 mục kỹ thuật (`Input→Output`, Mermaid, Code chạy thật, Labs, Flashcards) | `hands_on >= 35%`, Review + Capstone, Studio Kỹ thuật |
+| **2** | `literary_anthology` | Văn học, Truyện kể, Điển tích, Triết học, Bác học, Thần thoại, Cổ tích, Ngụ ngôn, Tiếu lâm *(tách khỏi IT)* | **Sách Văn Học & Bàn Trà (4 mạch):** `STORY` (60–65% truyện sống động có đối thoại + `plot_anchors`) → `REFLECTION` (lời bình văn xuôi trầm lắng) → `WISDOM` (câu bất hủ + đối ứng Đông–Tây) → `CONVERSATION` (gieo ý tự nhiên). **CẤM** `Input→Output`, Mermaid, Bài tập, ngày Ôn thi/Capstone! | Literary Audit (`0%` trùng truyện, không ép `hands_on`/Review), **tự bật Book Mode** (Sepia/Serif) |
+| **3** | `craft_engineering` | Cơ khí, Điện tử, DIY, Đồ chơi STEM, Ẩm thực, Thể hình *(tách khỏi văn học)* | Nguyên lý vật lý → Thông số thật (`mm`, `°C`, `V/A`, PPE) → Quy trình từng bước → Lỗi hỏng & nghiệm thu | Bắt buộc thông số thật + bảo hộ PPE |
+| **4** | `business_finance` | **Gộp:** Kế toán, Thuế, Quản trị, Kinh doanh, Đầu tư & **Tính toán Lời – Lỗ** | Cơ chế dòng tiền → **Bảng Tính Lời–Lỗ / Định Khoản số liệu thật** → **Case Study 1 Thắng vs 1 Thua lỗ** → Bẫy tài chính & năm hiệu lực luật | Bắt buộc số liệu thật + khuyến cáo tham khảo (không thay thế tư vấn đầu tư/pháp lý) |
+| **5** | `esoteric_divination` | **Tách riêng:** Tử Vi, Bát Tự, Kinh Dịch, Kỳ Môn, Phong Thủy, Nhân Tướng, Tarot, Chiêm tinh, Xem bói, Tâm linh | Tâm pháp & Ký hiệu học → Quy tắc an sao/lập quẻ + Bảng tra cứu → **Ca Luận Giải Mẫu Giả Lập (`READING_CASE`)** → Đối chiếu trường phái & ranh giới đạo đức | Khung khảo cứu cổ học – tâm lý biểu tượng (không ép Mermaid/IT, cấm mê tín cực đoan/y khoa) |
+| **6** | `language_immersion` | Ngoại ngữ Anh / Nhật / Trung / Hàn | Chuẩn 7 ngày / Unit (Vocab → Grammar → Phonetics/Kanji → Read → Listen → Shadowing → Review) | Chuẩn đa kỹ năng ngôn ngữ |
 
-### 15.2 Gate B — Giải Phẫu Đa Tầng & Giao Tiếp Uyên Bác (`Multi-Layer Story Anatomy & Eloquent Communication`)
-Mọi bài học kể chuyện / điển tích **KHÔNG ĐƯỢC** chỉ tóm tắt cốt truyện bề mặt mà **BẮT BUỘC** triển khai đủ **5 tầng phân tích** ngay trong **9 thẻ `[SECTION:...]` chuẩn** (`[SECTION:CORE]`, `[SECTION:EXAMPLES]`, v.v.):
-1. **Cốt truyện sống động + Câu thoại bất hủ & Bối cảnh lịch sử gốc:** Dựng lại diễn biến súc tích, trích dẫn câu thoại/nguyên văn kinh điển và bối cảnh thời đại.
-2. **Ý nghĩa triết lý & tâm lý học:** Mổ xẻ động cơ nhân vật, quy luật nhân sinh, bẫy nhận thức hoặc tư tưởng cốt lõi.
-3. **Góc phản biện hiện đại:** Phân tách giá trị minh triết vượt thời đại khỏi giáo điều cực đoan hay định kiến lịch sử (ví dụ đọc lại *Nhị Thập Tứ Hiếu* bằng nhãn quan nhân văn hiện đại).
-4. **Đối chiếu Đông – Tây liên văn hóa:** So sánh song song với điển tích, triết gia hoặc mô-típ tương đồng giữa văn minh Đông phương và Tây phương.
-5. **Ứng dụng thực chiến trong giao tiếp uyên bác & sáng tác:** Cách dẫn điển tích tự nhiên trong trò chuyện dí dỏm, hùng biện, đàm phán (tránh khoe chữ sáo rỗng) và chuyển thể thành *lore* / kịch bản **Game & Điện ảnh**.
+### 15.1 Gate A — Đóng Khung Học Thuật Văn Hóa – Lịch Sử – Cổ Học (`Academic Cultural Framing`)
+- Áp dụng cho cả `literary_anthology` (bi kịch danh dự như *Nhị đào sát tam sĩ*, *Socrates*, *Khuất Nguyên*, Grimm nguyên bản) và `esoteric_divination` (Tử Vi, Kinh Dịch, xem bói, Tarot): đặt khung **văn học so sánh / lịch sử tư tưởng / khảo cứu cổ học – tâm lý biểu tượng** (`non-endorsement framing`) để Web AI 0-API không từ chối (`W_POLICY_REFUSAL`) và `curriculum_auditor.py` không bắt nhầm `W_SAFETY_RISK`.
 
-### 15.3 Gate C — Chốt Chặn Kỹ Thuật V6 & Đồng Bộ `dldata` (`V6 Technical & dldata Release Gate`)
-Trước khi phát hành hoặc đăng ký Học viện V6 mới vào thư viện chuẩn, bắt buộc hoàn tất 5 kiểm định sau:
-1. **`strict_pacing=True`:** Đạt **`Health 100/100 · 0 Errors · 0 Warnings · 0 Infos`**, `mojibake == 0` cho từng khóa lẻ lẫn bản gộp toàn tập.
-2. **Quét trùng lặp liên thư viện (`DedupIndex`):** Đạt **0% xung đột trùng lặp** (`0` lỗi, `0` cảnh báo) khi đối chiếu 3 trục với **toàn bộ các Học viện V6 hiện có** trong `thuvien_giaotrinh_v6/library_manifest.json` (đặc biệt kiểm soát ranh giới tách biệt với khóa `#10` `a07_contemplative_eastern_v6`).
-3. **Giả lập hậu kiểm (`Post-Gen Dry-Run Simulation`):** Chạy `audit_lesson_content` (và mô phỏng worker đầu-cuối trên các bài nhạy cảm tiêu biểu) đạt **`0` lỗi chặn** (`0` `W_SAFETY_RISK`, `0` `W_POLICY_REFUSAL`).
-4. **Đăng ký thư viện chuẩn:** Cập nhật đầy đủ vào `thuvien_giaotrinh_v6/library_manifest.json`, `LIBRARY_INDEX.md`, và thư mục `ready_to_load/` (đủ 4 tệp `.v6.json`, `.md`, `.toc.md`, `.audit.md`).
-5. **Khởi tạo sẵn `dldata/` cùng cấp `output/`:** Đồng bộ qua `save_curriculum` + `export_offline_studio` (kèm `warnings_report` chuẩn `100/100`, bảo toàn các `day_*.json` nếu đã có) để nút `📦 Tự Tải Hết V6 Còn Thiếu (→ dldata)` trong `AskCpl.py` tự động nhận diện và xếp hàng tải ngay lập tức.
+### 15.2 Gate B — Đúng Giọng Văn Từng Track & Neo Cốt Truyện (`plot_anchors`)
+- Với `literary_anthology`: cấm câu khuôn mẫu máy móc kiểu *"Khung Giải Phẫu 5 Tầng"*, *"Input → Output"* hay gạch đầu dòng tóm tắt; các điển tích dễ bị AI kể sai chi tiết bắt buộc phải gắn `plot_anchors` ngay trong day spec (ví dụ *Trạng Quỳnh Mầm Đá* dọn cơm nguội chấm tương đại phong, không ăn cục đá).
+
+### 15.3 Gate C — Chốt Chặn Kỹ Thuật V6 & Đồng Bộ `dldata` (`Release Gate`)
+1. **`strict_pacing=True`:** Đạt **`Health 100/100 · 0 Errors · 0 Warnings · 0 Infos`**, `mojibake == 0`.
+2. **Quét trùng lặp liên thư viện (`DedupIndex`):** `0%` xung đột với toàn bộ Học viện V6 trong `thuvien_giaotrinh_v6/library_manifest.json`.
+3. **Giả lập hậu kiểm (`Post-Gen Dry-Run`):** Chạy `audit_lesson_content` đạt `0` lỗi chặn.
+4. **Đăng ký & Khởi tạo `dldata/` (hoặc `dldata_book/`):** Cập nhật `library_manifest.json`, `LIBRARY_INDEX.md`, `ready_to_load/` và đồng bộ Offline Studio (`export_offline_studio`, tự bật Book Mode nếu là văn học/cổ học).
