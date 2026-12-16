@@ -1,6 +1,10 @@
 {
 	"folders": [
 		{
+			"name": "AskCpl",
+			"path": "Download/AskCpl"
+		},
+		{
 			"name": "Sango7",
 			"path": "Game/Source/Sango7"
 		},

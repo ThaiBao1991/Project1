@@ -2262,7 +2262,7 @@ if __name__ == "__main__":
             pass
     elif _args.batch_v6:
         from settings import load_settings
-        from web_ai_bridge import WebAIBridgeServer
+        from web_ai_bridge import AskCplBridge
 
         _st = load_settings().get("gemini", {})
         _mode = _args.mode or _st.get("run_transport_mode", "web_addon")
@@ -2270,7 +2270,7 @@ if __name__ == "__main__":
         _tok = _st.get("bridge_token") or None
         _bridge = None
         if _mode in ("web_addon", "hybrid"):
-            _bridge = WebAIBridgeServer(port=5688, token=_tok)
+            _bridge = AskCplBridge(port=5688, token=_tok)
             try:
                 _bridge.start()
             except OSError:

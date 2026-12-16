@@ -1,1 +1,116 @@
-[]
+[
+  {
+    "day": 4,
+    "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+    "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+    "unit_id": "ws01_u01_chunqiu_diplomacy_honor",
+    "title": "Nhị Đào Sát Tam Sĩ (Án Tử & Tề Cảnh Công): Hai Quả Đào Giết Ba Dũng Sĩ & Phản Biện Danh Dự Độc Hại",
+    "lesson_type": "pitfalls_debug",
+    "keywords": [
+      "er_tao_sha_san_shi",
+      "toxic_honor_critique"
+    ],
+    "summary": "Bầu trời xứ Tề những năm giữa thời Xuân Thu ngập tràn một bầu không khí trầm ùng, rạo rực mà cũng đầy bất an. Trên ngai vàng nước Tề, Tề Cảnh Công tuy ngồi ở vị trí chúa tể một phương, nhưng mỗi khi bái triều lại không khỏi rùng mình trước ",
+    "excerpt": "Câu Chuyện Trọn Vẹn Bầu trời xứ Tề những năm giữa thời Xuân Thu ngập tràn một bầu không khí trầm ùng, rạo rực mà cũng đầy bất an. Trên ngai vàng nước Tề, Tề Cảnh Công tuy ngồi ở vị trí chúa tể một phương, nhưng mỗi khi bái triều lại không khỏi rùng mình trước bóng đao quang kiếm ảnh. Sự uy hiếp lớn nhất đối với ngai vàng lúc bấy giờ không đến từ các nước chư",
+    "provider": "gemini-3.5-flash",
+    "backend": "gemini_api",
+    "status": "complete",
+    "visuals": 3,
+    "flashcards": 0,
+    "warning_codes": [],
+    "error_count": 0,
+    "warning_count": 0
+  },
+  {
+    "day": 14,
+    "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+    "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+    "unit_id": "ws01_u02_zhanguo_strategists_qu_yuan",
+    "title": "Kê Minh Cẩu Đạo (Mạnh Thường Quân): Tiếng Gà Gáy & Tài Trộm Cắp Nhỏ Cứu Mạng Giữa Cửa Ải Hàm Cốc",
+    "lesson_type": "lab_practice",
+    "keywords": [
+      "ke_minh_cau_dao",
+      "mengchangjun_diverse_talent"
+    ],
+    "summary": "Trang Sách Số 14: Tiếng Gà Gáy & Tài Trộm Cắp Nhỏ Cứu Mạng Giữa Cửa Ải Hàm Cốc Vào những năm tháng giang sơn Trung Hoa bị xâu xé bởi ngọn lửa chiến tranh thời Chiến Quốc, tại đất Tề có vị công tử tên Điền Văn, danh xưng Mạnh Thường Quân. Kh",
+    "excerpt": "Câu Chuyện Trọn Vẹn Trang Sách Số 14: Tiếng Gà Gáy &amp; Tài Trộm Cắp Nhỏ Cứu Mạng Giữa Cửa Ải Hàm Cốc Vào những năm tháng giang sơn Trung Hoa bị xâu xé bởi ngọn lửa chiến tranh thời Chiến Quốc, tại đất Tề có vị công tử tên Điền Văn, danh xưng Mạnh Thường Quân. Khắp thiên hạ khi ấy không ai là không nghe danh ông—một vị chư hầu khát tài như người đi trên sa ",
+    "provider": "gemini-3.5-flash",
+    "backend": "gemini_api",
+    "status": "complete",
+    "visuals": 3,
+    "flashcards": 0,
+    "warning_codes": [],
+    "error_count": 0,
+    "warning_count": 0
+  },
+  {
+    "day": 276,
+    "chapter_id": "ws06_ch01_ancient_greek_roman_philosophy",
+    "chapter_title": "Chương 16: Triết Học Hy–La Cổ Đại — Ba Cái Sàng Socrates, Chén Độc Cần, Hang Động Plato, Aristotle & Khắc Kỷ",
+    "unit_id": "ws06_u01_presocratics_socrates_diogenes",
+    "title": "Ba Cái Sàng Của Socrates (Sự Thật – Tốt Đẹp – Hữu Ích): Bộ Lọc Vàng Hóa Giải Tin Đồn Hiện Đại",
+    "lesson_type": "worked_example",
+    "keywords": [
+      "socrates_three_sieves",
+      "gossip_filter_communication"
+    ],
+    "summary": "Ánh nắng vàng vọt của buổi chiều tà Athens len lỏi qua những cột trụ cẩm thạch rêu phong của đền Parthenon, hắt những vệt dài tĩnh lặng lên khoảng sân gạch rộng trước hiên nhà triết gia Socrates. Ở nơi đó, giữa bầu không khí tưởng chừng như",
+    "excerpt": "Câu Chuyện Trọn Vẹn Ánh nắng vàng vọt của buổi chiều tà Athens len lỏi qua những cột trụ cẩm thạch rêu phong của đền Parthenon, hắt những vệt dài tĩnh lặng lên khoảng sân gạch rộng trước hiên nhà triết gia Socrates. Ở nơi đó, giữa bầu không khí tưởng chừng như chỉ có tiếng gió thổi qua những khóm ô-liu già cỗi và tiếng chuông mục đồng văng vẳng từ xa, nhịp s",
+    "provider": "gemini-3.5-flash-lite",
+    "backend": "gemini_api",
+    "status": "complete",
+    "visuals": 3,
+    "flashcards": 0,
+    "warning_codes": [],
+    "error_count": 0,
+    "warning_count": 0
+  },
+  {
+    "day": 479,
+    "chapter_id": "ws10_ch01_morphology_grimm_andersen_arabian",
+    "chapter_title": "Chương 26: Hình Thái Học Cổ Tích, Dị Bản Anh Em Nhà Grimm, Hans Christian Andersen & Nghìn Lẻ Một Đêm",
+    "unit_id": "ws10_u01_folklore_morphology_and_grimm_originals",
+    "title": "Cô Bé Quàng Khăn Đỏ: Từ Câu Chuyện Cảnh Giác Rừng Sâu Đến Diễn Giải Perrault & Grimm",
+    "lesson_type": "lab_practice",
+    "keywords": [
+      "red_riding_hood",
+      "perrault_vs_grimm",
+      "risk_literacy"
+    ],
+    "summary": "Dưới ánh lửa bập bùng của buổi chiều tà rắc thứ ánh vàng pha lê lên những trang sách cổ, ta hãy cùng nhau lật lại một trong những miền ký ức thơ ấu quen thuộc nhất của nhân loại, nhưng đồng thời cũng là một vực thẳm đầy ám ảnh của tri thức ",
+    "excerpt": "Câu Chuyện Trọn Vẹn Dưới ánh lửa bập bùng của buổi chiều tà rắc thứ ánh vàng pha lê lên những trang sách cổ, ta hãy cùng nhau lật lại một trong những miền ký ức thơ ấu quen thuộc nhất của nhân loại, nhưng đồng thời cũng là một vực thẳm đầy ám ảnh của tri thức dân gian: câu chuyện về cô bé mang chiếc khăn quàng đỏ rực như giọt máu giữa rừng sâu. Thuở ban đầu,",
+    "provider": "gemini-3.5-flash-lite",
+    "backend": "gemini_api",
+    "status": "complete",
+    "visuals": 1,
+    "flashcards": 0,
+    "warning_codes": [
+      "W_SAFETY_RISK"
+    ],
+    "error_count": 0,
+    "warning_count": 1
+  },
+  {
+    "day": 525,
+    "chapter_id": "ws11_ch01_vietnamese_asian_intellectual_wit",
+    "chapter_title": "Chương 28: Tiếng Cười Trí Tuệ Việt Nam (Trạng Quỳnh, Ba Giai – Tú Xuất, Xiển Bột) & Tiếu Lâm Bác Học Á Đông – Trung Á",
+    "unit_id": "ws11_u01_vietnamese_trang_and_folk_satire",
+    "title": "Trạng Quỳnh Dâng Món 'Mầm Đá' Cho Chúa Trịnh: Nghệ Thuật Chữa Bệnh Tự Phụ Bằng Sự Chờ Đợi",
+    "lesson_type": "worked_example",
+    "keywords": [
+      "trang_quynh",
+      "mam_da",
+      "scarcity_value"
+    ],
+    "summary": "Khói trà sen thảng thốt bay lên từ chiếc ấm sứ men ngọc, quyện vào thứ ánh sáng vàng vọt của buổi hoàng hôn đổ xuống hiên nhà. Trong tĩnh lặng của không gian chìm đắm trong hoài niệm, người ta chợt nhớ về một thời đũa ngọc mâm vàng, nơi chố",
+    "excerpt": "Câu Chuyện Trọn Vẹn Khói trà sen thảng thốt bay lên từ chiếc ấm sứ men ngọc, quyện vào thứ ánh sáng vàng vọt của buổi hoàng hôn đổ xuống hiên nhà. Trong tĩnh lặng của không gian chìm đắm trong hoài niệm, người ta chợt nhớ về một thời đũa ngọc mâm vàng, nơi chốn phủ đệ của Chúa Trịnh nguy nga tráng lệ bậc nhất kinh kỳ Thăng Long. Nơi lầu son gác tía ấy, có mộ",
+    "provider": "gemini-3.5-flash-lite",
+    "backend": "gemini_api",
+    "status": "complete",
+    "visuals": 0,
+    "flashcards": 0,
+    "warning_codes": [],
+    "error_count": 0,
+    "warning_count": 0
+  }
+]

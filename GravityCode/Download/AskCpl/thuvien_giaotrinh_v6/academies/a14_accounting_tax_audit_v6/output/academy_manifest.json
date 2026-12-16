@@ -1,0 +1,560 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a14_accounting_tax_audit_v6",
+  "academy_title": "Đại Học Viện Kế Toán – Thuế – Kiểm Toán – Kế Toán Quản Trị & Chuẩn Mực Quốc Tế IFRS Toàn Diện 2026",
+  "archetype": "accounting_finance",
+  "legacy_sources": [
+    "Tổng hợp Chế độ Kế toán Thông tư 99/2025/TT-BTC (hiệu lực 01/01/2026), TT 133/2016, Luật GTGT 48/2024, Luật TNDN 67/2025, NĐ 70/2025, VSA/ISA, COSO & IFRS/IAS"
+  ],
+  "rationale": "Xây dựng Học Viện V6 #17 chuyên sâu trọn đời nghề Kế toán – Thuế – Kiểm toán – Quản trị – IFRS cập nhật toàn bộ cải cách pháp luật Việt Nam 2025–2026: chuyển đổi từ Thông tư 200/2014 sang Thông tư 99/2025/TT-BTC (71 tài khoản cấp 1, `TK 215` Tài sản sinh học, `TK 332` Phải trả cổ tức, `TK 419` Cổ phiếu mua lại, `TK 171` Repo, `TK 82112` Pillar 2, đổi tên Báo cáo tình hình tài chính mã số cố định và quyền tự chủ Quy chế nội bộ); làm chủ Luật Thuế GTGT 48/2024/QH15 (thanh toán không dùng tiền mặt từ 01/07/2025, sàn TMĐT nộp thay, miễn 200tr), Luật Thuế TNDN 67/2025/QH15 (biểu thuế suất 15%/17%/20% & Pillar 2), NĐ 70/2025 HĐĐT & xóa bỏ thuế khoán Hộ kinh doanh 2026; giá thành sản xuất + 5 ngành đặc thù (Xây lắp, XNK, TMĐT, F&B, Phần mềm), Kế toán quản trị `ABC/CVP/Variance`, 25 bước soát xét chống thanh tra thuế, Kiểm toán độc lập `VSA/ISA` & `Forensic Accounting`, chuyển đổi `IFRS` (`15, 16, 9, 36`) + Hợp nhất tập đoàn và thực hành Kế toán Trưởng.",
+  "latest_trends": [
+    "Cập nhật 100% chế độ kế toán Thông tư 99/2025/TT-BTC (hiệu lực 01/01/2026 thay TT 200/2014) kết hợp đối chiếu TT 133/2016 và IFRS/IAS",
+    "Thực chiến cải cách thuế Việt Nam 2025–2026: Luật Thuế GTGT 48/2024/QH15, Luật Thuế TNDN 67/2025/QH15 (`15%–17%–20%`), NĐ 70/2025 HĐĐT & Hộ kinh doanh bỏ thuế khoán 2026",
+    "Kết hợp 5 lớp năng lực cấp cao: Bút toán Nợ/Có chuẩn – Kế toán quản trị FP&A – Soát xét thanh tra thuế – Kiểm toán Forensic (`Beneish/Benford`) – Hợp nhất `IFRS` & AI đối soát XML an toàn"
+  ],
+  "hardware_or_legal_notes": [
+    "Nội dung cập nhật theo Thông tư 99/2025/TT-BTC (ban hành 27/10/2025, hiệu lực 01/01/2026 thay TT 200/2014), TT 133/2016/TT-BTC, Luật GTGT 48/2024/QH15, Luật TNDN 67/2025/QH15, NĐ 70/2025/NĐ-CP và IFRS/IAS.",
+    "Tài liệu chỉ phục vụ đào tạo phân tích nghiệp vụ kế toán – thuế – kiểm toán thực hành; không thay thế văn bản tư vấn pháp lý, tư vấn thuế hoặc ý kiến kiểm toán độc lập chính thức."
+  ],
+  "total_courses": 12,
+  "total_days": 526,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "accounting_tax_audit_complete_526d",
+    "title": "Đại Học Viện Kế Toán – Thuế – Kiểm Toán – Kế Toán Quản Trị & Chuẩn Mực Quốc Tế IFRS Toàn Diện 2026",
+    "total_days": 526,
+    "chapters": 24,
+    "modules": 12,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 31,
+        "2": 150,
+        "3": 216,
+        "4": 129,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 81,
+        "worked_example": 72,
+        "lab_practice": 121,
+        "pitfalls_debug": 81,
+        "review": 23,
+        "capstone": 148
+      },
+      "beginner_l1_l2_pct": 34.4,
+      "hands_on_pct": 52.1
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "accounting_tax_audit_complete_526d.v6.json",
+    "markdown_md": "accounting_tax_audit_complete_526d.md",
+    "toc_md": "accounting_tax_audit_complete_526d.toc.md",
+    "audit_md": "accounting_tax_audit_complete_526d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "acc01_principles_and_tt99_2025",
+      "title": "Khóa 1: Nguyên Lý Kế Toán Từ Số 0 & Chế Độ Kế Toán Doanh Nghiệp `TT 99/2025/TT-BTC` (Hiệu Lực 2026)",
+      "archetype": "accounting_finance",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 7,
+          "2": 25,
+          "3": 13,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 6,
+          "lab_practice": 12,
+          "pitfalls_debug": 9,
+          "review": 2,
+          "capstone": 9
+        },
+        "beginner_l1_l2_pct": 71.1,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc01_principles_and_tt99_2025.v6.json",
+      "markdown_md": "acc01_principles_and_tt99_2025.md",
+      "toc_md": "acc01_principles_and_tt99_2025.toc.md",
+      "audit_md": "acc01_principles_and_tt99_2025.audit.md"
+    },
+    {
+      "course_id": "acc02_current_assets_cash_ar_inventory",
+      "title": "Khóa 2: Kế Toán Tài Sản Ngắn Hạn — Tiền (`111/112`), Ngoại Tệ `TT 99/2025`, Công Nợ (`131/141`) & Hàng Tồn Kho (`151–158`)",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc01_principles_and_tt99_2025"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 15,
+          "3": 23,
+          "4": 4,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "pitfalls_debug": 8,
+          "lab_practice": 10,
+          "worked_example": 6,
+          "review": 2,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 40.0,
+        "hands_on_pct": 53.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc02_current_assets_cash_ar_inventory.v6.json",
+      "markdown_md": "acc02_current_assets_cash_ar_inventory.md",
+      "toc_md": "acc02_current_assets_cash_ar_inventory.toc.md",
+      "audit_md": "acc02_current_assets_cash_ar_inventory.audit.md"
+    },
+    {
+      "course_id": "acc03_fixed_biological_investments_equity",
+      "title": "Khóa 3: Kế Toán TSCĐ (`211–214`), Tài Sản Sinh Học (`TK 215`), Đầu Tư (`121–228`, `171`), Nợ Vay & Vốn Chủ (`411, 419, 332`)",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc02_current_assets_cash_ar_inventory"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 12,
+          "3": 24,
+          "4": 7,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 6,
+          "lab_practice": 11,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 13
+        },
+        "beginner_l1_l2_pct": 31.1,
+        "hands_on_pct": 51.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc03_fixed_biological_investments_equity.v6.json",
+      "markdown_md": "acc03_fixed_biological_investments_equity.md",
+      "toc_md": "acc03_fixed_biological_investments_equity.toc.md",
+      "audit_md": "acc03_fixed_biological_investments_equity.audit.md"
+    },
+    {
+      "course_id": "acc04_payroll_revenue_and_fs_tt99",
+      "title": "Khóa 4: Kế Toán Tiền Lương – BHXH, Ghi Nhận Doanh Thu & Lập Trọn Bộ 4 Báo Cáo Tài Chính `TT 99/2025/TT-BTC`",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc03_fixed_biological_investments_equity"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 11,
+          "3": 16,
+          "4": 12,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 4,
+          "lab_practice": 8,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 30.0,
+        "hands_on_pct": 45.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc04_payroll_revenue_and_fs_tt99.v6.json",
+      "markdown_md": "acc04_payroll_revenue_and_fs_tt99.md",
+      "toc_md": "acc04_payroll_revenue_and_fs_tt99.toc.md",
+      "audit_md": "acc04_payroll_revenue_and_fs_tt99.audit.md"
+    },
+    {
+      "course_id": "acc05_einvoice_nd70_vat48_household_2026",
+      "title": "Khóa 5: Hóa Đơn Điện Tử (`NĐ 70/2025`), Thuế GTGT (`Luật 48/2024/QH15`) & Kế Toán Hộ Kinh Doanh Bỏ Thuế Khoán 2026",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc01_principles_and_tt99_2025"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 13,
+          "3": 20,
+          "4": 9,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 5,
+          "worked_example": 6,
+          "lab_practice": 11,
+          "pitfalls_debug": 7,
+          "review": 2,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 35.6,
+        "hands_on_pct": 53.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc05_einvoice_nd70_vat48_household_2026.v6.json",
+      "markdown_md": "acc05_einvoice_nd70_vat48_household_2026.md",
+      "toc_md": "acc05_einvoice_nd70_vat48_household_2026.toc.md",
+      "audit_md": "acc05_einvoice_nd70_vat48_household_2026.audit.md"
+    },
+    {
+      "course_id": "acc06_cit67_pit_fct_transfer_pricing",
+      "title": "Khóa 6: Thuế TNDN (`Luật 67/2025/QH15` `15%–17%–20%`), Quyết Toán Thuế TNCN, Thuế Nhà Thầu (`FCT`) & Giao Dịch Liên Kết",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc04_payroll_revenue_and_fs_tt99",
+        "acc05_einvoice_nd70_vat48_household_2026"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 7,
+          "3": 20,
+          "4": 16,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 6,
+          "lab_practice": 10,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 20.0,
+        "hands_on_pct": 48.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc06_cit67_pit_fct_transfer_pricing.v6.json",
+      "markdown_md": "acc06_cit67_pit_fct_transfer_pricing.md",
+      "toc_md": "acc06_cit67_pit_fct_transfer_pricing.toc.md",
+      "audit_md": "acc06_cit67_pit_fct_transfer_pricing.audit.md"
+    },
+    {
+      "course_id": "acc07_cost_accounting_and_special_sectors",
+      "title": "Khóa 7: Kế Toán Giá Thành Sản Xuất (`621–622–627 → 154`) & Kế Toán Chuyên Ngành (Xây Lắp, Xuất Nhập Khẩu, TMĐT, F&B, Phần Mềm)",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc04_payroll_revenue_and_fs_tt99",
+        "acc05_einvoice_nd70_vat48_household_2026"
+      ],
+      "total_days": 46,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 8,
+          "3": 22,
+          "4": 13,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 11,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 13
+        },
+        "beginner_l1_l2_pct": 23.9,
+        "hands_on_pct": 52.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc07_cost_accounting_and_special_sectors.v6.json",
+      "markdown_md": "acc07_cost_accounting_and_special_sectors.md",
+      "toc_md": "acc07_cost_accounting_and_special_sectors.toc.md",
+      "audit_md": "acc07_cost_accounting_and_special_sectors.audit.md"
+    },
+    {
+      "course_id": "acc08_management_accounting_budgeting",
+      "title": "Khóa 8: Kế Toán Quản Trị Chi Phí, Phương Pháp `ABC Costing`, Dự Toán Ngân Sách Tổng Thể (`Master Budget`) & Phân Tích Biến Động",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc04_payroll_revenue_and_fs_tt99",
+        "acc07_cost_accounting_and_special_sectors"
+      ],
+      "total_days": 44,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 13,
+          "3": 21,
+          "4": 8,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 10,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 12
+        },
+        "beginner_l1_l2_pct": 34.1,
+        "hands_on_pct": 52.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc08_management_accounting_budgeting.v6.json",
+      "markdown_md": "acc08_management_accounting_budgeting.md",
+      "toc_md": "acc08_management_accounting_budgeting.toc.md",
+      "audit_md": "acc08_management_accounting_budgeting.audit.md"
+    },
+    {
+      "course_id": "acc09_book_review_tax_inspection_defense",
+      "title": "Khóa 9: Soát Xét Sổ Sách Cuối Năm, Xử Lý Rủi Ro Hóa Đơn & Kỹ Năng Giải Trình Thanh Tra – Kiểm Tra Thuế 2026",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc05_einvoice_nd70_vat48_household_2026",
+        "acc06_cit67_pit_fct_transfer_pricing"
+      ],
+      "total_days": 44,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 10,
+          "3": 16,
+          "4": 15,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 6,
+          "lab_practice": 9,
+          "pitfalls_debug": 7,
+          "review": 2,
+          "capstone": 13
+        },
+        "beginner_l1_l2_pct": 29.5,
+        "hands_on_pct": 50.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc09_book_review_tax_inspection_defense.v6.json",
+      "markdown_md": "acc09_book_review_tax_inspection_defense.md",
+      "toc_md": "acc09_book_review_tax_inspection_defense.toc.md",
+      "audit_md": "acc09_book_review_tax_inspection_defense.audit.md"
+    },
+    {
+      "course_id": "acc10_audit_internal_control_forensic",
+      "title": "Khóa 10: Kiểm Toán Độc Lập (`VSA / ISA`), Kiểm Toán Nội Bộ (`COSO`) & Kế Toán Điều Tra Gian Lận (`Forensic Accounting`)",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc04_payroll_revenue_and_fs_tt99",
+        "acc09_book_review_tax_inspection_defense"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 10,
+          "3": 19,
+          "4": 11,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 6,
+          "lab_practice": 10,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 12
+        },
+        "beginner_l1_l2_pct": 28.6,
+        "hands_on_pct": 52.4
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc10_audit_internal_control_forensic.v6.json",
+      "markdown_md": "acc10_audit_internal_control_forensic.md",
+      "toc_md": "acc10_audit_internal_control_forensic.toc.md",
+      "audit_md": "acc10_audit_internal_control_forensic.audit.md"
+    },
+    {
+      "course_id": "acc11_ifrs_ias_and_group_consolidation",
+      "title": "Khóa 11: Chuẩn Mực Báo Cáo Tài Chính Quốc Tế (`IFRS / IAS` — `15, 16, 9, 36`) & Hợp Nhất BCTC Tập Đoàn (`IFRS 3 / 10`)",
+      "archetype": "accounting_finance",
+      "category": "core",
+      "prerequisites_courses": [
+        "acc04_payroll_revenue_and_fs_tt99",
+        "acc10_audit_internal_control_forensic"
+      ],
+      "total_days": 46,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 10,
+          "3": 11,
+          "4": 24,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 6,
+          "lab_practice": 11,
+          "pitfalls_debug": 7,
+          "review": 2,
+          "capstone": 12
+        },
+        "beginner_l1_l2_pct": 23.9,
+        "hands_on_pct": 52.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc11_ifrs_ias_and_group_consolidation.v6.json",
+      "markdown_md": "acc11_ifrs_ias_and_group_consolidation.md",
+      "toc_md": "acc11_ifrs_ias_and_group_consolidation.toc.md",
+      "audit_md": "acc11_ifrs_ias_and_group_consolidation.audit.md"
+    },
+    {
+      "course_id": "acc12_chief_accountant_erp_ai_capstone",
+      "title": "Khóa 12: Hành Nghề Kế Toán Trưởng, Tự Thiết Kế Quy Chế `TT 99/2025`, Triển Khai `ERP / AI` & Đại Đồ Án Tổng Hợp Toàn Học Viện",
+      "archetype": "accounting_finance",
+      "category": "capstone",
+      "prerequisites_courses": [
+        "acc09_book_review_tax_inspection_defense",
+        "acc10_audit_internal_control_forensic",
+        "acc11_ifrs_ias_and_group_consolidation"
+      ],
+      "total_days": 39,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 16,
+          "3": 11,
+          "4": 10,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 6,
+          "lab_practice": 8,
+          "pitfalls_debug": 7,
+          "review": 1,
+          "capstone": 11
+        },
+        "beginner_l1_l2_pct": 46.2,
+        "hands_on_pct": 53.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "acc12_chief_accountant_erp_ai_capstone.v6.json",
+      "markdown_md": "acc12_chief_accountant_erp_ai_capstone.md",
+      "toc_md": "acc12_chief_accountant_erp_ai_capstone.toc.md",
+      "audit_md": "acc12_chief_accountant_erp_ai_capstone.audit.md"
+    }
+  ]
+}

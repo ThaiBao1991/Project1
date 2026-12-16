@@ -1,3 +1,86 @@
+## 2026-12-15 (Ca 4) — Khởi Tạo Track `clinical_medicine` & Hoàn Chỉnh Học Viện `#18` (`a15_general_medicine_md_v6`, `16` Khóa / `658` Ngày · Y Khoa Bác Sĩ Đa Khoa Toàn Diện)
+
+- **Nâng cấp kiến trúc sư phạm Y khoa (`domain_profiles.py`, `prompt_adapter.py`):**
+  - Bổ sung Track thứ 7 **`clinical_medicine`** (`PEDAGOGY_TRACKS`) ánh xạ tự động từ `health_legal_advisory` khi có từ khóa y khoa lâm sàng (`y khoa`, `bác sĩ`, `đa khoa`, `nhi khoa`, `tai mũi họng`, `chấn thương chỉnh hình`...).
+  - Bổ sung khung học thuật Y khoa chuẩn (`KHUNG ĐÀO TẠO Y KHOA LÂM SÀNG`) và nhánh định dạng bài giảng bắt buộc có Bảng Chẩn Đoán Phân Biệt, **Ca Lâm Sàng Giả Lập (`Clinical Vignette`)** 4 bước, Lưu đồ Mermaid và **Cờ Đỏ Cấp Cứu (`Red Flags`)** + hộp miễn trừ giáo dục y khoa.
+- **Phạm vi & Cấu trúc Học viện `#18` (`thuvien_giaotrinh_v6/academies/a15_general_medicine_md_v6/`):**
+  - Xây mới trọn bộ **16 Khóa học chuyên đề** (`medical_courses_part1.py` K01–K04, `medical_courses_part2.py` K05–K08, `medical_courses_part3.py` K09–K12, `medical_courses_part4.py` K13–K16, `generate_a15_general_medicine_md_v6.py`) với **`658` ngày học 60 phút** (`32` chương), `archetype = "health_legal_advisory"`, `pedagogy_mode = "clinical_medicine"`, khởi tạo sẵn `dldata/` và kệ `ready_to_load/18_general_medicine_md_complete_658d.*` (`0%` trùng lặp với `#01`–`#17`):
+    - `K01–K04` (`42d, 40d, 42d, 44d`): Cơ sở Y sinh & Chẩn đoán (Giải phẫu định khu – Sinh lý, Bệnh học `Robbins` – Vi sinh KST VN – Miễn dịch, Dược lý lâm sàng – chống kháng thuốc `AMR`, Triệu chứng học – `CBC/ABG` – `ECG` 12 chuyển đạo – X-quang & `POCUS`).
+    - `K05–K07` (`42d, 42d, 42d`): Nội khoa Toàn diện (Tim mạch – Hô hấp `ESC/GINA/GOLD`, Tiêu hóa – Gan mật – Nội tiết – Thận Điện giải, Nội Thần kinh – Huyết học `Thalassemia` – Cơ xương khớp – Truyền nhiễm VN `Dengue/Sepsis-3`).
+    - `K08` (`46d`): **Nhi Khoa & Sơ Sinh Toàn Diện (`Nelson`, `IMCI` & Bộ Y tế VN)** — Tăng trưởng WHO, Tiêm chủng VN, Hồi sức – Vàng da sơ sinh, Hô hấp nhi (`RSV/Croup`), Tiêu chảy `ORS A/B/C`, Lồng ruột, Tay chân miệng độ 1–4, Dengue nhi, Kawasaki, Sốt cao co giật & Định liều `mg/kg` / dịch `Holliday-Segar`.
+    - `K09` (`40d`): **Tai – Mũi – Họng & Đầu Mặt Cổ (`Cummings ENT`)** — Viêm tai ngoài/giữa `AOM/OME`, `Cholesteatoma`, `Rinne/Weber` & Điếc đột ngột, `BPPV` (`Dix-Hallpike`/`Epley`), Viêm mũi xoang – Polyp – Chảy máu cam, Viêm họng `Centor`, Áp xe quanh amidan, Cờ đỏ Ung thư vòm họng `NPC` & Cấp cứu dị vật (`Heimlich`).
+    - `K10` (`44d`): **Chấn Thương Chỉnh Hình, Xương – Khớp – Cột Sống & PHCN** — Gãy hở `Gustilo`, Gãy trẻ em `Salter-Harris`, **Chèn ép khoang `6P`**, Tắc mạch mỡ, Gãy & trật khớp chi trên/chi dưới (`Colles`, Thuyền, Cổ xương đùi, `ACL`/Sụn chêm, `Ottawa`, `Achilles`), **Chùm đuôi ngựa (`Cauda Equina`)** & Phục hồi chức năng.
+    - `K11–K14` (`42d, 30d, 40d, 40d`): Ngoại Tổng Quát – Bụng Cấp – Tiết Niệu (`Xoắn tinh hoàn 6h`) – Sọ Não/Ngực – Bỏng `Parkland`, Sản Phụ Khoa (5 cấp cứu sản khoa + `PALM-COEIN` + `WHO MEC`), Nhãn Khoa (`Mắt Đỏ`, Glôcôm góc đóng, Bỏng hóa chất) – Da Liễu `STIs` (`SJS/TEN`) – Răng Hàm Mặt (`Ludwig's Angina`), Tâm Thần – Lão Khoa `Beers` – Y Học Gia Đình & `EBM`.
+    - `K15–K16` (`42d, 40d`): Hồi Sức Cấp Cứu (`BLS/ACLS`, Đường thở `RSI`, Phản vệ `TT 51/2017/TT-BYT`, `ATLS`) – Chống Độc VN (Rắn độc, `NAC`, Phospho hữu cơ, Methanol, `CO`, `Botulinum`), Pháp Luật Y Tế **`Luật 15/2023/QH15` (Đánh giá năng lực 2027)**, `SPIKES`, 10 Hội chứng & **Đại Đồ Án `16 Trạm OSCE` Đa Khoa**.
+- **Kiểm chứng thực tế:**
+  - `build_and_audit_all_v6.py`: **18/18 học viện (`145` khóa · `8,711` ngày)** đạt **`100/100 Health · 0E/0W/0I · CrossDup=0 · Mojibake=0`** (`#01`–`#17` giữ nguyên `8,053` ngày).
+  - `py_compile`, `AskCpl.py --doctor`, `hub_doctor.py --check`, và `unittest` (`test_curriculum_v6.py` + `test_v6_storytelling_gates.py`) đều được chạy kiểm sau lượt sửa cuối.
+
+---
+
+## 2026-12-15 (Ca 3) — Khởi Tạo Hoàn Chỉnh Học Viện `#17` (`a14_accounting_tax_audit_v6`, `12` Khóa / `526` Ngày · Chuyên Ngành Kế Toán – Thuế – Kiểm Toán – IFRS 2026)
+
+- **Phạm vi & Cấu trúc (`thuvien_giaotrinh_v6/academies/a14_accounting_tax_audit_v6/`):**
+  - Xây mới trọn bộ **12 Khóa học chuyên đề** (`accounting_courses_part1.py` K01–K04, `accounting_courses_part2.py` K05–K08, `accounting_courses_part3.py` K09–K12, `generate_a14_accounting_tax_audit_v6.py`) với **`526` ngày học 60 phút** (`24` chương), sử dụng `archetype = "accounting_finance"` & `pedagogy_mode = "business_finance"`, khởi tạo sẵn `dldata/` và kệ `ready_to_load/17_accounting_tax_audit_complete_526d.*` (`0%` trùng lặp với `#01`–`#16`):
+    - `K01` (`45d`): Nguyên Lý Kế Toán Kép, Bộ Sổ Sách & Hệ Thống Tài Khoản Mới Theo `Thông tư 99/2025/TT-BTC` (hiệu lực `01/01/2026`, thay thế `TT 200/2014`; so sánh `TT 133/2016` SME).
+    - `K02` (`45d`): Kế Toán Tài Sản Ngắn Hạn: Tiền Mặt, Ngân Hàng (`TK 112` *Tiền gửi không kỳ hạn*), Công Nợ (`131`, `331`, `2293`), Tồn Kho & Giá Vốn (`FIFO`, Bình quân, `158` *Kho bảo thuế*, `2294`).
+    - `K03` (`45d`): Tài Sản Dài Hạn, Tài Sản Sinh Học (`TK 215` mới), Đầu Tư Tài Chính (`TK 171` *Repo trái phiếu Chính phủ*), Nợ Phải Trả, Cổ Phiếu Mua Lại (`TK 419`), Phải Trả Cổ Tức (`TK 332`) & Bãi Bỏ `441/461/466` (`-> 4118`).
+    - `K04` (`40d`): Tiền Lương – BHXH `32%` (`Luật 41/2024`), Doanh Thu Hợp Đồng, Giá Thành Sơ Khởi, Kết Chuyển `911` & Lập Trọn Bộ **4 Báo Cáo Tài Chính** (**Báo cáo tình hình tài chính** mã số cố định, Kết quả HĐKD, Lưu chuyển tiền tệ Trực tiếp/Gián tiếp, Thuyết minh).
+    - `K05` (`45d`): Hóa Đơn Điện Tử (`NĐ 70/2025`, bỏ hủy hóa đơn cũ -> Mẫu `04/SS-HĐĐT` + điều chỉnh/thay thế, HĐĐT máy tính tiền), **Thuế GTGT (`Luật 48/2024/QH15`)** siết thanh toán không dùng tiền mặt, Sàn TMĐT khấu trừ–nộp thay & Kế toán Hộ Kinh Doanh Bỏ Thuế Khoán từ `01/01/2026`.
+    - `K06` (`45d`): **Thuế TNDN (`Luật 67/2025/QH15`)** thuế suất phân tầng `15% / 17% / 20%`, Thuế Tối Thiểu Toàn Cầu `Pillar 2` (`TK 82112`), Chi Phí Được Trừ/Loại Trừ, Thuế TNCN, Thuế Nhà Thầu `FCT` & Giao Dịch Liên Kết (`NĐ 132/2020`).
+    - `K07` (`46d`): Kế Toán Giá Thành Sản Xuất Đa Ngành & Chuyên Sâu Đặc Thù (`TT 99`): Sản Xuất Liên Tục/Đơn Hàng, Xây Lắp, Bất Động Sản, Thương Mại Dịch Vụ & Xuất Nhập Khẩu.
+    - `K08` (`44d`): Kế Toán Quản Trị, Phân Tích Điểm Hòa Vốn (`CVP`), Định Giá Bán Theo Biên Lợi Nhuận, Lập Ngân Sách (`Budgeting`) & Phân Tích Biến Động (`Variance Analysis` Giá/Lượng).
+    - `K09` (`44d`): Kiểm Tra Rà Soát Sổ Sách Cuối Kỳ, Đối Chiếu `24` Bẫy Lệch Sổ – Thuế, Lập Bộ Hồ Sơ Quyết Toán Thuế & Kỹ Năng Giải Trình Thanh Tra Thuế.
+    - `K10` (`42d`): Kiểm Toán Tài Chính (`VSA`/`ISA`), Hệ Thống Kiểm Soát Nội Bộ (`COSO`), Kiểm Toán Khoản Mục Trọng Yếu & Phát Hiện Gian Lận BCTC (`Forensic Accounting`).
+    - `K11` (`46d`): Chuẩn Mực Quốc Tế **IFRS / IAS** Thực Chiến (`IFRS 15`, `IFRS 16` ROU Asset, `IFRS 9` ECL, `IAS 12`, `IAS 36`, `IAS 40`), Lộ Trình Chuyển Đổi `VAS -> IFRS` & Hợp Nhất BCTC Tập Đoàn (`NCI`, Lợi Thế Thương Mại, Loại Trừ Giao Dịch Nội Bộ).
+    - `K12` (`39d`): Thực Hành Kế Toán Tổng Hợp – Kế Toán Trưởng Trên Phần Mềm ERP (`MISA` / `SAP`), `Excel` Tự Động Hóa BCTC, Ứng Dụng AI Kiểm Tra Rủi Ro Thuế & Đại Đồ Án Mô Phỏng Toàn Chu Kỳ (`11` ngày) trên Công Ty Thương Mại – Sản Xuất thực hành.
+- **Kiểm chứng thực tế:**
+  - `build_and_audit_all_v6.py`: **17/17 học viện (`129` khóa / `8,053` ngày)** đạt **`100/100 Health · 0E/0W/0I · CrossDup=0 · Mojibake=0`** (`#01`–`#16` giữ nguyên `7,527` ngày).
+  - `py_compile`, `AskCpl.py --doctor`, `hub_doctor.py --check`, và `unittest` (`test_curriculum_v6.py` + `test_v6_storytelling_gates.py`) đều được chạy kiểm sau lượt sửa cuối.
+
+---
+
+## 2026-12-15 (Ca 2) — Khởi Tạo Hoàn Chỉnh Học Viện `#16` (`a13_business_trends_wealth_v6`, `14` Khóa / `644` Ngày · Khuôn `business_finance`)
+
+- **Phạm vi & Cấu trúc (`thuvien_giaotrinh_v6/academies/a13_business_trends_wealth_v6/`):**
+  - Xây mới trọn bộ **14 Khóa học chuyên đề** (`business_courses_part1.py` K01–K05, `business_courses_part2.py` K06–K10, `business_courses_part3.py` K11–K14, `generate_a13_business_trends_wealth_v6.py`) với **`644` ngày học 60 phút**, ấn định khuôn `pedagogy_mode = "business_finance"` (`archetype = "business_management"`), khởi tạo sẵn `dldata/` và kệ `ready_to_load/16_business_trends_wealth_complete_644d.*`:
+    - `K01` (`42d`): Nỗi đau thị trường & Kiểm chứng không đốt vốn (`0đ–5tr`).
+    - `K02` (`45d`): Kiếm thêm tiền & Đa nguồn thu khi đang đi làm (`Side Hustle` 5→30tr+/tháng, sản phẩm số, ngưỡng 6 tháng bỏ việc an toàn).
+    - `K03` (`45d`): Lịch sử thương mại Cổ đại → Cận đại (Lưỡng Hà, La Mã, `Commenda` & kế toán kép Luca Pacioli Venice, Medici, Fugger, VOC 1602, Rothschild, Cách mạng Công nghiệp — `0%` trùng truyện Học viện `#15`).
+    - `K04` (`50d`): Làn sóng hiện đại → AI 2026+ (McDonald's, Walmart, Costco Float, Toyota JIT, SaaS, Marketplace, D2C – Livestream, Công ty 1–5 người AI).
+    - `K05` (`42d`): 12 điểm chung bất biến 3.000 năm & La bàn 5 tín hiệu đọc vị xu thế mới.
+    - `K06` (`45d`): Tầm nhìn 5–20 năm, Tư duy bậc 2, Inversion, Bất biến 10 năm & Chiến lược "Bán Xẻng" (Levi's, Nvidia CUDA, TSMC, AWS, Shell 1973).
+    - `K07` (`50d`): Quản trị dòng tiền (`CCC = DIO + DSO - DPO`), P&L – Lưu chuyển tiền – Cân đối, Thuế Hộ KD/DN VN 2025–2026 (`TT200/TT133`), chống thất thoát.
+    - `K08` (`50d`): Chiến lược thống trị thị trường, `7 Powers`, `Land-and-Expand`, Tích hợp dọc, `M&A` trong khủng hoảng & Luật Cạnh tranh 2025–2026.
+    - `K09` (`50d`): Quản trị con người, SOP 1 trang, KPI gắn lãi thực, Cổ đông `Vesting` & `Buy-Sell`, Bẫy hợp đồng thuê mặt bằng/B2B.
+    - `K10` (`50d`): Kho Case Study 4 Tầng (Vi mô → SME/Tập đoàn VN: MWG, BHX, Hòa Phát, F&B/BĐS → Toàn cầu: Apple 1997, Netflix, Airbnb, Zara, Pinduoduo, Enron → 15 dấu hiệu đứt dòng tiền).
+    - `K11` (`45d`): Khởi nghiệp & Tích lũy từ số 0 (`0đ → 50Tr → 500Tr → 5 Tỷ+`), khóa vốn gốc & đòn bẩy ngân hàng an toàn.
+    - `K12` (`50d`): Bản đồ "Kinh doanh buôn bán gì?" — phân tích P&L, vốn mở & chi phí ẩn 14 nhóm ngành thời 2026.
+    - `K13` (`40d`): Cỗ máy tối đa hóa lợi nhuận (đòn bẩy giá `+5%`, 8 chiến thuật định giá, công thức 5 biến, đàm phán nguồn `BATNA`).
+    - `K14` (`40d`): Tái đầu tư lợi nhuận (`ETF`, Cổ phiếu `P/E–P/B–ROE–FCF`, BĐS dòng tiền vs đầu cơ) & Đại Đồ Án Tốt Nghiệp 19 ngày (`P&L` 12 tháng 3 kịch bản + Dòng tiền 13 tuần + Quản trị).
+- **Kiểm chứng thực tế:**
+  - `build_and_audit_all_v6.py`: **16/16 học viện (`117` khóa / `7,527` ngày)** đạt **`100/100 Health · 0E/0W/0I · CrossDup=0 · Mojibake=0`** (`#01`–`#15` giữ nguyên `6,883` ngày).
+  - `py_compile`, `AskCpl.py --doctor` (`Kệ V6 đủ 16 học viện (7527 ngày)`), và `unittest` (`test_curriculum_v6.py` + `test_v6_storytelling_gates.py`: `36/36 OK`) đều đạt `EXIT = 0`.
+
+---
+
+## 2026-12-15 — Kiến Trúc `5+1 Pedagogy Tracks`, `Book Mode` Văn Học & Tái Bản Học Viện `#15` V2 (`661` Ngày, Pilot `5/5` Sang `dldata_book/`)
+
+- **Nguyên nhân gốc & Khắc phục khuôn mẫu IT bị ép lên sách truyện (`v1`):**
+  - Rà soát bài thực tế tại `a12_world_storytelling_v6/dldata/` (`Day 1`, `Day 5`, `Day 563`, `Day 622`) cho thấy prompt 9 mục IT cũ (`[SECTION:ANALOGY]`, `Input -> Output`, `Mermaid`, `Bài tập thực hành`, cộng thêm `190` ngày ôn tập/Capstone) ép truyện bị bóp còn ~150–250 chữ và dễ trượt tình tiết (*Trạng Quỳnh Mầm Đá*).
+  - **`domain_profiles.py`**: Mở rộng thành **9 domain archetypes** (thêm `esoteric_divination` cho Tử Vi/Bát Tự/Kinh Dịch/Phong Thủy/Tarot/Tâm linh; gộp Kế toán–Quản trị–Đầu tư–Lời/Lỗ) và định nghĩa chuẩn **`5+1 Pedagogy Tracks`** (`code_software`, `literary_anthology`, `craft_engineering`, `business_finance`, `esoteric_divination`, `language_immersion`) qua `PEDAGOGY_TRACKS` & `resolve_pedagogy_mode()`.
+  - **`prompt_adapter.py`, `lesson_schema.py`, `curriculum_auditor.py`, `curriculum_schema.py`, `auto_ai_worker.py`**: Tách 4 nhánh prompt chuẩn (`LITERARY_SECTION_MARKERS` 5 thẻ Sách Văn Học + `PLOT_ANCHORS` + `epilogue`, `ESOTERIC_SECTION_MARKERS` 6 thẻ + `READING_CASE`, `business_finance` bảng tính P&L/lời-lỗ + case thắng/thua, và khuôn chuẩn Code/Craft/Ngôn ngữ); cập nhật parser/HTML giữ khối bình văn & châm ngôn Đông–Tây; nâng cấp bộ kiểm định `curriculum_auditor.py` tắt cưỡng bức `Mermaid`/`Hands-on` cho văn học & huyền học, thêm cảnh báo `W_LITERARY_THIN_OR_RIGID`.
+- **`Offline Studio Book Mode` (`offline_exporter.py`, `offline_viewer/{index.html,style.css,app.js}`):**
+  - Xuất `pedagogy_mode` & `book_mode_default` trong `course_manifest.json`; bổ sung nút **`📖 Chế độ Sách`**, bộ đổi nền `Sáng / Giấy Vàng (Sepia) / Tối`, chỉnh cỡ chữ `A-/A+`, typography Serif báo/sách và tự ẩn tab trống (`Sơ đồ`/`Bài tập`/`Thẻ nhớ`) khi đọc sách.
+- **Tái bản Học viện `#15` (`a12_world_storytelling_v6`, Bản Sách Văn Học V2) & Pilot 5 truyện:**
+  - `literary_curator.py` & `generate_a12_world_storytelling_v6.py`: loại bỏ toàn bộ ngày Ôn tập/Capstone kỹ thuật, còn **`661` ngày** (`14` quyển / `35` chương), `14` lời bạt quyển độc bản, chèn `PLOT_ANCHORS` cho từng điển tích trọng tâm; `v6_library_builder.py` thêm cơ chế bảo vệ giữ nguyên `dldata/` cũ khi đổi cấu trúc ngày (`sync_academy_dldata` tách `dldata_book/`).
+  - Chạy thực tế `run_pilot_5_stories.py --mode auto` qua Gemini API tạo đủ **`5/5` truyện mẫu** sang `dldata_book/` (`Day 4` *Nhị Đào Sát Tam Sĩ* 2.375 từ, `Day 14` *Kê Minh Cẩu Đạo* 2.538 từ, `Day 276` *Ba Cái Sàng Socrates* 2.293 từ, `Day 479` *Cô Bé Quàng Khăn Đỏ* 1.443 từ · 1 cảnh báo biên tập `W_SAFETY_RISK` mức `warn`, `Day 525` *Trạng Quỳnh Mầm Đá* 1.914 từ đúng cốt truyện cơm nguội + tương đại phong), trong khi **`dldata/` v1 (`860` file) được giữ nguyên vẹn**.
+- **Kiểm chứng thực tế:**
+  - `build_and_audit_all_v6.py`: **15/15 học viện (`6,883` ngày)** đạt `100/100 Health · 0E/0W/0I · CrossDup=0 · Mojibake=0` (`#01`–`#14` giữ nguyên `6,222` ngày).
+  - `py_compile` (13 tệp), `node --check offline_viewer/app.js`, `AskCpl.py --doctor` (`KHỎE MẠNH · 0 lỗi`), `hub_doctor.py --check` (`347` skills, `0` lỗi) đều `EXIT=0`; `test_curriculum_v6.py` (`27/27 OK`), `test_v6_storytelling_gates.py` + `test_v6_challenger_regressions.py` + `test_offline_exporter.py` (`14/14 OK`), cùng `14` bộ `test_*.py` còn lại (`EXIT=0`, `skipped=2` live test).
+
+---
+
 ## 2026-12-05 (Ca 2) — Sửa Triệt Để Auto-Resume Bị Chạy Lại Từ Day 1 (`W_SAFETY_RISK`), Khôi Phục `a06` (`328/328`) & Hàng Đợi Tự Tải V6 (`→ dldata`)
 
 - **Nguyên nhân gốc & Khắc phục**:

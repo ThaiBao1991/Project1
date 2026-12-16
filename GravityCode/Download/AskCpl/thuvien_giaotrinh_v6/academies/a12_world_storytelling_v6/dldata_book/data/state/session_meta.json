@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-15T19:51:03",
+  "days": {
+    "4": {
+      "day": 4,
+      "title": "Nhị Đào Sát Tam Sĩ (Án Tử & Tề Cảnh Công): Hai Quả Đào Giết Ba Dũng Sĩ & Phản Biện Danh Dự Độc Hại",
+      "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+      "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+      "status": "complete",
+      "backend": "gemini_api",
+      "provider": "gemini-3.5-flash",
+      "visual_count": 3,
+      "error_count": 0,
+      "warning_count": 0,
+      "warning_codes": [],
+      "updated_at": "2026-12-15T19:48:30"
+    },
+    "14": {
+      "day": 14,
+      "title": "Kê Minh Cẩu Đạo (Mạnh Thường Quân): Tiếng Gà Gáy & Tài Trộm Cắp Nhỏ Cứu Mạng Giữa Cửa Ải Hàm Cốc",
+      "chapter_id": "ws01_ch01_chunqiu_diplomacy_zhanguo_strategists",
+      "chapter_title": "Chương 1: Xuân Thu Ngũ Bá & Chiến Quốc Thất Hùng — Ngoại Giao Án Tử, Kê Minh Cẩu Đạo, Nhị Đào Sát Tam Sĩ & Khuất Nguyên",
+      "status": "complete",
+      "backend": "gemini_api",
+      "provider": "gemini-3.5-flash",
+      "visual_count": 3,
+      "error_count": 0,
+      "warning_count": 0,
+      "warning_codes": [],
+      "updated_at": "2026-12-15T19:49:40"
+    },
+    "276": {
+      "day": 276,
+      "title": "Ba Cái Sàng Của Socrates (Sự Thật – Tốt Đẹp – Hữu Ích): Bộ Lọc Vàng Hóa Giải Tin Đồn Hiện Đại",
+      "chapter_id": "ws06_ch01_ancient_greek_roman_philosophy",
+      "chapter_title": "Chương 16: Triết Học Hy–La Cổ Đại — Ba Cái Sàng Socrates, Chén Độc Cần, Hang Động Plato, Aristotle & Khắc Kỷ",
+      "status": "complete",
+      "backend": "gemini_api",
+      "provider": "gemini-3.5-flash-lite",
+      "visual_count": 3,
+      "error_count": 0,
+      "warning_count": 0,
+      "warning_codes": [],
+      "updated_at": "2026-12-15T19:50:13"
+    },
+    "479": {
+      "day": 479,
+      "title": "Cô Bé Quàng Khăn Đỏ: Từ Câu Chuyện Cảnh Giác Rừng Sâu Đến Diễn Giải Perrault & Grimm",
+      "chapter_id": "ws10_ch01_morphology_grimm_andersen_arabian",
+      "chapter_title": "Chương 26: Hình Thái Học Cổ Tích, Dị Bản Anh Em Nhà Grimm, Hans Christian Andersen & Nghìn Lẻ Một Đêm",
+      "status": "complete",
+      "backend": "gemini_api",
+      "provider": "gemini-3.5-flash-lite",
+      "visual_count": 1,
+      "error_count": 0,
+      "warning_count": 1,
+      "warning_codes": [
+        "W_SAFETY_RISK"
+      ],
+      "updated_at": "2026-12-15T19:50:38"
+    },
+    "525": {
+      "day": 525,
+      "title": "Trạng Quỳnh Dâng Món 'Mầm Đá' Cho Chúa Trịnh: Nghệ Thuật Chữa Bệnh Tự Phụ Bằng Sự Chờ Đợi",
+      "chapter_id": "ws11_ch01_vietnamese_asian_intellectual_wit",
+      "chapter_title": "Chương 28: Tiếng Cười Trí Tuệ Việt Nam (Trạng Quỳnh, Ba Giai – Tú Xuất, Xiển Bột) & Tiếu Lâm Bác Học Á Đông – Trung Á",
+      "status": "complete",
+      "backend": "gemini_api",
+      "provider": "gemini-3.5-flash-lite",
+      "visual_count": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "warning_codes": [],
+      "updated_at": "2026-12-15T19:51:03"
+    }
+  }
+}

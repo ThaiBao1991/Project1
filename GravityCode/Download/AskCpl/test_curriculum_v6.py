@@ -395,8 +395,9 @@ class TestCurriculumAuditorAndMultiDomain(unittest.TestCase):
         self.assertEqual(detect_archetype("Tự học Python và thiết kế hệ thống"), "software_it")
         self.assertEqual(detect_archetype("Sơ cứu chấn thương và dinh dưỡng lâm sàng"), "health_legal_advisory")
         self.assertEqual(detect_archetype("Tự học tiếng Nhật N5 đến N1"), "research_humanities_lang")
+        self.assertEqual(detect_archetype("Học Tử Vi Đẩu Số, Kinh Dịch và Bát Tự văn hóa"), "esoteric_divination")
         self.assertEqual(detect_archetype("Pha chế cà phê Specialty rang xay"), "general_profession")
-        self.assertEqual(len(DOMAIN_ARCHETYPES), 8)
+        self.assertEqual(len(DOMAIN_ARCHETYPES), 9)
         self.assertIn("PROFILE KẾ TOÁN", instruction_for("Kế toán thuế doanh nghiệp"))
 
         with TemporaryDirectory() as tmp:
@@ -934,7 +935,7 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
                 payload = json.loads(fp.read_text(encoding="utf-8"))
                 self.assertEqual(payload["topic_id"], v6_days[sample_day - 1]["topic_id"])
 
-    def test_thuvien_giaotrinh_v6_all_15_academies_strict_pacing_and_ready_shelf(self):
+    def test_thuvien_giaotrinh_v6_all_18_academies_strict_pacing_and_ready_shelf(self):
         import json
         from pathlib import Path
         import auto_ai_worker as aaw
@@ -951,8 +952,8 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
 
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         self.assertTrue(manifest["strict_pacing_verified"])
-        self.assertEqual(manifest["total_academies"], 15)
-        self.assertEqual(manifest["total_courses"], 103)
+        self.assertEqual(manifest["total_academies"], 18)
+        self.assertEqual(manifest["total_courses"], 145)
         self.assertNotIn("\ufffd", index_path.read_text(encoding="utf-8"))
 
         baseline_items = [a for a in manifest["academies"] if int(a["shelf_order"]) <= 14]
@@ -966,7 +967,31 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         self.assertGreaterEqual(shelf15["total_days"], 600)
         self.assertLessEqual(shelf15["total_days"], 750)
         self.assertEqual(shelf15["archetype"], "research_humanities_lang")
-        self.assertEqual(manifest["total_days"], 6222 + shelf15["total_days"])
+
+        shelf16 = next((a for a in manifest["academies"] if a["shelf_order"] == "16"), None)
+        self.assertIsNotNone(shelf16)
+        self.assertEqual(shelf16["total_courses"], 14)
+        self.assertGreaterEqual(shelf16["total_days"], 600)
+        self.assertLessEqual(shelf16["total_days"], 720)
+        self.assertEqual(shelf16["archetype"], "business_management")
+
+        shelf17 = next((a for a in manifest["academies"] if a["shelf_order"] == "17"), None)
+        self.assertIsNotNone(shelf17)
+        self.assertEqual(shelf17["total_courses"], 12)
+        self.assertGreaterEqual(shelf17["total_days"], 520)
+        self.assertLessEqual(shelf17["total_days"], 620)
+        self.assertEqual(shelf17["archetype"], "accounting_finance")
+
+        shelf18 = next((a for a in manifest["academies"] if a["shelf_order"] == "18"), None)
+        self.assertIsNotNone(shelf18)
+        self.assertEqual(shelf18["total_courses"], 16)
+        self.assertGreaterEqual(shelf18["total_days"], 620)
+        self.assertLessEqual(shelf18["total_days"], 720)
+        self.assertEqual(shelf18["archetype"], "health_legal_advisory")
+        self.assertEqual(
+            manifest["total_days"],
+            6222 + shelf15["total_days"] + shelf16["total_days"] + shelf17["total_days"] + shelf18["total_days"],
+        )
 
         summed_days = 0
         for item in manifest["academies"]:
@@ -1004,9 +1029,12 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
             self.assertEqual(rep["summary"]["warnings"], 0, item["unified_course_id"])
             self.assertEqual(rep["summary"]["health_score"], 100, item["unified_course_id"])
 
-        self.assertEqual(summed_days, 6222 + shelf15["total_days"])
+        self.assertEqual(
+            summed_days,
+            6222 + shelf15["total_days"] + shelf16["total_days"] + shelf17["total_days"] + shelf18["total_days"],
+        )
 
-        # Verify Academy #15 cross-library DedupIndex has 0 errors and 0 warnings vs shelves 01..14
+        # Verify Academy #15 cross-library DedupIndex has 0 errors and 0 warnings vs shelves 01..14, 16
         a15_cur = load_curriculum(ready_dir / shelf15["ready_v6_json"])
         self.assertEqual(a15_cur["course"].get("pedagogy_mode"), "literary_anthology")
         a15_days = flatten_days(a15_cur)
@@ -1018,6 +1046,42 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         self.assertEqual([h for h in cross_hits if h["severity"] == "error"], [])
         self.assertEqual([h for h in cross_hits if h["severity"] == "warn"], [])
 
+        # Verify Academy #16 cross-library DedupIndex has 0 errors and 0 warnings vs shelves 01..15
+        a16_cur = load_curriculum(ready_dir / shelf16["ready_v6_json"])
+        self.assertEqual(a16_cur["course"].get("pedagogy_mode"), "business_finance")
+        a16_days = flatten_days(a16_cur)
+        cross_hits_16 = scan_against_v6_library(
+            a16_days,
+            manifest_path,
+            exclude_course_ids={shelf16["unified_course_id"], "a13_business_trends_wealth_v6"},
+        )
+        self.assertEqual([h for h in cross_hits_16 if h["severity"] == "error"], [])
+        self.assertEqual([h for h in cross_hits_16 if h["severity"] == "warn"], [])
+
+        # Verify Academy #17 cross-library DedupIndex has 0 errors and 0 warnings vs shelves 01..16
+        a17_cur = load_curriculum(ready_dir / shelf17["ready_v6_json"])
+        self.assertEqual(a17_cur["course"].get("pedagogy_mode"), "business_finance")
+        a17_days = flatten_days(a17_cur)
+        cross_hits_17 = scan_against_v6_library(
+            a17_days,
+            manifest_path,
+            exclude_course_ids={shelf17["unified_course_id"], "a14_accounting_tax_audit_v6"},
+        )
+        self.assertEqual([h for h in cross_hits_17 if h["severity"] == "error"], [])
+        self.assertEqual([h for h in cross_hits_17 if h["severity"] == "warn"], [])
+
+        # Verify Academy #18 cross-library DedupIndex has 0 errors and 0 warnings vs shelves 01..17
+        a18_cur = load_curriculum(ready_dir / shelf18["ready_v6_json"])
+        self.assertEqual(a18_cur["course"].get("pedagogy_mode"), "clinical_medicine")
+        a18_days = flatten_days(a18_cur)
+        cross_hits_18 = scan_against_v6_library(
+            a18_days,
+            manifest_path,
+            exclude_course_ids={shelf18["unified_course_id"], "a15_general_medicine_md_v6"},
+        )
+        self.assertEqual([h for h in cross_hits_18 if h["severity"] == "error"], [])
+        self.assertEqual([h for h in cross_hits_18 if h["severity"] == "warn"], [])
+
         # Verify Academy #15 dldata (v1 backup preserved) and dldata_book (Book Mode V2) exist cleanly
         a12_root = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a12_world_storytelling_v6"
         dldata_dir = a12_root / "dldata"
@@ -1026,8 +1090,20 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         self.assertTrue((dldata_dir / "index.html").is_file())
         self.assertTrue((dldata_book / "data" / "curriculum.json").is_file())
         self.assertTrue((dldata_book / "index.html").is_file())
+
+        # Verify Academy #16, #17 & #18 dldata initialized cleanly and registered in batch queue
+        a13_root = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a13_business_trends_wealth_v6"
+        self.assertTrue((a13_root / "dldata" / "data" / "curriculum.json").is_file())
+        self.assertTrue((a13_root / "dldata" / "index.html").is_file())
+        a14_root = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a14_accounting_tax_audit_v6"
+        self.assertTrue((a14_root / "dldata" / "data" / "curriculum.json").is_file())
+        self.assertTrue((a14_root / "dldata" / "index.html").is_file())
+        a15_root = askcpl_root / "thuvien_giaotrinh_v6" / "academies" / "a15_general_medicine_md_v6"
+        self.assertTrue((a15_root / "dldata" / "data" / "curriculum.json").is_file())
+        self.assertTrue((a15_root / "dldata" / "index.html").is_file())
+
         queue = aaw.discover_v6_courses_queue(str(askcpl_root))
-        self.assertEqual(queue["total_academies"], 15)
+        self.assertEqual(queue["total_academies"], 18)
         entry_a15 = next(
             (c for c in queue["all_courses"] if c["course_id"] == shelf15["unified_course_id"]),
             None,
@@ -1035,6 +1111,27 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         self.assertIsNotNone(entry_a15)
         self.assertTrue(entry_a15["out_dir"].endswith("/a12_world_storytelling_v6/dldata"))
         self.assertEqual(entry_a15["total_days"], shelf15["total_days"])
+        entry_a16 = next(
+            (c for c in queue["all_courses"] if c["course_id"] == shelf16["unified_course_id"]),
+            None,
+        )
+        self.assertIsNotNone(entry_a16)
+        self.assertTrue(entry_a16["out_dir"].endswith("/a13_business_trends_wealth_v6/dldata"))
+        self.assertEqual(entry_a16["total_days"], shelf16["total_days"])
+        entry_a17 = next(
+            (c for c in queue["all_courses"] if c["course_id"] == shelf17["unified_course_id"]),
+            None,
+        )
+        self.assertIsNotNone(entry_a17)
+        self.assertTrue(entry_a17["out_dir"].endswith("/a14_accounting_tax_audit_v6/dldata"))
+        self.assertEqual(entry_a17["total_days"], shelf17["total_days"])
+        entry_a18 = next(
+            (c for c in queue["all_courses"] if c["course_id"] == shelf18["unified_course_id"]),
+            None,
+        )
+        self.assertIsNotNone(entry_a18)
+        self.assertTrue(entry_a18["out_dir"].endswith("/a15_general_medicine_md_v6/dldata"))
+        self.assertEqual(entry_a18["total_days"], shelf18["total_days"])
 
     def test_academy_15_world_storytelling_post_gen_dry_run_simulation(self):
         import tempfile
@@ -1170,6 +1267,136 @@ class TestLibraryV6AndPython755Upgrade(unittest.TestCase):
         # Confirm real Academy #15 dldata/ was NOT touched by simulation
         real_after = {p.name: p.stat().st_mtime for p in real_days_dir.glob("day_*.json")} if real_days_dir.is_dir() else {}
         self.assertEqual(real_before, real_after)
+
+    def test_academy_16_business_trends_prompt_and_post_gen_audit(self):
+        from pathlib import Path
+        from curriculum_schema import flatten_days, load_curriculum
+        from domain_profiles import get_archetype_spec
+        from prompt_adapter import build_lesson_prompt
+
+        v6_matches = sorted(
+            (Path(__file__).resolve().parent / "thuvien_giaotrinh_v6" / "ready_to_load").glob(
+                "16_business_trends_wealth_complete_*d.v6.json"
+            )
+        )
+        self.assertTrue(v6_matches)
+        cur = load_curriculum(v6_matches[-1])
+        self.assertEqual(cur["course"].get("pedagogy_mode"), "business_finance")
+        days = flatten_days(cur)
+        self.assertGreaterEqual(len(days), 600)
+
+        sample = days[0]
+        prompt = build_lesson_prompt(sample, course_profile=cur["course"], backend="gemini_api")
+        self.assertIn("BẮT BUỘC CÓ BẢNG TÍNH LỜI", prompt)
+        self.assertIn("Case Study thành công vs 1 Case Study thua lỗ", prompt)
+
+        biz_arch = get_archetype_spec("business_management")
+        sample_md = (
+            "## [SECTION:SUMMARY]\n- Hiểu Unit Economics và P&L thật (khung đào tạo phân tích, VN 2025–2026).\n\n"
+            "## [SECTION:CORE_THEORY]\n"
+            + ("Doanh thu thuần - Giá vốn - Chi phí vận hành = Lợi nhuận ròng; bảng P&L, CCC = DIO + DSO - DPO. " * 10)
+            + "\n\n## [SECTION:CONCRETE_EXAMPLES]\n"
+            "| Hạng mục | Số tiền (VNĐ) |\n|---|---|\n| Doanh thu | 100.000.000 |\n| Lãi ròng | 18.000.000 |\n"
+            "Case Study thành công vs thất bại cho thấy tầm quan trọng của kiểm soát định phí mặt bằng.\n\n"
+            "## [SECTION:HANDS_ON]\n1. Lập bảng P&L 1 tháng cho mô hình bán lẻ vốn nhỏ.\n\n"
+            "## [SECTION:COMMON_PITFALLS]\n- Nhầm lãi kế toán với tiền mặt và bỏ qua dự phòng.\n\n"
+            "## [SECTION:GLOSSARY]\n- **P&L**: Báo cáo kết quả kinh doanh.\n\n"
+            "## [SECTION:SELF_CHECK]\n- Câu hỏi tự kiểm tra kèm giải thích chuẩn.\n\n[HOÀN_TẤT_BÀI]\n"
+        )
+        w = audit_lesson_content(
+            sample["day"],
+            {"markdown": sample_md, "visual_assets": [{"path": "x.svg"}], "mermaid_blocks": ["flowchart TD\nA-->B"]},
+            day_meta=sample,
+            archetype=biz_arch,
+        )
+        self.assertEqual(w, [], f"Unexpected audit warnings on business_finance lesson: {w}")
+
+    def test_academy_17_accounting_tax_prompt_and_post_gen_audit(self):
+        from pathlib import Path
+        from curriculum_schema import flatten_days, load_curriculum
+        from domain_profiles import get_archetype_spec
+        from prompt_adapter import build_lesson_prompt
+
+        v6_matches = sorted(
+            (Path(__file__).resolve().parent / "thuvien_giaotrinh_v6" / "ready_to_load").glob(
+                "17_accounting_tax_audit_complete_*d.v6.json"
+            )
+        )
+        self.assertTrue(v6_matches)
+        cur = load_curriculum(v6_matches[-1])
+        self.assertEqual(cur["course"].get("pedagogy_mode"), "business_finance")
+        days = flatten_days(cur)
+        self.assertEqual(len(days), 526)
+
+        sample = days[0]
+        prompt = build_lesson_prompt(sample, course_profile=cur["course"], backend="gemini_api")
+        self.assertIn("BẮT BUỘC CÓ BẢNG TÍNH LỜI", prompt)
+        self.assertIn("Case Study thành công vs 1 Case Study thua lỗ", prompt)
+
+        acc_arch = get_archetype_spec("accounting_finance")
+        sample_md = (
+            "## [SECTION:SUMMARY]\n- Định khoản Nợ/Có theo Thông tư 99/2025/TT-BTC và đối chiếu thuế GTGT 48/2024.\n\n"
+            "## [SECTION:CORE_THEORY]\n"
+            + ("Phương trình Tài sản = Nợ phải trả + Vốn chủ sở hữu; TK 112 Tiền gửi không kỳ hạn và TK 332 Phải trả cổ tức. " * 10)
+            + "\n\n## [SECTION:CONCRETE_EXAMPLES]\n"
+            "| Nghiệp vụ | Nợ TK | Có TK | Số tiền (VNĐ) |\n|---|---|---|---|\n| Bán hàng thu chuyển khoản | 112 | 511/3331 | 110.000.000 |\n"
+            "Case Study hạch toán đúng chứng từ không dùng tiền mặt vs Case Study bị xuất toán thuế GTGT.\n\n"
+            "## [SECTION:HANDS_ON]\n1. Ghi sổ Nhật ký chung cho 5 nghiệp vụ bán hàng và thanh toán qua ngân hàng.\n\n"
+            "## [SECTION:COMMON_PITFALLS]\n- Nhầm hóa đơn trên 20 triệu cũ với quy định thanh toán không dùng tiền mặt mới.\n\n"
+            "## [SECTION:GLOSSARY]\n- **TT 99/2025/TT-BTC**: Chế độ kế toán doanh nghiệp thay thế TT 200/2014 từ 01/01/2026.\n\n"
+            "## [SECTION:SELF_CHECK]\n- Câu hỏi tự kiểm tra kèm giải thích chuẩn.\n\n[HOÀN_TẤT_BÀI]\n"
+        )
+        w = audit_lesson_content(
+            sample["day"],
+            {"markdown": sample_md, "visual_assets": [{"path": "x.svg"}], "mermaid_blocks": ["flowchart TD\nA-->B"]},
+            day_meta=sample,
+            archetype=acc_arch,
+        )
+        self.assertEqual(w, [], f"Unexpected audit warnings on accounting_finance lesson: {w}")
+
+    def test_academy_18_general_medicine_prompt_and_post_gen_audit(self):
+        from pathlib import Path
+        from curriculum_schema import flatten_days, load_curriculum
+        from domain_profiles import get_archetype_spec
+        from prompt_adapter import build_lesson_prompt
+
+        v6_matches = sorted(
+            (Path(__file__).resolve().parent / "thuvien_giaotrinh_v6" / "ready_to_load").glob(
+                "18_general_medicine_md_complete_*d.v6.json"
+            )
+        )
+        self.assertTrue(v6_matches)
+        cur = load_curriculum(v6_matches[-1])
+        self.assertEqual(cur["course"].get("pedagogy_mode"), "clinical_medicine")
+        days = flatten_days(cur)
+        self.assertEqual(len(days), 658)
+
+        sample = days[0]
+        prompt = build_lesson_prompt(sample, course_profile=cur["course"], backend="gemini_api")
+        self.assertIn("KHUNG ĐÀO TẠO Y KHOA LÂM SÀNG", prompt)
+        self.assertIn("Clinical Vignette", prompt)
+        self.assertIn("Red Flags", prompt)
+
+        med_arch = get_archetype_spec("health_legal_advisory")
+        sample_md = (
+            "## [SECTION:SUMMARY]\n- Cân bằng nội môi Na+/K+ ATPase và áp suất thẩm thấu huyết tương (tài liệu học thuật Y khoa, không thay thế bác sĩ).\n\n"
+            "## [SECTION:CORE_THEORY]\n"
+            + ("Áp suất thẩm thấu huyết tương 285-295 mOsm/kg điều hòa qua trục ADH và tái hấp thu ống thận bảo vệ tế bào thần kinh. " * 10)
+            + "\n\n## [SECTION:CONCRETE_EXAMPLES]\n"
+            "| Chỉ số | Giá trị | Biện luận |\n|---|---|---|\n| Na+ máu | 122 mmol/L | Hạ natri máu nặng cần cảnh báo tốc độ bù |\n"
+            "Case Study lâm sàng minh họa tốc độ điều chỉnh an toàn tránh hủy myelin cầu não (chống chỉ định nâng quá 8 mmol/L/24h).\n\n"
+            "## [SECTION:HANDS_ON]\n1. Thực hành tính áp suất thẩm thấu huyết tương ước tính từ Na+, Glucose và Ure.\n\n"
+            "## [SECTION:COMMON_PITFALLS]\n- Cảnh báo cờ đỏ: không truyền nhanh dung dịch nhược trương khi phù não; tham khảo Bộ Y tế VN và Luật 15/2023/QH15.\n\n"
+            "## [SECTION:GLOSSARY]\n- **Hằng định nội môi**: Cơ chế duy trì ổn định môi trường bên trong cơ thể.\n\n"
+            "## [SECTION:SELF_CHECK]\n- Câu hỏi tự kiểm tra kèm giải thích chuẩn y văn.\n\n[HOÀN_TẤT_BÀI]\n"
+        )
+        w = audit_lesson_content(
+            sample["day"],
+            {"markdown": sample_md, "visual_assets": [{"path": "x.svg"}], "mermaid_blocks": ["flowchart TD\nA-->B"]},
+            day_meta=sample,
+            archetype=med_arch,
+        )
+        self.assertEqual(w, [], f"Unexpected audit warnings on clinical_medicine lesson: {w}")
 
 
 class TestResumeAndV6BatchQueueV231(unittest.TestCase):

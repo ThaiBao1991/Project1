@@ -1,0 +1,647 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a13_business_trends_wealth_v6",
+  "academy_title": "Đại Học Viện Lịch Sử Thương Mại, Mọi Xu Thế Kinh Doanh, Quản Trị Dòng Tiền, Thống Trị Thị Trường & Khởi Nghiệp Sinh Lời Từ Con Số 0",
+  "archetype": "business_management",
+  "legacy_sources": [
+    "Tổng hợp Kinh tế học Lịch sử Thương mại, 7 Powers, Quản trị Dòng tiền P&L, Luật DN/Thuế VN 2025–2026 & Chiến lược Khởi nghiệp 14 Nhóm Ngành (Bản Mới 2026)"
+  ],
+  "rationale": "Xây dựng Học Viện V6 #16 chuyên sâu toàn diện về Kinh Doanh – Tài Chính – Xu Thế – Quản Trị – Đầu Tư theo đúng chuẩn sư phạm `business_finance` (mọi bài giảng bắt buộc có bảng tính Lời–Lỗ / P&L bằng số tiền thật và đối chiếu 1 Case Thắng vs 1 Case Thua): đi từ nỗi đau thực tế & kiểm chứng 0đ–5tr, kiếm thêm 5–30tr+/tháng khi đang đi làm, tiến hóa thương mại từ Lưỡng Hà–Venice–VOC 1602 đến kỷ nguyên AI 2026+, 12 quy luật bất biến + la bàn 5 tín hiệu xu thế, tầm nhìn 5–20 năm & chiến lược Bán Xẻng, quản trị dòng tiền `CCC` & thuế VN 2025–2026, 7 Quyền lực thống trị hợp pháp & M&A, quản trị con người – SOP – cổ đông Vesting – bẫy hợp đồng, kho Case Study 4 tầng + 15 dấu hiệu phá sản, lộ trình từ 0đ → 50tr → 500tr → 5 Tỷ+, phân tích P&L 14 nhóm ngành buôn bán thời nay, cỗ máy định giá tăng lãi ròng và tái đầu tư danh mục bền vững.",
+  "latest_trends": [
+    "Định tuyến sư phạm `business_finance`: mọi bài học bắt buộc bảng P&L / Unit Economics / Định khoản hoặc Dòng tiền bằng số tiền VNĐ/USD thật + đối chiếu Ca Thắng vs Ca Thua",
+    "Chiến lược `AI Solo Company & OMO` thời 2025–2026+: đội tinh gọn 1–5 người kết hợp AI tự động hóa, tối ưu `CCC` và kiểm soát hoàn đơn/thuế TMĐT mới",
+    "Khung quản trị cổ đông chuẩn (`Vesting 4 năm / Cliff 1 năm`, `Buy-Sell`), kiểm soát thất thoát 3 chiều & tuân thủ Luật Doanh nghiệp / Thuế / Cạnh tranh VN 2025–2026"
+  ],
+  "hardware_or_legal_notes": [
+    "Tài liệu chỉ phục vụ đào tạo phân tích kinh doanh, quản trị dòng tiền và đầu tư dựa trên số liệu thực chứng; không thay thế tư vấn đầu tư tài chính, kiểm toán thuế hay tư vấn pháp lý chính thức.",
+    "Các quy định về Thuế Hộ kinh doanh, Công ty TNHH, TT200/TT133/IFRS, Hóa đơn điện tử, Lao động & Luật Cạnh tranh được trình bày theo khung hiệu lực Việt Nam 2025–2026."
+  ],
+  "total_courses": 14,
+  "total_days": 644,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "business_trends_wealth_complete_644d",
+    "title": "Đại Học Viện Lịch Sử Thương Mại, Mọi Xu Thế Kinh Doanh, Quản Trị Dòng Tiền, Thống Trị Thị Trường & Khởi Nghiệp Sinh Lời Từ Con Số 0",
+    "total_days": 644,
+    "chapters": 29,
+    "modules": 14,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 50,
+        "2": 161,
+        "3": 262,
+        "4": 171,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 115,
+        "worked_example": 98,
+        "lab_practice": 164,
+        "pitfalls_debug": 111,
+        "review": 28,
+        "capstone": 128
+      },
+      "beginner_l1_l2_pct": 32.8,
+      "hands_on_pct": 57.9
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "business_trends_wealth_complete_644d.v6.json",
+    "markdown_md": "business_trends_wealth_complete_644d.md",
+    "toc_md": "business_trends_wealth_complete_644d.toc.md",
+    "audit_md": "business_trends_wealth_complete_644d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "biz01_pain_idea_validation",
+      "title": "Khóa 1: Từ Khó Khăn, Điểm Đau Thị Trường Đến Kiểm Chứng Ý Tưởng Không Đốt Vốn",
+      "archetype": "business_management",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 6,
+          "2": 21,
+          "3": 15,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 12,
+          "pitfalls_debug": 8,
+          "review": 2,
+          "capstone": 6
+        },
+        "beginner_l1_l2_pct": 64.3,
+        "hands_on_pct": 64.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz01_pain_idea_validation.v6.json",
+      "markdown_md": "biz01_pain_idea_validation.md",
+      "toc_md": "biz01_pain_idea_validation.toc.md",
+      "audit_md": "biz01_pain_idea_validation.audit.md"
+    },
+    {
+      "course_id": "biz02_side_hustle_income_stacking",
+      "title": "Khóa 2: Kiếm Thêm Tiền & Xây Đa Nguồn Thu Khi Đang Đi Làm (Side Hustle Từ 5Tr → 30Tr+/Tháng Không Bỏ Việc Sớm)",
+      "archetype": "business_management",
+      "category": "foundation",
+      "prerequisites_courses": [
+        "biz01_pain_idea_validation"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 4,
+          "2": 20,
+          "3": 21,
+          "4": 0,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 7,
+          "lab_practice": 11,
+          "pitfalls_debug": 9,
+          "review": 2,
+          "capstone": 7
+        },
+        "beginner_l1_l2_pct": 53.3,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz02_side_hustle_income_stacking.v6.json",
+      "markdown_md": "biz02_side_hustle_income_stacking.md",
+      "toc_md": "biz02_side_hustle_income_stacking.toc.md",
+      "audit_md": "biz02_side_hustle_income_stacking.audit.md"
+    },
+    {
+      "course_id": "biz03_ancient_to_industrial_commerce",
+      "title": "Khóa 3: Tiến Hóa Thương Mại Cổ Đại → Cận Đại — Cơ Chế Tín Dụng, Kế Toán Kép, Cổ Phần & Cách Mạng Công Nghiệp",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz01_pain_idea_validation"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 4,
+          "2": 20,
+          "3": 18,
+          "4": 3,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 7,
+          "lab_practice": 12,
+          "pitfalls_debug": 9,
+          "review": 2,
+          "capstone": 7
+        },
+        "beginner_l1_l2_pct": 53.3,
+        "hands_on_pct": 62.2
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz03_ancient_to_industrial_commerce.v6.json",
+      "markdown_md": "biz03_ancient_to_industrial_commerce.md",
+      "toc_md": "biz03_ancient_to_industrial_commerce.toc.md",
+      "audit_md": "biz03_ancient_to_industrial_commerce.audit.md"
+    },
+    {
+      "course_id": "biz04_modern_to_ai_business_waves",
+      "title": "Khóa 4: Các Làn Sóng Kinh Doanh Hiện Đại Đến Kỷ Nguyên AI 2026+ (Nhượng Quyền, Float, SaaS, Sàn, D2C & Công Ty Tinh Gọn)",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz03_ancient_to_industrial_commerce"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 11,
+          "3": 23,
+          "4": 13,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "pitfalls_debug": 8,
+          "lab_practice": 14,
+          "worked_example": 8,
+          "review": 2,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 28.0,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz04_modern_to_ai_business_waves.v6.json",
+      "markdown_md": "biz04_modern_to_ai_business_waves.md",
+      "toc_md": "biz04_modern_to_ai_business_waves.toc.md",
+      "audit_md": "biz04_modern_to_ai_business_waves.audit.md"
+    },
+    {
+      "course_id": "biz05_twelve_invariants_trend_radar",
+      "title": "Khóa 5: 12 Điểm Chung Bất Biến Qua 3.000 Năm Thương Mại & La Bàn 5 Tín Hiệu Nhìn Nhận Đúng Xu Thế Thời Nay",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz03_ancient_to_industrial_commerce",
+        "biz04_modern_to_ai_business_waves"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 10,
+          "3": 20,
+          "4": 10,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 8,
+          "lab_practice": 9,
+          "pitfalls_debug": 8,
+          "review": 2,
+          "capstone": 7
+        },
+        "beginner_l1_l2_pct": 28.6,
+        "hands_on_pct": 59.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz05_twelve_invariants_trend_radar.v6.json",
+      "markdown_md": "biz05_twelve_invariants_trend_radar.md",
+      "toc_md": "biz05_twelve_invariants_trend_radar.toc.md",
+      "audit_md": "biz05_twelve_invariants_trend_radar.audit.md"
+    },
+    {
+      "course_id": "biz06_long_horizon_vision_pick_shovel",
+      "title": "Khóa 6: Tầm Nhìn Chiến Lược 5–20 Năm, Tư Duy Bậc 2, Đảo Ngược Rủi Ro & Chiến Lược 'Bán Xẻng'",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz05_twelve_invariants_trend_radar"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 4,
+          "2": 9,
+          "3": 18,
+          "4": 14,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 7,
+          "lab_practice": 11,
+          "pitfalls_debug": 8,
+          "review": 2,
+          "capstone": 9
+        },
+        "beginner_l1_l2_pct": 28.9,
+        "hands_on_pct": 57.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz06_long_horizon_vision_pick_shovel.v6.json",
+      "markdown_md": "biz06_long_horizon_vision_pick_shovel.md",
+      "toc_md": "biz06_long_horizon_vision_pick_shovel.toc.md",
+      "audit_md": "biz06_long_horizon_vision_pick_shovel.audit.md"
+    },
+    {
+      "course_id": "biz07_cashflow_pnl_owner_accounting",
+      "title": "Khóa 7: Quản Trị Dòng Tiền, Bảng Lời–Lỗ (P&L) & Kế Toán Thực Chiến Cho Chủ Doanh Nghiệp (Chuẩn TT200/TT133/IFRS 2025–2026)",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz01_pain_idea_validation",
+        "biz06_long_horizon_vision_pick_shovel"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 5,
+          "2": 10,
+          "3": 22,
+          "4": 13,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 10,
+          "lab_practice": 11,
+          "pitfalls_debug": 9,
+          "review": 2,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 30.0,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz07_cashflow_pnl_owner_accounting.v6.json",
+      "markdown_md": "biz07_cashflow_pnl_owner_accounting.md",
+      "toc_md": "biz07_cashflow_pnl_owner_accounting.toc.md",
+      "audit_md": "biz07_cashflow_pnl_owner_accounting.audit.md"
+    },
+    {
+      "course_id": "biz08_market_dominance_seven_powers",
+      "title": "Khóa 8: Chiến Lược Thống Trị Thị Trường, 7 Quyền Lực Kinh Tế (`7 Powers`), Tích Hợp Dọc & Xây Lợi Thế Độc Chiếm Hợp Pháp",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz06_long_horizon_vision_pick_shovel",
+        "biz07_cashflow_pnl_owner_accounting"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 9,
+          "3": 18,
+          "4": 20,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 8,
+          "lab_practice": 14,
+          "pitfalls_debug": 7,
+          "review": 2,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 24.0,
+        "hands_on_pct": 58.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz08_market_dominance_seven_powers.v6.json",
+      "markdown_md": "biz08_market_dominance_seven_powers.md",
+      "toc_md": "biz08_market_dominance_seven_powers.toc.md",
+      "audit_md": "biz08_market_dominance_seven_powers.audit.md"
+    },
+    {
+      "course_id": "biz09_management_sop_shareholders_contracts",
+      "title": "Khóa 9: Quản Trị Con Người, Đóng Gói Hệ Thống SOP, Chia Cổ Phần Cổ Đông & Phòng Tránh Bẫy Hợp Đồng (Luật VN 2025–2026)",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz07_cashflow_pnl_owner_accounting",
+        "biz08_market_dominance_seven_powers"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 8,
+          "3": 22,
+          "4": 17,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 7,
+          "lab_practice": 13,
+          "pitfalls_debug": 9,
+          "review": 2,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 22.0,
+        "hands_on_pct": 58.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz09_management_sop_shareholders_contracts.v6.json",
+      "markdown_md": "biz09_management_sop_shareholders_contracts.md",
+      "toc_md": "biz09_management_sop_shareholders_contracts.toc.md",
+      "audit_md": "biz09_management_sop_shareholders_contracts.audit.md"
+    },
+    {
+      "course_id": "biz10_four_tier_case_studies_crisis",
+      "title": "Khóa 10: Kho Case Study Thực Chiến 4 Tầng — Vi Mô, Doanh Nghiệp Việt Nam, Tập Đoàn Toàn Cầu & 15 Dấu Hiệu Phá Sản",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz07_cashflow_pnl_owner_accounting",
+        "biz08_market_dominance_seven_powers",
+        "biz09_management_sop_shareholders_contracts"
+      ],
+      "total_days": 50,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 7,
+          "3": 21,
+          "4": 19,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 7,
+          "lab_practice": 15,
+          "pitfalls_debug": 8,
+          "review": 2,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 20.0,
+        "hands_on_pct": 60.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz10_four_tier_case_studies_crisis.v6.json",
+      "markdown_md": "biz10_four_tier_case_studies_crisis.md",
+      "toc_md": "biz10_four_tier_case_studies_crisis.toc.md",
+      "audit_md": "biz10_four_tier_case_studies_crisis.audit.md"
+    },
+    {
+      "course_id": "biz11_zero_to_five_billion_roadmap",
+      "title": "Khóa 11: Lộ Trình Khởi Nghiệp & Tích Lũy Tài Sản Từ Con Số 0 (`0đ → 50Tr → 500Tr → 5 Tỷ+`)",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz02_side_hustle_income_stacking",
+        "biz07_cashflow_pnl_owner_accounting",
+        "biz10_four_tier_case_studies_crisis"
+      ],
+      "total_days": 45,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 4,
+          "2": 10,
+          "3": 15,
+          "4": 16,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 6,
+          "lab_practice": 13,
+          "pitfalls_debug": 7,
+          "review": 2,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 31.1,
+        "hands_on_pct": 57.8
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz11_zero_to_five_billion_roadmap.v6.json",
+      "markdown_md": "biz11_zero_to_five_billion_roadmap.md",
+      "toc_md": "biz11_zero_to_five_billion_roadmap.toc.md",
+      "audit_md": "biz11_zero_to_five_billion_roadmap.audit.md"
+    },
+    {
+      "course_id": "biz12_fourteen_industries_pnl_atlas",
+      "title": "Khóa 12: Bản Đồ 'Kinh Doanh Buôn Bán Gì?' — Phân Tích P&L, Vốn Mở & Điểm Hòa Vốn 14 Nhóm Ngành Thời Nay",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz07_cashflow_pnl_owner_accounting",
+        "biz11_zero_to_five_billion_roadmap"
+      ],
+      "total_days": 50,
+      "chapters": 3,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 12,
+          "3": 20,
+          "4": 15,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "pitfalls_debug": 10,
+          "lab_practice": 13,
+          "worked_example": 6,
+          "review": 3,
+          "capstone": 8
+        },
+        "beginner_l1_l2_pct": 30.0,
+        "hands_on_pct": 58.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz12_fourteen_industries_pnl_atlas.v6.json",
+      "markdown_md": "biz12_fourteen_industries_pnl_atlas.md",
+      "toc_md": "biz12_fourteen_industries_pnl_atlas.toc.md",
+      "audit_md": "biz12_fourteen_industries_pnl_atlas.audit.md"
+    },
+    {
+      "course_id": "biz13_profit_engine_pricing_b2b_deals",
+      "title": "Khóa 13: Cỗ Máy Tối Đa Hóa Lợi Nhuận — Định Giá Đòn Bẩy, Công Thức 5 Biến, Bán Hàng & Đàm Phán Nguồn B2B",
+      "archetype": "business_management",
+      "category": "core",
+      "prerequisites_courses": [
+        "biz07_cashflow_pnl_owner_accounting",
+        "biz12_fourteen_industries_pnl_atlas"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 9,
+          "3": 17,
+          "4": 11,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 9,
+          "pitfalls_debug": 6,
+          "review": 2,
+          "capstone": 9
+        },
+        "beginner_l1_l2_pct": 30.0,
+        "hands_on_pct": 55.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz13_profit_engine_pricing_b2b_deals.v6.json",
+      "markdown_md": "biz13_profit_engine_pricing_b2b_deals.md",
+      "toc_md": "biz13_profit_engine_pricing_b2b_deals.toc.md",
+      "audit_md": "biz13_profit_engine_pricing_b2b_deals.audit.md"
+    },
+    {
+      "course_id": "biz14_reinvestment_assets_master_capstone",
+      "title": "Khóa 14: Tái Đầu Tư Lợi Nhuận Kinh Doanh, Phân Tích Cổ Phiếu – BĐS Dòng Tiền & Đại Đồ Án Tổng Hợp Toàn Học Viện",
+      "archetype": "business_management",
+      "category": "capstone",
+      "prerequisites_courses": [
+        "biz07_cashflow_pnl_owner_accounting",
+        "biz08_market_dominance_seven_powers",
+        "biz09_management_sop_shareholders_contracts",
+        "biz13_profit_engine_pricing_b2b_deals"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 5,
+          "3": 12,
+          "4": 20,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 5,
+          "worked_example": 3,
+          "lab_practice": 7,
+          "pitfalls_debug": 5,
+          "review": 1,
+          "capstone": 19
+        },
+        "beginner_l1_l2_pct": 20.0,
+        "hands_on_pct": 37.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "biz14_reinvestment_assets_master_capstone.v6.json",
+      "markdown_md": "biz14_reinvestment_assets_master_capstone.md",
+      "toc_md": "biz14_reinvestment_assets_master_capstone.toc.md",
+      "audit_md": "biz14_reinvestment_assets_master_capstone.audit.md"
+    }
+  ]
+}

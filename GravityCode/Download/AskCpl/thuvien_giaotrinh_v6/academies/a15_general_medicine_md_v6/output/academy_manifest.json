@@ -1,0 +1,733 @@
+{
+  "schema_version": 6,
+  "academy_slug": "a15_general_medicine_md_v6",
+  "academy_title": "Đại Học Viện Y Khoa & Bác Sĩ Đa Khoa Toàn Diện (Chuẩn Y1–Y6 & Kỳ Thi Năng Lực Hành Nghề Quốc Gia 2027)",
+  "archetype": "health_legal_advisory",
+  "legacy_sources": [
+    "Giáo trình chuẩn Y1–Y6 Bác sĩ Đa khoa Việt Nam, Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế VN, Dược Thư Quốc Gia & Luật Khám bệnh, chữa bệnh 15/2023/QH15 (2027)"
+  ],
+  "rationale": "Xây dựng Học Viện V6 #18 bao quát trọn vẹn 16 chuyên khoa Bác sĩ Đa khoa theo trục sư phạm `clinical_medicine`: (1) Y sinh cơ sở (`Gray's`, `Guyton`, `Robbins`, Vi sinh – KST nhiệt đới VN, Dược lý `Katzung` – chống kháng thuốc `AMR`, Triệu chứng học – `CBC/ABG/ECG/X-quang/POCUS`); (2) Nội khoa (Tim mạch, Hô hấp, Tiêu hóa – Gan mật, Nội tiết – Thận, Thần kinh – Đột quỵ, Huyết học `Thalassemia`, Cơ xương khớp & Truyền nhiễm `Dengue`/`Sepsis-3`); (3) Chuyên khoa trọng điểm: Nhi khoa & Sơ sinh (`Nelson` / `IMCI` / Tay chân miệng / Sốt xuất huyết nhi / Liều `mg/kg`), Tai – Mũi – Họng (`Cummings ENT` / `AOM/OME`, `BPPV`, `NPC`, dị vật), Chấn thương chỉnh hình xương – khớp – cột sống (`Gustilo`, `Salter-Harris`, Chèn ép khoang `6P`, `Chùm đuôi ngựa`), Ngoại tổng quát – Tiết niệu – Bỏng, Sản phụ khoa (5 cấp cứu sản khoa + `PALM-COEIN`), Nhãn khoa – Da liễu `STIs` – Răng hàm mặt, Tâm thần – Lão khoa `Beers` – Y học gia đình `EBM`; (4) Hồi sức Cấp cứu – Chống độc (`ACLS`, Phản vệ `TT 51/2017/TT-BYT`, `ATLS`, Rắn độc VN, `NAC/Atropine/Methanol/CO`) & Đại đồ án 16 trạm `OSCE` theo `Luật 15/2023/QH15`.",
+  "latest_trends": [
+    "Áp dụng track sư phạm Y khoa mới `clinical_medicine`: mọi bài đều gắn Clinical Vignette giả lập 4 bước, bảng chẩn đoán phân biệt, lưu đồ Mermaid & Cờ Đỏ Cấp Cứu (Red Flags)",
+    "Cập nhật Luật Khám bệnh, chữa bệnh 15/2023/QH15 và kỳ kiểm tra đánh giá năng lực hành nghề Bác sĩ của Hội đồng Y khoa Quốc gia từ 01/01/2027",
+    "Bao phủ sâu Phác đồ Bộ Y tế VN đặc thù (Tay Chân Miệng 1–4, Sốt Xuất Huyết Dengue, Phản vệ TT 51/2017/TT-BYT, Lao quốc gia `GeneXpert`, Thalassemia, Sốt mò, Rắn độc VN)"
+  ],
+  "hardware_or_legal_notes": [
+    "Nội dung bám sát Luật Khám bệnh, chữa bệnh số 15/2023/QH15, Thông tư 51/2017/TT-BYT về phản vệ, Hướng dẫn Bộ Y tế Việt Nam và Dược Thư Quốc Gia.",
+    "Khuyến cáo đạo đức & pháp lý bắt buộc: Đây là giáo trình đào tạo y khoa học thuật phục vụ học tập – ôn thi; KHÔNG dùng để tự chẩn đoán hoặc tự ý kê đơn thay thế bác sĩ hành nghề trực tiếp."
+  ],
+  "total_courses": 16,
+  "total_days": 658,
+  "cross_course_duplicate_errors": 0,
+  "cross_course_duplicates": [],
+  "unified_course": {
+    "course_id": "general_medicine_md_complete_658d",
+    "title": "Đại Học Viện Y Khoa & Bác Sĩ Đa Khoa Toàn Diện (Chuẩn Y1–Y6 & Kỳ Thi Năng Lực Hành Nghề Quốc Gia 2027)",
+    "total_days": 658,
+    "chapters": 32,
+    "modules": 16,
+    "health_score": 100,
+    "pass_gate": true,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_infos": 0,
+    "pacing": {
+      "difficulty_distribution": {
+        "1": 31,
+        "2": 234,
+        "3": 176,
+        "4": 217,
+        "5": 0
+      },
+      "lesson_type_distribution": {
+        "concept": 96,
+        "worked_example": 94,
+        "lab_practice": 169,
+        "pitfalls_debug": 66,
+        "review": 16,
+        "capstone": 217
+      },
+      "beginner_l1_l2_pct": 40.3,
+      "hands_on_pct": 50.0
+    },
+    "markdown_ok": true,
+    "mojibake": 0,
+    "v6_json": "general_medicine_md_complete_658d.v6.json",
+    "markdown_md": "general_medicine_md_complete_658d.md",
+    "toc_md": "general_medicine_md_complete_658d.toc.md",
+    "audit_md": "general_medicine_md_complete_658d.audit.md"
+  },
+  "courses": [
+    {
+      "course_id": "med01_anatomy_physiology_foundations",
+      "title": "Khóa 1: Giải Phẫu Học Định Khu & Sinh Lý Học Người Toàn Diện (`Gray's` & `Guyton`)",
+      "archetype": "health_legal_advisory",
+      "category": "foundation",
+      "prerequisites_courses": [],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 5,
+          "2": 24,
+          "3": 10,
+          "4": 3,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 10,
+          "worked_example": 8,
+          "lab_practice": 14,
+          "pitfalls_debug": 6,
+          "review": 1,
+          "capstone": 3
+        },
+        "beginner_l1_l2_pct": 69.0,
+        "hands_on_pct": 66.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med01_anatomy_physiology_foundations.v6.json",
+      "markdown_md": "med01_anatomy_physiology_foundations.md",
+      "toc_md": "med01_anatomy_physiology_foundations.toc.md",
+      "audit_md": "med01_anatomy_physiology_foundations.audit.md"
+    },
+    {
+      "course_id": "med02_pathology_microbiology_immunology",
+      "title": "Khóa 2: Sinh Lý Bệnh, Giải Phẫu Bệnh (`Robbins`), Vi Sinh – Ký Sinh Trùng & Miễn Dịch Lâm Sàng",
+      "archetype": "health_legal_advisory",
+      "category": "foundation",
+      "prerequisites_courses": [
+        "med01_anatomy_physiology_foundations"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 18,
+          "3": 17,
+          "4": 4,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 14,
+          "pitfalls_debug": 7,
+          "review": 1,
+          "capstone": 4
+        },
+        "beginner_l1_l2_pct": 47.5,
+        "hands_on_pct": 70.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med02_pathology_microbiology_immunology.v6.json",
+      "markdown_md": "med02_pathology_microbiology_immunology.md",
+      "toc_md": "med02_pathology_microbiology_immunology.toc.md",
+      "audit_md": "med02_pathology_microbiology_immunology.audit.md"
+    },
+    {
+      "course_id": "med03_clinical_pharmacology_therapeutics",
+      "title": "Khóa 3: Dược Lý Lâm Sàng, Sử Dụng Kháng Sinh Hợp Lý (`AMR`) & An Toàn Kê Đơn (`Katzung`)",
+      "archetype": "health_legal_advisory",
+      "category": "foundation",
+      "prerequisites_courses": [
+        "med01_anatomy_physiology_foundations",
+        "med02_pathology_microbiology_immunology"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 18,
+          "3": 17,
+          "4": 6,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 14,
+          "pitfalls_debug": 7,
+          "review": 1,
+          "capstone": 6
+        },
+        "beginner_l1_l2_pct": 45.2,
+        "hands_on_pct": 66.7
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med03_clinical_pharmacology_therapeutics.v6.json",
+      "markdown_md": "med03_clinical_pharmacology_therapeutics.md",
+      "toc_md": "med03_clinical_pharmacology_therapeutics.toc.md",
+      "audit_md": "med03_clinical_pharmacology_therapeutics.audit.md"
+    },
+    {
+      "course_id": "med04_clinical_exam_lab_imaging_diagnostics",
+      "title": "Khóa 4: Triệu Chứng Học Lâm Sàng, Xét Nghiệm, Điện Tâm Đồ (`ECG`) & Chẩn Đoán Hình Ảnh Cơ Bản",
+      "archetype": "health_legal_advisory",
+      "category": "foundation",
+      "prerequisites_courses": [
+        "med01_anatomy_physiology_foundations",
+        "med02_pathology_microbiology_immunology"
+      ],
+      "total_days": 44,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 16,
+          "3": 16,
+          "4": 10,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 9,
+          "worked_example": 6,
+          "lab_practice": 12,
+          "pitfalls_debug": 6,
+          "review": 1,
+          "capstone": 10
+        },
+        "beginner_l1_l2_pct": 40.9,
+        "hands_on_pct": 54.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med04_clinical_exam_lab_imaging_diagnostics.v6.json",
+      "markdown_md": "med04_clinical_exam_lab_imaging_diagnostics.md",
+      "toc_md": "med04_clinical_exam_lab_imaging_diagnostics.toc.md",
+      "audit_md": "med04_clinical_exam_lab_imaging_diagnostics.audit.md"
+    },
+    {
+      "course_id": "med05_internal_cardio_pulmonary",
+      "title": "Khóa 5: Nội Tim Mạch & Nội Hô Hấp Thực Chiến (`Harrison's` · `ESC` · `GINA` · `GOLD`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 13,
+          "3": 22,
+          "4": 6,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 8,
+          "worked_example": 7,
+          "lab_practice": 14,
+          "pitfalls_debug": 6,
+          "review": 1,
+          "capstone": 6
+        },
+        "beginner_l1_l2_pct": 33.3,
+        "hands_on_pct": 64.3
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med05_internal_cardio_pulmonary.v6.json",
+      "markdown_md": "med05_internal_cardio_pulmonary.md",
+      "toc_md": "med05_internal_cardio_pulmonary.toc.md",
+      "audit_md": "med05_internal_cardio_pulmonary.audit.md"
+    },
+    {
+      "course_id": "med06_internal_gi_endo_nephro",
+      "title": "Khóa 6: Nội Tiêu Hóa – Gan Mật, Nội Tiết – Chuyển Hóa & Thận – Tiết Niệu",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 12,
+          "3": 12,
+          "4": 17,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 5,
+          "lab_practice": 9,
+          "pitfalls_debug": 4,
+          "review": 1,
+          "capstone": 17
+        },
+        "beginner_l1_l2_pct": 31.0,
+        "hands_on_pct": 42.9
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med06_internal_gi_endo_nephro.v6.json",
+      "markdown_md": "med06_internal_gi_endo_nephro.md",
+      "toc_md": "med06_internal_gi_endo_nephro.toc.md",
+      "audit_md": "med06_internal_gi_endo_nephro.audit.md"
+    },
+    {
+      "course_id": "med07_neurology_hematology_rheum_infectious",
+      "title": "Khóa 7: Nội Thần Kinh, Huyết Học Lâm Sàng, Cơ Xương Khớp Nội Khoa & Truyền Nhiễm Việt Nam",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 12,
+          "3": 14,
+          "4": 14,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 7,
+          "lab_practice": 11,
+          "pitfalls_debug": 3,
+          "review": 1,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 33.3,
+        "hands_on_pct": 50.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med07_neurology_hematology_rheum_infectious.v6.json",
+      "markdown_md": "med07_neurology_hematology_rheum_infectious.md",
+      "toc_md": "med07_neurology_hematology_rheum_infectious.toc.md",
+      "audit_md": "med07_neurology_hematology_rheum_infectious.audit.md"
+    },
+    {
+      "course_id": "med08_pediatrics_neonatology_comprehensive",
+      "title": "Khóa 8: Nhi Khoa & Sơ Sinh Toàn Diện (`Nelson` & Phác Đồ Nhi Bộ Y Tế / `IMCI`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 46,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 18,
+          "3": 10,
+          "4": 15,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 7,
+          "worked_example": 7,
+          "lab_practice": 11,
+          "pitfalls_debug": 5,
+          "review": 1,
+          "capstone": 15
+        },
+        "beginner_l1_l2_pct": 45.7,
+        "hands_on_pct": 50.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med08_pediatrics_neonatology_comprehensive.v6.json",
+      "markdown_md": "med08_pediatrics_neonatology_comprehensive.md",
+      "toc_md": "med08_pediatrics_neonatology_comprehensive.toc.md",
+      "audit_md": "med08_pediatrics_neonatology_comprehensive.audit.md"
+    },
+    {
+      "course_id": "med09_ent_otolaryngology_head_neck",
+      "title": "Khóa 9: Tai – Mũi – Họng & Bệnh Lý Đầu Mặt Cổ Toàn Diện (`Cummings ENT`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 3,
+          "2": 15,
+          "3": 8,
+          "4": 14,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 6,
+          "lab_practice": 10,
+          "pitfalls_debug": 3,
+          "review": 1,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 45.0,
+        "hands_on_pct": 47.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med09_ent_otolaryngology_head_neck.v6.json",
+      "markdown_md": "med09_ent_otolaryngology_head_neck.md",
+      "toc_md": "med09_ent_otolaryngology_head_neck.toc.md",
+      "audit_md": "med09_ent_otolaryngology_head_neck.audit.md"
+    },
+    {
+      "course_id": "med10_orthopedics_traumatology_rehab",
+      "title": "Khóa 10: Chấn Thương Chỉnh Hình, Bệnh Lý Xương – Khớp – Cột Sống & Phục Hồi Chức Năng (`Rockwood`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 44,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 15,
+          "3": 10,
+          "4": 17,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 6,
+          "worked_example": 6,
+          "lab_practice": 10,
+          "pitfalls_debug": 4,
+          "review": 1,
+          "capstone": 17
+        },
+        "beginner_l1_l2_pct": 38.6,
+        "hands_on_pct": 45.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med10_orthopedics_traumatology_rehab.v6.json",
+      "markdown_md": "med10_orthopedics_traumatology_rehab.md",
+      "toc_md": "med10_orthopedics_traumatology_rehab.toc.md",
+      "audit_md": "med10_orthopedics_traumatology_rehab.audit.md"
+    },
+    {
+      "course_id": "med11_general_surgery_urology_vascular",
+      "title": "Khóa 11: Ngoại Khoa Tổng Quát, Bụng Cấp Cứu, Ngoại Tiết Niệu, Mạch Máu & Bỏng (`Sabiston`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 13,
+          "3": 7,
+          "4": 21,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 4,
+          "worked_example": 5,
+          "lab_practice": 9,
+          "pitfalls_debug": 2,
+          "review": 1,
+          "capstone": 21
+        },
+        "beginner_l1_l2_pct": 33.3,
+        "hands_on_pct": 38.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med11_general_surgery_urology_vascular.v6.json",
+      "markdown_md": "med11_general_surgery_urology_vascular.md",
+      "toc_md": "med11_general_surgery_urology_vascular.toc.md",
+      "audit_md": "med11_general_surgery_urology_vascular.audit.md"
+    },
+    {
+      "course_id": "med12_obgyn_reproductive_health",
+      "title": "Khóa 12: Sản Phụ Khoa & Sức Khỏe Sinh Sản (`Williams Obstetrics` & Bộ Y Tế VN)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 30,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 1,
+          "2": 10,
+          "3": 5,
+          "4": 14,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 3,
+          "worked_example": 3,
+          "lab_practice": 6,
+          "pitfalls_debug": 3,
+          "review": 1,
+          "capstone": 14
+        },
+        "beginner_l1_l2_pct": 36.7,
+        "hands_on_pct": 40.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med12_obgyn_reproductive_health.v6.json",
+      "markdown_md": "med12_obgyn_reproductive_health.md",
+      "toc_md": "med12_obgyn_reproductive_health.toc.md",
+      "audit_md": "med12_obgyn_reproductive_health.audit.md"
+    },
+    {
+      "course_id": "med13_ophthalmology_dermatology_dentistry",
+      "title": "Khóa 13: Nhãn Khoa (Mắt), Da Liễu – `STIs` & Răng Hàm Mặt Cơ Bản Cho Bác Sĩ Đa Khoa",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 14,
+          "3": 5,
+          "4": 19,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 4,
+          "worked_example": 5,
+          "lab_practice": 9,
+          "pitfalls_debug": 2,
+          "review": 1,
+          "capstone": 19
+        },
+        "beginner_l1_l2_pct": 40.0,
+        "hands_on_pct": 40.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med13_ophthalmology_dermatology_dentistry.v6.json",
+      "markdown_md": "med13_ophthalmology_dermatology_dentistry.md",
+      "toc_md": "med13_ophthalmology_dermatology_dentistry.toc.md",
+      "audit_md": "med13_ophthalmology_dermatology_dentistry.audit.md"
+    },
+    {
+      "course_id": "med14_psychiatry_geriatrics_preventive",
+      "title": "Khóa 14: Tâm Thần Học Lâm Sàng, Lão Khoa, Y Học Gia Đình & Y Học Dự Phòng (`DSM-5` · `Beers` · `EBM`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 12,
+          "3": 6,
+          "4": 20,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 4,
+          "worked_example": 5,
+          "lab_practice": 8,
+          "pitfalls_debug": 2,
+          "review": 1,
+          "capstone": 20
+        },
+        "beginner_l1_l2_pct": 35.0,
+        "hands_on_pct": 37.5
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med14_psychiatry_geriatrics_preventive.v6.json",
+      "markdown_md": "med14_psychiatry_geriatrics_preventive.md",
+      "toc_md": "med14_psychiatry_geriatrics_preventive.toc.md",
+      "audit_md": "med14_psychiatry_geriatrics_preventive.audit.md"
+    },
+    {
+      "course_id": "med15_emergency_critical_care_toxicology",
+      "title": "Khóa 15: Y Học Cấp Cứu, Hồi Sức Tích Cực (`ICU`) & Chống Độc Lâm Sàng (`Tintinalli` · `TT 51/2017/TT-BYT`)",
+      "archetype": "health_legal_advisory",
+      "category": "specialization",
+      "prerequisites_courses": [
+        "med03_clinical_pharmacology_therapeutics",
+        "med04_clinical_exam_lab_imaging_diagnostics",
+        "med05_internal_cardio_pulmonary"
+      ],
+      "total_days": 42,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 10,
+          "3": 9,
+          "4": 21,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 4,
+          "worked_example": 5,
+          "lab_practice": 8,
+          "pitfalls_debug": 3,
+          "review": 1,
+          "capstone": 21
+        },
+        "beginner_l1_l2_pct": 28.6,
+        "hands_on_pct": 38.1
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med15_emergency_critical_care_toxicology.v6.json",
+      "markdown_md": "med15_emergency_critical_care_toxicology.md",
+      "toc_md": "med15_emergency_critical_care_toxicology.toc.md",
+      "audit_md": "med15_emergency_critical_care_toxicology.audit.md"
+    },
+    {
+      "course_id": "med16_clinical_reasoning_osce_ethics_capstone",
+      "title": "Khóa 16: Tư Duy Lâm Sàng, Pháp Luật Y Tế (`Luật 15/2023/QH15`) & Đại Đồ Án `16 Trạm OSCE` Đa Khoa",
+      "archetype": "health_legal_advisory",
+      "category": "capstone",
+      "prerequisites_courses": [
+        "med08_pediatrics_neonatology_comprehensive",
+        "med09_ent_otolaryngology_head_neck",
+        "med10_orthopedics_traumatology_rehab",
+        "med15_emergency_critical_care_toxicology"
+      ],
+      "total_days": 40,
+      "chapters": 2,
+      "health_score": 100,
+      "pass_gate": true,
+      "audit_errors": 0,
+      "audit_warnings": 0,
+      "audit_infos": 0,
+      "pacing": {
+        "difficulty_distribution": {
+          "1": 2,
+          "2": 14,
+          "3": 8,
+          "4": 16,
+          "5": 0
+        },
+        "lesson_type_distribution": {
+          "concept": 5,
+          "worked_example": 5,
+          "lab_practice": 10,
+          "pitfalls_debug": 3,
+          "review": 1,
+          "capstone": 16
+        },
+        "beginner_l1_l2_pct": 40.0,
+        "hands_on_pct": 45.0
+      },
+      "markdown_ok": true,
+      "mojibake": 0,
+      "v6_json": "med16_clinical_reasoning_osce_ethics_capstone.v6.json",
+      "markdown_md": "med16_clinical_reasoning_osce_ethics_capstone.md",
+      "toc_md": "med16_clinical_reasoning_osce_ethics_capstone.toc.md",
+      "audit_md": "med16_clinical_reasoning_osce_ethics_capstone.audit.md"
+    }
+  ]
+}

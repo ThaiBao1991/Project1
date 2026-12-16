@@ -36,6 +36,9 @@ NEW_ACADEMY_SLUGS: list[str] = [
     "a10_chinese_mastery_v6",
     "a11_korean_mastery_v6",
     "a12_world_storytelling_v6",
+    "a13_business_trends_wealth_v6",
+    "a14_accounting_tax_audit_v6",
+    "a15_general_medicine_md_v6",
 ]
 
 FLAGSHIP_EXTERNAL_ACADEMIES: list[tuple[str, Path, str, list[str]]] = [

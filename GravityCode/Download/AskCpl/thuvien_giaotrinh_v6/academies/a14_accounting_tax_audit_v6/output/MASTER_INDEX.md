@@ -1,0 +1,42 @@
+# 🏛️ Đại Học Viện Kế Toán – Thuế – Kiểm Toán – Kế Toán Quản Trị & Chuẩn Mực Quốc Tế IFRS Toàn Diện 2026
+
+> **Nhóm ngành:** `accounting_finance` · **Tổng số phần:** 12 phần · **Tổng thời lượng:** 526 ngày (~1 giờ/ngày) · **Trùng lặp xuyên phần:** 0 lỗi đỏ
+
+## ⭐ Bản Gộp 1 Thư Mục & 1 `index.html` Duy Nhất (Khuyên dùng)
+
+- **File nạp vào AskCpl:** `accounting_tax_audit_complete_526d.v6.json` (hoặc `accounting_tax_audit_complete_526d.md`)
+- **Quy mô:** **526 ngày liên tục** · **24 Chương** · **12 Phần** · Audit: **✅ 100/100 (0E/0W)**
+- **Lợi ích:** Chứa toàn bộ khóa học trong **duy nhất 1 thư mục** và mở **1 trang `index.html`** có sẵn **bộ lọc theo 8 Phần + thu gọn Chương + tìm kiếm/Flashcard/Glossary xuyên suốt**.
+
+**Triết lý tổ chức:** Xây dựng Học Viện V6 #17 chuyên sâu trọn đời nghề Kế toán – Thuế – Kiểm toán – Quản trị – IFRS cập nhật toàn bộ cải cách pháp luật Việt Nam 2025–2026: chuyển đổi từ Thông tư 200/2014 sang Thông tư 99/2025/TT-BTC (71 tài khoản cấp 1, `TK 215` Tài sản sinh học, `TK 332` Phải trả cổ tức, `TK 419` Cổ phiếu mua lại, `TK 171` Repo, `TK 82112` Pillar 2, đổi tên Báo cáo tình hình tài chính mã số cố định và quyền tự chủ Quy chế nội bộ); làm chủ Luật Thuế GTGT 48/2024/QH15 (thanh toán không dùng tiền mặt từ 01/07/2025, sàn TMĐT nộp thay, miễn 200tr), Luật Thuế TNDN 67/2025/QH15 (biểu thuế suất 15%/17%/20% & Pillar 2), NĐ 70/2025 HĐĐT & xóa bỏ thuế khoán Hộ kinh doanh 2026; giá thành sản xuất + 5 ngành đặc thù (Xây lắp, XNK, TMĐT, F&B, Phần mềm), Kế toán quản trị `ABC/CVP/Variance`, 25 bước soát xét chống thanh tra thuế, Kiểm toán độc lập `VSA/ISA` & `Forensic Accounting`, chuyển đổi `IFRS` (`15, 16, 9, 36`) + Hợp nhất tập đoàn và thực hành Kế toán Trưởng.
+
+**Công nghệ / Chuẩn mực mới nhất 2025–2026 đã tích hợp:**
+- Cập nhật 100% chế độ kế toán Thông tư 99/2025/TT-BTC (hiệu lực 01/01/2026 thay TT 200/2014) kết hợp đối chiếu TT 133/2016 và IFRS/IAS
+- Thực chiến cải cách thuế Việt Nam 2025–2026: Luật Thuế GTGT 48/2024/QH15, Luật Thuế TNDN 67/2025/QH15 (`15%–17%–20%`), NĐ 70/2025 HĐĐT & Hộ kinh doanh bỏ thuế khoán 2026
+- Kết hợp 5 lớp năng lực cấp cao: Bút toán Nợ/Có chuẩn – Kế toán quản trị FP&A – Soát xét thanh tra thuế – Kiểm toán Forensic (`Beneish/Benford`) – Hợp nhất `IFRS` & AI đối soát XML an toàn
+
+**Lưu ý phần cứng / an toàn / pháp lý:**
+- ⚠️ Nội dung cập nhật theo Thông tư 99/2025/TT-BTC (ban hành 27/10/2025, hiệu lực 01/01/2026 thay TT 200/2014), TT 133/2016/TT-BTC, Luật GTGT 48/2024/QH15, Luật TNDN 67/2025/QH15, NĐ 70/2025/NĐ-CP và IFRS/IAS.
+- ⚠️ Tài liệu chỉ phục vụ đào tạo phân tích nghiệp vụ kế toán – thuế – kiểm toán thực hành; không thay thế văn bản tư vấn pháp lý, tư vấn thuế hoặc ý kiến kiểm toán độc lập chính thức.
+
+## Danh sách các Phần / Khóa học thành phần
+
+| # | Mã Phần | Tên Phần / Khóa học | Tiên quyết | Số ngày | Dải Day (Bản gộp) | Sức khỏe Audit | File lẻ |
+|---|---|---|---|---:|---|---|---|
+| 1 | `acc01_principles_and_tt99_2025` | **Khóa 1: Nguyên Lý Kế Toán Từ Số 0 & Chế Độ Kế Toán Doanh Nghiệp `TT 99/2025/TT-BTC` (Hiệu Lực 2026)** | Không (từ số 0) | 45 | Day 1–45 | ✅ 100/100 (0E/0W) | `acc01_principles_and_tt99_2025.v6.json` · `acc01_principles_and_tt99_2025.toc.md` · `acc01_principles_and_tt99_2025.md` |
+| 2 | `acc02_current_assets_cash_ar_inventory` | **Khóa 2: Kế Toán Tài Sản Ngắn Hạn — Tiền (`111/112`), Ngoại Tệ `TT 99/2025`, Công Nợ (`131/141`) & Hàng Tồn Kho (`151–158`)** | acc01_principles_and_tt99_2025 | 45 | Day 46–90 | ✅ 100/100 (0E/0W) | `acc02_current_assets_cash_ar_inventory.v6.json` · `acc02_current_assets_cash_ar_inventory.toc.md` · `acc02_current_assets_cash_ar_inventory.md` |
+| 3 | `acc03_fixed_biological_investments_equity` | **Khóa 3: Kế Toán TSCĐ (`211–214`), Tài Sản Sinh Học (`TK 215`), Đầu Tư (`121–228`, `171`), Nợ Vay & Vốn Chủ (`411, 419, 332`)** | acc02_current_assets_cash_ar_inventory | 45 | Day 91–135 | ✅ 100/100 (0E/0W) | `acc03_fixed_biological_investments_equity.v6.json` · `acc03_fixed_biological_investments_equity.toc.md` · `acc03_fixed_biological_investments_equity.md` |
+| 4 | `acc04_payroll_revenue_and_fs_tt99` | **Khóa 4: Kế Toán Tiền Lương – BHXH, Ghi Nhận Doanh Thu & Lập Trọn Bộ 4 Báo Cáo Tài Chính `TT 99/2025/TT-BTC`** | acc03_fixed_biological_investments_equity | 40 | Day 136–175 | ✅ 100/100 (0E/0W) | `acc04_payroll_revenue_and_fs_tt99.v6.json` · `acc04_payroll_revenue_and_fs_tt99.toc.md` · `acc04_payroll_revenue_and_fs_tt99.md` |
+| 5 | `acc05_einvoice_nd70_vat48_household_2026` | **Khóa 5: Hóa Đơn Điện Tử (`NĐ 70/2025`), Thuế GTGT (`Luật 48/2024/QH15`) & Kế Toán Hộ Kinh Doanh Bỏ Thuế Khoán 2026** | acc01_principles_and_tt99_2025 | 45 | Day 176–220 | ✅ 100/100 (0E/0W) | `acc05_einvoice_nd70_vat48_household_2026.v6.json` · `acc05_einvoice_nd70_vat48_household_2026.toc.md` · `acc05_einvoice_nd70_vat48_household_2026.md` |
+| 6 | `acc06_cit67_pit_fct_transfer_pricing` | **Khóa 6: Thuế TNDN (`Luật 67/2025/QH15` `15%–17%–20%`), Quyết Toán Thuế TNCN, Thuế Nhà Thầu (`FCT`) & Giao Dịch Liên Kết** | acc04_payroll_revenue_and_fs_tt99, acc05_einvoice_nd70_vat48_household_2026 | 45 | Day 221–265 | ✅ 100/100 (0E/0W) | `acc06_cit67_pit_fct_transfer_pricing.v6.json` · `acc06_cit67_pit_fct_transfer_pricing.toc.md` · `acc06_cit67_pit_fct_transfer_pricing.md` |
+| 7 | `acc07_cost_accounting_and_special_sectors` | **Khóa 7: Kế Toán Giá Thành Sản Xuất (`621–622–627 → 154`) & Kế Toán Chuyên Ngành (Xây Lắp, Xuất Nhập Khẩu, TMĐT, F&B, Phần Mềm)** | acc04_payroll_revenue_and_fs_tt99, acc05_einvoice_nd70_vat48_household_2026 | 46 | Day 266–311 | ✅ 100/100 (0E/0W) | `acc07_cost_accounting_and_special_sectors.v6.json` · `acc07_cost_accounting_and_special_sectors.toc.md` · `acc07_cost_accounting_and_special_sectors.md` |
+| 8 | `acc08_management_accounting_budgeting` | **Khóa 8: Kế Toán Quản Trị Chi Phí, Phương Pháp `ABC Costing`, Dự Toán Ngân Sách Tổng Thể (`Master Budget`) & Phân Tích Biến Động** | acc04_payroll_revenue_and_fs_tt99, acc07_cost_accounting_and_special_sectors | 44 | Day 312–355 | ✅ 100/100 (0E/0W) | `acc08_management_accounting_budgeting.v6.json` · `acc08_management_accounting_budgeting.toc.md` · `acc08_management_accounting_budgeting.md` |
+| 9 | `acc09_book_review_tax_inspection_defense` | **Khóa 9: Soát Xét Sổ Sách Cuối Năm, Xử Lý Rủi Ro Hóa Đơn & Kỹ Năng Giải Trình Thanh Tra – Kiểm Tra Thuế 2026** | acc05_einvoice_nd70_vat48_household_2026, acc06_cit67_pit_fct_transfer_pricing | 44 | Day 356–399 | ✅ 100/100 (0E/0W) | `acc09_book_review_tax_inspection_defense.v6.json` · `acc09_book_review_tax_inspection_defense.toc.md` · `acc09_book_review_tax_inspection_defense.md` |
+| 10 | `acc10_audit_internal_control_forensic` | **Khóa 10: Kiểm Toán Độc Lập (`VSA / ISA`), Kiểm Toán Nội Bộ (`COSO`) & Kế Toán Điều Tra Gian Lận (`Forensic Accounting`)** | acc04_payroll_revenue_and_fs_tt99, acc09_book_review_tax_inspection_defense | 42 | Day 400–441 | ✅ 100/100 (0E/0W) | `acc10_audit_internal_control_forensic.v6.json` · `acc10_audit_internal_control_forensic.toc.md` · `acc10_audit_internal_control_forensic.md` |
+| 11 | `acc11_ifrs_ias_and_group_consolidation` | **Khóa 11: Chuẩn Mực Báo Cáo Tài Chính Quốc Tế (`IFRS / IAS` — `15, 16, 9, 36`) & Hợp Nhất BCTC Tập Đoàn (`IFRS 3 / 10`)** | acc04_payroll_revenue_and_fs_tt99, acc10_audit_internal_control_forensic | 46 | Day 442–487 | ✅ 100/100 (0E/0W) | `acc11_ifrs_ias_and_group_consolidation.v6.json` · `acc11_ifrs_ias_and_group_consolidation.toc.md` · `acc11_ifrs_ias_and_group_consolidation.md` |
+| 12 | `acc12_chief_accountant_erp_ai_capstone` | **Khóa 12: Hành Nghề Kế Toán Trưởng, Tự Thiết Kế Quy Chế `TT 99/2025`, Triển Khai `ERP / AI` & Đại Đồ Án Tổng Hợp Toàn Học Viện** | acc09_book_review_tax_inspection_defense, acc10_audit_internal_control_forensic, acc11_ifrs_ias_and_group_consolidation | 39 | Day 488–526 | ✅ 100/100 (0E/0W) | `acc12_chief_accountant_erp_ai_capstone.v6.json` · `acc12_chief_accountant_erp_ai_capstone.toc.md` · `acc12_chief_accountant_erp_ai_capstone.md` |
+
+## Hướng dẫn học & Tải bài bằng AskCpl V6 (0-API Web Gemini / Grok)
+
+1. **Cách gọn nhất (1 thư mục duy nhất):** Mở `AskCpl.py` → tab **`▶️ Tải Roadmap (Auto AI)`** → chọn file bản gộp `*.v6.json` → chọn **1 thư mục xuất duy nhất** (vd `DlData`) → chạy từ Day 1 (hoặc gõ `Từ Day: 121` nếu muốn nhảy thẳng sang Phần 2 AI/LLM). Tất cả sẽ gom vào chung 1 `index.html` có sẵn bộ lọc 8 Phần & thu gọn Chương!
+2. **Cách tách lẻ từng khóa:** Nếu muốn xuất riêng từng phần, chọn file lẻ `k1_...v6.json`..`k8_...v6.json` và gán mỗi khóa 1 thư mục riêng.

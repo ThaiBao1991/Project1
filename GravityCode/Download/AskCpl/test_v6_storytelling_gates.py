@@ -336,14 +336,31 @@ class TestV6StorytellingGates(unittest.TestCase):
         from offline_exporter import export_offline_studio
 
         # 1. Track classification coverage
-        self.assertEqual(len(PEDAGOGY_TRACKS), 6)
+        self.assertEqual(len(PEDAGOGY_TRACKS), 7)
         self.assertEqual(resolve_pedagogy_mode(domain="Lập trình Python & Compiler Rust"), "code_software")
         self.assertEqual(resolve_pedagogy_mode(domain="Tuyển tập Điển tích & Thần thoại Đông Tây"), "literary_anthology")
         self.assertEqual(resolve_pedagogy_mode(domain="Gia công Cơ khí tiện phay CNC & Đồ gỗ"), "craft_engineering")
         self.assertEqual(resolve_pedagogy_mode(domain="Kế toán doanh nghiệp, Đầu tư chứng khoán & Tính lời lỗ P&L"), "business_finance")
         self.assertEqual(resolve_pedagogy_mode(domain="Tử Vi Đẩu Số, Kinh Dịch 64 Quẻ & Phong Thủy"), "esoteric_divination")
         self.assertEqual(resolve_pedagogy_mode(domain="Tiếng Nhật giao tiếp JLPT N2 & Pitch Accent"), "language_immersion")
+        self.assertEqual(
+            resolve_pedagogy_mode(domain="Bác sĩ Đa khoa, Nhi khoa, Tai Mũi Họng & Chấn thương Chỉnh hình"),
+            "clinical_medicine",
+        )
         self.assertTrue(is_esoteric_divination_domain("Xem bói Tarot & Bát Tự Tứ Trụ"))
+
+        med_prompt = build_lesson_prompt(
+            {
+                "day": 1,
+                "title": "Viêm tai giữa cấp (AOM) ở trẻ em",
+                "lesson_type": "worked_example",
+                "in_scope": "Chẩn đoán phân biệt màng nhĩ phồng đỏ và chỉ định kháng sinh theo độ tuổi",
+            },
+            course_profile={"domain": "Bác sĩ Đa khoa & Tai Mũi Họng", "archetype": "health_legal_advisory"},
+        )
+        self.assertIn("KHUNG ĐÀO TẠO Y KHOA LÂM SÀNG", med_prompt)
+        self.assertIn("Clinical Vignette", med_prompt)
+        self.assertIn("Red Flags", med_prompt)
 
         # 2. business_finance prompt enforces real P&L figures + win/loss case + legal effective year
         biz_prompt = build_lesson_prompt(

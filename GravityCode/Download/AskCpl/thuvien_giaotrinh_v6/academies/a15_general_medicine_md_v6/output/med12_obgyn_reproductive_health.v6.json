@@ -1,0 +1,2153 @@
+{
+  "schema_version": 6,
+  "course": {
+    "course_id": "med12_obgyn_reproductive_health",
+    "title": "Khóa 12: Sản Phụ Khoa & Sức Khỏe Sinh Sản (`Williams Obstetrics` & Bộ Y Tế VN)",
+    "domain": "Sản khoa (Khám thai, Sàng lọc NIPT/GDM, Chuyển dạ Partograph, 5 Cấp cứu sản khoa: GEU, Tiền sản giật/Sản giật, Nhau tiền đạo/Bong non, Băng huyết 4T) & Phụ khoa (AUB, Viêm nhiễm, PID, U xơ, PCOS, Xoắn buồng trứng, Tầm soát ung thư & Tránh thai)",
+    "archetype": "health_legal_advisory",
+    "category": "specialization",
+    "prerequisites_courses": [
+      "med03_clinical_pharmacology_therapeutics",
+      "med04_clinical_exam_lab_imaging_diagnostics"
+    ],
+    "minutes_per_day": 60,
+    "summary": "Nắm chắc chăm sóc thai kỳ an toàn, xử trí 5 cấp cứu sản khoa đe dọa tính mạng mẹ–bé và quản lý bệnh lý phụ khoa thường gặp.",
+    "learning_outcomes": [
+      "Làm chủ cơ chế bệnh sinh, tiếp cận triệu chứng, biện luận 3–5 chẩn đoán phân biệt và phác đồ xử trí chuẩn trong Khóa 12: Sản Phụ Khoa & Sức Khỏe Sinh Sản (`Williams Obstetrics` & Bộ Y Tế VN).",
+      "Nhận diện chính xác Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định dùng thuốc và bẫy sai sót chẩn đoán thường gặp trên lâm sàng."
+    ],
+    "hardware_notes": [
+      "Đối chiếu theo hướng dẫn chẩn đoán và điều trị của Bộ Y tế Việt Nam, Dược Thư Quốc Gia và Luật Khám bệnh, chữa bệnh số 15/2023/QH15 (đánh giá năng lực hành nghề bác sĩ từ 01/01/2027).",
+      "Khuyến cáo đạo đức & an toàn: Đây là giáo trình đào tạo y khoa học thuật phục vụ học tập – ôn thi; không tự ý chẩn đoán hoặc kê đơn thay thế bác sĩ đang hành nghề."
+    ],
+    "pedagogy_mode": "clinical_medicine",
+    "prerequisites": [],
+    "total_days": 30
+  },
+  "domain_profile": {
+    "title": "Khóa 12: Sản Phụ Khoa & Sức Khỏe Sinh Sản (`Williams Obstetrics` & Bộ Y Tế VN)",
+    "domain": "Sản khoa (Khám thai, Sàng lọc NIPT/GDM, Chuyển dạ Partograph, 5 Cấp cứu sản khoa: GEU, Tiền sản giật/Sản giật, Nhau tiền đạo/Bong non, Băng huyết 4T) & Phụ khoa (AUB, Viêm nhiễm, PID, U xơ, PCOS, Xoắn buồng trứng, Tầm soát ung thư & Tránh thai)",
+    "archetype": "health_legal_advisory",
+    "total_days": 30,
+    "persona": "Chuyên gia Sư phạm & Thực chiến — Khóa 12: Sản Phụ Khoa & Sức Khỏe Sinh Sản (`Williams Obstetrics` & Bộ Y Tế VN)",
+    "pedagogy_mode": "clinical_medicine"
+  },
+  "coverage": [
+    {
+      "area": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+      "required": true
+    },
+    {
+      "area": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+      "required": true
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "med12_c01",
+      "chapter_num": 1,
+      "title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+      "goal": "Quản lý lịch khám thai chuẩn, đọc biểu đồ chuyển dạ và cấp cứu kịp thời GEU, tiền sản giật, xuất huyết trước–sau sinh.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "med12_u01",
+          "title": "Sinh Lý Thai Kỳ, Khám Thai 3 Tam Cá Nguyệt, Chuyển Dạ & Sàng Lọc Trước Sinh",
+          "goal": "Tính tuổi thai chính xác, sàng lọc dị tật – đái tháo đường thai kỳ và theo dõi chuyển dạ an toàn.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ sung Acid Folic – Sắt – Canxi hợp lý",
+            "Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/chọc ối!), tiêu chuẩn `OGTT` tuần `24–28` & tiêm `Anti-D`",
+            "Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc điều trị vi khuẩn niệu không triệu chứng ở thai phụ phòng sinh non",
+            "Phân biệt chuyển dạ giả với chuyển dạ thật (xóa mở cổ tử cung tiến triển), theo dõi cơn gò, đọc nhịp giảm sớm vs giảm muộn/giảm bất định trên `CTG`",
+            "Chỉ định Corticoid trưởng thành phổi thai nhi (`Betamethasone` trước 34 tuần), `MgSO4` bảo vệ thần kinh thai dưới 32 tuần và cấm thăm khám âm đạo bằng ngón tay nhiều lần khi ối vỡ non"
+          ],
+          "days": [
+            {
+              "day": 1,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u01",
+              "unit_title": "Sinh Lý Thai Kỳ, Khám Thai 3 Tam Cá Nguyệt, Chuyển Dạ & Sàng Lọc Trước Sinh",
+              "topic_id": "med12_d01_antenatal_care_due_date_prenatal_labs",
+              "title": "Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN",
+              "topic": "Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 1,
+              "in_scope": "Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ sung Acid Folic – Sắt – Canxi hợp lý",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 2: Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)` (Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/chọc ối!), tiêu chuẩn )",
+              "core_concepts": [
+                "kham_thai_chuan",
+                "ngay_du_sinh"
+              ],
+              "concrete_example": "Bảng lập kế hoạch khám thai 3 tam cá nguyệt cho thai phụ mới phát hiện có thai",
+              "concrete_project": "Bảng lập kế hoạch khám thai 3 tam cá nguyệt cho thai phụ mới phát hiện có thai",
+              "deliverable": "Bảng lập kế hoạch khám thai 3 tam cá nguyệt cho thai phụ mới phát hiện có thai",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng lập kế hoạch khám thai 3 tam cá nguyệt cho thai phụ mới phát hiện có thai",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`),"
+              ],
+              "details": [
+                "Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ sung Acid Folic – Sắt – Canxi hợp lý",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng lập kế hoạch khám thai 3 tam cá nguyệt cho thai phụ mới phát hiện có thai"
+              ],
+              "keywords": [
+                "kham_thai_chuan",
+                "ngay_du_sinh"
+              ],
+              "prerequisites": [],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN",
+                "queries": [
+                  "kham_thai_chuan ngay_du_sinh diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 2,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u01",
+              "unit_title": "Sinh Lý Thai Kỳ, Khám Thai 3 Tam Cá Nguyệt, Chuyển Dạ & Sàng Lọc Trước Sinh",
+              "topic_id": "med12_d02_prenatal_screening_nipt_gdm_rh",
+              "title": "Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)`",
+              "topic": "Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)`",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/chọc ối!), tiêu chuẩn `OGTT` tuần `24–28` & tiêm `Anti-D`",
+              "already_covered_in_unit": [
+                "Day 1 (Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN): Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ s"
+              ],
+              "next_day_preview": "Day 3: Rối Loạn Thường Gặp Trong Thai Kỳ: Nghén Nặng (`Hyperemesis`), Thiếu Máu Sinh Lý vs Bệnh Lý & Nhiễm Khuẩn Niệu Thai Phụ (Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc điều trị vi khuẩn niệu khôn)",
+              "core_concepts": [
+                "sang_loc_nipt",
+                "dai_thao_duong_thai_ky"
+              ],
+              "concrete_example": "Ca giải thích kết quả sàng lọc `NIPT` nguy cơ cao và quản lý đường huyết thai kỳ",
+              "concrete_project": "Ca giải thích kết quả sàng lọc `NIPT` nguy cơ cao và quản lý đường huyết thai kỳ",
+              "deliverable": "Ca giải thích kết quả sàng lọc `NIPT` nguy cơ cao và quản lý đường huyết thai kỳ",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Ca giải thích kết quả sàng lọc `NIPT` nguy cơ cao và quản lý đường huyết thai kỳ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nh"
+              ],
+              "details": [
+                "Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/chọc ối!), tiêu chuẩn `OGTT` tuần `24–28` & tiêm `Anti-D`",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Ca giải thích kết quả sàng lọc `NIPT` nguy cơ cao và quản lý đường huyết thai kỳ"
+              ],
+              "keywords": [
+                "sang_loc_nipt",
+                "dai_thao_duong_thai_ky"
+              ],
+              "prerequisites": [
+                "med12_d01_antenatal_care_due_date_prenatal_labs"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)`",
+                "queries": [
+                  "sang_loc_nipt dai_thao_duong_thai_ky diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 3,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u01",
+              "unit_title": "Sinh Lý Thai Kỳ, Khám Thai 3 Tam Cá Nguyệt, Chuyển Dạ & Sàng Lọc Trước Sinh",
+              "topic_id": "med12_d03_hyperemesis_uti_anemia_in_pregnancy",
+              "title": "Rối Loạn Thường Gặp Trong Thai Kỳ: Nghén Nặng (`Hyperemesis`), Thiếu Máu Sinh Lý vs Bệnh Lý & Nhiễm Khuẩn Niệu Thai Phụ",
+              "topic": "Rối Loạn Thường Gặp Trong Thai Kỳ: Nghén Nặng (`Hyperemesis`), Thiếu Máu Sinh Lý vs Bệnh Lý & Nhiễm Khuẩn Niệu Thai Phụ",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc điều trị vi khuẩn niệu không triệu chứng ở thai phụ phòng sinh non",
+              "already_covered_in_unit": [
+                "Day 1 (Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN): Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ s",
+                "Day 2 (Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)`): Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/ch"
+              ],
+              "next_day_preview": "Day 4: 4 Giai Đoạn Chuyển Dạ, Ngôi Thế Kiểu Thế, Biểu Đồ Chuyển Dạ `Partograph` & Đọc Nhịp Tim Thai (`CTG`) (Phân biệt chuyển dạ giả với chuyển dạ thật (xóa mở cổ tử cung tiến triển), theo dõi cơn gò, đọc nhịp giảm sớm vs giảm mu)",
+              "core_concepts": [
+                "nghen_nang",
+                "an_toan_thai_phu"
+              ],
+              "concrete_example": "Bảng lựa chọn thuốc chống nôn và kháng sinh an toàn cho từng tam cá nguyệt",
+              "concrete_project": "Bảng lựa chọn thuốc chống nôn và kháng sinh an toàn cho từng tam cá nguyệt",
+              "deliverable": "Bảng lựa chọn thuốc chống nôn và kháng sinh an toàn cho từng tam cá nguyệt",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng lựa chọn thuốc chống nôn và kháng sinh an toàn cho từng tam cá nguyệt",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc đi"
+              ],
+              "details": [
+                "Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc điều trị vi khuẩn niệu không triệu chứng ở thai phụ phòng sinh non",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng lựa chọn thuốc chống nôn và kháng sinh an toàn cho từng tam cá nguyệt"
+              ],
+              "keywords": [
+                "nghen_nang",
+                "an_toan_thai_phu"
+              ],
+              "prerequisites": [
+                "med12_d02_prenatal_screening_nipt_gdm_rh"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Rối Loạn Thường Gặp Trong Thai Kỳ: Nghén Nặng (`Hyperemesis`), Thiếu Máu Sinh Lý vs Bệnh Lý & Nhiễm Khuẩn Niệu Thai Phụ",
+                "queries": [
+                  "nghen_nang an_toan_thai_phu diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 4,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u01",
+              "unit_title": "Sinh Lý Thai Kỳ, Khám Thai 3 Tam Cá Nguyệt, Chuyển Dạ & Sàng Lọc Trước Sinh",
+              "topic_id": "med12_d04_normal_labor_stages_partograph_fhr",
+              "title": "4 Giai Đoạn Chuyển Dạ, Ngôi Thế Kiểu Thế, Biểu Đồ Chuyển Dạ `Partograph` & Đọc Nhịp Tim Thai (`CTG`)",
+              "topic": "4 Giai Đoạn Chuyển Dạ, Ngôi Thế Kiểu Thế, Biểu Đồ Chuyển Dạ `Partograph` & Đọc Nhịp Tim Thai (`CTG`)",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Phân biệt chuyển dạ giả với chuyển dạ thật (xóa mở cổ tử cung tiến triển), theo dõi cơn gò, đọc nhịp giảm sớm vs giảm muộn/giảm bất định trên `CTG`",
+              "already_covered_in_unit": [
+                "Day 1 (Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN): Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ s",
+                "Day 2 (Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)`): Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/ch",
+                "Day 3 (Rối Loạn Thường Gặp Trong Thai Kỳ: Nghén Nặng (`Hyperemesis`), Thiếu Máu Sinh Lý vs Bệnh Lý & Nhiễm Khuẩn Niệu Thai Phụ): Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc điều tr"
+              ],
+              "next_day_preview": "Day 5: Dọa Sinh Non, Ối Vỡ Non (`PROM/PPROM`) & Dự Phòng Liên Cầu Nhóm B (`GBS`) Trong Chuyển Dạ (Chỉ định Corticoid trưởng thành phổi thai nhi (`Betamethasone` trước 34 tuần), `MgSO4` bảo vệ thần kinh thai dưới 32 tuầ)",
+              "core_concepts": [
+                "chuyen_da_partograph",
+                "nhip_tim_thai_ctg"
+              ],
+              "concrete_example": "Thực hành đánh giá `CTG` nhóm I–II–III phát hiện sớm suy thai cấp trong chuyển dạ",
+              "concrete_project": "Thực hành đánh giá `CTG` nhóm I–II–III phát hiện sớm suy thai cấp trong chuyển dạ",
+              "deliverable": "Thực hành đánh giá `CTG` nhóm I–II–III phát hiện sớm suy thai cấp trong chuyển dạ",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Thực hành đánh giá `CTG` nhóm I–II–III phát hiện sớm suy thai cấp trong chuyển dạ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Phân biệt chuyển dạ giả với chuyển dạ thật (xóa mở cổ tử cung tiến triển), theo dõi cơn gò, đọc"
+              ],
+              "details": [
+                "Phân biệt chuyển dạ giả với chuyển dạ thật (xóa mở cổ tử cung tiến triển), theo dõi cơn gò, đọc nhịp giảm sớm vs giảm muộn/giảm bất định trên `CTG`",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Thực hành đánh giá `CTG` nhóm I–II–III phát hiện sớm suy thai cấp trong chuyển dạ"
+              ],
+              "keywords": [
+                "chuyen_da_partograph",
+                "nhip_tim_thai_ctg"
+              ],
+              "prerequisites": [
+                "med12_d03_hyperemesis_uti_anemia_in_pregnancy"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: 4 Giai Đoạn Chuyển Dạ, Ngôi Thế Kiểu Thế, Biểu Đồ Chuyển Dạ `Partograph` & Đọc Nhịp Tim Thai (`CTG`)",
+                "queries": [
+                  "chuyen_da_partograph nhip_tim_thai_ctg diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 5,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u01",
+              "unit_title": "Sinh Lý Thai Kỳ, Khám Thai 3 Tam Cá Nguyệt, Chuyển Dạ & Sàng Lọc Trước Sinh",
+              "topic_id": "med12_d05_preterm_labor_prom_gbs_prophylaxis",
+              "title": "Dọa Sinh Non, Ối Vỡ Non (`PROM/PPROM`) & Dự Phòng Liên Cầu Nhóm B (`GBS`) Trong Chuyển Dạ",
+              "topic": "Dọa Sinh Non, Ối Vỡ Non (`PROM/PPROM`) & Dự Phòng Liên Cầu Nhóm B (`GBS`) Trong Chuyển Dạ",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Chỉ định Corticoid trưởng thành phổi thai nhi (`Betamethasone` trước 34 tuần), `MgSO4` bảo vệ thần kinh thai dưới 32 tuần và cấm thăm khám âm đạo bằng ngón tay nhiều lần khi ối vỡ non",
+              "already_covered_in_unit": [
+                "Day 1 (Sinh Lý Thai Kỳ, Tính Ngày Dự Sinh (`Naegele` / Siêu Âm Quý 1) & Lịch Khám Thai Chuẩn Bộ Y Tế VN): Xét nghiệm thường quy lần đầu (`Nhóm máu ABO/Rh, HBV, HIV, Giang mai, Rubella, Công thức máu`), bổ s",
+                "Day 2 (Sàng Lọc Dị Tật (`Độ Mờ Da Gáy, Double/Triple Test, NIPT`), Đái Tháo Đường Thai Kỳ (`OGTT 75g`) & Dự Phòng `Rh(-)`): Giới hạn của `NIPT` (là xét nghiệm sàng lọc, KHÔNG thay thế chẩn đoán xâm lấn sinh thiết gai nhau/ch",
+                "Day 3 (Rối Loạn Thường Gặp Trong Thai Kỳ: Nghén Nặng (`Hyperemesis`), Thiếu Máu Sinh Lý vs Bệnh Lý & Nhiễm Khuẩn Niệu Thai Phụ): Bù `Thiamine (B1)` trước truyền đường trong nghén nặng tránh bệnh não `Wernicke` và bắt buộc điều tr",
+                "Day 4 (4 Giai Đoạn Chuyển Dạ, Ngôi Thế Kiểu Thế, Biểu Đồ Chuyển Dạ `Partograph` & Đọc Nhịp Tim Thai (`CTG`)): Phân biệt chuyển dạ giả với chuyển dạ thật (xóa mở cổ tử cung tiến triển), theo dõi cơn gò, đọc nhịp"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "oi_vo_non",
+                "du_phong_gbs"
+              ],
+              "concrete_example": "Lưu đồ xử trí thai phụ ối vỡ non ở tuần 31 chưa có dấu hiệu nhiễm trùng ối",
+              "concrete_project": "Lưu đồ xử trí thai phụ ối vỡ non ở tuần 31 chưa có dấu hiệu nhiễm trùng ối",
+              "deliverable": "Lưu đồ xử trí thai phụ ối vỡ non ở tuần 31 chưa có dấu hiệu nhiễm trùng ối",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Lưu đồ xử trí thai phụ ối vỡ non ở tuần 31 chưa có dấu hiệu nhiễm trùng ối",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chỉ định Corticoid trưởng thành phổi thai nhi (`Betamethasone` trước 34 tuần), `MgSO4` bảo vệ t"
+              ],
+              "details": [
+                "Chỉ định Corticoid trưởng thành phổi thai nhi (`Betamethasone` trước 34 tuần), `MgSO4` bảo vệ thần kinh thai dưới 32 tuần và cấm thăm khám âm đạo bằng ngón tay nhiều lần khi ối vỡ non",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Lưu đồ xử trí thai phụ ối vỡ non ở tuần 31 chưa có dấu hiệu nhiễm trùng ối"
+              ],
+              "keywords": [
+                "oi_vo_non",
+                "du_phong_gbs"
+              ],
+              "prerequisites": [
+                "med12_d04_normal_labor_stages_partograph_fhr"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Dọa Sinh Non, Ối Vỡ Non (`PROM/PPROM`) & Dự Phòng Liên Cầu Nhóm B (`GBS`) Trong Chuyển Dạ",
+                "queries": [
+                  "oi_vo_non du_phong_gbs diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            }
+          ]
+        },
+        {
+          "unit_id": "med12_u02",
+          "title": "5 Cấp Cứu Sản Khoa Sinh Tử (`GEU`, Tiền Sản Giật, Nhau Tiền Đạo/Bong Non & Băng Huyết `4T`)",
+          "goal": "Xử trí khẩn các biến chứng chảy máu đầu thai kỳ, cuối thai kỳ, tăng huyết áp thai kỳ và băng huyết sau sinh.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân biệt `β-hCG` trống lòng tử cung và dấu hiệu tràn máu ổ bụng",
+            "Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulfate` cắt – ngừa co giật và theo dõi dấu hiệu ngộ độc `MgSO4` (mất phản xạ gân xương, thở < 12, tiểu < 30 mL/h)",
+            "Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo; cảnh báo biến chứng `DIC` nhanh và mất máu ẩn lớn trong nhau bong non thể ẩn",
+            "Quy trình phản ứng nhanh đồng thời: xoa đáy tử cung, thông tiểu, thuốc co hồi (`Oxytocin, Tranexamic Acid, Misoprostol`), kiểm tra rách đường sinh dục – sót nhau – bóng chèn `Bakri`",
+            "Thăm khám phát hiện tử cung co hồi chậm ấn đau + sản dịch hôi; phân biệt sốt do cương sữa sinh lý với viêm vú nhiễm khuẩn cần kháng sinh không cản trở cho bú"
+          ],
+          "days": [
+            {
+              "day": 6,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u02",
+              "unit_title": "5 Cấp Cứu Sản Khoa Sinh Tử (`GEU`, Tiền Sản Giật, Nhau Tiền Đạo/Bong Non & Băng Huyết `4T`)",
+              "topic_id": "med12_d06_ectopic_pregnancy_first_trimest_4263a5",
+              "title": "Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)",
+              "topic": "Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân biệt `β-hCG` trống lòng tử cung và dấu hiệu tràn máu ổ bụng",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 7: Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`) (Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulfate` cắt – ngừa co g)",
+              "core_concepts": [
+                "thai_ngoai_tu_cung",
+                "xuat_huyet_quy_1"
+              ],
+              "concrete_example": "Lưu đồ phân biệt thai trong tử cung giai đoạn sớm với thai ngoài tử cung cần can thiệp khẩn",
+              "concrete_project": "Lưu đồ phân biệt thai trong tử cung giai đoạn sớm với thai ngoài tử cung cần can thiệp khẩn",
+              "deliverable": "Lưu đồ phân biệt thai trong tử cung giai đoạn sớm với thai ngoài tử cung cần can thiệp khẩn",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Lưu đồ phân biệt thai trong tử cung giai đoạn sớm với thai ngoài tử cung cần can thiệp khẩn",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân"
+              ],
+              "details": [
+                "Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay",
+                "ngưỡng phân biệt `β-hCG` trống lòng tử cung và dấu hiệu tràn máu ổ bụng"
+              ],
+              "keywords": [
+                "thai_ngoai_tu_cung",
+                "xuat_huyet_quy_1"
+              ],
+              "prerequisites": [
+                "med12_d05_preterm_labor_prom_gbs_prophylaxis"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)",
+                "queries": [
+                  "thai_ngoai_tu_cung xuat_huyet_quy_1 diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 7,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u02",
+              "unit_title": "5 Cấp Cứu Sản Khoa Sinh Tử (`GEU`, Tiền Sản Giật, Nhau Tiền Đạo/Bong Non & Băng Huyết `4T`)",
+              "topic_id": "med12_d07_preeclampsia_eclampsia_hellp_mgso4",
+              "title": "Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`)",
+              "topic": "Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`)",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulfate` cắt – ngừa co giật và theo dõi dấu hiệu ngộ độc `MgSO4` (mất phản xạ gân xương, thở < 12, tiểu < 30 mL/h)",
+              "already_covered_in_unit": [
+                "Day 6 (Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)): Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân biệt"
+              ],
+              "next_day_preview": "Day 8: Xuất Huyết Cuối Thai Kỳ: `Nhau Tiền Đạo` (Máu Đỏ Tươi Không Đau — `CẤM Khám Tay!`) vs `Nhau Bong Non` (Tử Cung Co Cứng Như Gỗ) (Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo; cảnh báo biến chứng `DIC` nhanh và mất m)",
+              "core_concepts": [
+                "tien_san_giat",
+                "hellp_mgso4"
+              ],
+              "concrete_example": "Bảng kiểm 6 dấu hiệu nặng của Tiền sản giật buộc phải chấm dứt thai kỳ kịp thời",
+              "concrete_project": "Bảng kiểm 6 dấu hiệu nặng của Tiền sản giật buộc phải chấm dứt thai kỳ kịp thời",
+              "deliverable": "Bảng kiểm 6 dấu hiệu nặng của Tiền sản giật buộc phải chấm dứt thai kỳ kịp thời",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng kiểm 6 dấu hiệu nặng của Tiền sản giật buộc phải chấm dứt thai kỳ kịp thời",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium"
+              ],
+              "details": [
+                "Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulfate` cắt – ngừa co giật và theo dõi dấu hiệu ngộ độc `MgSO4` (mất phản xạ gân xương, thở < 12, tiểu < 30 mL/h)",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng kiểm 6 dấu hiệu nặng của Tiền sản giật buộc phải chấm dứt thai kỳ kịp thời"
+              ],
+              "keywords": [
+                "tien_san_giat",
+                "hellp_mgso4"
+              ],
+              "prerequisites": [
+                "med12_d06_ectopic_pregnancy_first_trimest_4263a5"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`)",
+                "queries": [
+                  "tien_san_giat hellp_mgso4 diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 8,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u02",
+              "unit_title": "5 Cấp Cứu Sản Khoa Sinh Tử (`GEU`, Tiền Sản Giật, Nhau Tiền Đạo/Bong Non & Băng Huyết `4T`)",
+              "topic_id": "med12_d08_placenta_previa_vs_abruption",
+              "title": "Xuất Huyết Cuối Thai Kỳ: `Nhau Tiền Đạo` (Máu Đỏ Tươi Không Đau — `CẤM Khám Tay!`) vs `Nhau Bong Non` (Tử Cung Co Cứng Như Gỗ)",
+              "topic": "Xuất Huyết Cuối Thai Kỳ: `Nhau Tiền Đạo` (Máu Đỏ Tươi Không Đau — `CẤM Khám Tay!`) vs `Nhau Bong Non` (Tử Cung Co Cứng Như Gỗ)",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo; cảnh báo biến chứng `DIC` nhanh và mất máu ẩn lớn trong nhau bong non thể ẩn",
+              "already_covered_in_unit": [
+                "Day 6 (Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)): Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân biệt",
+                "Day 7 (Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`)): Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulf"
+              ],
+              "next_day_preview": "Day 9: Băng Huyết Sau Sinh (`PPH > 500 mL / 1.000 mL`): Truy Tìm Nguyên Nhân `4T` (`Tone – Trauma – Tissue – Thrombin`) (Quy trình phản ứng nhanh đồng thời: xoa đáy tử cung, thông tiểu, thuốc co hồi (`Oxytocin, Tranexamic Acid, Misoprostol`))",
+              "core_concepts": [
+                "nhau_tien_dao",
+                "nhau_bong_non"
+              ],
+              "concrete_example": "Bảng so sánh khẩn cấp 2 cấp cứu chảy máu nửa sau thai kỳ bảo vệ tính mạng hai mẹ con",
+              "concrete_project": "Bảng so sánh khẩn cấp 2 cấp cứu chảy máu nửa sau thai kỳ bảo vệ tính mạng hai mẹ con",
+              "deliverable": "Bảng so sánh khẩn cấp 2 cấp cứu chảy máu nửa sau thai kỳ bảo vệ tính mạng hai mẹ con",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng so sánh khẩn cấp 2 cấp cứu chảy máu nửa sau thai kỳ bảo vệ tính mạng hai mẹ con",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo; cảnh báo biến c"
+              ],
+              "details": [
+                "Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo",
+                "cảnh báo biến chứng `DIC` nhanh và mất máu ẩn lớn trong nhau bong non thể ẩn"
+              ],
+              "keywords": [
+                "nhau_tien_dao",
+                "nhau_bong_non"
+              ],
+              "prerequisites": [
+                "med12_d07_preeclampsia_eclampsia_hellp_mgso4"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xuất Huyết Cuối Thai Kỳ: `Nhau Tiền Đạo` (Máu Đỏ Tươi Không Đau — `CẤM Khám Tay!`) vs `Nhau Bong Non` (Tử Cung Co Cứng Như Gỗ)",
+                "queries": [
+                  "nhau_tien_dao nhau_bong_non diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 9,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u02",
+              "unit_title": "5 Cấp Cứu Sản Khoa Sinh Tử (`GEU`, Tiền Sản Giật, Nhau Tiền Đạo/Bong Non & Băng Huyết `4T`)",
+              "topic_id": "med12_d09_postpartum_hemorrhage_4t_protocol",
+              "title": "Băng Huyết Sau Sinh (`PPH > 500 mL / 1.000 mL`): Truy Tìm Nguyên Nhân `4T` (`Tone – Trauma – Tissue – Thrombin`)",
+              "topic": "Băng Huyết Sau Sinh (`PPH > 500 mL / 1.000 mL`): Truy Tìm Nguyên Nhân `4T` (`Tone – Trauma – Tissue – Thrombin`)",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Quy trình phản ứng nhanh đồng thời: xoa đáy tử cung, thông tiểu, thuốc co hồi (`Oxytocin, Tranexamic Acid, Misoprostol`), kiểm tra rách đường sinh dục – sót nhau – bóng chèn `Bakri`",
+              "already_covered_in_unit": [
+                "Day 6 (Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)): Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân biệt",
+                "Day 7 (Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`)): Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulf",
+                "Day 8 (Xuất Huyết Cuối Thai Kỳ: `Nhau Tiền Đạo` (Máu Đỏ Tươi Không Đau — `CẤM Khám Tay!`) vs `Nhau Bong Non` (Tử Cung Co Cứng Như Gỗ)): Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo; cảnh báo biến chứng "
+              ],
+              "next_day_preview": "Day 10: Nhiễm Trùng Hậu Sản (Viêm Nội Mạc Tử Cung, Viêm Vết Mổ) & Phân Biệt Cương Sữa, Tắc Tia Sữa Với Áp Xe Vú (Thăm khám phát hiện tử cung co hồi chậm ấn đau + sản dịch hôi; phân biệt sốt do cương sữa sinh lý với viêm vú nhiễm khuẩ)",
+              "core_concepts": [
+                "bang_huyet_sau_sinh",
+                "nguyen_tac_4t"
+              ],
+              "concrete_example": "Lưu đồ xử trí từng phút băng huyết sau sinh do đờ tử cung tại phòng đẻ",
+              "concrete_project": "Lưu đồ xử trí từng phút băng huyết sau sinh do đờ tử cung tại phòng đẻ",
+              "deliverable": "Lưu đồ xử trí từng phút băng huyết sau sinh do đờ tử cung tại phòng đẻ",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Lưu đồ xử trí từng phút băng huyết sau sinh do đờ tử cung tại phòng đẻ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Quy trình phản ứng nhanh đồng thời: xoa đáy tử cung, thông tiểu, thuốc co hồi (`Oxytocin, Trane"
+              ],
+              "details": [
+                "Quy trình phản ứng nhanh đồng thời: xoa đáy tử cung, thông tiểu, thuốc co hồi (`Oxytocin, Tranexamic Acid, Misoprostol`), kiểm tra rách đường sinh dục – sót nhau – bóng chèn `Bakri`",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Lưu đồ xử trí từng phút băng huyết sau sinh do đờ tử cung tại phòng đẻ"
+              ],
+              "keywords": [
+                "bang_huyet_sau_sinh",
+                "nguyen_tac_4t"
+              ],
+              "prerequisites": [
+                "med12_d08_placenta_previa_vs_abruption"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Băng Huyết Sau Sinh (`PPH > 500 mL / 1.000 mL`): Truy Tìm Nguyên Nhân `4T` (`Tone – Trauma – Tissue – Thrombin`)",
+                "queries": [
+                  "bang_huyet_sau_sinh nguyen_tac_4t diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 10,
+              "chapter_id": "med12_c01",
+              "chapter_title": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "unit_id": "med12_u02",
+              "unit_title": "5 Cấp Cứu Sản Khoa Sinh Tử (`GEU`, Tiền Sản Giật, Nhau Tiền Đạo/Bong Non & Băng Huyết `4T`)",
+              "topic_id": "med12_d10_postpartum_fever_endometritis_mastitis",
+              "title": "Nhiễm Trùng Hậu Sản (Viêm Nội Mạc Tử Cung, Viêm Vết Mổ) & Phân Biệt Cương Sữa, Tắc Tia Sữa Với Áp Xe Vú",
+              "topic": "Nhiễm Trùng Hậu Sản (Viêm Nội Mạc Tử Cung, Viêm Vết Mổ) & Phân Biệt Cương Sữa, Tắc Tia Sữa Với Áp Xe Vú",
+              "phase": "Chương 1: Sản Khoa Bình Thường, Sàng Lọc Thai Kỳ & 5 Cấp Cứu Sản Khoa Trọng Điểm",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Thăm khám phát hiện tử cung co hồi chậm ấn đau + sản dịch hôi; phân biệt sốt do cương sữa sinh lý với viêm vú nhiễm khuẩn cần kháng sinh không cản trở cho bú",
+              "already_covered_in_unit": [
+                "Day 6 (Xuất Huyết 3 Tháng Đầu: `Thai Ngoài Tử Cung (GEU)` Vỡ vs Dọa Sẩy – Sẩy Thai – Thai Trứng (`Trophoblastic`)): Quy tắc vàng: `Đau bụng + Trễ kinh + Ra huyết âm đạo` = Thử `β-hCG` & siêu âm ngay; ngưỡng phân biệt",
+                "Day 7 (Tăng Huyết Áp Thai Kỳ, Tiền Sản Giật (Có/Không Dấu Hiệu Nặng), Hội Chứng `HELLP` & Sản Giật (`MgSO4`)): Ngưỡng hạ áp cấp cứu (`>= 160/110` dùng `Labetalol/Nifedipine/Hydralazine`), phác đồ `Magnesium Sulf",
+                "Day 8 (Xuất Huyết Cuối Thai Kỳ: `Nhau Tiền Đạo` (Máu Đỏ Tươi Không Đau — `CẤM Khám Tay!`) vs `Nhau Bong Non` (Tử Cung Co Cứng Như Gỗ)): Tuyệt đối siêu âm xác định vị trí bánh nhau trước khi đặt ngón tay khám âm đạo; cảnh báo biến chứng ",
+                "Day 9 (Băng Huyết Sau Sinh (`PPH > 500 mL / 1.000 mL`): Truy Tìm Nguyên Nhân `4T` (`Tone – Trauma – Tissue – Thrombin`)): Quy trình phản ứng nhanh đồng thời: xoa đáy tử cung, thông tiểu, thuốc co hồi (`Oxytocin, Tranexamic"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "nhiem_trung_hau_san",
+                "viem_vu_sau_sinh"
+              ],
+              "concrete_example": "Kế hoạch xử trí áp xe vú kết hợp dẫn lưu mủ và duy trì nguồn sữa an toàn",
+              "concrete_project": "Kế hoạch xử trí áp xe vú kết hợp dẫn lưu mủ và duy trì nguồn sữa an toàn",
+              "deliverable": "Kế hoạch xử trí áp xe vú kết hợp dẫn lưu mủ và duy trì nguồn sữa an toàn",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Kế hoạch xử trí áp xe vú kết hợp dẫn lưu mủ và duy trì nguồn sữa an toàn",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Thăm khám phát hiện tử cung co hồi chậm ấn đau + sản dịch hôi; phân biệt sốt do cương sữa sinh"
+              ],
+              "details": [
+                "Thăm khám phát hiện tử cung co hồi chậm ấn đau + sản dịch hôi",
+                "phân biệt sốt do cương sữa sinh lý với viêm vú nhiễm khuẩn cần kháng sinh không cản trở cho bú"
+              ],
+              "keywords": [
+                "nhiem_trung_hau_san",
+                "viem_vu_sau_sinh"
+              ],
+              "prerequisites": [
+                "med12_d09_postpartum_hemorrhage_4t_protocol"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Nhiễm Trùng Hậu Sản (Viêm Nội Mạc Tử Cung, Viêm Vết Mổ) & Phân Biệt Cương Sữa, Tắc Tia Sữa Với Áp Xe Vú",
+                "queries": [
+                  "nhiem_trung_hau_san viem_vu_sau_sinh diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "med12_c02",
+      "chapter_num": 2,
+      "title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+      "goal": "Chẩn đoán xuất huyết tử cung `PALM-COEIN`, viêm vùng chậu `PID`, tầm soát cổ tử cung – vú và xử lý 14 ca sản phụ khoa.",
+      "scope_in": [],
+      "scope_out": [],
+      "prerequisites": [],
+      "difficulty": 2,
+      "safety_or_policy_notes": "",
+      "units": [
+        {
+          "unit_id": "med12_u03",
+          "title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+          "goal": "Phân loại nguyên nhân rối loạn kinh nguyệt, xử lý xoắn buồng trứng, tầm soát ung thư và tư vấn tránh thai chuẩn `WHO`.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, Ovulatory, Endometrial, Iatrogenic`), thử thai trước tiên ở mọi độ tuổi sinh sản",
+            "Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` và điều trị đồng thời bạn tình tránh thai ngoài tử cung – vô sinh sau `PID`",
+            "Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nội tiết có chọn lọc vs điều trị không hormone",
+            "Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn — dựa vào lâm sàng đau dữ dội từng cơn kèm khối u phần phụ!",
+            "Lịch tầm soát cổ tử cung chuẩn độ tuổi, ý nghĩa `HPV 16/18`, kỹ năng khám khối u vú cứng bờ không đều dính da và đọc phân độ `BI-RADS 1–5`",
+            "Chống chỉ định tuyệt đối viên tránh thai chứa `Estrogen` (hút thuốc > 35 tuổi, tăng huyết áp nặng, `Migraine` có tiền triệu, tiền sử huyết khối `DVT`, hậu sản < 3 tuần)"
+          ],
+          "days": [
+            {
+              "day": 11,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u03",
+              "unit_title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+              "topic_id": "med12_d11_aub_palm_coein_framework",
+              "title": "Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`",
+              "topic": "Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "concept",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, Ovulatory, Endometrial, Iatrogenic`), thử thai trước tiên ở mọi độ tuổi sinh sản",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 12: Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung) (Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` và điều trị đồng thờ)",
+              "core_concepts": [
+                "aub_palm_coein",
+                "rong_kinh"
+              ],
+              "concrete_example": "Ca phụ nữ tiền mãn kinh rong kinh kéo dài lập kế hoạch siêu âm + sinh thiết nội mạc tử cung",
+              "concrete_project": "Ca phụ nữ tiền mãn kinh rong kinh kéo dài lập kế hoạch siêu âm + sinh thiết nội mạc tử cung",
+              "deliverable": "Ca phụ nữ tiền mãn kinh rong kinh kéo dài lập kế hoạch siêu âm + sinh thiết nội mạc tử cung",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Ca phụ nữ tiền mãn kinh rong kinh kéo dài lập kế hoạch siêu âm + sinh thiết nội mạc tử cung",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopat"
+              ],
+              "details": [
+                "Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, Ovulatory, Endometrial, Iatrogenic`), thử thai trước tiên ở mọi độ tuổi sinh sản",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Ca phụ nữ tiền mãn kinh rong kinh kéo dài lập kế hoạch siêu âm + sinh thiết nội mạc tử cung"
+              ],
+              "keywords": [
+                "aub_palm_coein",
+                "rong_kinh"
+              ],
+              "prerequisites": [
+                "med12_d10_postpartum_fever_endometritis_mastitis"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`",
+                "queries": [
+                  "aub_palm_coein rong_kinh diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 12,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u03",
+              "unit_title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+              "topic_id": "med12_d12_vaginitis_candida_bv_trichomonas_pid",
+              "title": "Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)",
+              "topic": "Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "worked_example",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` và điều trị đồng thời bạn tình tránh thai ngoài tử cung – vô sinh sau `PID`",
+              "already_covered_in_unit": [
+                "Day 11 (Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`): Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, O"
+              ],
+              "next_day_preview": "Day 13: U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh (Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nội tiết có chọn lọc v)",
+              "core_concepts": [
+                "viem_am_dao",
+                "viem_vung_chau_pid"
+              ],
+              "concrete_example": "Bảng đối chiếu 3 thể viêm âm đạo phổ biến và phác đồ phủ `Chlamydia + Lậu + Kỵ khí` cho `PID`",
+              "concrete_project": "Bảng đối chiếu 3 thể viêm âm đạo phổ biến và phác đồ phủ `Chlamydia + Lậu + Kỵ khí` cho `PID`",
+              "deliverable": "Bảng đối chiếu 3 thể viêm âm đạo phổ biến và phác đồ phủ `Chlamydia + Lậu + Kỵ khí` cho `PID`",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng đối chiếu 3 thể viêm âm đạo phổ biến và phác đồ phủ `Chlamydia + Lậu + Kỵ khí` cho `PID`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `"
+              ],
+              "details": [
+                "Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` và điều trị đồng thời bạn tình tránh thai ngoài tử cung – vô sinh sau `PID`",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng đối chiếu 3 thể viêm âm đạo phổ biến và phác đồ phủ `Chlamydia + Lậu + Kỵ khí` cho `PID`"
+              ],
+              "keywords": [
+                "viem_am_dao",
+                "viem_vung_chau_pid"
+              ],
+              "prerequisites": [
+                "med12_d11_aub_palm_coein_framework"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)",
+                "queries": [
+                  "viem_am_dao viem_vung_chau_pid diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 13,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u03",
+              "unit_title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+              "topic_id": "med12_d13_fibroids_endometriosis_pcos_menopause",
+              "title": "U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh",
+              "topic": "U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nội tiết có chọn lọc vs điều trị không hormone",
+              "already_covered_in_unit": [
+                "Day 11 (Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`): Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, O",
+                "Day 12 (Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)): Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` "
+              ],
+              "next_day_preview": "Day 14: Cấp Cứu Phụ Khoa: Xoắn Buồng Trứng (Đau Hố Chậu Đột Ngột + Buồn Nôn) & Vỡ Nang Xuất Huyết Buồng Trứng (Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn — dựa vào lâm sàng đau dữ)",
+              "core_concepts": [
+                "u_xo_tu_cung",
+                "pcos_lac_noi_mac"
+              ],
+              "concrete_example": "Phân biệt đau bụng kinh nguyên phát lành tính với lạc nội mạc tử cung sâu",
+              "concrete_project": "Phân biệt đau bụng kinh nguyên phát lành tính với lạc nội mạc tử cung sâu",
+              "deliverable": "Phân biệt đau bụng kinh nguyên phát lành tính với lạc nội mạc tử cung sâu",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Phân biệt đau bụng kinh nguyên phát lành tính với lạc nội mạc tử cung sâu",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu ph"
+              ],
+              "details": [
+                "Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nội tiết có chọn lọc vs điều trị không hormone",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Phân biệt đau bụng kinh nguyên phát lành tính với lạc nội mạc tử cung sâu"
+              ],
+              "keywords": [
+                "u_xo_tu_cung",
+                "pcos_lac_noi_mac"
+              ],
+              "prerequisites": [
+                "med12_d12_vaginitis_candida_bv_trichomonas_pid"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh",
+                "queries": [
+                  "u_xo_tu_cung pcos_lac_noi_mac diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 14,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u03",
+              "unit_title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+              "topic_id": "med12_d14_ovarian_cyst_torsion_rupture",
+              "title": "Cấp Cứu Phụ Khoa: Xoắn Buồng Trứng (Đau Hố Chậu Đột Ngột + Buồn Nôn) & Vỡ Nang Xuất Huyết Buồng Trứng",
+              "topic": "Cấp Cứu Phụ Khoa: Xoắn Buồng Trứng (Đau Hố Chậu Đột Ngột + Buồn Nôn) & Vỡ Nang Xuất Huyết Buồng Trứng",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "lab_practice",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 3,
+              "in_scope": "Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn — dựa vào lâm sàng đau dữ dội từng cơn kèm khối u phần phụ!",
+              "already_covered_in_unit": [
+                "Day 11 (Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`): Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, O",
+                "Day 12 (Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)): Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` ",
+                "Day 13 (U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh): Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nộ"
+              ],
+              "next_day_preview": "Day 15: Tầm Soát Ung Thư Cổ Tử Cung (`Pap / HPV DNA`) & Bệnh Lý Tuyến Vú (`BI-RADS` – U Sợi Tuyến vs Ung Thư Vú) (Lịch tầm soát cổ tử cung chuẩn độ tuổi, ý nghĩa `HPV 16/18`, kỹ năng khám khối u vú cứng bờ không đều dính da và đọc phâ)",
+              "core_concepts": [
+                "xoan_buong_trung",
+                "vo_nang_buong_trung"
+              ],
+              "concrete_example": "Quy trình phối hợp cấp cứu phụ khoa – ngoại khoa phân biệt xoắn buồng trứng với viêm ruột thừa",
+              "concrete_project": "Quy trình phối hợp cấp cứu phụ khoa – ngoại khoa phân biệt xoắn buồng trứng với viêm ruột thừa",
+              "deliverable": "Quy trình phối hợp cấp cứu phụ khoa – ngoại khoa phân biệt xoắn buồng trứng với viêm ruột thừa",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Quy trình phối hợp cấp cứu phụ khoa – ngoại khoa phân biệt xoắn buồng trứng với viêm ruột thừa",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn"
+              ],
+              "details": [
+                "Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn — dựa vào lâm sàng đau dữ dội từng cơn kèm khối u phần phụ!",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Quy trình phối hợp cấp cứu phụ khoa – ngoại khoa phân biệt xoắn buồng trứng với viêm ruột thừa"
+              ],
+              "keywords": [
+                "xoan_buong_trung",
+                "vo_nang_buong_trung"
+              ],
+              "prerequisites": [
+                "med12_d13_fibroids_endometriosis_pcos_menopause"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Cấp Cứu Phụ Khoa: Xoắn Buồng Trứng (Đau Hố Chậu Đột Ngột + Buồn Nôn) & Vỡ Nang Xuất Huyết Buồng Trứng",
+                "queries": [
+                  "xoan_buong_trung vo_nang_buong_trung diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 15,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u03",
+              "unit_title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+              "topic_id": "med12_d15_cervical_breast_cancer_screening",
+              "title": "Tầm Soát Ung Thư Cổ Tử Cung (`Pap / HPV DNA`) & Bệnh Lý Tuyến Vú (`BI-RADS` – U Sợi Tuyến vs Ung Thư Vú)",
+              "topic": "Tầm Soát Ung Thư Cổ Tử Cung (`Pap / HPV DNA`) & Bệnh Lý Tuyến Vú (`BI-RADS` – U Sợi Tuyến vs Ung Thư Vú)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "pitfalls_debug",
+              "kind": "lesson",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Lịch tầm soát cổ tử cung chuẩn độ tuổi, ý nghĩa `HPV 16/18`, kỹ năng khám khối u vú cứng bờ không đều dính da và đọc phân độ `BI-RADS 1–5`",
+              "already_covered_in_unit": [
+                "Day 11 (Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`): Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, O",
+                "Day 12 (Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)): Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` ",
+                "Day 13 (U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh): Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nộ",
+                "Day 14 (Cấp Cứu Phụ Khoa: Xoắn Buồng Trứng (Đau Hố Chậu Đột Ngột + Buồn Nôn) & Vỡ Nang Xuất Huyết Buồng Trứng): Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn — dựa"
+              ],
+              "next_day_preview": "Day 16: Ôn Tập Tư Vấn Tránh Thai Cá Thể Hóa Theo `WHO MEC` (`Thuốc Kết Hợp, Progestin, Đặt Vòng, Cấy Que, Khẩn Cấp`) & Vô Sinh Cơ Bản (Chống chỉ định tuyệt đối viên tránh thai chứa `Estrogen` (hút thuốc > 35 tuổi, tăng huyết áp nặng, `Migraine` có tiền tr)",
+              "core_concepts": [
+                "ung_thu_co_tu_cung",
+                "birads_vu"
+              ],
+              "concrete_example": "Lưu đồ xử lý khi có kết quả `ASC-US / HSIL` hoặc khối u vú `BI-RADS 4`",
+              "concrete_project": "Lưu đồ xử lý khi có kết quả `ASC-US / HSIL` hoặc khối u vú `BI-RADS 4`",
+              "deliverable": "Lưu đồ xử lý khi có kết quả `ASC-US / HSIL` hoặc khối u vú `BI-RADS 4`",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Lưu đồ xử lý khi có kết quả `ASC-US / HSIL` hoặc khối u vú `BI-RADS 4`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Lịch tầm soát cổ tử cung chuẩn độ tuổi, ý nghĩa `HPV 16/18`, kỹ năng khám khối u vú cứng bờ khô"
+              ],
+              "details": [
+                "Lịch tầm soát cổ tử cung chuẩn độ tuổi, ý nghĩa `HPV 16/18`, kỹ năng khám khối u vú cứng bờ không đều dính da và đọc phân độ `BI-RADS 1–5`",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Lưu đồ xử lý khi có kết quả `ASC-US / HSIL` hoặc khối u vú `BI-RADS 4`"
+              ],
+              "keywords": [
+                "ung_thu_co_tu_cung",
+                "birads_vu"
+              ],
+              "prerequisites": [
+                "med12_d14_ovarian_cyst_torsion_rupture"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Tầm Soát Ung Thư Cổ Tử Cung (`Pap / HPV DNA`) & Bệnh Lý Tuyến Vú (`BI-RADS` – U Sợi Tuyến vs Ung Thư Vú)",
+                "queries": [
+                  "ung_thu_co_tu_cung birads_vu diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 16,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u03",
+              "unit_title": "Phụ Khoa: Xuất Huyết Tử Cung `PALM-COEIN`, `PID`, U Xơ – Buồng Trứng, Ung Thư & Tránh Thai",
+              "topic_id": "med12_d16_contraception_who_mec_infertility",
+              "title": "Ôn Tập Tư Vấn Tránh Thai Cá Thể Hóa Theo `WHO MEC` (`Thuốc Kết Hợp, Progestin, Đặt Vòng, Cấy Que, Khẩn Cấp`) & Vô Sinh Cơ Bản",
+              "topic": "Ôn Tập Tư Vấn Tránh Thai Cá Thể Hóa Theo `WHO MEC` (`Thuốc Kết Hợp, Progestin, Đặt Vòng, Cấy Que, Khẩn Cấp`) & Vô Sinh Cơ Bản",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "review",
+              "kind": "review",
+              "estimated_minutes": 60,
+              "difficulty_level": 2,
+              "in_scope": "Chống chỉ định tuyệt đối viên tránh thai chứa `Estrogen` (hút thuốc > 35 tuổi, tăng huyết áp nặng, `Migraine` có tiền triệu, tiền sử huyết khối `DVT`, hậu sản < 3 tuần)",
+              "already_covered_in_unit": [
+                "Day 11 (Xuất Huyết Tử Cung Bất Thường (`AUB`): Hệ Thống `PALM-COEIN` & Cờ Đỏ Sinh Thiết Nội Mạc Ở Phụ Nữ `> 45 Tuổi`): Tách nhóm thực thể (`Polyp, Adenomyosis, Leiomyoma, Malignancy`) vs nhóm chức năng (`Coagulopathy, O",
+                "Day 12 (Viêm Âm Đạo (`Candida – BV – Trichomonas`) & Viêm Vùng Chậu Cấp (`PID` – Đau Khi Lắc Cổ Tử Cung)): Nhận diện khí hư đặc trưng trên lâm sàng & soi tươi `pH/Clue cells`, tiêu chuẩn chẩn đoán sớm `PID` ",
+                "Day 13 (U Xơ Tử Cung, Lạc Nội Mạc Tử Cung (`Đau Bụng Kinh Tiến Triển`), Hội Chứng Buồng Trứng Đa Nang (`PCOS`) & Mãn Kinh): Tiêu chuẩn `Rotterdam 2/3` chẩn đoán `PCOS`, quản lý triệu chứng vận mạch mãn kinh bằng liệu pháp nộ",
+                "Day 14 (Cấp Cứu Phụ Khoa: Xoắn Buồng Trứng (Đau Hố Chậu Đột Ngột + Buồn Nôn) & Vỡ Nang Xuất Huyết Buồng Trứng): Cảnh báo dấu hiệu Doppler mạch máu buồng trứng còn dòng chảy vẫn KHÔNG loại trừ xoắn hoàn toàn — dựa",
+                "Day 15 (Tầm Soát Ung Thư Cổ Tử Cung (`Pap / HPV DNA`) & Bệnh Lý Tuyến Vú (`BI-RADS` – U Sợi Tuyến vs Ung Thư Vú)): Lịch tầm soát cổ tử cung chuẩn độ tuổi, ý nghĩa `HPV 16/18`, kỹ năng khám khối u vú cứng bờ không đề"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "tranh_thai_who_mec",
+                "vo_sinh_co_ban"
+              ],
+              "concrete_example": "Bảng chọn biện pháp tránh thai an toàn cho 4 nhóm phụ nữ có bệnh nền khác nhau",
+              "concrete_project": "Bảng chọn biện pháp tránh thai an toàn cho 4 nhóm phụ nữ có bệnh nền khác nhau",
+              "deliverable": "Bảng chọn biện pháp tránh thai an toàn cho 4 nhóm phụ nữ có bệnh nền khác nhau",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng chọn biện pháp tránh thai an toàn cho 4 nhóm phụ nữ có bệnh nền khác nhau",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chống chỉ định tuyệt đối viên tránh thai chứa `Estrogen` (hút thuốc > 35 tuổi, tăng huyết áp nặ"
+              ],
+              "details": [
+                "Chống chỉ định tuyệt đối viên tránh thai chứa `Estrogen` (hút thuốc > 35 tuổi, tăng huyết áp nặng, `Migraine` có tiền triệu, tiền sử huyết khối `DVT`, hậu sản < 3 tuần)",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng chọn biện pháp tránh thai an toàn cho 4 nhóm phụ nữ có bệnh nền khác nhau"
+              ],
+              "keywords": [
+                "tranh_thai_who_mec",
+                "vo_sinh_co_ban"
+              ],
+              "prerequisites": [
+                "med12_d15_cervical_breast_cancer_screening"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Ôn Tập Tư Vấn Tránh Thai Cá Thể Hóa Theo `WHO MEC` (`Thuốc Kết Hợp, Progestin, Đặt Vòng, Cấy Que, Khẩn Cấp`) & Vô Sinh Cơ Bản",
+                "queries": [
+                  "tranh_thai_who_mec vo_sinh_co_ban diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            }
+          ]
+        },
+        {
+          "unit_id": "med12_u04",
+          "title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+          "goal": "Xử lý thành thạo 14 ca cấp cứu sản phụ khoa và tình huống phòng khám thai – phụ khoa.",
+          "split_strategy": "component",
+          "disjoint_objectives": [
+            "Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/mở bụng cầm máu cấp cứu ngay",
+            "Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truyền `MgSO4` + hạ áp tĩnh mạch + chuẩn bị sinh",
+            "Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác định nhau tiền đạo trung tâm",
+            "Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kích hoạt mổ lấy thai tối khẩn",
+            "Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng bàng quang và kiểm tra buồng tử cung/cổ tử cung",
+            "Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh kéo dài thai kỳ + `MgSO4` bảo vệ não thai",
+            "Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm dù Doppler vẫn còn tín hiệu mạch",
+            "Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác đồ kháng sinh đầy đủ cho cả bạn tình",
+            "Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu dò và sinh thiết nội mạc",
+            "Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `Anti-D` tuần 28 & sau sinh",
+            "Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi tử cung ấn đau và sản dịch hôi",
+            "Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng kháng sinh hay theo dõi chờ đợi vô ích",
+            "Giải thích rõ `HSIL` là tổn thương tiền ung thư có thể điều trị triệt để qua soi cổ tử cung – sinh thiết – khoét chóp `LEEP`",
+            "Loại trừ Estrogen ở nhóm `WHO MEC 4`, chọn `POP / Que cấy / IUD` phù hợp và xử lý tình huống quên thuốc"
+          ],
+          "days": [
+            {
+              "day": 17,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d17_k12_cap01_ruptured_ectopic_shock",
+              "title": "Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)",
+              "topic": "Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/mở bụng cầm máu cấp cứu ngay",
+              "already_covered_in_unit": [],
+              "next_day_preview": "Day 18: Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k` (Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truyền `MgSO4` + hạ áp t)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap01_geu"
+              ],
+              "concrete_example": "Hồ sơ cấp cứu xuất huyết nội do thai ngoài tử cung vỡ",
+              "concrete_project": "Hồ sơ cấp cứu xuất huyết nội do thai ngoài tử cung vỡ",
+              "deliverable": "Hồ sơ cấp cứu xuất huyết nội do thai ngoài tử cung vỡ",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hồ sơ cấp cứu xuất huyết nội do thai ngoài tử cung vỡ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội"
+              ],
+              "details": [
+                "Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/mở bụng cầm máu cấp cứu ngay",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hồ sơ cấp cứu xuất huyết nội do thai ngoài tử cung vỡ"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap01_geu"
+              ],
+              "prerequisites": [
+                "med12_d16_contraception_who_mec_infertility"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)",
+                "queries": [
+                  "capstone med12_cap01_geu diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 18,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d18_k12_cap02_severe_preeclampsia_hellp",
+              "title": "Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`",
+              "topic": "Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truyền `MgSO4` + hạ áp tĩnh mạch + chuẩn bị sinh",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m"
+              ],
+              "next_day_preview": "Day 19: Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng (Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác định nhau tiền đạo t)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap02_hellp"
+              ],
+              "concrete_example": "Bệnh án xử trí tiền sản giật nặng – `HELLP`",
+              "concrete_project": "Bệnh án xử trí tiền sản giật nặng – `HELLP`",
+              "deliverable": "Bệnh án xử trí tiền sản giật nặng – `HELLP`",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bệnh án xử trí tiền sản giật nặng – `HELLP`",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!),"
+              ],
+              "details": [
+                "Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truyền `MgSO4` + hạ áp tĩnh mạch + chuẩn bị sinh",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bệnh án xử trí tiền sản giật nặng – `HELLP`"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap02_hellp"
+              ],
+              "prerequisites": [
+                "med12_d17_k12_cap01_ruptured_ectopic_shock"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`",
+                "queries": [
+                  "capstone med12_cap02_hellp diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 19,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d19_k12_cap03_placenta_previa_do_not_ve",
+              "title": "Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng",
+              "topic": "Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác định nhau tiền đạo trung tâm",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy"
+              ],
+              "next_day_preview": "Day 20: Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai (Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kích hoạt mổ lấy thai t)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap03_nhau_tien_dao"
+              ],
+              "concrete_example": "Quy trình xử trí chảy máu cuối thai kỳ an toàn",
+              "concrete_project": "Quy trình xử trí chảy máu cuối thai kỳ an toàn",
+              "deliverable": "Quy trình xử trí chảy máu cuối thai kỳ an toàn",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Quy trình xử trí chảy máu cuối thai kỳ an toàn",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm"
+              ],
+              "details": [
+                "Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác định nhau tiền đạo trung tâm",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Quy trình xử trí chảy máu cuối thai kỳ an toàn"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap03_nhau_tien_dao"
+              ],
+              "prerequisites": [
+                "med12_d18_k12_cap02_severe_preeclampsia_hellp"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng",
+                "queries": [
+                  "capstone med12_cap03_nhau_tien_dao diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 20,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d20_k12_cap04_placental_abruption_dic",
+              "title": "Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai",
+              "topic": "Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kích hoạt mổ lấy thai tối khẩn",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác "
+              ],
+              "next_day_preview": "Day 21: Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`) (Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng bàng quang và kiểm )",
+              "core_concepts": [
+                "capstone",
+                "med12_cap04_bong_non"
+              ],
+              "concrete_example": "Biên bản cấp cứu nhau bong non và rối loạn đông máu",
+              "concrete_project": "Biên bản cấp cứu nhau bong non và rối loạn đông máu",
+              "deliverable": "Biên bản cấp cứu nhau bong non và rối loạn đông máu",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Biên bản cấp cứu nhau bong non và rối loạn đông máu",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` v"
+              ],
+              "details": [
+                "Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kích hoạt mổ lấy thai tối khẩn",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Biên bản cấp cứu nhau bong non và rối loạn đông máu"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap04_bong_non"
+              ],
+              "prerequisites": [
+                "med12_d19_k12_cap03_placenta_previa_do_not_ve"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai",
+                "queries": [
+                  "capstone med12_cap04_bong_non diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 21,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d21_k12_cap05_pph_uterine_atony_4t",
+              "title": "Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)",
+              "topic": "Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng bàng quang và kiểm tra buồng tử cung/cổ tử cung",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc"
+              ],
+              "next_day_preview": "Day 22: Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`) (Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh kéo dài thai kỳ + `MgS)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap05_bang_huyet"
+              ],
+              "concrete_example": "Lưu đồ phản ứng nhanh băng huyết sau sinh tại phòng đẻ",
+              "concrete_project": "Lưu đồ phản ứng nhanh băng huyết sau sinh tại phòng đẻ",
+              "deliverable": "Lưu đồ phản ứng nhanh băng huyết sau sinh tại phòng đẻ",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Lưu đồ phản ứng nhanh băng huyết sau sinh tại phòng đẻ",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu"
+              ],
+              "details": [
+                "Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng bàng quang và kiểm tra buồng tử cung/cổ tử cung",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Lưu đồ phản ứng nhanh băng huyết sau sinh tại phòng đẻ"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap05_bang_huyet"
+              ],
+              "prerequisites": [
+                "med12_d20_k12_cap04_placental_abruption_dic"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)",
+                "queries": [
+                  "capstone med12_cap05_bang_huyet diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 22,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d22_k12_cap06_pprom_31w_steroids_gbs",
+              "title": "Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)",
+              "topic": "Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh kéo dài thai kỳ + `MgSO4` bảo vệ não thai",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng"
+              ],
+              "next_day_preview": "Day 23: Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm` (Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm dù Doppler vẫn còn tí)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap06_oi_vo_non"
+              ],
+              "concrete_example": "Kế hoạch quản lý ối vỡ non thai non tháng",
+              "concrete_project": "Kế hoạch quản lý ối vỡ non thai non tháng",
+              "deliverable": "Kế hoạch quản lý ối vỡ non thai non tháng",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Kế hoạch quản lý ối vỡ non thai non tháng",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng si"
+              ],
+              "details": [
+                "Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh kéo dài thai kỳ + `MgSO4` bảo vệ não thai",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Kế hoạch quản lý ối vỡ non thai non tháng"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap06_oi_vo_non"
+              ],
+              "prerequisites": [
+                "med12_d21_k12_cap05_pph_uterine_atony_4t"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)",
+                "queries": [
+                  "capstone med12_cap06_oi_vo_non diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 23,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d23_k12_cap07_ovarian_torsion_triage",
+              "title": "Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`",
+              "topic": "Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm dù Doppler vẫn còn tín hiệu mạch",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké"
+              ],
+              "next_day_preview": "Day 24: Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh (Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác đồ kháng sinh đầy đủ)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap07_xoan_bt"
+              ],
+              "concrete_example": "Hồ sơ cấp cứu xoắn buồng trứng bảo tồn chức năng sinh sản",
+              "concrete_project": "Hồ sơ cấp cứu xoắn buồng trứng bảo tồn chức năng sinh sản",
+              "deliverable": "Hồ sơ cấp cứu xoắn buồng trứng bảo tồn chức năng sinh sản",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hồ sơ cấp cứu xoắn buồng trứng bảo tồn chức năng sinh sản",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng"
+              ],
+              "details": [
+                "Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm dù Doppler vẫn còn tín hiệu mạch",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hồ sơ cấp cứu xoắn buồng trứng bảo tồn chức năng sinh sản"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap07_xoan_bt"
+              ],
+              "prerequisites": [
+                "med12_d22_k12_cap06_pprom_31w_steroids_gbs"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`",
+                "queries": [
+                  "capstone med12_cap07_xoan_bt diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 24,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d24_k12_cap08_pid_vs_appendicitis",
+              "title": "Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh",
+              "topic": "Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác đồ kháng sinh đầy đủ cho cả bạn tình",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d"
+              ],
+              "next_day_preview": "Day 25: Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần (Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu dò và sinh thiết nội)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap08_pid"
+              ],
+              "concrete_example": "Bệnh án phân biệt `PID` với viêm ruột thừa",
+              "concrete_project": "Bệnh án phân biệt `PID` với viêm ruột thừa",
+              "deliverable": "Bệnh án phân biệt `PID` với viêm ruột thừa",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bệnh án phân biệt `PID` với viêm ruột thừa",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê"
+              ],
+              "details": [
+                "Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác đồ kháng sinh đầy đủ cho cả bạn tình",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bệnh án phân biệt `PID` với viêm ruột thừa"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap08_pid"
+              ],
+              "prerequisites": [
+                "med12_d23_k12_cap07_ovarian_torsion_triage"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh",
+                "queries": [
+                  "capstone med12_cap08_pid diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 25,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d25_k12_cap09_postmenopausal_bleeding",
+              "title": "Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần",
+              "topic": "Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu dò và sinh thiết nội mạc",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d",
+                "Day 24 (Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh): Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác "
+              ],
+              "next_day_preview": "Day 26: Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng (Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `Anti-D` tuần 28 & sau)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap09_aub_man_kinh"
+              ],
+              "concrete_example": "Quy trình tầm soát ác tính xuất huyết sau mãn kinh",
+              "concrete_project": "Quy trình tầm soát ác tính xuất huyết sau mãn kinh",
+              "deliverable": "Quy trình tầm soát ác tính xuất huyết sau mãn kinh",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Quy trình tầm soát ác tính xuất huyết sau mãn kinh",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm"
+              ],
+              "details": [
+                "Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu dò và sinh thiết nội mạc",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Quy trình tầm soát ác tính xuất huyết sau mãn kinh"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap09_aub_man_kinh"
+              ],
+              "prerequisites": [
+                "med12_d24_k12_cap08_pid_vs_appendicitis"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần",
+                "queries": [
+                  "capstone med12_cap09_aub_man_kinh diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 26,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d26_k12_cap10_gdm_rh_negative_care",
+              "title": "Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng",
+              "topic": "Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `Anti-D` tuần 28 & sau sinh",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d",
+                "Day 24 (Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh): Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác ",
+                "Day 25 (Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần): Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu "
+              ],
+              "next_day_preview": "Day 27: Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú (Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi tử cung ấn đau và sản)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap10_gdm_rh"
+              ],
+              "concrete_example": "Hồ sơ quản lý thai kỳ nguy cơ cao nội khoa",
+              "concrete_project": "Hồ sơ quản lý thai kỳ nguy cơ cao nội khoa",
+              "deliverable": "Hồ sơ quản lý thai kỳ nguy cơ cao nội khoa",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Hồ sơ quản lý thai kỳ nguy cơ cao nội khoa",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phò"
+              ],
+              "details": [
+                "Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `Anti-D` tuần 28 & sau sinh",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Hồ sơ quản lý thai kỳ nguy cơ cao nội khoa"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap10_gdm_rh"
+              ],
+              "prerequisites": [
+                "med12_d25_k12_cap09_postmenopausal_bleeding"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng",
+                "queries": [
+                  "capstone med12_cap10_gdm_rh diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 27,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d27_k12_cap11_endometritis_vs_mastitis",
+              "title": "Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú",
+              "topic": "Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi tử cung ấn đau và sản dịch hôi",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d",
+                "Day 24 (Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh): Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác ",
+                "Day 25 (Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần): Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu ",
+                "Day 26 (Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng): Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `A"
+              ],
+              "next_day_preview": "Day 28: Capstone K12 (12/14): Phát Hiện Khối U Vú Phải `2.5 cm` Không Đau Ở Phụ Nữ `44 Tuổi` (`BI-RADS 4b`) (Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng kháng sinh hay theo dõi chờ )",
+              "core_concepts": [
+                "capstone",
+                "med12_cap11_hau_san"
+              ],
+              "concrete_example": "Phiếu đánh giá sốt hậu sản có hệ thống",
+              "concrete_project": "Phiếu đánh giá sốt hậu sản có hệ thống",
+              "deliverable": "Phiếu đánh giá sốt hậu sản có hệ thống",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Phiếu đánh giá sốt hậu sản có hệ thống",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí"
+              ],
+              "details": [
+                "Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi tử cung ấn đau và sản dịch hôi",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Phiếu đánh giá sốt hậu sản có hệ thống"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap11_hau_san"
+              ],
+              "prerequisites": [
+                "med12_d26_k12_cap10_gdm_rh_negative_care"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú",
+                "queries": [
+                  "capstone med12_cap11_hau_san diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 28,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d28_k12_cap12_breast_lump_birads4",
+              "title": "Capstone K12 (12/14): Phát Hiện Khối U Vú Phải `2.5 cm` Không Đau Ở Phụ Nữ `44 Tuổi` (`BI-RADS 4b`)",
+              "topic": "Capstone K12 (12/14): Phát Hiện Khối U Vú Phải `2.5 cm` Không Đau Ở Phụ Nữ `44 Tuổi` (`BI-RADS 4b`)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng kháng sinh hay theo dõi chờ đợi vô ích",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d",
+                "Day 24 (Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh): Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác ",
+                "Day 25 (Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần): Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu ",
+                "Day 26 (Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng): Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `A",
+                "Day 27 (Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú): Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi t"
+              ],
+              "next_day_preview": "Day 29: Capstone K12 (13/14): Tư Vấn Kết Quả `HPV 16 (+)` Kèm Tế Bào Học `HSIL` & Dự Phòng Thứ Phát Bằng Vắc-Xin `HPV` (Giải thích rõ `HSIL` là tổn thương tiền ung thư có thể điều trị triệt để qua soi cổ tử cung – sinh thiết – khoét chóp `L)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap12_u_vu"
+              ],
+              "concrete_example": "Báo cáo chẩn đoán sớm khối u tuyến vú",
+              "concrete_project": "Báo cáo chẩn đoán sớm khối u tuyến vú",
+              "deliverable": "Báo cáo chẩn đoán sớm khối u tuyến vú",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Báo cáo chẩn đoán sớm khối u tuyến vú",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng khá"
+              ],
+              "details": [
+                "Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng kháng sinh hay theo dõi chờ đợi vô ích",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Báo cáo chẩn đoán sớm khối u tuyến vú"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap12_u_vu"
+              ],
+              "prerequisites": [
+                "med12_d27_k12_cap11_endometritis_vs_mastitis"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (12/14): Phát Hiện Khối U Vú Phải `2.5 cm` Không Đau Ở Phụ Nữ `44 Tuổi` (`BI-RADS 4b`)",
+                "queries": [
+                  "capstone med12_cap12_u_vu diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 29,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d29_k12_cap13_cervical_hsil_counseling",
+              "title": "Capstone K12 (13/14): Tư Vấn Kết Quả `HPV 16 (+)` Kèm Tế Bào Học `HSIL` & Dự Phòng Thứ Phát Bằng Vắc-Xin `HPV`",
+              "topic": "Capstone K12 (13/14): Tư Vấn Kết Quả `HPV 16 (+)` Kèm Tế Bào Học `HSIL` & Dự Phòng Thứ Phát Bằng Vắc-Xin `HPV`",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Giải thích rõ `HSIL` là tổn thương tiền ung thư có thể điều trị triệt để qua soi cổ tử cung – sinh thiết – khoét chóp `LEEP`",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d",
+                "Day 24 (Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh): Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác ",
+                "Day 25 (Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần): Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu ",
+                "Day 26 (Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng): Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `A",
+                "Day 27 (Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú): Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi t",
+                "Day 28 (Capstone K12 (12/14): Phát Hiện Khối U Vú Phải `2.5 cm` Không Đau Ở Phụ Nữ `44 Tuổi` (`BI-RADS 4b`)): Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng kháng si"
+              ],
+              "next_day_preview": "Day 30: Capstone K12 (14/14): Chọn Biện Pháp Tránh Thai Chuẩn `WHO MEC` Cho 3 Phụ Nữ Có Bệnh Nền (`Migraine Aura`, `THA`, Sau Đẻ Đang Cho Bú) (Loại trừ Estrogen ở nhóm `WHO MEC 4`, chọn `POP / Que cấy / IUD` phù hợp và xử lý tình huống quên thuốc)",
+              "core_concepts": [
+                "capstone",
+                "med12_cap13_co_tu_cung"
+              ],
+              "concrete_example": "Kịch bản tư vấn tầm soát ung thư cổ tử cung nhẹ nhàng và chính xác",
+              "concrete_project": "Kịch bản tư vấn tầm soát ung thư cổ tử cung nhẹ nhàng và chính xác",
+              "deliverable": "Kịch bản tư vấn tầm soát ung thư cổ tử cung nhẹ nhàng và chính xác",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Kịch bản tư vấn tầm soát ung thư cổ tử cung nhẹ nhàng và chính xác",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Giải thích rõ `HSIL` là tổn thương tiền ung thư có thể điều trị triệt để qua soi cổ tử cung – s"
+              ],
+              "details": [
+                "Giải thích rõ `HSIL` là tổn thương tiền ung thư có thể điều trị triệt để qua soi cổ tử cung – sinh thiết – khoét chóp `LEEP`",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Kịch bản tư vấn tầm soát ung thư cổ tử cung nhẹ nhàng và chính xác"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap13_co_tu_cung"
+              ],
+              "prerequisites": [
+                "med12_d28_k12_cap12_breast_lump_birads4"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (13/14): Tư Vấn Kết Quả `HPV 16 (+)` Kèm Tế Bào Học `HSIL` & Dự Phòng Thứ Phát Bằng Vắc-Xin `HPV`",
+                "queries": [
+                  "capstone med12_cap13_co_tu_cung diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            },
+            {
+              "day": 30,
+              "chapter_id": "med12_c02",
+              "chapter_title": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "unit_id": "med12_u04",
+              "unit_title": "Đồ Án Lâm Sàng Tổng Hợp Sản Phụ Khoa K12",
+              "topic_id": "med12_d30_k12_cap14_contraception_who_mec_cases",
+              "title": "Capstone K12 (14/14): Chọn Biện Pháp Tránh Thai Chuẩn `WHO MEC` Cho 3 Phụ Nữ Có Bệnh Nền (`Migraine Aura`, `THA`, Sau Đẻ Đang Cho Bú)",
+              "topic": "Capstone K12 (14/14): Chọn Biện Pháp Tránh Thai Chuẩn `WHO MEC` Cho 3 Phụ Nữ Có Bệnh Nền (`Migraine Aura`, `THA`, Sau Đẻ Đang Cho Bú)",
+              "phase": "Chương 2: Phụ Khoa Thực Hành, Tầm Soát Ung Thư, Tránh Thai & Đồ Án Tổng Hợp K12",
+              "lesson_type": "capstone",
+              "kind": "capstone",
+              "estimated_minutes": 60,
+              "difficulty_level": 4,
+              "in_scope": "Loại trừ Estrogen ở nhóm `WHO MEC 4`, chọn `POP / Que cấy / IUD` phù hợp và xử lý tình huống quên thuốc",
+              "already_covered_in_unit": [
+                "Day 17 (Capstone K12 (1/14): Nữ 26 Tuổi Ngất Xỉu, Mạch `124`, Áp `80/50`, Đau Hạ Vị – `β-hCG (+)` (`GEU Vỡ`)): Thiết lập 2 đường truyền lớn, dự trù máu, `FAST` thấy dịch tự do ổ bụng nhiều và chuyển mổ nội soi/m",
+                "Day 18 (Capstone K12 (2/14): Thai Phụ Tuần 35 Đau Đầu Nhìn Mờ, Đau Thượng Vị, Huyết Áp `175/115` & Tiểu Cầu `68k`): Chẩn đoán Tiền sản giật có dấu hiệu nặng biến chứng `HELLP` (tránh chẩn đoán nhầm đau dạ dày!), truy",
+                "Day 19 (Capstone K12 (3/14): Thai Phụ Tuần 33 Nhập Viện Vì Ra Máu Âm Đạo Đỏ Tươi Lượng Nhiều Không Đau Bụng): Thực hiện quy tắc CẤM khám âm đạo bằng tay, đặt đường truyền theo dõi tim thai `CTG` và siêu âm xác ",
+                "Day 20 (Capstone K12 (4/14): Thai Phụ Tăng Huyết Áp Đau Bụng Dữ Dội Liên Tục – Tử Cung Co Cứng Như Gỗ & Suy Thai): Nhận diện nhau bong non khẩn cấp, gửi bộ xét nghiệm đông máu `Fibrinogen / PT` dự phòng `DIC` và kíc",
+                "Day 21 (Capstone K12 (5/14): Ra Máu Âm Đạo Ồ Ạt Sau Sổ Nhau 15 Phút — Khám Thấy Tử Cung Mềm Nhão (`Đờ Tử Cung`)): Kích hoạt quy trình `4T`: xoa đáy tử cung hai tay, `Oxytocin + Tranexamic Acid`, đặt sonde tiểu rỗng",
+                "Day 22 (Capstone K12 (6/14): Thai Phụ Tuần 31 Vỡ Ối Sớm Không Co Bóp Tử Cung, Không Sốt (`PPROM`)): Đặt mỏ vịt vô khuẩn xác nhận ối vỡ (tránh khám tay!), cho Corticoid trưởng thành phổi, kháng sinh ké",
+                "Day 23 (Capstone K12 (7/14): Đau Đột Ngột Hố Chậu Trái Kèm Nôn Ói Nhiều Ở Nữ 22 Tuổi Có Nang Buồng Trứng `6 cm`): Biện luận loại trừ sỏi niệu quản và ruột thừa, chuyển mổ nội soi tháo xoắn bảo tồn buồng trứng sớm d",
+                "Day 24 (Capstone K12 (8/14): Nữ 25 Tuổi Sốt `38.4°C`, Đau Hạ Vị Hai Bên & Khí Hư Vàng Đục Sau Hành Kinh): Thử thai loại trừ `GEU`, khám phát hiện đau khi lắc cổ tử cung – ấn hai phần phụ (`PID`) và kê phác ",
+                "Day 25 (Capstone K12 (9/14): Phụ Nữ `56 Tuổi` Đã Mãn Kinh 4 Năm Xuất Hiện Ra Máu Âm Đạo Kéo Dài 2 Tuần): Đặt ưu tiên hàng đầu loại trừ ung thư nội mạc tử cung (`PALM-M`), đo bề dày nội mạc qua siêu âm đầu ",
+                "Day 26 (Capstone K12 (10/14): Thai Phụ Tuần 26 Béo Phì Nhóm Máu `O Rh(-)` Có Kết Quả `OGTT 75g` Vượt Ngưỡng): Lập thực đơn tiết chế đái tháo đường thai kỳ, theo dõi đường huyết mao mạch và lịch tiêm dự phòng `A",
+                "Day 27 (Capstone K12 (11/14): Sản Phụ Ngày Thứ 4 Sau Sinh Mổ Sốt `38.9°C` — Phân Biệt Viêm Nội Mạc Tử Cung Với Viêm Vú): Khám toàn diện vú – vết mổ – tử cung – chân, khởi trị kháng sinh phổ rộng tĩnh mạch phủ kỵ khí khi t",
+                "Day 28 (Capstone K12 (12/14): Phát Hiện Khối U Vú Phải `2.5 cm` Không Đau Ở Phụ Nữ `44 Tuổi` (`BI-RADS 4b`)): Áp dụng bộ ba chẩn đoán (`Khám lâm sàng + Nhũ ảnh/Siêu âm + Sinh thiết kim lõi`) không dùng kháng si",
+                "Day 29 (Capstone K12 (13/14): Tư Vấn Kết Quả `HPV 16 (+)` Kèm Tế Bào Học `HSIL` & Dự Phòng Thứ Phát Bằng Vắc-Xin `HPV`): Giải thích rõ `HSIL` là tổn thương tiền ung thư có thể điều trị triệt để qua soi cổ tử cung – sinh t"
+              ],
+              "next_day_preview": "",
+              "core_concepts": [
+                "capstone",
+                "med12_cap14_tranh_thai"
+              ],
+              "concrete_example": "Bảng tư vấn tránh thai cá thể hóa cho phòng khám đa khoa",
+              "concrete_project": "Bảng tư vấn tránh thai cá thể hóa cho phòng khám đa khoa",
+              "deliverable": "Bảng tư vấn tránh thai cá thể hóa cho phòng khám đa khoa",
+              "materials": [
+                "Giáo trình Y khoa Chuẩn (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli)",
+                "Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế Việt Nam, Dược Thư Quốc Gia VN & Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+                "Lưu ý an toàn người bệnh: Tài liệu học thuật y khoa, luôn kiểm tra Cờ Đỏ (Red Flags) & chống chỉ định trước khi xử trí lâm sàng"
+              ],
+              "definition_of_done": [
+                "Hoàn thành sản phẩm / bài thực hành cụ thể: Bảng tư vấn tránh thai cá thể hóa cho phòng khám đa khoa",
+                "Tự kiểm tra tối thiểu 2 tình huống biên / lỗi thường gặp trong phạm vi: Loại trừ Estrogen ở nhóm `WHO MEC 4`, chọn `POP / Que cấy / IUD` phù hợp và xử lý tình huống qu"
+              ],
+              "details": [
+                "Loại trừ Estrogen ở nhóm `WHO MEC 4`, chọn `POP / Que cấy / IUD` phù hợp và xử lý tình huống quên thuốc",
+                "Thực hiện hoàn chỉnh và tự đối chiếu đầu ra: Bảng tư vấn tránh thai cá thể hóa cho phòng khám đa khoa"
+              ],
+              "keywords": [
+                "capstone",
+                "med12_cap14_tranh_thai"
+              ],
+              "prerequisites": [
+                "med12_d29_k12_cap13_cervical_hsil_counseling"
+              ],
+              "visual_spec": {
+                "needed": true,
+                "type": "diagram_mermaid",
+                "description": "Sơ đồ cấu trúc / quy trình từng bước minh họa trực quan cho: Capstone K12 (14/14): Chọn Biện Pháp Tránh Thai Chuẩn `WHO MEC` Cho 3 Phụ Nữ Có Bệnh Nền (`Migraine Aura`, `THA`, Sau Đẻ Đang Cho Bú)",
+                "queries": [
+                  "capstone med12_cap14_tranh_thai diagram"
+                ]
+              },
+              "risk_flags": [
+                "Cảnh báo Cờ Đỏ Cấp Cứu (Red Flags), chống chỉ định & tương tác thuốc; tài liệu giáo dục y khoa không thay thế thăm khám trực tiếp của bác sĩ hành nghề."
+              ],
+              "source_files": [],
+              "page_range": "",
+              "prompt": "",
+              "exercises": [],
+              "tags": [],
+              "pedagogy_mode": "clinical_medicine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

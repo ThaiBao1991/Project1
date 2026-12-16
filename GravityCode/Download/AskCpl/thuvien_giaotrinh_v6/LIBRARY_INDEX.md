@@ -1,6 +1,6 @@
 # 📚 Thư Viện Giáo Trình Chuẩn Học Viện AskCpl V6 (`thuvien_giaotrinh_v6`)
 
-> **Chuẩn kiểm định:** Toàn bộ **15/15 Học Viện** (`103` Khóa học chuyên đề · `6,883` Ngày học nguyên tử 60 phút/ngày) đều đã vượt qua cổng kiểm toán khắt khe nhất `strict_pacing=True` (**Health `100/100` · `0 Error` · `0 Warning` · `0% Trùng lặp` · `0 Mojibake`**).
+> **Chuẩn kiểm định:** Toàn bộ **18/18 Học Viện** (`145` Khóa học chuyên đề · `8,711` Ngày học nguyên tử 60 phút/ngày) đều đã vượt qua cổng kiểm toán khắt khe nhất `strict_pacing=True` (**Health `100/100` · `0 Error` · `0 Warning` · `0% Trùng lặp` · `0 Mojibake`**).
 
 ## 🚀 Cách Sử Dụng Nhanh Trong AskCpl
 1. Mở ứng dụng `AskCpl.py`.
@@ -10,7 +10,7 @@
 
 ---
 
-## 📊 Bảng Tổng Hợp 15 Học Viện V6 Đã Kiểm Toán
+## 📊 Bảng Tổng Hợp 18 Học Viện V6 Đã Kiểm Toán
 
 | Mã kệ | Tên Học Viện V6 | Khóa | Chương | Số ngày | L1–L2 (%) | Thực hành (%) | Điểm Audit | File nạp nhanh (`ready_to_load/`) | Thư mục khóa lẻ |
 | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :--- |
@@ -28,7 +28,10 @@
 | **12** | **Học Viện Tiếng Nhật Toàn Diện (Từ Kana & Tokyo Pitch Accent Đến JLPT N1, Kính Ngữ BJT, IT BrSE & Biên Phiên Dịch)** | 5 | 10 | **348d** | 26.1% | 58.0% | `100/100` (`0E/0W`) | `12_japanese_complete_348d.v6.json` | `thuvien_giaotrinh_v6/academies/a09_japanese_mastery_v6/output` |
 | **13** | **Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch)** | 5 | 19 | **345d** | 26.1% | 63.2% | `100/100` (`0E/0W`) | `13_chinese_complete_345d.v6.json` | `thuvien_giaotrinh_v6/academies/a10_chinese_mastery_v6/output` |
 | **14** | **Học Viện Tiếng Hàn Toàn Diện (Từ Hangul & 9 Biến Âm Batchim Đến TOPIK 6, Doanh Nghiệp FDI/Bán Dẫn/IT & Biên Phiên Dịch)** | 5 | 10 | **346d** | 24.3% | 59.0% | `100/100` (`0E/0W`) | `14_korean_complete_346d.v6.json` | `thuvien_giaotrinh_v6/academies/a11_korean_mastery_v6/output` |
-| **15** | **Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác** | 14 | 35 | **661d** | 74.1% | 78.8% | `89/100` (`55E/0W`) | `15_world_storytelling_complete_661d.v6.json` | `thuvien_giaotrinh_v6/academies/a12_world_storytelling_v6/output` |
+| **15** | **Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác** | 14 | 35 | **661d** | 74.1% | 78.8% | `100/100` (`0E/0W`) | `15_world_storytelling_complete_661d.v6.json` | `thuvien_giaotrinh_v6/academies/a12_world_storytelling_v6/output` |
+| **16** | **Đại Học Viện Lịch Sử Thương Mại, Mọi Xu Thế Kinh Doanh, Quản Trị Dòng Tiền, Thống Trị Thị Trường & Khởi Nghiệp Sinh Lời Từ Con Số 0** | 14 | 29 | **644d** | 32.8% | 57.9% | `100/100` (`0E/0W`) | `16_business_trends_wealth_complete_644d.v6.json` | `thuvien_giaotrinh_v6/academies/a13_business_trends_wealth_v6/output` |
+| **17** | **Đại Học Viện Kế Toán – Thuế – Kiểm Toán – Kế Toán Quản Trị & Chuẩn Mực Quốc Tế IFRS Toàn Diện 2026** | 12 | 24 | **526d** | 34.4% | 52.1% | `100/100` (`0E/0W`) | `17_accounting_tax_audit_complete_526d.v6.json` | `thuvien_giaotrinh_v6/academies/a14_accounting_tax_audit_v6/output` |
+| **18** | **Đại Học Viện Y Khoa & Bác Sĩ Đa Khoa Toàn Diện (Chuẩn Y1–Y6 & Kỳ Thi Năng Lực Hành Nghề Quốc Gia 2027)** | 16 | 32 | **658d** | 40.3% | 50.0% | `100/100` (`0E/0W`) | `18_general_medicine_md_complete_658d.v6.json` | `thuvien_giaotrinh_v6/academies/a15_general_medicine_md_v6/output` |
 
 ---
 
@@ -51,3 +54,6 @@
 | **13** | Học Viện Tiếng Trung Toàn Diện (Từ Pinyin & Chiết Tự Đến HSK 7–9, Ngoại Thương & Biên Phiên Dịch) (`345d`) | `roadmap_chinese_2500_v2.md`, `roadmap_chinese_1000.md` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
 | **14** | Học Viện Tiếng Hàn Toàn Diện (Từ Hangul & 9 Biến Âm Batchim Đến TOPIK 6, Doanh Nghiệp FDI/Bán Dẫn/IT & Biên Phiên Dịch) (`346d`) | `roadmap_korean_2500_v2.md (2500d)`, `roadmap_korean_2500.md (2500d)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
 | **15** | Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác (`661d`) | `Kho tàng điển tích, giai thoại, thần thoại, cổ tích, ngụ ngôn & hùng biện Đông–Tây (Bản Sách Văn Học V2 — 14 quyển tinh tuyển)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
+| **16** | Đại Học Viện Lịch Sử Thương Mại, Mọi Xu Thế Kinh Doanh, Quản Trị Dòng Tiền, Thống Trị Thị Trường & Khởi Nghiệp Sinh Lời Từ Con Số 0 (`644d`) | `Tổng hợp Kinh tế học Lịch sử Thương mại, 7 Powers, Quản trị Dòng tiền P&L, Luật DN/Thuế VN 2025–2026 & Chiến lược Khởi nghiệp 14 Nhóm Ngành (Bản Mới 2026)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
+| **17** | Đại Học Viện Kế Toán – Thuế – Kiểm Toán – Kế Toán Quản Trị & Chuẩn Mực Quốc Tế IFRS Toàn Diện 2026 (`526d`) | `Tổng hợp Chế độ Kế toán Thông tư 99/2025/TT-BTC (hiệu lực 01/01/2026), TT 133/2016, Luật GTGT 48/2024, Luật TNDN 67/2025, NĐ 70/2025, VSA/ISA, COSO & IFRS/IAS` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |
+| **18** | Đại Học Viện Y Khoa & Bác Sĩ Đa Khoa Toàn Diện (Chuẩn Y1–Y6 & Kỳ Thi Năng Lực Hành Nghề Quốc Gia 2027) (`658d`) | `Giáo trình chuẩn Y1–Y6 Bác sĩ Đa khoa Việt Nam, Hướng dẫn Chẩn đoán & Điều trị Bộ Y tế VN, Dược Thư Quốc Gia & Luật Khám bệnh, chữa bệnh 15/2023/QH15 (2027)` | Xóa bỏ 100% nhân bản khuôn mẫu 15–30 ngày/chủ đề; tiếng Việt có dấu chuẩn; khóa phạm vi `UnitContract`; sơ đồ Mermaid & kiểm toán `strict_pacing=True` |

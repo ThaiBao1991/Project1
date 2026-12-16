@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "exported_at": "2026-12-15T19:38:28",
+  "exported_at": "2026-12-15T23:04:32",
   "course": {
     "course_id": "world_storytelling_complete_661d",
     "title": "Học Viện Đại Bách Khoa Toàn Thư Câu Chuyện Đông – Tây & Nghệ Thuật Giao Tiếp Uyên Bác",
@@ -55,7 +55,7 @@
     "total_modules": 14,
     "total_chapters": 35,
     "total_days": 661,
-    "generated_days": 0,
+    "generated_days": 5,
     "total_flashcards": 0,
     "total_glossary": 0,
     "health_score": 100,
@@ -70,7 +70,7 @@
       "day_start": 1,
       "day_end": 55,
       "total_days": 55,
-      "generated_days": 0,
+      "generated_days": 2,
       "chapter_count": 3
     },
     {
@@ -120,7 +120,7 @@
       "day_start": 270,
       "day_end": 325,
       "total_days": 56,
-      "generated_days": 0,
+      "generated_days": 1,
       "chapter_count": 3
     },
     {
@@ -160,7 +160,7 @@
       "day_start": 477,
       "day_end": 523,
       "total_days": 47,
-      "generated_days": 0,
+      "generated_days": 1,
       "chapter_count": 2
     },
     {
@@ -170,7 +170,7 @@
       "day_start": 524,
       "day_end": 570,
       "total_days": 47,
-      "generated_days": 0,
+      "generated_days": 1,
       "chapter_count": 2
     },
     {
@@ -278,10 +278,10 @@
               "lesson_type": "pitfalls_debug",
               "estimated_minutes": 60,
               "difficulty_level": 2,
-              "generated": false,
-              "status": "pending",
-              "provider": "",
-              "visuals": 0,
+              "generated": true,
+              "status": "complete",
+              "provider": "gemini-3.5-flash",
+              "visuals": 3,
               "errors": 0,
               "warnings": 0,
               "warning_codes": [],
@@ -465,10 +465,10 @@
               "lesson_type": "lab_practice",
               "estimated_minutes": 60,
               "difficulty_level": 1,
-              "generated": false,
-              "status": "pending",
-              "provider": "",
-              "visuals": 0,
+              "generated": true,
+              "status": "complete",
+              "provider": "gemini-3.5-flash",
+              "visuals": 3,
               "errors": 0,
               "warnings": 0,
               "warning_codes": [],
@@ -5569,10 +5569,10 @@
               "lesson_type": "worked_example",
               "estimated_minutes": 60,
               "difficulty_level": 1,
-              "generated": false,
-              "status": "pending",
-              "provider": "",
-              "visuals": 0,
+              "generated": true,
+              "status": "complete",
+              "provider": "gemini-3.5-flash-lite",
+              "visuals": 3,
               "errors": 0,
               "warnings": 0,
               "warning_codes": [],
@@ -9506,13 +9506,15 @@
               "lesson_type": "lab_practice",
               "estimated_minutes": 60,
               "difficulty_level": 2,
-              "generated": false,
-              "status": "pending",
-              "provider": "",
-              "visuals": 0,
+              "generated": true,
+              "status": "complete",
+              "provider": "gemini-3.5-flash-lite",
+              "visuals": 1,
               "errors": 0,
-              "warnings": 0,
-              "warning_codes": [],
+              "warnings": 1,
+              "warning_codes": [
+                "W_SAFETY_RISK"
+              ],
               "prerequisites": [
                 "ws10_d02_atu_index_cinderella_variants"
               ]
@@ -10400,9 +10402,9 @@
               "lesson_type": "worked_example",
               "estimated_minutes": 60,
               "difficulty_level": 1,
-              "generated": false,
-              "status": "pending",
-              "provider": "",
+              "generated": true,
+              "status": "complete",
+              "provider": "gemini-3.5-flash-lite",
               "visuals": 0,
               "errors": 0,
               "warnings": 0,

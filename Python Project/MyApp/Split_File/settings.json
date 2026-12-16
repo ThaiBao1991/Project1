@@ -12,6 +12,6 @@
   "folder_size_unit": "MB",
   "folder_compression": "Cân bằng (Deflate)",
   "folder_sha256": true,
-  "verify_sha256": true,
-  "delete_parts_after_merge": false
+  "verify_sha256": false,
+  "delete_parts_after_merge": true
 }

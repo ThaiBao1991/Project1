@@ -224,6 +224,14 @@ def build_lesson_prompt(
             "KHUNG HỌC THUẬT VĂN HÓA – LỊCH SỬ – VĂN HỌC DÂN GIAN: Đây là chuyên khảo giáo dục nghiên cứu văn học so sánh, "
             "lịch sử tư tưởng, triết học và văn hóa dân gian Đông – Tây; phân tích khách quan dưới lăng kính lịch sử – nhân văn.",
         ])
+    elif track == "clinical_medicine":
+        core_lines.extend([
+            "",
+            "KHUNG ĐÀO TẠO Y KHOA LÂM SÀNG CHUẨN ĐẠI HỌC (ACADEMIC MEDICAL EDUCATION): Đây là bài giảng giáo trình Y khoa Bác sĩ Đa khoa "
+            "theo y văn chuẩn quốc tế (Gray's, Guyton, Robbins, Katzung, Harrison's, Nelson, Cummings ENT, Sabiston, Williams, Tintinalli) "
+            "và hướng dẫn chẩn đoán – điều trị của Bộ Y tế Việt Nam. Trình bày khoa học, chính xác, nêu rõ Cờ Đỏ Cấp Cứu (Red Flags), "
+            "chống chỉ định và khẳng định rõ đây là tài liệu học thuật tham khảo (KHÔNG dùng để tự chẩn đoán hay tự kê đơn thuốc thay thế bác sĩ hành nghề).",
+        ])
     elif academic_reframe or arch.get("audit_flags", {}).get("sensitive_policy_risk"):
         core_lines.extend([
             "",
@@ -300,6 +308,22 @@ def build_lesson_prompt(
         core_desc = "- Trình bày nguyên lý vật lý/vật liệu/cơ khí, dung sai kỹ thuật, thông số thiết bị (mm, °C, V/A) và bảng chọn vật tư/công cụ."
         examples_desc = "- Bắt buộc quy trình thực hành từng bước với SỐ ĐO/THÔNG SỐ THẬT từ chuẩn bị dụng cụ, bảo hộ PPE → gia công/lắp ráp → kiểm tra nghiệm thu."
         warn_desc = "- Lỗi thường gặp làm hỏng phôi/mạch/món, ngưỡng nguy hiểm, bảo hộ lao động (PPE) và an toàn vận hành bắt buộc."
+    elif track == "clinical_medicine":
+        core_desc = (
+            "- Trình bày có hệ thống Giải phẫu định khu – Sinh lý bệnh – Triệu chứng lâm sàng – Tiêu chuẩn chẩn đoán & "
+            "Bảng Chẩn đoán phân biệt Markdown theo y văn chuẩn quốc tế và hướng dẫn Bộ Y tế Việt Nam."
+        )
+        examples_desc = (
+            "- BẮT BUỘC CÓ CA LÂM SÀNG GIẢ LẬP (`Clinical Vignette`) ĐẦY ĐỦ:\n"
+            "  1. Bệnh sử & Khám thực thể giả lập (tuổi, lý do vào viện, dấu hiệu sinh tồn, triệu chứng thực thể).\n"
+            "  2. 3–5 Chẩn đoán phân biệt có biện luận loại trừ.\n"
+            "  3. Chỉ định cận lâm sàng phù hợp & đọc kết quả mẫu.\n"
+            "  4. Nguyên tắc xử trí theo phác đồ Bộ Y tế VN / WHO / quốc tế (nêu nguyên tắc học thuật, KHÔNG hướng dẫn tự ý mua thuốc kê đơn tại nhà)."
+        )
+        warn_desc = (
+            "- **Cờ Đỏ Cấp Cứu (`Red Flags`)** cần chuyển cấp cứu/nhập viện ngay, chống chỉ định, tương tác thuốc nguy hiểm, "
+            "sai lầm chẩn đoán hay gặp & hộp miễn trừ trách nhiệm giáo dục y khoa bắt buộc."
+        )
     else:
         core_desc = "- Trình bày bản chất, nguyên lý, công thức/quy trình rõ ràng; dùng bảng Markdown khi so sánh."
         examples_desc = "- Bắt buộc ≥ 1–2 ví dụ thực tế trọn vẹn (Đầu vào/Bối cảnh → Từng bước phân tích/Code/Định khoản → Kết quả đầu ra → Giải thích vì sao)."

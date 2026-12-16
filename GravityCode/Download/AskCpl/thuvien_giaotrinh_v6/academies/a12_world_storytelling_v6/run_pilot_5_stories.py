@@ -29,7 +29,7 @@ import auto_ai_worker as aaw
 from curriculum_schema import flatten_days, load_curriculum
 from offline_exporter import export_offline_studio
 from settings import load_settings
-from web_ai_bridge import WebAIBridgeServer
+from web_ai_bridge import AskCplBridge, TOKEN_HEADER
 
 TARGET_STORY_PATTERNS: list[tuple[str, tuple[str, ...]]] = [
     ("Nhị Đào Sát Tam Sĩ", ("nhị đào sát tam sĩ",)),
@@ -71,12 +71,11 @@ def find_pilot_day_specs(v6_path: Path) -> list[dict]:
 
 def check_live_bridge_workers(port: int = 5688, token: str = "") -> list[str]:
     try:
-        req = urllib.request.Request(f"http://127.0.0.1:{port}/bridge/status?token={token}")
+        headers = {TOKEN_HEADER: token} if token else {}
+        req = urllib.request.Request(f"http://127.0.0.1:{port}/api/bridge/status", headers=headers)
         with urllib.request.urlopen(req, timeout=1.8) as resp:
             data = json.loads(resp.read().decode("utf-8"))
-        workers = data.get("workers") or data.get("connected_platforms") or []
-        if isinstance(workers, dict):
-            return list(workers.keys())
+        workers = data.get("workers") or []
         return [str(w.get("platform") or w) for w in workers]
     except Exception:
         return []
@@ -102,17 +101,19 @@ def run_pilot(mode: str = "auto") -> int:
 
     bridge = None
     chosen_mode = mode
+    api_keys_for_run = api_keys
     if chosen_mode == "auto":
         live_workers = check_live_bridge_workers(5688, tok)
         if live_workers:
             chosen_mode = "web_addon"
             print(f"Live Bridge :5688 detected with workers: {live_workers}")
         else:
-            # Start an in-process bridge only if user has workers ready, else fall back to gemini_api if active keys exist
+            # Start an in-process bridge only if user has workers ready, else fall back to gemini_api (capped to 2 active keys so it fails fast if quota is exhausted)
             active_keys = [k for k in api_keys if k.get("status") in ("active", "Chưa kiểm tra trạng thái")]
             if active_keys:
                 chosen_mode = "gemini_api"
-                print(f"Bridge :5688 offline; trying Gemini API ({len(active_keys)} candidate keys)...")
+                api_keys_for_run = active_keys[:2]
+                print(f"Bridge :5688 offline; trying Gemini API ({len(api_keys_for_run)}/{len(active_keys)} candidate keys)...")
             else:
                 print("Bridge :5688 offline and no active Gemini API key available.")
                 export_offline_studio(out_dir, curriculum=load_curriculum(v6_path))
@@ -120,7 +121,7 @@ def run_pilot(mode: str = "auto") -> int:
 
     if chosen_mode in ("web_addon", "hybrid"):
         try:
-            bridge = WebAIBridgeServer(port=5688, token=tok or None)
+            bridge = AskCplBridge(port=5688, token=tok or None)
             bridge.start()
         except OSError:
             print("Bridge :5688 is held by open AskCpl.py window; please click run inside AskCpl or close AskCpl first.")
@@ -138,7 +139,7 @@ def run_pilot(mode: str = "auto") -> int:
                 print,
                 transport_mode=chosen_mode,
                 preferred_platforms=plats or ["gemini", "grok"],
-                api_keys_list=api_keys,
+                api_keys_list=api_keys_for_run,
                 bridge=bridge,
                 bridge_port=5688,
                 bridge_token=tok or None,
@@ -148,7 +149,7 @@ def run_pilot(mode: str = "auto") -> int:
                 enable_visuals=True,
                 enable_wikimedia=True,
                 keep_awake=False,
-                worker_offline_wait_sec=15.0,
+                worker_offline_wait_sec=10.0,
             )
             processed_total += int(res.get("processed") or 0)
             if res.get("paused_due_to_offline") or res.get("failed_days"):

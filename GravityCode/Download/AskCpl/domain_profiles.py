@@ -185,6 +185,10 @@ DOMAIN_ARCHETYPES: dict[str, dict[str, Any]] = {
             "y tế", "y học", "sơ cứu", "dinh dưỡng", "thể chất", "fitness", "gym", "yoga",
             "giải phẫu", "bệnh học", "dược", "luật", "pháp lý", "hợp đồng", "lao động",
             "bảo hiểm xã hội", "sở hữu trí tuệ", "first aid", "medical", "legal",
+            "bác sĩ", "đa khoa", "nội khoa", "ngoại khoa", "nhi khoa", "sản phụ khoa",
+            "tai mũi họng", "chấn thương chỉnh hình", "xương khớp", "nhãn khoa", "da liễu",
+            "cấp cứu", "hồi sức", "lâm sàng", "dược lý", "triệu chứng học",
+            "chẩn đoán hình ảnh", "tâm thần học", "osce",
         ),
         "example_requirement": (
             "Tình huống áp dụng thực tế, tiêu chí nhận biết, giới hạn/chống chỉ định bắt buộc và nguồn hướng dẫn chính thống."
@@ -405,6 +409,12 @@ _LANGUAGE_IMMERSION_KEYWORDS = (
     "tiếng đức", "tiếng nga", "english", "japanese", "chinese", "korean",
     "ipa", "jlpt", "hsk", "topik", "shadowing", "kanji", "pinyin", "hangul",
 )
+_CLINICAL_MEDICINE_KEYWORDS = (
+    "y khoa", "bác sĩ", "đa khoa", "lâm sàng", "bệnh học", "nội khoa", "ngoại khoa",
+    "nhi khoa", "tai mũi họng", "chấn thương chỉnh hình", "sản phụ khoa", "nhãn khoa",
+    "da liễu", "cấp cứu", "hồi sức", "dược lý", "giải phẫu", "sinh lý bệnh",
+    "triệu chứng học", "osce", "chẩn đoán phân biệt", "medical",
+)
 _LITERARY_TITLE_HINT_RE = re.compile(
     r"\b(?:điển\s*tích|giai\s*thoại|thần\s*thoại|cổ\s*tích|ngụ\s*ngôn|truyện\s*hài|tiếu\s*lâm|truyền\s*thuyết)\b",
     re.IGNORECASE,
@@ -460,6 +470,14 @@ PEDAGOGY_TRACKS: dict[str, dict[str, Any]] = {
         "require_hands_on_pacing": True,
         "require_worked_example": True,
     },
+    "clinical_medicine": {
+        "track_id": "clinical_medicine",
+        "label_vi": "Y Khoa Lâm Sàng, Bác Sĩ Đa Khoa & Khoa Học Sức Khỏe",
+        "archetypes": ("health_legal_advisory",),
+        "book_mode_default": False,
+        "require_hands_on_pacing": True,
+        "require_worked_example": True,
+    },
 }
 
 
@@ -483,6 +501,9 @@ def normalize_pedagogy_mode(mode: str | None) -> str:
         "esoteric": "esoteric_divination",
         "divination": "esoteric_divination",
         "language": "language_immersion",
+        "medical": "clinical_medicine",
+        "medicine": "clinical_medicine",
+        "clinical": "clinical_medicine",
     }
     norm = aliases.get(raw, raw)
     return norm if norm in PEDAGOGY_TRACKS else raw
@@ -532,6 +553,8 @@ def resolve_pedagogy_mode(
         return "literary_anthology"
     if aid == "research_humanities_lang":
         return "language_immersion"
+    if aid == "health_legal_advisory" and any(_keyword_matches(kw, combined.casefold()) for kw in _CLINICAL_MEDICINE_KEYWORDS):
+        return "clinical_medicine"
     return "code_software"
 
 
