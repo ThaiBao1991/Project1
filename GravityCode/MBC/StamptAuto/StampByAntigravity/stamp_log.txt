@@ -225538,3 +225538,37 @@ PermissionError: [Errno 13] Permission denied: '\\\\vdm-fsvr\\KIEMTRA\\4. DUNG C
 [2026-12-11 15:35:37] [OK] ✓ Đã lưu kết quả vào file gốc: \\vdm-fsvr\6. BAN BAO HANH CHAT LUONG\3. KIEM TRA\4. DUNG CHUNG\19. CHUONG TRINH\9. HIEU CHINH\datae\079-01-0001.pdf
 [2026-12-11 15:35:37] [INFO] Tổng kết: đóng dấu 1 trang, bỏ qua 0 trang.
 [2026-12-11 15:35:37] [OK] ✓ ĐÃ ĐÓNG DẤU THÀNH CÔNG.
+[2026-12-16 08:41:12] [OK] ✓   Trang 1: Đã chèn dấu tại RectRect(219.5037384033203, 439.239990234375, 247.5037384033203, 460.239990234375)
+[2026-12-16 08:41:13] [INFO]   Da dong dau vi tri dau tien (che do 'first') tai trang 1, dung duyet cac trang tiep theo.
+[2026-12-16 08:41:13] [OK] ✓ Đã lưu kết quả Test vào: C:/Users/12953 Bao/Desktop/CodingTest/tesss/TEST_STAMP.pdf
+[2026-12-16 08:41:13] [INFO] Tổng kết: đóng dấu 1 trang, bỏ qua 0 trang.
+[2026-12-16 08:41:29] [INFO] Kích thước ảnh gốc cần gỡ: 190x146
+[2026-12-16 08:41:29] [WARN] ⚠ Không tìm thấy con dấu nào để gỡ trong file PDF.
+[2026-12-16 08:41:29] [INFO] Tổng kết: Đã gỡ 0 con dấu.
+[2026-12-16 08:42:17] [OK] ✓   Trang 1: Đã chèn dấu tại RectRect(219.5037384033203, 439.239990234375, 247.5037384033203, 460.239990234375)
+[2026-12-16 08:42:17] [INFO]   Da dong dau vi tri dau tien (che do 'first') tai trang 1, dung duyet cac trang tiep theo.
+[2026-12-16 08:42:17] [OK] ✓ Đã lưu kết quả Test vào: C:/Users/12953 Bao/Desktop/CodingTest/tesss/TEST_STAMP.pdf
+[2026-12-16 08:42:17] [INFO] Tổng kết: đóng dấu 1 trang, bỏ qua 0 trang.
+[2026-12-16 09:30:01] [INFO] Tim thay file config .py: C:\Users\12953 Bao\Desktop\desktop\work\Project\Python\BasicLearnPython\W3schools\Python Tutorial\GravityCode\MBC\StamptAuto\StampByAntigravity\stamp_configs\KTCK_Bang_(xacnhan).py
+[2026-12-16 09:30:01] [OK] ✓ Ảnh con dấu embed: 190x146 px (base64)
+[2026-12-16 09:30:01] [INFO] Text Anchor 'Xác nhận' (mode=first, sort=True, case=False, exact=False): tìm thấy 2 vị trí, chọn đóng 1 vị trí.
+[2026-12-16 09:30:01] [INFO]   Trang 1: Khớp #1 'Xác nhận' tại (453.6, 106.8) → tâm dấu (460.9, 129.0)
+[2026-12-16 09:30:01] [OK] ✓   Trang 1: Đã chèn dấu tại RectRect(446.9399719238281, 118.51997375488281, 474.9399719238281, 139.5199737548828)
+[2026-12-16 09:30:01] [OK] ✓ Đã lưu kết quả Test vào: C:\Users\12953 Bao\Desktop\desktop\work\Project\Python\BasicLearnPython\W3schools\Python Tutorial\GravityCode\MBC\StamptAuto\StampByAntigravity\temp\_test_ktck_compat.pdf
+[2026-12-16 09:30:01] [INFO] Tổng kết: đóng dấu 1 trang, bỏ qua 0 trang.
+[2026-12-16 09:30:01] [INFO] Tim thay file config .py: C:\Users\12953 Bao\Desktop\desktop\work\Project\Python\BasicLearnPython\W3schools\Python Tutorial\GravityCode\MBC\StamptAuto\StampByAntigravity\stamp_configs\_tmp_verify_cfg.py
+[2026-12-16 09:30:01] [OK] ✓ Ảnh con dấu embed: 190x146 px (base64)
+[2026-12-16 09:30:32] [INFO] Tim thay file config .py: C:\Users\12953 Bao\Desktop\desktop\work\Project\Python\BasicLearnPython\W3schools\Python Tutorial\GravityCode\MBC\StamptAuto\StampByAntigravity\stamp_configs\KTCK_Bang_(xacnhan).py
+[2026-12-16 09:30:32] [OK] ✓ Ảnh con dấu embed: 190x146 px (base64)
+[2026-12-16 09:30:32] [INFO] Text Anchor 'Xác nhận' (mode=first, sort=True, case=False, exact=False): tìm thấy 2 vị trí, chọn đóng 1 vị trí.
+[2026-12-16 09:30:32] [INFO]   Trang 1: Khớp #1 'Xác nhận' tại (453.6, 106.8) → tâm dấu (460.9, 129.0)
+[2026-12-16 09:30:32] [OK] ✓   Trang 1: Đã chèn dấu tại RectRect(446.9399719238281, 118.51997375488281, 474.9399719238281, 139.5199737548828)
+[2026-12-16 09:30:32] [OK] ✓ Đã lưu kết quả Test vào: C:\Users\12953 Bao\Desktop\desktop\work\Project\Python\BasicLearnPython\W3schools\Python Tutorial\GravityCode\MBC\StamptAuto\StampByAntigravity\temp\_test_ktck_compat.pdf
+[2026-12-16 09:30:32] [INFO] Tổng kết: đóng dấu 1 trang, bỏ qua 0 trang.
+[2026-12-16 09:30:32] [INFO] Tim thay file config .py: C:\Users\12953 Bao\Desktop\desktop\work\Project\Python\BasicLearnPython\W3schools\Python Tutorial\GravityCode\MBC\StamptAuto\StampByAntigravity\stamp_configs\_tmp_verify_cfg.py
+[2026-12-16 09:30:32] [OK] ✓ Ảnh con dấu embed: 190x146 px (base64)
+[2026-12-16 10:12:37] [INFO] Text Anchor 'Xác nhận' (mode=first, sort=True, case=False, exact=False): tìm thấy 2 vị trí, chọn đóng 1 vị trí.
+[2026-12-16 10:12:37] [INFO]   Trang 1: Khớp #1 'Xác nhận' tại (453.6, 106.8) → tâm dấu (460.9, 129.0)
+[2026-12-16 10:12:37] [OK] ✓   Trang 1: Đã chèn dấu tại RectRect(446.9399719238281, 118.51997375488281, 474.9399719238281, 139.5199737548828)
+[2026-12-16 10:12:37] [OK] ✓ Đã lưu kết quả Test vào: C:/Users/12953 Bao/Desktop/CodingTest/tesss/TEST_STAMP.pdf
+[2026-12-16 10:12:37] [INFO] Tổng kết: đóng dấu 1 trang, bỏ qua 0 trang.

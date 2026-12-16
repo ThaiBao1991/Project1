@@ -184,3 +184,32 @@ Nếu bạn là AI assistant đang làm việc trên project này, hãy thực h
   - Chế độ `"all"` vẫn tiếp tục duyệt và đóng tất cả vị trí tìm thấy trên toàn bộ tài liệu.
 
 *Cập nhật lần cuối: 2026-11-02 (GMT+7)*
+
+---
+
+### [2026-12-16] Fix Lỗi Tìm Chữ Sai Thứ Tự (`KTCK_Bang_(xacnhan)`) & Nâng Cấp UX/UI + Live Preview
+
+#### 1. Nguyên nhân gốc trên `GJ-11869.pdf`:
+- Hàm `page.search_for("Xác nhận")` của PyMuPDF trả về kết quả theo **thứ tự content stream bên trong PDF** thay vì thứ tự đọc trực quan từ trên xuống dưới:
+  - Kết quả `[0]` lại là chữ `"xác nhận"` (viết thường) nằm ở dòng ghi chú `(2)` giữa trang (`y = 428.4`).
+  - Kết quả `[1]` mới là ô tiêu đề bảng `"Xác nhận"` ở đầu trang (`y = 106.8`).
+- Vì engine lấy trực tiếp `text_instances[0]` khi `text_match_mode == "first"` và `search_for()` mặc định không phân biệt hoa/thường hay khớp nguyên ô, con dấu bị đóng nhầm xuống dòng ghi chú.
+
+#### 2. Thay đổi đã thực hiện (giữ nguyên 100% tên config cho Access VBA):
+- **`StampByAntigravity.py`**:
+  - Bổ sung bộ hàm chuẩn dùng chung cho Engine & GUI: `find_text_matches()` và `select_document_text_matches()`.
+  - Mặc định bật `text_sort_reading_order = True` (sắp xếp theo `y0` trên→dưới dung sai dòng 2pt, `x0` trái→phải), giúp các file `.py` cũ như `KTCK_Bang_(xacnhan).py` đóng đúng ngay ô `"Xác nhận"` đầu bảng (`y = 106.8`) mà không cần đổi tên hay sửa Access VBA.
+  - Thêm tùy chọn lọc `text_case_sensitive` (phân biệt Hoa/Thường), `text_exact_match` (khớp nguyên ô/cụm độc lập qua gom cụm span), và 5 chế độ chọn vị trí: `first`, `last`, `nth`, `custom`, `all`.
+  - Chuẩn hóa `clip_rect` chỉ dùng `stamp_bbox_pdf` (PDF points) và xóa `sys.exit(0)` trùng ở `main()`.
+- **`config_generator.py`**:
+  - Bổ sung xuất `STAMP_BBOX_PDF`, `TEXT_SORT_READING_ORDER`, `TEXT_CASE_SENSITIVE`, `TEXT_EXACT_MATCH` vào file `.py` và `to_dict()`; dùng `repr()` cho `ANCHOR_TEXT` / `TEXT_MATCH_MODE`; cập nhật `list_json_configs()` quét cả `Text/` và `Image/`.
+- **`main_gui.py`**:
+  - Tái thiết kế bố cục trên `tkinter`/`ttk` chuẩn: phân nhóm `LabelFrame` rõ ràng, sửa triệt để lỗi đường kẻ `Separator` cắt ngang dòng `"Loại đóng dấu"`, ô đường dẫn tự giãn, hỗ trợ cuộn dọc panel trái, thêm thanh công cụ Zoom (`-`, `100%`, `+`, `Vừa khung`) + cuộn chuột/Ctrl+Cuộn trên PDF Preview, và Status Bar ở đáy.
+  - Thêm **Live Preview cho Tab Chữ**: tô khung xanh lá `#N` (sẽ đóng) / cam nét đứt (bỏ qua), hiển thị ảnh con dấu bán trong suốt + khung xanh dự báo theo `Lệch X/Y` & `Tỉ lệ %`, bảng tóm tắt `Treeview` bấm vào nhảy tới đúng vị trí, click đúp lên PDF để tự tính `Lệch X/Y`, và nút `Xóa vùng giới hạn`.
+
+#### 3. Kết quả kiểm thử:
+- `python -X utf8 -m py_compile StampByAntigravity.py config_generator.py main_gui.py`: **PASS**.
+- Test tương thích ngược với `KTCK_Bang_(xacnhan).py` gốc trên `GJ-11869.pdf`: con dấu được chèn tại `Rect(447.28, 118.52, 474.60, 139.52)` (đúng ô `"Xác nhận"` đầu bảng `y = 106.8`).
+- Test ma trận bộ lọc (`sort_reading_order`, `case_sensitive`, `exact_match`, `first/last/nth/custom/all`, `clip_rect`), round-trip `config_generator.py`, và smoke test GUI `StampApp` (Treeview 2 dòng, zoom 0.75/1.0/1.5 sai số `0.0000 pt`, click đúp tính `Lệch X/Y`): **ALL PASS**.
+
+*Cập nhật lần cuối: 2026-12-16 (GMT+7)*

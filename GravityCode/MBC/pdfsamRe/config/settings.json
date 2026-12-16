@@ -1,0 +1,28 @@
+{
+  "language": "vi",
+  "theme": "dark",
+  "window_geometry": "1260x820",
+  "last_module": "visual_composer",
+  "global_last_dir": "\\\\vdm-fsvr\\6. BAN BAO HANH CHAT LUONG\\2. BAO HANH CHAT LUONG\\3. QUAN LY VAN BAN\\1. LOAI QUI DINH-規程類\\7. TIEU CHUAN NV BHCL 品証業務標準書\\VDMBH-KT\\VDMBH-KT-062\\REV.01",
+  "module_dirs": {
+    "visual_composer": {
+      "input": "\\\\vdm-fsvr\\6. BAN BAO HANH CHAT LUONG\\2. BAO HANH CHAT LUONG\\3. QUAN LY VAN BAN\\1. LOAI QUI DINH-規程類\\7. TIEU CHUAN NV BHCL 品証業務標準書\\VDMBH-KT\\VDMBH-KT-062\\REV.01",
+      "output": "\\\\vdm-fsvr\\6. BAN BAO HANH CHAT LUONG\\2. BAO HANH CHAT LUONG\\3. QUAN LY VAN BAN\\1. LOAI QUI DINH-規程類\\7. TIEU CHUAN NV BHCL 品証業務標準書\\VDMBH-KT\\VDMBH-KT-062\\REV.01"
+    },
+    "visual_reorder": {
+      "input": "\\\\vdm-fsvr\\6. BAN BAO HANH CHAT LUONG\\2. BAO HANH CHAT LUONG\\3. QUAN LY VAN BAN\\1. LOAI QUI DINH-規程類\\7. TIEU CHUAN NV BHCL 品証業務標準書\\VDMBH-KT\\VDMBH-KT-062\\REV.01"
+    },
+    "rotate": {
+      "input": "\\\\vdm-fsvr\\6. BAN BAO HANH CHAT LUONG\\2. BAO HANH CHAT LUONG\\3. QUAN LY VAN BAN\\1. LOAI QUI DINH-規程類\\7. TIEU CHUAN NV BHCL 品証業務標準書\\VDMBH-KT\\VDMBH-KT-062\\REV.01"
+    }
+  },
+  "recent_folders": [
+    "\\\\vdm-fsvr\\6. BAN BAO HANH CHAT LUONG\\2. BAO HANH CHAT LUONG\\3. QUAN LY VAN BAN\\1. LOAI QUI DINH-規程類\\7. TIEU CHUAN NV BHCL 品証業務標準書\\VDMBH-KT\\VDMBH-KT-062\\REV.01"
+  ],
+  "module_options": {},
+  "play_sound": true,
+  "ask_overwrite_confirm": true,
+  "default_environment": "",
+  "thumb_workers": 3,
+  "log_level": "INFO"
+}

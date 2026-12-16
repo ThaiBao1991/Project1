@@ -124,15 +124,19 @@ def generate_py_config(config_name: str, source_json_path: str = None) -> Path:
     page_number      = int(cfg.get("page_number", 0))
     apply_all        = bool(cfg.get("apply_to_all_pages", True))
     stamp_bbox       = cfg.get("stamp_bbox")
+    stamp_bbox_pdf   = cfg.get("stamp_bbox_pdf")
     stamp_center     = cfg.get("stamp_center")
     exact_center     = cfg.get("exact_center")
     
-    use_text_anchor  = bool(cfg.get("use_text_anchor", False))
-    anchor_text      = cfg.get("anchor_text", "")
-    text_match_mode  = cfg.get("text_match_mode", "first")
-    text_match_count = int(cfg.get("text_match_count", 1))
-    text_offset_x    = float(cfg.get("text_offset_x", 0.0))
-    text_offset_y    = float(cfg.get("text_offset_y", 0.0))
+    use_text_anchor         = bool(cfg.get("use_text_anchor", False))
+    anchor_text             = cfg.get("anchor_text", "")
+    text_match_mode         = cfg.get("text_match_mode", "first")
+    text_match_count        = int(cfg.get("text_match_count", 1))
+    text_offset_x           = float(cfg.get("text_offset_x", 0.0))
+    text_offset_y           = float(cfg.get("text_offset_y", 0.0))
+    text_sort_reading_order = bool(cfg.get("text_sort_reading_order", True))
+    text_case_sensitive     = bool(cfg.get("text_case_sensitive", False))
+    text_exact_match        = bool(cfg.get("text_exact_match", False))
     
     use_annotation   = bool(cfg.get("use_annotation", False))
     file_format      = cfg.get("file_format", "pdf")
@@ -191,6 +195,9 @@ APPLY_TO_ALL_PAGES   = {apply_all}
 # Vùng khoanh trên canvas preview [x1, y1, x2, y2] (pixel canvas)
 STAMP_BBOX           = {stamp_bbox}
 
+# Vùng khoanh quy đổi sang hệ tọa độ PDF [x1, y1, x2, y2] (PDF points)
+STAMP_BBOX_PDF       = {stamp_bbox_pdf}
+
 # Tâm dấu trên canvas preview [cx, cy] (pixel canvas)
 STAMP_CENTER         = {stamp_center}
 
@@ -199,12 +206,15 @@ STAMP_CENTER         = {stamp_center}
 EXACT_CENTER         = {exact_center}
 
 # Text Anchor: Tìm chữ và đóng dấu cạnh chữ
-USE_TEXT_ANCHOR      = {use_text_anchor}
-ANCHOR_TEXT          = "{anchor_text}"
-TEXT_MATCH_MODE      = "{text_match_mode}"  # "first", "custom", "all"
-TEXT_MATCH_COUNT     = {text_match_count}
-TEXT_OFFSET_X        = {text_offset_x}
-TEXT_OFFSET_Y        = {text_offset_y}
+USE_TEXT_ANCHOR         = {use_text_anchor}
+ANCHOR_TEXT             = {repr(anchor_text)}
+TEXT_MATCH_MODE         = {repr(text_match_mode)}  # "first", "last", "nth", "custom", "all"
+TEXT_MATCH_COUNT        = {text_match_count}
+TEXT_OFFSET_X           = {text_offset_x}
+TEXT_OFFSET_Y           = {text_offset_y}
+TEXT_SORT_READING_ORDER = {text_sort_reading_order}
+TEXT_CASE_SENSITIVE     = {text_case_sensitive}
+TEXT_EXACT_MATCH        = {text_exact_match}
 
 # Loại đóng dấu: False = In chết vào PDF (Hard Stamp), True = Tạo Annotation nổi (nếu hỗ trợ)
 USE_ANNOTATION       = {use_annotation}
@@ -293,15 +303,19 @@ def to_dict() -> dict:
         "page_number":           PAGE_NUMBER,
         "apply_to_all_pages":    APPLY_TO_ALL_PAGES,
         "stamp_bbox":            STAMP_BBOX,
+        "stamp_bbox_pdf":        STAMP_BBOX_PDF,
         "stamp_center":          STAMP_CENTER,
         "exact_center":          EXACT_CENTER,
         
-        "use_text_anchor":       USE_TEXT_ANCHOR,
-        "anchor_text":           ANCHOR_TEXT,
-        "text_match_mode":       TEXT_MATCH_MODE,
-        "text_match_count":      TEXT_MATCH_COUNT,
-        "text_offset_x":         TEXT_OFFSET_X,
-        "text_offset_y":         TEXT_OFFSET_Y,
+        "use_text_anchor":         USE_TEXT_ANCHOR,
+        "anchor_text":             ANCHOR_TEXT,
+        "text_match_mode":         TEXT_MATCH_MODE,
+        "text_match_count":        TEXT_MATCH_COUNT,
+        "text_offset_x":           TEXT_OFFSET_X,
+        "text_offset_y":           TEXT_OFFSET_Y,
+        "text_sort_reading_order": TEXT_SORT_READING_ORDER,
+        "text_case_sensitive":     TEXT_CASE_SENSITIVE,
+        "text_exact_match":        TEXT_EXACT_MATCH,
         
         "use_annotation":        USE_ANNOTATION,
         
@@ -360,15 +374,26 @@ def list_py_configs():
 
 
 def list_json_configs():
-    """Liệt kê JSON configs có sẵn (local + StampFolder)."""
-    local = sorted(CONFIG_DIR.glob("*.json"))
-    sf    = sorted(STAMPFOLDER.glob("*.json")) if STAMPFOLDER.exists() else []
-    seen  = set()
+    """Liệt kê JSON configs có sẵn (Text/, Image/, local + StampFolder)."""
+    search_dirs = [
+        CONFIG_DIR / "Text",
+        CONFIG_DIR / "Image",
+        CONFIG_DIR,
+    ]
+    if STAMPFOLDER.exists():
+        search_dirs.append(STAMPFOLDER)
+
+    seen = set()
     all_configs = []
-    for p in local + sf:
-        if p.stem not in seen:
-            seen.add(p.stem)
-            all_configs.append(p)
+    for d in search_dirs:
+        if not d.exists():
+            continue
+        for p in sorted(d.glob("*.json")):
+            if p.name.startswith("_"):
+                continue
+            if p.stem not in seen:
+                seen.add(p.stem)
+                all_configs.append(p)
     return all_configs
 
 

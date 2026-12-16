@@ -29,6 +29,7 @@ import json
 import traceback
 import shutil
 import io
+import unicodedata
 
 from pathlib import Path
 from datetime import datetime
@@ -250,6 +251,237 @@ def resize_high_quality(img: Image.Image, target_w: int, target_h: int) -> Image
     return result
 
 # ─────────────────────────────────────────────────────────────────────────────
+# TEXT ANCHOR MATCHING (DÙNG CHUNG CHO ENGINE & GUI LIVE PREVIEW)
+# ─────────────────────────────────────────────────────────────────────────────
+
+def _normalize_text(text: str) -> str:
+    """Chuẩn hóa Unicode NFC và gom gọn khoảng trắng."""
+    return unicodedata.normalize("NFC", " ".join((text or "").split()))
+
+
+def _build_page_lines_cache(page) -> list:
+    """Trích xuất danh sách các dòng chữ và spans trên 1 trang PDF."""
+    lines_cache = []
+    text_dict = page.get_text("dict")
+    for block in text_dict.get("blocks", []):
+        if block.get("type") != 0:
+            continue
+        for line in block.get("lines", []):
+            spans = line.get("spans", [])
+            line_text = _normalize_text("".join(s.get("text", "") for s in spans))
+            lines_cache.append({
+                "rect": fitz.Rect(line["bbox"]),
+                "spans": spans,
+                "text": line_text,
+            })
+    return lines_cache
+
+
+def _extract_enclosing_cell_text(target_rect, lines_cache: list) -> tuple:
+    """
+    Tìm dòng chứa target_rect và tách cụm span liền kề (ô bảng) bao quanh target_rect.
+    Trả về (cell_text, line_text) đã chuẩn hóa NFC.
+    """
+    if not lines_cache:
+        return "", ""
+
+    target_area = max(target_rect.get_area(), 1e-6)
+    best_line = None
+    best_ratio = 0.0
+    fallback_line = None
+    fallback_area = 0.0
+
+    for line_info in lines_cache:
+        inter = line_info["rect"] & target_rect
+        if inter.is_empty:
+            continue
+        area = inter.get_area()
+        ratio = area / target_area
+        if ratio >= 0.5 and ratio > best_ratio:
+            best_ratio = ratio
+            best_line = line_info
+        if area > fallback_area:
+            fallback_area = area
+            fallback_line = line_info
+
+    chosen = best_line or fallback_line
+    if not chosen:
+        return "", ""
+
+    line_text = chosen["text"]
+    spans = sorted(chosen["spans"], key=lambda s: s["bbox"][0])
+    if not spans:
+        return line_text, line_text
+
+    # Gom cụm span liền kề theo chiều ngang để phân biệt các ô nằm cùng dòng Y
+    clusters = []
+    current_cluster = [spans[0]]
+    for sp in spans[1:]:
+        prev_sp = current_cluster[-1]
+        gap = sp["bbox"][0] - prev_sp["bbox"][2]
+        threshold_gap = max(12.0, float(prev_sp.get("size", 8.0)) * 1.5)
+        if gap > threshold_gap:
+            clusters.append(current_cluster)
+            current_cluster = [sp]
+        else:
+            current_cluster.append(sp)
+    clusters.append(current_cluster)
+
+    best_cluster_text = ""
+    best_cluster_area = -1.0
+    for cl in clusters:
+        cl_rect = fitz.Rect(
+            min(s["bbox"][0] for s in cl),
+            min(s["bbox"][1] for s in cl),
+            max(s["bbox"][2] for s in cl),
+            max(s["bbox"][3] for s in cl),
+        )
+        inter = cl_rect & target_rect
+        area = 0.0 if inter.is_empty else inter.get_area()
+        if area > best_cluster_area:
+            best_cluster_area = area
+            best_cluster_text = _normalize_text("".join(s.get("text", "") for s in cl))
+
+    return (best_cluster_text or line_text), line_text
+
+
+def find_text_matches(
+    page,
+    anchor_text: str,
+    clip_rect=None,
+    sort_reading_order: bool = True,
+    case_sensitive: bool = False,
+    exact_match: bool = False,
+) -> list:
+    """
+    Tìm các vị trí khớp anchor_text trên 1 trang PDF, hỗ trợ:
+    - Sắp xếp theo thứ tự đọc trực quan (trên xuống dưới, trái sang phải)
+    - Phân biệt Hoa/Thường (case_sensitive)
+    - Khớp nguyên ô/từ độc lập (exact_match)
+    """
+    if not anchor_text or not anchor_text.strip():
+        return []
+
+    anchor_norm = _normalize_text(anchor_text)
+    raw_rects = page.search_for(anchor_text, clip=clip_rect)
+    if not raw_rects:
+        return []
+
+    lines_cache = _build_page_lines_cache(page)
+    results = []
+
+    for r in raw_rects:
+        matched_text = _normalize_text(page.get_text("text", clip=r))
+        if len(matched_text) < len(anchor_norm):
+            matched_text = _normalize_text(
+                page.get_text("text", clip=r + (-1.0, -0.5, 1.0, 0.5))
+            )
+
+        cell_text, line_text = _extract_enclosing_cell_text(r, lines_cache)
+
+        if case_sensitive:
+            compare_src = matched_text if matched_text else cell_text
+            if anchor_norm not in compare_src:
+                continue
+
+        if exact_match:
+            cell_clean = cell_text.strip().rstrip(":").strip()
+            anchor_clean = anchor_norm.strip().rstrip(":").strip()
+            if case_sensitive:
+                if cell_clean != anchor_clean:
+                    continue
+            else:
+                if cell_clean.lower() != anchor_clean.lower():
+                    continue
+
+        results.append({
+            "rect": r,
+            "matched_text": matched_text or anchor_norm,
+            "cell_text": cell_text,
+            "line_text": line_text,
+        })
+
+    if sort_reading_order:
+        results.sort(key=lambda m: (round(m["rect"].y0 / 2.0) * 2.0, m["rect"].x0))
+
+    return results
+
+
+def select_document_text_matches(doc, pages_to_stamp: list, cfg: dict) -> tuple:
+    """
+    Tìm toàn bộ các vị trí Text Anchor trên danh sách trang và chọn các vị trí cần đóng dấu
+    theo text_match_mode ('first', 'last', 'nth', 'custom', 'all').
+    Trả về (all_matches, selected_matches).
+    """
+    anchor_text = cfg.get("anchor_text", "")
+    if not anchor_text or not str(anchor_text).strip():
+        return [], []
+
+    text_match_mode = str(cfg.get("text_match_mode", "first") or "first").strip().lower()
+    try:
+        text_match_count = max(1, int(cfg.get("text_match_count", 1) or 1))
+    except (TypeError, ValueError):
+        text_match_count = 1
+
+    sort_reading_order = bool(cfg.get("text_sort_reading_order", True))
+    case_sensitive = bool(cfg.get("text_case_sensitive", False))
+    exact_match = bool(cfg.get("text_exact_match", False))
+
+    # Chỉ dùng stamp_bbox_pdf (PDF points) cho clip_rect, tuyệt đối không dùng pixel canvas
+    clip_bbox = cfg.get("stamp_bbox_pdf")
+    clip_rect = fitz.Rect(clip_bbox) if clip_bbox and len(clip_bbox) == 4 else None
+
+    all_matches = []
+    total_pages = len(doc)
+    global_idx = 1
+
+    for page_num in pages_to_stamp:
+        if not (0 <= page_num < total_pages):
+            continue
+        page = doc[page_num]
+        page_matches = find_text_matches(
+            page,
+            anchor_text,
+            clip_rect=clip_rect,
+            sort_reading_order=sort_reading_order,
+            case_sensitive=case_sensitive,
+            exact_match=exact_match,
+        )
+        for m in page_matches:
+            entry = {
+                "page_num": page_num,
+                "global_index": global_idx,
+                "rect": m["rect"],
+                "matched_text": m["matched_text"],
+                "cell_text": m["cell_text"],
+                "line_text": m["line_text"],
+                "selected": False,
+            }
+            all_matches.append(entry)
+            global_idx += 1
+
+    if not all_matches:
+        return [], []
+
+    if text_match_mode == "first":
+        selected = all_matches[:1]
+    elif text_match_mode == "last":
+        selected = all_matches[-1:]
+    elif text_match_mode == "nth":
+        selected = [all_matches[text_match_count - 1]] if 1 <= text_match_count <= len(all_matches) else []
+    elif text_match_mode == "custom":
+        selected = all_matches[:text_match_count]
+    elif text_match_mode == "all":
+        selected = list(all_matches)
+    else:
+        selected = all_matches[:1]
+
+    for m in selected:
+        m["selected"] = True
+
+    return all_matches, selected
+
+# ─────────────────────────────────────────────────────────────────────────────
 # CORE: ĐÓng DẤU MỘT FILE PDF
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -327,6 +559,21 @@ def stamp_pdf(pdf_path: str, cfg: dict, custom_output: str = None) -> bool:
     skipped_count = 0
 
     pages_to_stamp = list(range(total_pages)) if apply_to_all else [page_number]
+    text_selected_by_page = {}
+    if use_text_anchor and anchor_text:
+        all_text_matches, selected_text_matches = select_document_text_matches(
+            doc, pages_to_stamp, cfg
+        )
+        log_info(
+            f"Text Anchor '{anchor_text}' (mode={text_match_mode}, "
+            f"sort={bool(cfg.get('text_sort_reading_order', True))}, "
+            f"case={bool(cfg.get('text_case_sensitive', False))}, "
+            f"exact={bool(cfg.get('text_exact_match', False))}): "
+            f"tìm thấy {len(all_text_matches)} vị trí, chọn đóng {len(selected_text_matches)} vị trí."
+        )
+        for m in selected_text_matches:
+            text_selected_by_page.setdefault(m["page_num"], []).append(m)
+
     for page_num in pages_to_stamp:
         page = doc[page_num]
         pdf_w = page.rect.width
@@ -335,25 +582,17 @@ def stamp_pdf(pdf_path: str, cfg: dict, custom_output: str = None) -> bool:
         centers_to_stamp = []
 
         if use_text_anchor and anchor_text:
-            clip_rect = fitz.Rect(stamp_bbox) if stamp_bbox else None
-            text_instances = page.search_for(anchor_text, clip=clip_rect)
-            if text_instances:
-                if text_match_mode == "first":
-                    remaining = 1 - stamped_count
-                    if remaining <= 0:
-                        break
-                    text_instances = [text_instances[0]]
-                elif text_match_mode == "custom":
-                    remaining = max(0, text_match_count - stamped_count)
-                    if remaining <= 0:
-                        break
-                    text_instances = text_instances[:remaining]
-                
-                for inst in text_instances:
-                    x0, y0, x1, y1 = inst
+            page_selected = text_selected_by_page.get(page_num, [])
+            if page_selected:
+                for m in page_selected:
+                    x0, y0, x1, y1 = m["rect"]
                     cx = x1 + text_offset_x
                     cy = y1 + text_offset_y
                     centers_to_stamp.append((cx, cy))
+                    log_info(
+                        f"  Trang {page_num+1}: Khớp #{m['global_index']} "
+                        f"'{m['matched_text']}' tại ({x0:.1f}, {y0:.1f}) → tâm dấu ({cx:.1f}, {cy:.1f})"
+                    )
             else:
                 skipped_count += 1
                 continue
@@ -425,15 +664,6 @@ def stamp_pdf(pdf_path: str, cfg: dict, custom_output: str = None) -> bool:
             page.insert_image(img_rect, filename=temp_stamp_path)
             stamped_count += 1
             log_ok(f"  Trang {page_num+1}: Đã chèn dấu tại Rect{img_rect}")
-
-        # Dung som neu da dat du so luong o che do Text Anchor
-        if use_text_anchor:
-            if text_match_mode == "first" and stamped_count >= 1:
-                log_info(f"  Da dong dau vi tri dau tien (che do 'first') tai trang {page_num+1}, dung duyet cac trang tiep theo.")
-                break
-            elif text_match_mode == "custom" and stamped_count >= text_match_count:
-                log_info(f"  Da dong du {stamped_count}/{text_match_count} dau (che do 'custom'), dung duyet cac trang tiep theo.")
-                break
 
     # ── Lưu PDF ──────────────────────────────────────────────────────────────
     if stamped_count > 0:
@@ -569,7 +799,6 @@ def main():
 
     if len(sys.argv) == 1:
         launch_gui()
-        sys.exit(0)
         sys.exit(0)
 
     write_log("=" * 60)
