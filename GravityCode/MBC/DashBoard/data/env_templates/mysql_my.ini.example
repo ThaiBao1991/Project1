@@ -1,0 +1,11 @@
+[mysqld]
+basedir=D:/MFA_IOT_DASHBOARD-main/_runtime/mysql
+datadir=D:/MFA_IOT_DASHBOARD-main/_runtime/mysql_data
+port=3306
+bind-address=127.0.0.1
+character-set-server=utf8mb4
+collation-server=utf8mb4_0900_ai_ci
+log_bin_trust_function_creators=1
+sql_mode=STRICT_TRANS_TABLES,NO_ENGINE_SUBSTITUTION
+max_connections=200
+default-time-zone=+07:00

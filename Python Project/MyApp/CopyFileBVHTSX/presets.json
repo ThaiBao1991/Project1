@@ -1,0 +1,13 @@
+{
+  "last_used": {
+    "preset_name": "",
+    "src": "//vdm-fsvr/VDM-DRAWING/1. BAN VE HO TRO SAN XUAT",
+    "dst": "D:/BVHTSX",
+    "mode": "Chỉ file mới/đổi (theo size/mtime)",
+    "workers": 8,
+    "exclude_junk": true,
+    "exclude_patterns": "",
+    "errors_only_log": true
+  },
+  "presets": {}
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 1 — Mini OEE Dashboard (Từ Số 0)</title>
+  <script src="/echarts.min.js"></script>
+  <style>
+    * { box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; }
+    body { margin: 0; padding: 16px; background: #141821; color: #e5e7eb; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .title { font-size: 20px; font-weight: 700; color: #38bdf8; }
+    .badge { padding: 4px 10px; border-radius: 999px; font-size: 13px; background: #064e3b; color: #6ee7b7; }
+    .badge.off { background: #7f1d1d; color: #fca5a5; }
+    .kpis { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 14px; }
+    .card { background: #1f2533; border: 1px solid #2d3748; border-radius: 10px; padding: 12px 14px; }
+    .kpi-label { font-size: 12px; color: #9ca3af; }
+    .kpi-val { font-size: 26px; font-weight: 700; margin-top: 4px; color: #f8fafc; }
+    .machines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 14px; }
+    .m-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .m-status { padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+    .st-run { background: #065f46; color: #a7f3d0; }
+    .st-err { background: #991b1b; color: #fecaca; }
+    button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 12px; font-weight: 600; }
+    .btn-err { background: #dc2626; color: #fff; }
+    .btn-fix { background: #16a34a; color: #fff; }
+    .btn-reset { background: #374151; color: #e5e7eb; margin-left: 8px; }
+    .charts { display: grid; grid-template-columns: 1fr 1.2fr 1.4fr; gap: 12px; }
+    .chart-box { height: 290px; width: 100%; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">LAB 1 — MINI OEE DASHBOARD REALTIME (PORT 8090)</div>
+    <div>
+      <span id="wsBadge" class="badge off">Đang kết nối WebSocket...</span>
+      <button class="btn-reset" onclick="resetSim()">Reset ca</button>
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="card"><div class="kpi-label">OEE Tổng</div><div class="kpi-val" id="kOee" style="color:#38bdf8">--%</div></div>
+    <div class="card"><div class="kpi-label">Khả dụng (A)</div><div class="kpi-val" id="kA">--%</div></div>
+    <div class="card"><div class="kpi-label">Hiệu suất (P)</div><div class="kpi-val" id="kP">--%</div></div>
+    <div class="card"><div class="kpi-label">Chất lượng (Q)</div><div class="kpi-val" id="kQ">--%</div></div>
+    <div class="card"><div class="kpi-label">Sản lượng Line</div><div class="kpi-val" id="kOut" style="color:#34d399">0</div></div>
+    <div class="card"><div class="kpi-label">Phế phẩm / Giờ</div><div class="kpi-val" id="kNg" style="color:#f87171">0</div></div>
+  </div>
+
+  <div class="machines" id="machineGrid"></div>
+
+  <div class="charts">
+    <div class="card"><div class="kpi-label">Đồng hồ OEE</div><div id="gaugeChart" class="chart-box"></div></div>
+    <div class="card"><div class="kpi-label">Sản lượng theo từng máy</div><div id="barChart" class="chart-box"></div></div>
+    <div class="card"><div class="kpi-label">Xu hướng OEE 30 giây gần nhất</div><div id="lineChart" class="chart-box"></div></div>
+  </div>
+
+  <script>
+    const gaugeChart = echarts.init(document.getElementById("gaugeChart"));
+    const barChart = echarts.init(document.getElementById("barChart"));
+    const lineChart = echarts.init(document.getElementById("lineChart"));
+
+    function render(data) {
+      document.getElementById("kOee").textContent = data.kpi.oee + "%";
+      document.getElementById("kA").textContent = data.kpi.a + "%";
+      document.getElementById("kP").textContent = data.kpi.p + "%";
+      document.getElementById("kQ").textContent = data.kpi.q + "%";
+      document.getElementById("kOut").textContent = data.kpi.output + " pcs";
+      document.getElementById("kNg").textContent = data.kpi.ng + " pcs";
+
+      // 1. Thẻ từng máy + nút gây lỗi / sửa lỗi
+      const grid = document.getElementById("machineGrid");
+      grid.innerHTML = data.machines.map(m => {
+        const isRun = m.status === 1;
+        return `
+          <div class="card" style="border-color:${isRun ? '#065f46' : '#dc2626'}">
+            <div class="m-head">
+              <strong>${m.name}</strong>
+              <span class="m-status ${isRun ? 'st-run' : 'st-err'}">${isRun ? 'ĐANG CHẠY' : 'ĐANG LỖI'}</span>
+            </div>
+            <div style="font-size:13px; color:#cbd5e1; line-height:1.6;">
+              Sản lượng: <b>${m.qty}</b> | NG: <b>${m.ng}</b><br/>
+              Chạy: ${m.run_sec}s | Lỗi: ${m.err_sec}s | OEE: <b>${m.oee}%</b><br/>
+              <span style="color:#fca5a5">${m.err_msg || '&nbsp;'}</span>
+            </div>
+            <div style="margin-top:8px;">
+              <button class="${isRun ? 'btn-err' : 'btn-fix'}" onclick="toggleErr('${m.id}')">
+                ${isRun ? 'Thử gây lỗi máy' : 'Sửa xong -> Chạy lại'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // 2. Gauge OEE
+      gaugeChart.setOption({
+        series: [{
+          type: "gauge",
+          min: 0, max: 100,
+          progress: { show: true, width: 14 },
+          axisLine: { lineStyle: { width: 14 } },
+          detail: { valueAnimation: false, formatter: "{value}%", color: "#fff", fontSize: 22 },
+          data: [{ value: data.kpi.oee, name: "OEE" }],
+          title: { color: "#9ca3af", offsetCenter: [0, "70%"] }
+        }]
+      });
+
+      // 3. Bar Chart sản lượng từng máy
+      barChart.setOption({
+        grid: { left: 45, right: 20, top: 25, bottom: 35 },
+        xAxis: { type: "category", data: data.machines.map(m => m.id), axisLabel: { color: "#cbd5e1" } },
+        yAxis: { type: "value", axisLabel: { color: "#cbd5e1" } },
+        series: [{
+          type: "bar",
+          data: data.machines.map(m => ({
+            value: m.qty,
+            itemStyle: { color: m.status === 1 ? "#38bdf8" : "#ef4444" }
+          })),
+          label: { show: true, position: "top", color: "#fff" }
+        }]
+      });
+
+      // 4. Line Chart xu hướng OEE
+      lineChart.setOption({
+        grid: { left: 45, right: 20, top: 25, bottom: 35 },
+        xAxis: { type: "category", data: data.history.map(h => h.time), axisLabel: { color: "#9ca3af" } },
+        yAxis: { type: "value", min: 0, max: 110, axisLabel: { color: "#cbd5e1" } },
+        series: [{
+          type: "line",
+          smooth: true,
+          data: data.history.map(h => h.oee),
+          lineStyle: { color: "#34d399", width: 3 },
+          areaStyle: { color: "rgba(52, 211, 153, 0.15)" }
+        }]
+      });
+    }
+
+    async function toggleErr(id) {
+      await fetch(`/api/toggle-error/${id}`, { method: "POST" });
+    }
+    async function resetSim() {
+      await fetch("/api/reset", { method: "POST" });
+    }
+
+    function connectWS() {
+      const proto = window.location.protocol === "https:" ? "wss:" : "ws:";
+      const ws = new WebSocket(`${proto}//${window.location.host}/ws/oee`);
+      const badge = document.getElementById("wsBadge");
+
+      ws.onopen = () => {
+        badge.textContent = "WebSocket Live (1s/lần)";
+        badge.classList.remove("off");
+      };
+      ws.onmessage = (evt) => {
+        render(JSON.parse(evt.data));
+      };
+      ws.onclose = () => {
+        badge.textContent = "Mất kết nối — Đang thử lại...";
+        badge.classList.add("off");
+        setTimeout(connectWS, 2000);
+      };
+    }
+
+    connectWS();
+    window.addEventListener("resize", () => {
+      gaugeChart.resize(); barChart.resize(); lineChart.resize();
+    });
+  </script>
+</body>
+</html>
