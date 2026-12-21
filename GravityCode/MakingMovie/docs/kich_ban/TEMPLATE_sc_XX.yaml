@@ -1,0 +1,103 @@
+# =============================================================================
+# TEMPLATE KỊCH BẢN 1 CẢNH — MakingMovie Studio V5.3
+# Cách dùng:  python -X utf8 tools/kich_ban/gen_scene_yaml.py --new sc_NN --out docs/kich_ban/
+# Rồi mở file ra viết tay, và chạy:  python -X utf8 tools/kich_ban/validate_script.py docs/kich_ban/sc_NN.yaml
+# Chi tiết quy trình: docs/KICH_BAN_QUY_TRINH.md (8 bước)
+# =============================================================================
+scene_id: "sc_XX"                  # MÃ CẢNH — dạng sc_NN, trùng với scene_id khi export storyboard
+scene_index: 1                     # thứ tự cảnh trong tập (bắt đầu từ 1)
+scene_tier: "TIER_A"               # TIER_S (chủ đạo) | TIER_A | TIER_B
+setting_key: "village_home"        # 13 setting_key chuẩn bối cảnh (vd: rice_paddy_field, banyan_gate)
+speaker_role: "MaleLead"           # vai người nói chính — KHÔNG dùng "Narrator" ở V4.0
+speaker_name: "Gióng"
+narration_text: ""                 # BẮT BUỘC RỖNG — zero_narrator_mode (V4.0 không người dẫn chuyện)
+subtitle_text: ""                  # để trống → phụ đề lấy từ dialogue_turns / shots
+visual_prompt: ""
+characters_present: []             # Rule C1: liệt kê ĐỦ char_id có thoại hoặc hành động trong cảnh
+camera_motion: "static"            # static | zoom_in | zoom_out | pan_left | pan_right | dolly_in
+vfx_effects: []                    # vd: ["embers", "spirit_mist"]
+sfx_cues: []                       # vd: ["hearth_fire_soft", "bamboo_wind", "rain_thatch"]
+bgm_mood: "xianxia_epic"
+target_duration_sec: 12.0          # tổng thời lượng cảnh (giây)
+measured_audio_sec: 0.0            # điền sau khi TTS chạy (không write tay)
+visual_source_tier: ""
+visual_asset_path: ""
+image_prompt_en: ""
+video_prompt_en: ""
+timeline_tick: 5                   # 12 mốc tick toàn phim: 5→8→10→20→30→40→50→60→70→72→75→80
+is_flashback: false                # hồi tưởng → true + flashback_target_tick
+flashback_target_tick: null
+location_epoch_id: ""
+active_speakers: []
+cast_presence: []
+
+# -----------------------------------------------------------------------------
+# LỜI THOẠI GỐC (nguồn sự thật của TTS + phụ đề). Mỗi lượt = 1 DialogueTurn.
+# -----------------------------------------------------------------------------
+dialogue_turns: []
+# dialoge_turns mẫu (xóa chữ # khi dùng):
+#   - turn_index: 0
+#     speaker_id: "me_giong"       # phải nằm trong characters_present
+#     speaker_name: "Bà Đỗ"
+#     speaker_role: "FemaleNPC"
+#     text: "Về ăn cơm đi con, muộn rồi."
+#     emotion_tag: "gentle"        # neutral | gentle | angry | sad | joyful | fearful
+#     pause_after_ms: 300
+#     speaking_in_reality: true
+
+# -----------------------------------------------------------------------------
+# GÓC MÁY (Tripod Master Camera Setups). SHOT THOẠI PHẢI DÙNG CU/OTS/MCU
+# thấy người nói (A1) — thiếu thì tạo thêm setup cận ở đây.
+# -----------------------------------------------------------------------------
+camera_setups: []
+# camera_setups mẫu:
+#   - setup_id: "SETUP_A_CU"
+#     sub_zone_id: ""
+#     focal_mm: 50
+#     support_mode: "tripod_locked"
+#     shot_scale: "CU"             # CU | OTS | MCU (hợp cho thoại) | MS | WS | ECU
+#     primary_char_id: "me_giong"
+#     visible_char_ids: ["me_giong"]
+#     framing_prompt_en: "Close-up of the mother standing at the wooden door"
+#     anchor_keyframe_path: ""
+#     camera_motion_style: ""
+
+# -----------------------------------------------------------------------------
+# SHOTS — nhịp 3.5–4.9s/shot (chuẩn Flow an toàn ≤ 4.90s).
+# shot thoại:  shot_type dialogue_speaking + setup CU/OTS/MCU + spoken_in_flow_prompt: true
+# shot nghe:   blocking_mode listener_reaction (chỉ khi lượt thoại khác đã có shot cận)
+# -----------------------------------------------------------------------------
+shots: []
+# shots mẫu:
+#   - shot_id: "sc_XX_shot_01"     # PHẢI bắt đầu bằng scene_id
+#     scene_id: "sc_XX"
+#     shot_index: 1
+#     shot_type: "dialogue_speaking"   # dialogue_speaking | silent_acting | establishing | listener_reaction ...
+#     duration_sec: 4.0
+#     setup_id: "SETUP_A_CU"       # phải tồn tại trong camera_setups
+#     speaker_id: "me_giong"
+#     speaker_name: "Bà Đỗ"
+#     speaker_role: "FemaleNPC"
+#     dialogue_text: "Về ăn cơm đi con, muộn rồi."   # giữ NGUYÊN văn như turn (đối chiếu phụ đề)
+#     blocking_mode: "closeup_lipsync"
+#     spoken_in_flow_prompt: true
+#     characters_present: ["me_giong"]
+#     camera_prompt: ""
+#     actor_motion_prompt: ""
+#     environment_motion_prompt: ""
+
+# -----------------------------------------------------------------------------
+# ACTING BEATS (tùy chọn) — cầu nối nhân quả Trigger → Bridge → Action cho
+# Stage 2 (Veo Frames-to-Video Start+End Frame).
+# -----------------------------------------------------------------------------
+acting_beats: []
+
+# Trạng thái kho (không write tay — pipeline ghi khi render):
+battlefield_alive_roster: []
+battlefield_fallen_roster: []
+battlefield_detached_roster: []
+persisted_voice_states: {}
+persisted_age_stages: {}
+character_wardrobe_overrides: {}
+floorplan: null
+sub_zones: []

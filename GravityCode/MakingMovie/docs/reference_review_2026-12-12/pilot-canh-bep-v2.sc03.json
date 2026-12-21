@@ -1,0 +1,140 @@
+{
+  "sc_03": {
+    "want": "Gióng muốn mẹ ăn bát cơm, nhưng không muốn để mẹ thấy mình lo.",
+    "obstacle": "Mẹ nhường cho con và nói đã ăn.",
+    "choice": "Gióng tự cầm củ khoai và đẩy bát cơm sang phía mẹ.",
+    "consequence": "Mẹ dừng tay rồi ăn; con không phải nói ra việc nhường.",
+    "viewer_takeaway": "Hai mẹ con thương nhau qua cách đổi bát, không cần tự giải thích.",
+    "beats": [
+      {
+        "duration_sec": 5,
+        "visible_action": "Mẹ gạt bát cơm sang phía Gióng và để một củ khoai phía mình.",
+        "action_en": "In a steady two-shot, mother slides the rice bowl toward the boy, leaving a sweet potato by her hand.",
+        "state_before": "rice by mother; potato by mother",
+        "state_after": "rice by son; potato by mother",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS"
+      },
+      {
+        "duration_sec": 2.6,
+        "visible_action": "Mẹ chống tay rồi ngồi; Gióng nhìn bát mà chưa ăn.",
+        "action_en": "Mother steadies herself as she sits. The boy glances down at the bowl and does not eat.",
+        "state_before": "rice by son; potato by mother",
+        "state_after": "rice by son; potato by mother",
+        "setup_id": "SETUP_LIPSYNC_ME_GIONG",
+        "line": {
+          "speaker_id": "me_giong",
+          "speaker_name": "Mẹ",
+          "speaker_role": "Elder",
+          "text": "Ăn đi con.",
+          "intent": "Muốn con thôi nhìn và ăn.",
+          "speech_sec": 1.35,
+          "pause_after_ms": 480
+        }
+      },
+      {
+        "duration_sec": 2.4,
+        "visible_action": "Gióng nhìn bát, vẫn chưa chạm thìa.",
+        "action_en": "The boy watches the bowl without touching the spoon.",
+        "state_before": "rice by son; potato by mother",
+        "state_after": "rice by son; potato by mother",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS",
+        "reaction": true
+      },
+      {
+        "duration_sec": 2.6,
+        "visible_action": "Gióng nhấc bát lên rồi đặt xuống bên cạnh tay mẹ.",
+        "action_en": "The boy lifts the bowl, then sets it down in front of his mother; hold until it touches the mat.",
+        "state_before": "rice by son; potato by mother",
+        "state_after": "rice by mother; potato by mother",
+        "setup_id": "SETUP_G_GIONG_POTATO_SMILE_CU",
+        "line": {
+          "speaker_id": "giong",
+          "speaker_name": "Gióng",
+          "speaker_role": "MaleLead",
+          "text": "Mẹ ăn miếng đi.",
+          "intent": "Muốn mẹ ăn một chút mà không làm mẹ khó xử.",
+          "speech_sec": 1.55,
+          "pause_after_ms": 480
+        }
+      },
+      {
+        "duration_sec": 3.4,
+        "visible_action": "Mẹ nhìn tay con bên cạnh bát rồi đưa tay ra.",
+        "action_en": "The mother watches his hand settle beside the rice bowl before reaching out.",
+        "state_before": "rice by mother; potato by mother",
+        "state_after": "rice by mother; potato by mother",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS",
+        "reaction": true
+      },
+      {
+        "duration_sec": 2.6,
+        "visible_action": "Mẹ sắp đẩy bát lại thì Gióng đã lấy củ khoai.",
+        "action_en": "Mother reaches to push the bowl back; he takes the sweet potato first.",
+        "state_before": "rice by mother; potato by mother",
+        "state_after": "rice by mother; potato by son",
+        "setup_id": "SETUP_LIPSYNC_ME_GIONG",
+        "line": {
+          "speaker_id": "me_giong",
+          "speaker_name": "Mẹ",
+          "speaker_role": "Elder",
+          "text": "Mẹ ăn rồi.",
+          "intent": "Dỗ con để con nhận bát cơm.",
+          "speech_sec": 1.4,
+          "pause_after_ms": 480
+        }
+      },
+      {
+        "duration_sec": 3.4,
+        "visible_action": "Mẹ giữ tay trên mẹt; mắt chuyển theo củ khoai.",
+        "action_en": "Mother holds her hand on the mat and follows the sweet potato with her eyes.",
+        "state_before": "rice by mother; potato by son",
+        "state_after": "rice by mother; potato by son",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS",
+        "reaction": true
+      },
+      {
+        "duration_sec": 3.2,
+        "visible_action": "Gióng bóc vỏ khoai rồi cắn một miếng mà không nhìn thẳng vào mẹ.",
+        "action_en": "The boy peels the sweet potato and takes a bite, avoiding eye contact.",
+        "state_before": "rice by mother; potato by son",
+        "state_after": "rice by mother; potato by son",
+        "setup_id": "SETUP_G_GIONG_POTATO_SMILE_CU",
+        "line": {
+          "speaker_id": "giong",
+          "speaker_name": "Gióng",
+          "speaker_role": "MaleLead",
+          "text": "Khoai này ngọt hơn.",
+          "intent": "Cho mẹ một lý do để nhận bát cơm.",
+          "speech_sec": 1.55,
+          "pause_after_ms": 480
+        }
+      },
+      {
+        "duration_sec": 4.8,
+        "visible_action": "Gióng cúi nhìn củ khoai; mẹ chưa nói ngay.",
+        "action_en": "He looks down at the sweet potato. Mother does not answer yet.",
+        "state_before": "rice by mother; potato by son",
+        "state_after": "rice by mother; potato by son",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS",
+        "reaction": true
+      },
+      {
+        "duration_sec": 8,
+        "visible_action": "Tay mẹ dừng lại, mẹ nhìn con rồi cầm thìa.",
+        "action_en": "Mother's hand pauses. She looks at him, then picks up the spoon.",
+        "state_before": "rice by mother; potato by son",
+        "state_after": "rice by mother; potato by son; spoon in mother's hand",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS",
+        "reaction": true
+      },
+      {
+        "duration_sec": 6,
+        "visible_action": "Mẹ ăn một miếng, Gióng tiếp tục bóc khoai.",
+        "action_en": "Hold the two-shot as mother takes the first bite and the boy keeps peeling the potato.",
+        "state_before": "rice by mother; potato by son; spoon in mother's hand",
+        "state_after": "mother eats rice; boy keeps peeling potato",
+        "setup_id": "SETUP_E_HEARTH_STITCH_TWOSHOT_MS"
+      }
+    ]
+  }
+}

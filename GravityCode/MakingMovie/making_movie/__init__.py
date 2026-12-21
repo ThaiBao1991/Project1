@@ -1,0 +1,86 @@
+"""MakingMovie Studio package metadata and M1 exports (no eager M2/M3 imports)."""
+
+from __future__ import annotations
+
+from making_movie import models, presets, ref_analyzer
+from making_movie.models import (
+    DEFAULT_DATA_ROOT,
+    RESOLUTION_PROFILES,
+    BgmMood,
+    CharacterProfile,
+    EpisodePlan,
+    GenrePreset,
+    ProjectConfig,
+    QuotaMode,
+    RefAnalysisResult,
+    RenderJobResult,
+    ResolutionProfile,
+    SceneSpec,
+    SceneTier,
+    SfxTag,
+    StoryMemory,
+    SubtitleStyleName,
+    VoiceRole,
+    WorldBible,
+    atomic_write_json,
+    episode_dir,
+    get_resolution_dims,
+    project_dir,
+    read_json,
+    utc_now_iso,
+)
+from making_movie.presets import (
+    BUILTIN_PRESETS,
+    VOICE_ROLE_MAP,
+    get_preset,
+    list_presets,
+    preset_from_ref_analysis,
+    save_custom_preset,
+)
+from making_movie.ref_analyzer import (
+    analyze_reference_video,
+    compute_sample_windows,
+    format_analysis_report,
+)
+
+__version__ = "1.0.0"
+
+__all__ = [
+    "__version__",
+    "models",
+    "presets",
+    "ref_analyzer",
+    "DEFAULT_DATA_ROOT",
+    "RESOLUTION_PROFILES",
+    "QuotaMode",
+    "SceneTier",
+    "ResolutionProfile",
+    "VoiceRole",
+    "SubtitleStyleName",
+    "BgmMood",
+    "SfxTag",
+    "GenrePreset",
+    "RefAnalysisResult",
+    "CharacterProfile",
+    "WorldBible",
+    "SceneSpec",
+    "EpisodePlan",
+    "StoryMemory",
+    "ProjectConfig",
+    "RenderJobResult",
+    "utc_now_iso",
+    "get_resolution_dims",
+    "atomic_write_json",
+    "read_json",
+    "project_dir",
+    "episode_dir",
+    "BUILTIN_PRESETS",
+    "VOICE_ROLE_MAP",
+    "list_presets",
+    "get_preset",
+    "save_custom_preset",
+    "preset_from_ref_analysis",
+    "analyze_reference_video",
+    "compute_sample_windows",
+    "format_analysis_report",
+]

@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "AskCpl",
+			"path": "Download/AskCpl"
+		},
+		{
+			"name": "Sango7",
+			"path": "Game/Source/Sango7"
+		},
+		{
+			"name": "Empire of Angels 3",
+			"path": "Game/Source/Empire of Angels 3"
+		},
+		{
+			"name": "LocalAI",
+			"path": "LocalAI"
+		},
+		{
+			"name": "MakingMovie",
+			"path": "MakingMovie"
+		},
+		{
+			"name": "MyTiktokDownload",
+			"path": "../OpenCode/Addon/MyTiktokDownload"
+		}
+	],
+	"settings": {}
+}

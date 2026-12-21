@@ -1,0 +1,6 @@
+{
+  "models_dir": "D:\\LocalAI\\models",
+  "selected_model": "qwen-auto:latest",
+  "port": 11434,
+  "api_key": "ollama"
+}

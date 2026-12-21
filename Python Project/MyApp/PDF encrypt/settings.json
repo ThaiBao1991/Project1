@@ -1,0 +1,23 @@
+{
+  "active_tab": "🔒 Khóa Folder",
+  "uf_source": "C:/Users/12953 Bao/Desktop/Intrm",
+  "uf_dest": "C:\\Users\\12953 Bao\\Desktop\\Intrm_unlocked",
+  "uf_mode": "in_place",
+  "uf_recursive": true,
+  "uf_copy_other": false,
+  "uf_include_legacy": true,
+  "pf_source": "",
+  "pf_dest": "",
+  "pf_mode": "new_folder",
+  "pf_recursive": true,
+  "pf_copy_other": true,
+  "pf_ext": ".pdf",
+  "pf_enc": "AES-256 (Khuyên dùng)",
+  "pf_remove_orig": false,
+  "us_file": "",
+  "us_dest": "",
+  "ps_file": "",
+  "ps_dest": "",
+  "ps_ext": ".pdf",
+  "ps_enc": "AES-256 (Khuyên dùng)"
+}

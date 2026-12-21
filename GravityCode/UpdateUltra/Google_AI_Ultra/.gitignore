@@ -1,0 +1,12 @@
+multiline-ultra-report/
+__pycache__/
+*.pyc
+.venv/
+.venv16/
+.runtime/
+Google_AI_Ultra.zip
+
+# 由 01_环境自检与修复.bat 自动生成的本地环境记录（含本机 adb 绝对路径）
+_env.local.bat
+_selftest_*.bat
+_t.bat

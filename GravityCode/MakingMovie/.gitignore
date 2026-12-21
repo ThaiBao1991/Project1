@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+backups/*
+!backups/README.md
+MakingMovieFlowAddon/_local_bridge_config.json
+_secrets.json
+gemini_keys.json
+key.txt
+.env
+quota_tokens.json
+tmp/
+logs/

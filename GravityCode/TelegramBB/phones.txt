@@ -1,0 +1,4 @@
+# Một số điện thoại trên mỗi dòng, bắt đầu bằng +84 (không dấu cách).
+# Dòng bắt đầu bằng # là chú thích, sẽ bị bỏ qua.
+# +84901234567
+# +84912345678
