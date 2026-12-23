@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+	<CELLDATA>
+		<!--Ten cua khoa-->
+		<KEYNAME>
+			<C0>@STT</C0>
+			<C1>DocSeqNo</C1>
+			<C2>AutonomyCode</C2>	
+			<C3>Title</C3>
+			<C4>CreateDeptCode</C4>
+			<C5>CreateUser</C5>
+			<C6>CreateDate</C6>
+			<C7>NodeUserName</C7>
+			<C8>NodeName</C8>
+			<C9>NodeGetDate</C9>
+			<C10>DesiredDate</C10>
+		</KEYNAME>
+		<!--Kien du lieu cua cac KEYNAME:
+		-0: kieu chuoi
+		-1: kieu so (thuong la double)
+		-->
+		<DATATYPE>
+			<DT0>1</DT0>
+			<DT1>0</DT1>
+			<DT2>0</DT2>	
+			<DT3>0</DT3>
+			<DT4>0</DT4>
+			<DT5>0</DT5>
+			<DT6>0</DT6>
+			<DT7>0</DT7>	
+			<DT8>0</DT8>
+			<DT9>0</DT9>
+			<DT10>0</DT10>
+		</DATATYPE>
+		<!--Tinh sum all: du lieu la so thu tu cua KEYNAME, tinh tu 0, nho bo sung o position la SUMALL_TEMP-->		
+		<!--Cac vi tri can dinh nghia-->
+		<POSITION>
+			<!--Cac dong header bat dau tu dau, ket thuc o dau-->
+			<STARTHEADER>0</STARTHEADER>
+			<ENDHEADER>3</ENDHEADER>
+			<!--Cac dong footer ky ket bat dau tu dau, ket thuc o dau-->
+			<STARTFOOTER_TEMP>0</STARTFOOTER_TEMP>
+			<ENDFOOTER_TEMP>-1</ENDFOOTER_TEMP>
+			<!--Dong chi tiet cua report-->
+			<DETAIL_TEMP>5</DETAIL_TEMP>			
+		</POSITION>
+	</CELLDATA>
+	<!--Cac quy dinh khac-->
+	<OTHERS>
+		<!--Thu muc cha cua file excel-->
+		<EXC_PARENT_DIRECTORY>esign</EXC_PARENT_DIRECTORY>
+		<!--Ten template file-->
+		<EXC_IN_FILENAME>EDP_ESIGN_List.xlsx</EXC_IN_FILENAME>
+		<!--Ten file Excel xuat ra-->
+		<EXC_OUT_FILENAME>EDP_ESIGN_List.xlsx</EXC_OUT_FILENAME> 
+		<!--Co dinh file footer, header hay khong, 1:yes, 0:no-->
+		<IS_FILEFOOTER>1</IS_FILEFOOTER>
+		<!--Chuoi xuat hien khi dem records-->
+		<RECORD_STRING>records</RECORD_STRING>
+		<!--Freeze panel to-->
+		<FREEZE_PANEL_B_COL_VER>0</FREEZE_PANEL_B_COL_VER>
+		<FREEZE_PANEL_B_ROW_VER>0</FREEZE_PANEL_B_ROW_VER>
+		<FREEZE_PANEL_L_COL_VER>0</FREEZE_PANEL_L_COL_VER>
+		<FREEZE_PANEL_T_ROW_VER>0</FREEZE_PANEL_T_ROW_VER>
+		<!--In lap lai tieu de-->
+		<REPEAT_HEADER_FROM>0</REPEAT_HEADER_FROM>
+		<REPEAT_HEADER_TO>-1</REPEAT_HEADER_TO>
+	</OTHERS>
+	<GROUP>
+		<!--D/n viec phan nhom, doi hoi store phai phan theo nhom roi-->
+		<GROUPBY>
+		</GROUPBY>
+		<!--Label the hien cac group nay-->
+		<GROUPBY_LABEL>
+		</GROUPBY_LABEL>
+		<!--Dong mau cua cac label-->
+		<GROUP_TEMP_POSITION>
+		</GROUP_TEMP_POSITION>
+		<!--Tinh sum phan theo group, data la so thu tu cua KEYNAME, tinh tu 0-->		
+		<!--Vi tri dat sum phan cach: 0(tren), 1(duoi): chua lam toi-->
+		<GROUPBY_SUM>
+		</GROUPBY_SUM>
+		<GROUP_SUM_POSITION>
+		</GROUP_SUM_POSITION>
+	</GROUP>
+</CONFIG>

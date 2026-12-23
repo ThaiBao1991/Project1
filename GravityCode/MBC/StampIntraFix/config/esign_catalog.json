@@ -1,0 +1,2006 @@
+{
+  "schema_version": 1,
+  "source": "imdb_vdm.dbo.VDM_EDP_ESIGN_DocumentList & VDM_EDP_ESIGN_Coordinates",
+  "count": 28,
+  "items": [
+    {
+      "doc_code": "E010-001",
+      "dep_code": "01000",
+      "name_vn": "Kết Quả Thực Hiện Hoạt Động Điều Tra Tình Hình RBA",
+      "name_jp": "RBA行動規範の遵守強調・状況調査活動実施結果報告書",
+      "file_kind": "excel",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 71,
+      "margins": {
+        "left": 0.11811023622047245,
+        "right": 0.11811023622047245,
+        "top": 0.1968503937007874,
+        "bottom": 0.1968503937007874,
+        "header": 0.1968503937007874,
+        "footer": 0.1968503937007874
+      },
+      "row1_height": 24.0,
+      "number_seal": 4,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E010-001_Form.xlsx",
+      "file_name_orig": "EDP_ESIGN_E010-001_Form_RBA.xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E010-001_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 789,
+          "y": 515,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 718,
+          "y": 515,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 646,
+          "y": 515,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 575,
+          "y": 515,
+          "label": "Duyệt 3\nCheck 3"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E112-001",
+      "dep_code": "11200",
+      "name_vn": "Báo Cáo Tuyển Dụng Hàng Tháng",
+      "name_jp": "Báo Cáo Tuyển Dụng Hàng Tháng",
+      "file_kind": "excel",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 60,
+      "margins": {
+        "left": 0.15748031496063,
+        "right": 0.15748031496063,
+        "top": 0.0,
+        "bottom": 0.0,
+        "header": 0.15748031496063,
+        "footer": 0.15748031496063
+      },
+      "row1_height": 19.5,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E112-001_Form.xlsx",
+      "file_name_orig": "EDP_ESIGN_E112-001_Form_BCTD.xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E112-001_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 519,
+          "y": 342,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 579,
+          "y": 342,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 637,
+          "y": 342,
+          "label": "Duyệt 2\nCheck 2"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E113-001",
+      "dep_code": "11300",
+      "name_vn": "Báo Cáo Di Chuyển INS",
+      "name_jp": "Báo Cáo Di Chuyển INS",
+      "file_kind": "excel",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 65,
+      "margins": {
+        "left": 0.25,
+        "right": 0.25,
+        "top": 0.25,
+        "bottom": 0.25,
+        "header": 0.25,
+        "footer": 0.25
+      },
+      "row1_height": 90.6,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E113-001_Form.xlsx",
+      "file_name_orig": "EDP_ESIGN_E113-001_Form_DCINS.xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E113-001_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 176,
+          "y": 786,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 125,
+          "y": 786,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 56,
+          "y": 786,
+          "label": "Duyệt 2\nCheck 2"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E113-002",
+      "dep_code": "11300",
+      "name_vn": "Báo Cáo Di Chuyển ERP",
+      "name_jp": "Báo Cáo Di Chuyển ERP",
+      "file_kind": "excel",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 65,
+      "margins": {
+        "left": 0.25,
+        "right": 0.25,
+        "top": 0.25,
+        "bottom": 0.25,
+        "header": 0.25,
+        "footer": 0.25
+      },
+      "row1_height": 90.6,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E113-002_Form.xlsx",
+      "file_name_orig": "EDP_ESIGN_E113-001_Form_DCERP.xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E113-002_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 157,
+          "y": 783,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 109,
+          "y": 783,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 42,
+          "y": 783,
+          "label": "Duyệt 2\nCheck 2"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-001",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Word A4-Dọc)",
+      "name_jp": "Văn Bản (Word A4-Dọc)",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 6,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-001_Form.docx",
+      "file_name_orig": "ESIGN_E114-001_Form (Word A4-Doc).docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-001_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 530,
+          "y": 756,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 80,
+          "y": 756,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 264,
+          "y": 756,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 397,
+          "y": 756,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 464,
+          "y": 756,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 132,
+          "y": 756,
+          "label": "GĐNM\nFact.Manager"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-002",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Word A4-Ngang)",
+      "name_jp": "Văn Bản (Word A4-Ngang)",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-002_Form.docx",
+      "file_name_orig": "ESIGN_E114-002_Form (Word  A4-Ngang).docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-002_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 790,
+          "y": 507,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 724,
+          "y": 507,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 658,
+          "y": 507,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 592,
+          "y": 507,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 525,
+          "y": 507,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 458,
+          "y": 507,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 392,
+          "y": 507,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 326,
+          "y": 507,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-003",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Word A3-Dọc)",
+      "name_jp": "Văn Bản (Word A3-Dọc)",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A3",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-003_Form.docx",
+      "file_name_orig": "ESIGN_E114-003_Form (Word A3-Doc).docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-003_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 772,
+          "y": 1104,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 706,
+          "y": 1104,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 640,
+          "y": 1104,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 573,
+          "y": 1104,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 507,
+          "y": 1104,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 441,
+          "y": 1104,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 374,
+          "y": 1104,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 308,
+          "y": 1104,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-004",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Word A3-Ngang)",
+      "name_jp": "Văn Bản (Word A3-Ngang)",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A3",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-004_Form.docx",
+      "file_name_orig": "ESIGN_E114-004_Form (Word A3-Ngang).docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-004_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 1139,
+          "y": 754,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 1073,
+          "y": 754,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 1006,
+          "y": 754,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 940,
+          "y": 754,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 874,
+          "y": 754,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 808,
+          "y": 754,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 741,
+          "y": 754,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 675,
+          "y": 754,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-005",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Excel A4-Dọc)",
+      "name_jp": "Văn Bản (Excel A4-Dọc)",
+      "file_kind": "excel",
+      "category": "Excel chuẩn E114",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-005_Form.xlsx",
+      "file_name_orig": "ESIGN_E114-005_Form (Excel A4-Doc).xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-005_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 462,
+          "y": 768,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 405,
+          "y": 768,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 347,
+          "y": 768,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 290,
+          "y": 768,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 232,
+          "y": 768,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 175,
+          "y": 768,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 117,
+          "y": 768,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 60,
+          "y": 768,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-006",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Excel A4-Ngang)",
+      "name_jp": "Văn Bản (Excel A4-Ngang)",
+      "file_kind": "excel",
+      "category": "Excel chuẩn E114",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-006_Form.xlsx",
+      "file_name_orig": "ESIGN_E114-006_Form (Excel A4-Ngang).xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-006_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 462,
+          "y": 522,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 406,
+          "y": 522,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 348,
+          "y": 522,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 290,
+          "y": 522,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 232,
+          "y": 522,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 174,
+          "y": 522,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 116,
+          "y": 522,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 59,
+          "y": 522,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-007",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Excel A3-Dọc)",
+      "name_jp": "Văn Bản (Excel A3-Dọc)",
+      "file_kind": "excel",
+      "category": "Excel chuẩn E114",
+      "paper_size": "A3",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-007_Form.xlsx",
+      "file_name_orig": "ESIGN_E114-007_Form (Excel A3-Doc).xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-007_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 462,
+          "y": 1117,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 405,
+          "y": 1117,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 348,
+          "y": 1117,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 290,
+          "y": 1117,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 232,
+          "y": 1117,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 175,
+          "y": 1117,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 117,
+          "y": 1117,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 59,
+          "y": 1117,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-008",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (Excel A3-Ngang)",
+      "name_jp": "Văn Bản (Excel A3-Ngang)",
+      "file_kind": "excel",
+      "category": "Excel chuẩn E114",
+      "paper_size": "A3",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 91.15,
+      "number_seal": 8,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E114-008_Form.xlsx",
+      "file_name_orig": "ESIGN_E114-008_Form (Excel A3-Ngang).xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-008_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 462,
+          "y": 768,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 406,
+          "y": 768,
+          "label": "Tổ trưởng\nG.Leader"
+        },
+        {
+          "order_no": 2,
+          "x": 348,
+          "y": 768,
+          "label": "Trưởng phòng\nManager"
+        },
+        {
+          "order_no": 3,
+          "x": 290,
+          "y": 768,
+          "label": "Giám đốc\nG.Manager"
+        },
+        {
+          "order_no": 4,
+          "x": 232,
+          "y": 768,
+          "label": "TLGĐ Nhà máy\nAssist.Fact.Mgr"
+        },
+        {
+          "order_no": 5,
+          "x": 175,
+          "y": 768,
+          "label": "GĐNM\nFact.Manager"
+        },
+        {
+          "order_no": 6,
+          "x": 116,
+          "y": 768,
+          "label": "Phó TGĐ\nVice President"
+        },
+        {
+          "order_no": 7,
+          "x": 59,
+          "y": 768,
+          "label": "Tổng giám đốc\nPresident"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-009",
+      "dep_code": "11400",
+      "name_vn": "Văn Bản (PowerPoint)",
+      "name_jp": "Văn Bản (PowerPoint)",
+      "file_kind": "ppt",
+      "category": "PowerPoint",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-009_Form (PowerPoint).pptx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-009_Form.pptx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 310,
+          "y": 60,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 196,
+          "y": 60,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 80,
+          "y": 60,
+          "label": "Duyệt 2\nCheck 2"
+        }
+      ],
+      "seqno_xy": [
+        425,
+        5
+      ],
+      "autonomy_xy": [
+        540,
+        5
+      ],
+      "qr_xy": [
+        390,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-016",
+      "dep_code": "11400",
+      "name_vn": "Đơn Xin Mượn Thiết Bị Thông Tin Ra Ngoài",
+      "name_jp": "Đơn Xin Mượn Thiết Bị Thông Tin Ra Ngoài",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 4,
+      "valid": false,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-015_Form_MTTTT.docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E114-005_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 54,
+          "y": 431,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 121,
+          "y": 431,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 213,
+          "y": 431,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 309,
+          "y": 431,
+          "label": "Duyệt 3\nCheck 3"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-017",
+      "dep_code": "11400",
+      "name_vn": "Test thêm mới văn bản",
+      "name_jp": "Test thêm mới văn bản",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 1,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-001_Form (Word A4-Doc).docx",
+      "file_resource_orig": "//vdmupload//esign//securityfile//156.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 530,
+          "y": 1190,
+          "label": "Phụ trách\nCreator"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E114-018",
+      "dep_code": "11400",
+      "name_vn": "Test thêm mới văn bản 4",
+      "name_jp": "Test thêm mới văn bản 4",
+      "file_kind": "word",
+      "category": "Word chuẩn E114",
+      "paper_size": "A3",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-004_Form (Word A3-Ngang).docx",
+      "file_resource_orig": "//vdmupload//esign//securityfile//180.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 100,
+          "y": 700,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 200,
+          "y": 700,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 300,
+          "y": 700,
+          "label": "Duyệt 2\nCheck 2"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E213-001",
+      "dep_code": "21300",
+      "name_vn": "Purchase Order (Trong tập đoàn)",
+      "name_jp": "Purchase Order (Trong tập đoàn)",
+      "file_kind": "other",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 5,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "",
+      "file_resource_orig": "//vdmupload//esign//securityfile//0",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 450,
+          "y": 730,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 400,
+          "y": 730,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 350,
+          "y": 730,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 300,
+          "y": 730,
+          "label": "Duyệt 3\nCheck 3"
+        },
+        {
+          "order_no": 4,
+          "x": 250,
+          "y": 730,
+          "label": "Duyệt 4\nCheck 4"
+        }
+      ],
+      "seqno_xy": [
+        185,
+        5
+      ],
+      "autonomy_xy": [
+        300,
+        5
+      ],
+      "qr_xy": [
+        150,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E213-002",
+      "dep_code": "21300",
+      "name_vn": "Purchase Order (Ngoài tập đoàn)",
+      "name_jp": "Purchase Order (Ngoài tập đoàn)",
+      "file_kind": "other",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 5,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "",
+      "file_resource_orig": "//vdmupload//esign//securityfile//0",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 555,
+          "y": 40,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 495,
+          "y": 40,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 435,
+          "y": 40,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 375,
+          "y": 40,
+          "label": "Duyệt 3\nCheck 3"
+        },
+        {
+          "order_no": 4,
+          "x": 390,
+          "y": 160,
+          "label": "Duyệt 4\nCheck 4"
+        }
+      ],
+      "seqno_xy": [
+        185,
+        5
+      ],
+      "autonomy_xy": [
+        300,
+        5
+      ],
+      "qr_xy": [
+        150,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E311-001",
+      "dep_code": "31100",
+      "name_vn": "Bản Liên Lạc Nghiệp Vụ",
+      "name_jp": "業務連絡書",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E311-001_Form.docx",
+      "file_name_orig": "ESIGN_E311-001_Form_LLNV.docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E311-001_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 513,
+          "y": 618,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 440,
+          "y": 618,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 365,
+          "y": 618,
+          "label": "Duyệt 2\nCheck 2"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E311-002",
+      "dep_code": "31100",
+      "name_vn": "Biên Bản Hội Nghị Chất Lượng",
+      "name_jp": "品質議事録",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 4,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E311-002_Form.docx",
+      "file_name_orig": "ESIGN_E311-002_Form_BBHNCL.docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E311-002_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 551,
+          "y": 712,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 481,
+          "y": 712,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 411,
+          "y": 712,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 342,
+          "y": 712,
+          "label": "Duyệt 3\nCheck 3"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E311-004",
+      "dep_code": "31100",
+      "name_vn": "Bản Thay Đổi Yếu Lĩnh",
+      "name_jp": "Bản Thay Đổi Yếu Lĩnh",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 6,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E311-004_Form.docx",
+      "file_name_orig": "ESIGN_E311-004_Form_BTDYL.docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E311-004_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 528,
+          "y": 636,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 442,
+          "y": 636,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 355,
+          "y": 636,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 268,
+          "y": 636,
+          "label": "Duyệt 3\nCheck 3"
+        },
+        {
+          "order_no": 4,
+          "x": 175,
+          "y": 636,
+          "label": "Duyệt 4\nCheck 4"
+        },
+        {
+          "order_no": 5,
+          "x": 82,
+          "y": 636,
+          "label": "Duyệt 5\nCheck 5"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E312-001",
+      "dep_code": "31200",
+      "name_vn": "Báo Cáo Kết Quả Giám Tra",
+      "name_jp": "Báo Cáo Kết Quả Giám Tra",
+      "file_kind": "excel",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 73,
+      "margins": {
+        "left": 0.1968503937007874,
+        "right": 0.1968503937007874,
+        "top": 0.1968503937007874,
+        "bottom": 0.1968503937007874,
+        "header": 0.07874015748031496,
+        "footer": 0.07874015748031496
+      },
+      "row1_height": 90.6,
+      "number_seal": 3,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E312-001_Form.xlsx",
+      "file_name_orig": "EDP_ESIGN_E311-001_Form_BCKQGT.xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E312-001_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 163,
+          "y": 243,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 293,
+          "y": 243,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 399,
+          "y": 243,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 505,
+          "y": 243,
+          "label": "Duyệt 3\nCheck 3"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E414-001",
+      "dep_code": "41400",
+      "name_vn": "Thay Đổi Biểu Xác Nhận Công Đoạn Bản Gốc 2",
+      "name_jp": "Thay Đổi Biểu Xác Nhận Công Đoạn Bản Gốc 2",
+      "file_kind": "excel",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 58,
+      "margins": {
+        "left": 0.15748031496062992,
+        "right": 0.15748031496062992,
+        "top": 0.1968503937007874,
+        "bottom": 0.1968503937007874,
+        "header": 0.15748031496062992,
+        "footer": 0.15748031496062992
+      },
+      "row1_height": 70.5,
+      "number_seal": 6,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E414-001_Form.xlsx",
+      "file_name_orig": "EDP_ESIGN_E414-001_Form_TDBXNCD.xlsx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E414-001_Form.xlsx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 80,
+          "y": 697,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 127,
+          "y": 697,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 195,
+          "y": 697,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 284,
+          "y": 697,
+          "label": "Duyệt 3\nCheck 3"
+        },
+        {
+          "order_no": 4,
+          "x": 427,
+          "y": 698,
+          "label": "Duyệt 4\nCheck 4"
+        },
+        {
+          "order_no": 5,
+          "x": 500,
+          "y": 698,
+          "label": "Duyệt 5\nCheck 5"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E416-001",
+      "dep_code": "41600",
+      "name_vn": "Fax (PEF)",
+      "name_jp": "Fax (PEF)",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 4,
+      "valid": true,
+      "template_file": "EDP_ESIGN_E416-001_Form.docx",
+      "file_name_orig": "ESIGN_E416-001_Form_FAX (PEF).docx",
+      "file_resource_orig": "//reports//esign//EDP_ESIGN_E416-001_Form.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 525,
+          "y": 663,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 468,
+          "y": 663,
+          "label": "Duyệt 1\nCheck 1"
+        },
+        {
+          "order_no": 2,
+          "x": 410,
+          "y": 663,
+          "label": "Duyệt 2\nCheck 2"
+        },
+        {
+          "order_no": 3,
+          "x": 352,
+          "y": 663,
+          "label": "Duyệt 3\nCheck 3"
+        },
+        {
+          "order_no": 4,
+          "x": 295,
+          "y": 663,
+          "label": "Duyệt 4\nCheck 4"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "E630-001",
+      "dep_code": "63000",
+      "name_vn": "Ban xac nhan checksheet bao tri",
+      "name_jp": "Ban xac nhan checksheet bao tri",
+      "file_kind": "other",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 2,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "",
+      "file_resource_orig": "//vdmupload//esign//securityfile//0",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 765,
+          "y": 517,
+          "label": "Phụ trách\nCreator"
+        },
+        {
+          "order_no": 1,
+          "x": 705,
+          "y": 517,
+          "label": "Duyệt 1\nCheck 1"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "ET114-001",
+      "dep_code": "11400",
+      "name_vn": "Test thêm mới văn bản 12",
+      "name_jp": "Test thêm mới văn bản 12",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 2,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-001_Form (Word A4-Doc).docx",
+      "file_resource_orig": "//vdmupload//esign//securityfile//229.docx",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 100,
+          "y": 100,
+          "label": "Phụ trách\nCreator"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "ET114-002",
+      "dep_code": "11400",
+      "name_vn": "Test thêm mới văn bản 3",
+      "name_jp": "Test thêm mới văn bản 3",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A4",
+      "orientation": "landscape",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 0,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-002_Form (Word  A4-Ngang).docx",
+      "file_resource_orig": "//vdmupload//esign//securityfile//178.docx",
+      "coords": [],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    },
+    {
+      "doc_code": "ET114-004",
+      "dep_code": "11400",
+      "name_vn": "Test thêm mới văn bản 5",
+      "name_jp": "Test thêm mới văn bản 5",
+      "file_kind": "word",
+      "category": "Biểu mẫu phòng ban",
+      "paper_size": "A3",
+      "orientation": "portrait",
+      "scale_pct": 80,
+      "margins": {
+        "left": 0.4,
+        "right": 0.2,
+        "top": 0.4,
+        "bottom": 0.4,
+        "header": 0.2,
+        "footer": 0.2
+      },
+      "row1_height": 90.6,
+      "number_seal": 1,
+      "valid": true,
+      "template_file": "",
+      "file_name_orig": "ESIGN_E114-003_Form (Word A3-Doc).docx",
+      "file_resource_orig": "//vdmupload//esign//securityfile//189",
+      "coords": [
+        {
+          "order_no": 0,
+          "x": 100,
+          "y": 100,
+          "label": "Phụ trách\nCreator"
+        }
+      ],
+      "seqno_xy": [
+        35,
+        5
+      ],
+      "autonomy_xy": [
+        150,
+        5
+      ],
+      "qr_xy": [
+        0,
+        0
+      ],
+      "qr_size": [
+        30,
+        30
+      ],
+      "custom": false
+    }
+  ]
+}
