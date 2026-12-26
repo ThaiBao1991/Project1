@@ -1,0 +1,1261 @@
+{
+ "schema": "vocabapp.can_do_taskbank.v1",
+ "language": "Tiếng Anh",
+ "slug": "tiếng_anh",
+ "created_at": "2026-12-25T21:37:39",
+ "scope": "DEV3 EN Phase 2 — additive data only; no shared UI files modified",
+ "reference": "CEFR Companion Volume (Council of Europe) task design; not a certification",
+ "rubric": {
+  "scale": [
+   {
+    "score": 0,
+    "label": "Chưa làm được",
+    "desc": "Không hoàn thành nhiệm vụ hoặc không thể hiện được ý định giao tiếp."
+   },
+   {
+    "score": 1,
+    "label": "Cần làm mẫu",
+    "desc": "Hoàn thành một phần khi có mẫu/gợi ý; lỗi cản trở người nghe/đọc hiểu ở nhiều chỗ."
+   },
+   {
+    "score": 2,
+    "label": "Tự làm đủ ý",
+    "desc": "Tự hoàn thành mục đích trong tình huống quen; lỗi nhỏ không làm thay đổi kết quả."
+   },
+   {
+    "score": 3,
+    "label": "Thích nghi",
+    "desc": "Tự xử lý khi điều kiện/đối tượng thay đổi; diễn đạt tự nhiên, mạch lạc, đúng register."
+   }
+  ],
+  "axes": [
+   {
+    "id": "task",
+    "name": "Hiểu đúng dữ kiện & hoàn thành mục đích",
+    "desc": "Trả lời đúng câu hỏi/đủ thông tin bắt buộc; không bỏ sót dữ kiện quyết định."
+   },
+   {
+    "id": "language",
+    "name": "Độ chính xác ngôn ngữ",
+    "desc": "Ngữ pháp, từ vựng, chính tả/ngữ âm (trọng âm, nối âm, ngữ điệu khi nói) đủ chính xác để hiểu."
+   },
+   {
+    "id": "register",
+    "name": "Register & phù hợp đối tượng",
+    "desc": "Chọn mức thân mật/lịch sự/trang trọng và cách xưng hô phù hợp người nghe/đọc."
+   },
+   {
+    "id": "interaction",
+    "name": "Tương tác & xử lý thay đổi",
+    "desc": "Hỏi lại, xác nhận, phản hồi khi dữ kiện thay đổi; giữ mạch hội thoại/văn bản."
+   }
+  ],
+  "pass_rule": "Đề xuất đạt một Can-do khi đạt ≥2 ở cả 4 trục (trong đó trục task và trục trọng tâm kỹ năng đạt 3) trên HAI tình huống mới khác nhau, không có lỗi làm sai kết quả quyết định; cần người chấm độc lập.",
+  "evidence_rule": "Mỗi lần đánh giá lưu: bản ghi âm/bản viết của người học, tình huống (đã ẩn đáp án mẫu), ngày/chặng, người chấm, ngày chấm, điểm 4 trục, ghi chú lỗi cụ thể."
+ },
+ "bands": [
+  {
+   "cefr": "A1",
+   "day_range": [
+    1,
+    300
+   ],
+   "phase": "Vỡ lòng chữ cái & phát âm + Ghép âm & Từ đơn sinh tồn",
+   "can_do_summary": "Có thể giới thiệu bản thân/gia đình, gọi tên đồ vật, chào hỏi, gọi món/giá đơn giản, nhờ giúp lịch sự và phát âm rõ âm cuối/trọng âm từ cơ bản.",
+   "tasks": [
+    {
+     "id": "EN-A1-SPK-01",
+     "cefr": "A1",
+     "anchor_days": [
+      23,
+      26
+     ],
+     "anchor_content": "Ngày 23 (Chào hỏi, tạm biệt, cảm ơn, xin lỗi) + Ngày 26 (Thành viên gia đình & xưng hô)",
+     "skills": [
+      "speaking",
+      "pronunciation"
+     ],
+     "title_vi": "Tự giới thiệu và gia đình trong 45 giây",
+     "can_do_statement": "Có thể giới thiệu tên, tuổi, quê quán, 3 thành viên gia đình và kết thúc bằng lời cảm ơn/đề nghị nhắc lại.",
+     "scenario_vi": "Bạn gặp một bạn mới ở lớp học tiếng Anh; bạn cần tự giới thiệu và kể về gia đình mình trong 45 giây.",
+     "prompt_for_learner": "Speak for 45 seconds: your name, hometown, three family members, and one polite closing sentence. Do not read from the lesson.",
+     "constraints": [
+      "Không đọc nguyên văn hội thoại mẫu.",
+      "Dùng ít nhất 5 từ thuộc chủ đề greetings/family.",
+      "Nói rõ âm cuối /s/, /t/, /k/ ở các từ đã học."
+     ],
+     "success_criteria": [
+      "Người nghe nắm được tên, quê quán và 3 thành viên gia đình.",
+      "Có câu chào mở đầu và câu cảm ơn/kết thúc phù hợp.",
+      "Không lỗi nặng khiến người nghe không hiểu."
+     ],
+     "evidence_required": "File ghi âm 45–60 giây + phiếu tự đánh giá 4 trục; người chấm ghi lại lỗi âm cuối/trọng âm.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A1-WRT-01",
+     "cefr": "A1",
+     "anchor_days": [
+      26,
+      43
+     ],
+     "anchor_content": "Ngày 26 (Family members) + Ngày 43 (Mẫu câu hỏi giá tiền & mua sắm sinh tồn)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Danh sách mua sắm và tin nhắn hỏi giá",
+     "can_do_statement": "Có thể viết 4–5 câu ngắn nêu đồ cần mua, giá tiền đơn giản và một câu hỏi giá lịch sự.",
+     "scenario_vi": "Bạn đi chợ cho gia đình và nhắn tin cho bạn cùng phòng nhờ mua giúp vài món.",
+     "prompt_for_learner": "Write a 4–5 sentence message: list 4 items for your family, ask how much two of them cost, and say thank you.",
+     "constraints": [
+      "Mỗi câu tối đa 10 từ.",
+      "Dùng mẫu 'How much is/are ...?' ít nhất một lần.",
+      "Không dùng dịch máy; có thể tra 2 từ vựng nhưng phải ghi lại."
+     ],
+     "success_criteria": [
+      "Đủ 4 món và 2 câu hỏi giá.",
+      "Chính tả tên đồ vật dễ hiểu; câu hỏi có dấu hỏi.",
+      "Giọng điệu thân mật, có lời cảm ơn."
+     ],
+     "evidence_required": "Ảnh/bản chữ tin nhắn do người học tự viết + ảnh chụp nguồn tra 2 từ (nếu có).",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A1-INT-01",
+     "cefr": "A1",
+     "anchor_days": [
+      46,
+      58
+     ],
+     "anchor_content": "Ngày 46 (Mua sắm quần áo: kích cỡ, thử đồ, đổi trả) + Ngày 58 (Đặt phòng khách sạn, check-in/out)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Mua áo và nhận phòng khách sạn (nhập vai có người nói thật)",
+     "can_do_statement": "Có thể hỏi kích cỡ/màu, xin thử đồ, hỏi giờ nhận phòng và xác nhận lại thông tin bằng câu hỏi ngắn.",
+     "scenario_vi": "Tình huống 1: mua áo; Tình huống 2: nhận phòng khách sạn. Người đối thoại đổi một dữ kiện (hết size / phòng chưa sẵn sàng).",
+     "prompt_for_learner": "Role-play both situations with a partner. Ask at least two questions in each and confirm the final detail by repeating it back.",
+     "constraints": [
+      "Không xem script khi nói.",
+      "Phải hỏi lại khi nghe thông tin mới.",
+      "Dùng câu yêu cầu lịch sự 'Could you..., please?'."
+     ],
+     "success_criteria": [
+      "Xử lý được thay đổi dữ kiện (đổi size/đợi phòng) và chốt phương án.",
+      "Xác nhận đúng thông tin cuối bằng câu hỏi/lặp lại.",
+      "Phát âm đủ rõ để người nghe hiểu."
+     ],
+     "evidence_required": "Bản ghi âm hội thoại 2 tình huống + phiếu quan sát của người đối thoại (đạt/không đạt từng tiêu chí).",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A1-MED-01",
+     "cefr": "A1",
+     "anchor_days": [
+      23,
+      50
+     ],
+     "anchor_content": "Ngày 23 (Chào hỏi, xin lỗi, cảm ơn) + Ngày 50 (Chỉ đường: rẽ trái/phải, đi thẳng, giới từ vị trí)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Chuyển lời nhắn đường đi cho người mới đến",
+     "can_do_statement": "Có thể nghe/đọc chỉ đường ngắn bằng tiếng Anh rồi viết lại 3 bước đơn giản cho người mới, kèm lời chào lịch sự.",
+     "scenario_vi": "Một bạn mới nói tiếng Việt yếu tiếng Anh nhờ bạn chép lại chỉ đường từ cổng trường đến thư viện.",
+     "prompt_for_learner": "Listen to/read a 4-step English direction (provided by assessor). Write a 4-line message in simple English with greeting, 3 steps, and closing.",
+     "constraints": [
+      "Không sao chép nguyên câu của assessor.",
+      "Dùng ít nhất 3 từ chỉ hướng đã học (turn left/right, go straight, next to...).",
+      "Câu ngắn, dễ hiểu."
+     ],
+     "success_criteria": [
+      "Đúng thứ tự 3 bước và không đổi hướng đi.",
+      "Có lời chào và lời cảm ơn/kết thúc.",
+      "Người đọc làm theo được mà không cần hỏi lại."
+     ],
+     "evidence_required": "Bản chữ 4 dòng + bản gốc của assessor; người chấm đối chiếu hướng đi.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A1-REG-01",
+     "cefr": "A1",
+     "anchor_days": [
+      65,
+      11
+     ],
+     "anchor_content": "Ngày 65 (Câu mệnh lệnh & yêu cầu lịch sự với Would you/Could you) + Ngày 11 (Nối âm, nuốt âm, giảm âm)",
+     "skills": [
+      "register",
+      "speaking",
+      "pronunciation"
+     ],
+     "title_vi": "Nhờ giúp cùng một việc theo 2 mức lịch sự",
+     "can_do_statement": "Có thể nhờ bạn thân và nhờ người lạ cùng một việc bằng hai cách nói khác mức lịch sự, phát âm rõ trọng âm câu.",
+     "scenario_vi": "Bạn cần giữ cửa thang máy giúp mình: một lần nói với bạn thân, một lần với người lạ lớn tuổi.",
+     "prompt_for_learner": "Record two requests for the same favour: (1) to a close friend, (2) to an older stranger. Then say which words you stressed and why.",
+     "constraints": [
+      "Một lần dùng mệnh lệnh thân mật + please; một lần dùng 'Could you/Would you mind...?'.",
+      "Không dùng 'Hey' với người lạ.",
+      "Nhấn từ nội dung, không nhấn đều mọi từ."
+     ],
+     "success_criteria": [
+      "Hai câu khác nhau rõ về mức lịch sự.",
+      "Người nghe phân biệt được bạn thân/người lạ qua cách nói.",
+      "Trọng âm câu rơi vào từ mang nghĩa chính."
+     ],
+     "evidence_required": "2 file ghi âm + chú thích từ được nhấn của người học; người chấm xác nhận register.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A1-PRO-01",
+     "cefr": "A1",
+     "anchor_days": [
+      10,
+      12
+     ],
+     "anchor_content": "Ngày 10 (Trọng âm từ & ngữ điệu câu lên/xuống) + Ngày 12 (Nguyên âm đôi & cụm phụ âm)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Đọc cặp từ trọng âm và câu ngữ điệu lên/xuống",
+     "can_do_statement": "Có thể đọc 6 từ hai âm tiết đúng trọng âm và 2 câu hỏi/khẳng định đúng ngữ điệu lên/xuống.",
+     "scenario_vi": "Bài kiểm tra phát âm ngắn trước lớp; bạn nhìn 6 từ và 2 câu do người chấm đưa.",
+     "prompt_for_learner": "Read aloud 6 two-syllable words and 2 sentences chosen by the assessor (one Yes/No question, one statement).",
+     "constraints": [
+      "Không xem IPA trước khi đọc lần 1.",
+      "Đánh dấu trọng âm trước khi đọc lần 2.",
+      "Ngữ điệu câu hỏi Yes/No lên cuối câu; câu kể xuống cuối câu."
+     ],
+     "success_criteria": [
+      "Đúng trọng âm ≥5/6 từ.",
+      "Đúng ngữ điệu 2/2 câu.",
+      "Không thêm âm /ə/ vào sau phụ âm cuối."
+     ],
+     "evidence_required": "File ghi âm 2 lần đọc + bảng chấm của người chấm; người thật nghe và xác nhận.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    }
+   ]
+  },
+  {
+   "cefr": "A2",
+   "day_range": [
+    301,
+    860
+   ],
+   "phase": "Sơ cấp đời sống",
+   "can_do_summary": "Có thể xử lý tình huống đời sống quen thuộc (hỏi đường, sự cố nhà hàng, kể chuyến đi, thay đổi kế hoạch), viết tin nhắn/đoạn ngắn có lý do và xưng hô phù hợp.",
+   "tasks": [
+    {
+     "id": "EN-A2-SPK-01",
+     "cefr": "A2",
+     "anchor_days": [
+      600,
+      400
+     ],
+     "anchor_content": "Ngày 600 (Kể lại chuyến đi đáng nhớ) + Ngày 400 (Kế hoạch thay đổi vì thời tiết)",
+     "skills": [
+      "speaking",
+      "pronunciation"
+     ],
+     "title_vi": "Kể lại một chuyến đi có sự cố thời tiết",
+     "can_do_statement": "Có thể kể 1 phút về một chuyến đi: nơi đến, ai đi cùng, điều gì thay đổi vì thời tiết và cảm nghĩ.",
+     "scenario_vi": "Bạn kể cho bạn cùng lớp nghe về chuyến đi cuối tuần bị đổi lịch vì mưa bão.",
+     "prompt_for_learner": "Speak for 60–90 seconds about a trip you took that changed because of weather. Include past simple and one 'because/so' sentence.",
+     "constraints": [
+      "Có ít nhất 6 động từ quá khứ.",
+      "Không đọc bài viết sẵn.",
+      "Trả lời thêm 1 câu hỏi follow-up của người nghe."
+     ],
+     "success_criteria": [
+      "Đúng trình tự sự kiện (trước – thay đổi – sau).",
+      "Nghe rõ âm đuôi -ed/-s ở ≥70% chỗ kiểm.",
+      "Trả lời đúng câu hỏi follow-up."
+     ],
+     "evidence_required": "File ghi âm 60–90 giây + câu hỏi follow-up của người nghe và câu trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A2-WRT-01",
+     "cefr": "A2",
+     "anchor_days": [
+      500,
+      600
+     ],
+     "anchor_content": "Ngày 500 (Xử lý sự cố ẩm thực và hóa đơn) + Ngày 600 (Kể lại chuyến đi đáng nhớ)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Email phản hồi sự cố nhà hàng và đề xuất xử lý",
+     "can_do_statement": "Có thể viết email 80–100 từ nêu 2 sự cố, đề nghị điều chỉnh hóa đơn và kết thúc lịch sự.",
+     "scenario_vi": "Bạn vừa đi ăn tối và bị tính sai hóa đơn; bạn viết email cho quản lý nhà hàng.",
+     "prompt_for_learner": "Write an 80–100 word email: describe two problems, ask for a corrected bill, suggest one solution, and close politely.",
+     "constraints": [
+      "Có tiêu đề và lời chào phù hợp.",
+      "Dùng ít nhất 2 cấu trúc yêu cầu lịch sự đã học.",
+      "Không quá 110 từ."
+     ],
+     "success_criteria": [
+      "Nêu đủ 2 sự cố và con số/hóa đơn cụ thể do đề bài cung cấp.",
+      "Đề nghị rõ ràng, không đổ lỗi cá nhân.",
+      "Giọng điệu lịch sự, có lời cảm ơn."
+     ],
+     "evidence_required": "Bản email do người học tự viết + bản nháp trước/sau (nếu có).",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A2-INT-01",
+     "cefr": "A2",
+     "anchor_days": [
+      700,
+      500
+     ],
+     "anchor_content": "Ngày 700 (Hỏi đường với mốc ranh giới và ước lượng) + Ngày 500 (Xử lý sự cố ẩm thực & hóa đơn)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Hỏi đường bằng mốc ranh giới và xử lý khi đi quá lố",
+     "can_do_statement": "Có thể hỏi đường, nhắc lại mốc, xin chỉ lại khi không chắc và xác nhận thời gian đi bộ.",
+     "scenario_vi": "Bạn là khách du lịch tìm bảo tàng; người đối thoại chỉ đường rồi cố tình nói nhanh một mốc để xem bạn hỏi lại.",
+     "prompt_for_learner": "Role-play asking for directions to a museum, repeating the landmarks, asking how long it takes on foot, and asking the partner to repeat one detail.",
+     "constraints": [
+      "Phải hỏi lại ít nhất một lần bằng câu lịch sự.",
+      "Dùng ≥3 từ chỉ vị trí/hướng đã học.",
+      "Xác nhận mốc cuối trước khi rời đi."
+     ],
+     "success_criteria": [
+      "Đến đúng đích theo thông tin đã xác nhận.",
+      "Hỏi lại đúng chỗ chưa rõ, không đoán bừa.",
+      "Giữ thái độ lịch sự khi được chỉ lại."
+     ],
+     "evidence_required": "File ghi âm hội thoại 3–4 phút + phiếu chấm của người đối thoại.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A2-MED-01",
+     "cefr": "A2",
+     "anchor_days": [
+      400,
+      700
+     ],
+     "anchor_content": "Ngày 400 (Kế hoạch thay đổi vì thời tiết) + Ngày 700 (Hỏi đường với mốc ranh giới)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Tóm tắt thay đổi kế hoạch cho cả nhóm",
+     "can_do_statement": "Có thể đọc đoạn thông báo 120 từ của ban tổ chức và viết bản tóm tắt 4 gạch đầu dòng cho bạn cùng nhóm không biết tiếng Anh.",
+     "scenario_vi": "Ban tổ chức gửi thông báo đổi địa điểm và giờ tập trung do mưa; bạn cần chuyển ý cho cả nhóm.",
+     "prompt_for_learner": "Read the assessor's 120-word notice and write 4 bullet points in simple English: what changed, new time, meeting point, what to bring.",
+     "constraints": [
+      "Mỗi dòng tối đa 12 từ.",
+      "Không bỏ sót giờ/địa điểm mới.",
+      "Không thêm thông tin không có trong thông báo."
+     ],
+     "success_criteria": [
+      "Đủ 4 ý và đúng dữ kiện (giờ, địa điểm, vật mang theo).",
+      "Bản tóm tắt dễ đọc cho người mới.",
+      "Không suy diễn sai ý ban tổ chức."
+     ],
+     "evidence_required": "Bản tóm tắt 4 dòng + thông báo gốc; người chấm đối chiếu từng dữ kiện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A2-REG-01",
+     "cefr": "A2",
+     "anchor_days": [
+      600,
+      500
+     ],
+     "anchor_content": "Ngày 600 (Kể lại chuyến đi đáng nhớ) + Ngày 500 (Xử lý sự cố ẩm thực & hóa đơn)",
+     "skills": [
+      "register",
+      "writing"
+     ],
+     "title_vi": "Viết lại cùng lời phàn nàn cho bạn thân và cho quản lý",
+     "can_do_statement": "Có thể viết hai phiên bản 40–60 từ cùng nội dung phàn nàn: một cho bạn thân (thân mật) và một cho quản lý (lịch sự, trang trọng).",
+     "scenario_vi": "Bạn bị tính phí gửi xe sai trong chuyến đi. Viết tin nhắn cho bạn thân và email ngắn cho quản lý.",
+     "prompt_for_learner": "Write Version A (message to a close friend) and Version B (email to the manager), 40–60 words each, about the same wrong parking charge.",
+     "constraints": [
+      "Hai phiên bản phải khác nhau về từ xưng hô/độ trang trọng.",
+      "Bản B không dùng tiếng lóng; có tiêu đề email.",
+      "Cùng một sự thật nhưng không sao chép nguyên văn."
+     ],
+     "success_criteria": [
+      "Cả hai bản nêu đúng sự việc và yêu cầu hoàn tiền.",
+      "Bản A nghe tự nhiên thân mật; bản B lịch sự, có tiêu đề và kết thúc chuẩn.",
+      "Khác biệt register thể hiện rõ qua từ ngữ."
+     ],
+     "evidence_required": "Hai bản viết + bảng đối chiếu 3 khác biệt register do người học tự nêu.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-A2-PRO-01",
+     "cefr": "A2",
+     "anchor_days": [
+      400,
+      700
+     ],
+     "anchor_content": "Ngày 400 (Kế hoạch thay đổi vì thời tiết) + Ngày 700 (Hỏi đường với mốc ranh giới)",
+     "skills": [
+      "pronunciation",
+      "speaking",
+      "listening"
+     ],
+     "title_vi": "Nghe lại đoạn hội thoại và chỉ ra 3 chỗ nối âm/trọng âm",
+     "can_do_statement": "Có thể nghe đoạn 30 giây (do người chấm đọc), ghi lại 3 cụm nối âm/trọng âm và đọc lại đúng nhịp.",
+     "scenario_vi": "Người chấm đọc đoạn hội thoại ngắn có các cụm 'an hour ago', 'turn left at the corner', 'could you repeat that'.",
+     "prompt_for_learner": "Listen once, note 3 linked/stressed chunks, then read the same lines aloud with the same rhythm.",
+     "constraints": [
+      "Không nhìn chữ ở lần nghe đầu.",
+      "Ghi đúng ít nhất 2/3 cụm nối âm.",
+      "Đọc lại không đọc rời từng từ."
+     ],
+     "success_criteria": [
+      "Chỉ đúng ít nhất 2/3 chỗ nối âm/trọng âm.",
+      "Đọc lại tự nhiên, rõ âm cuối.",
+      "Giải thích ngắn vì sao nhấn từ đó."
+     ],
+     "evidence_required": "Phiếu ghi cụm từ + file ghi âm đọc lại; người thật nghe xác nhận.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    }
+   ]
+  },
+  {
+   "cefr": "B1",
+   "day_range": [
+    861,
+    1210
+   ],
+   "phase": "Trung cấp công việc (nửa đầu)",
+   "can_do_summary": "Có thể thương lượng giá/điều khoản, trình bày đề xuất ngân sách, rút kinh nghiệm sự cố, xử lý tiến độ dự án và viết phản hồi công việc mạch lạc.",
+   "tasks": [
+    {
+     "id": "EN-B1-SPK-01",
+     "cefr": "B1",
+     "anchor_days": [
+      900,
+      1000
+     ],
+     "anchor_content": "Ngày 900 (Thương lượng giá cả và điều khoản giao hàng) + Ngày 1000 (Hoàn thiện Executive Summary & đề xuất ngân sách)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Trình bày đề xuất ngân sách 2 phút trước nhóm",
+     "can_do_statement": "Có thể trình bày 2 phút: mục tiêu, 2 phương án chi phí, rủi ro và khuyến nghị có lý do.",
+     "scenario_vi": "Bạn trình bày đề xuất ngân sách cho dự án mới trước nhóm 3 người; một người phản biện chi phí cao.",
+     "prompt_for_learner": "Give a 2-minute proposal with goal, two cost options, one risk, and a recommendation. Then answer one challenge about the cost.",
+     "constraints": [
+      "Có ít nhất 2 số liệu/điều kiện rõ ràng.",
+      "Dùng cấu trúc so sánh và nguyên nhân-kết quả.",
+      "Không đọc nguyên văn tài liệu."
+     ],
+     "success_criteria": [
+      "Nêu đủ 4 phần: mục tiêu, phương án, rủi ro, khuyến nghị.",
+      "Trả lời phản biện bằng lý do/dữ kiện, không lảng tránh.",
+      "Người nghe tóm tắt lại được khuyến nghị của bạn."
+     ],
+     "evidence_required": "File ghi âm 2 phút + slide/ghi chú 5 dòng + câu hỏi phản biện và câu trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B1-WRT-01",
+     "cefr": "B1",
+     "anchor_days": [
+      1000,
+      1100
+     ],
+     "anchor_content": "Ngày 1000 (Executive Summary & budget) + Ngày 1100 (Phân tích bài học sau sự cố kỹ thuật)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Executive summary 150 từ về sự cố kỹ thuật",
+     "can_do_statement": "Có thể viết bản tóm tắt 140–160 từ gồm bối cảnh, nguyên nhân, tác động, bài học và hành động khắc phục.",
+     "scenario_vi": "Sau sự cố hệ thống, bạn viết executive summary cho ban lãnh đạo.",
+     "prompt_for_learner": "Write a 140–160 word executive summary using the assessor's incident notes: context, cause, impact, lesson, corrective action.",
+     "constraints": [
+      "Không quá 170 từ.",
+      "Có 1 câu chủ đề cho mỗi đoạn.",
+      "Dùng ít nhất 3 cấu trúc/ từ nối đã học (however, therefore, due to...)."
+     ],
+     "success_criteria": [
+      "Đủ 5 mục và đúng dữ kiện từ ghi chú.",
+      "Không quy kết sai nguyên nhân.",
+      "Văn phong công việc rõ ràng, không lặp từ quá mức."
+     ],
+     "evidence_required": "Bản viết 140–160 từ + ghi chú sự cố của assessor.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B1-INT-01",
+     "cefr": "B1",
+     "anchor_days": [
+      900,
+      1200
+     ],
+     "anchor_content": "Ngày 900 (Thương lượng giá & điều khoản giao hàng) + Ngày 1200 (Thảo luận tiến độ dự án với ngôn ngữ lịch sự)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Thương lượng gia hạn giao hàng khi đối tác tăng giá",
+     "can_do_statement": "Có thể đàm phán 3–4 phút: giữ quan hệ lịch sự, hỏi lại điều kiện, đề xuất đổi thời hạn/số lượng để giữ giá.",
+     "scenario_vi": "Đối tác báo tăng giá 8% và muốn giao sớm hơn; bạn cần kéo dài thời hạn thanh toán hoặc giảm 5% số lượng.",
+     "prompt_for_learner": "Role-play the negotiation. Ask two clarifying questions, make one counter-proposal, and summarize any agreement.",
+     "constraints": [
+      "Không đồng ý ngay khi chưa hỏi lý do.",
+      "Đưa ra ít nhất một phương án đổi điều kiện.",
+      "Tóm tắt thỏa thuận bằng 2 câu."
+     ],
+     "success_criteria": [
+      "Hỏi đúng lý do tăng giá và điều kiện giao hàng.",
+      "Đề xuất phương án cụ thể, có lợi cho cả hai bên.",
+      "Chốt được biên bản thỏa thuận rõ ràng."
+     ],
+     "evidence_required": "File ghi âm 3–4 phút + 2 câu tóm tắt thỏa thuận; người đóng vai đối tác xác nhận.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B1-MED-01",
+     "cefr": "B1",
+     "anchor_days": [
+      1000,
+      1100
+     ],
+     "anchor_content": "Ngày 1000 (Executive Summary & budget) + Ngày 1100 (Phân tích bài học sau sự cố kỹ thuật)",
+     "skills": [
+      "mediation",
+      "writing",
+      "speaking"
+     ],
+     "title_vi": "Chuyển báo cáo kỹ thuật thành thông báo cho khách hàng",
+     "can_do_statement": "Có thể đọc báo cáo sự cố 180 từ và viết thông báo 80–100 từ cho khách hàng không biết thuật ngữ kỹ thuật, rồi giải thích miệng 30 giây.",
+     "scenario_vi": "Khách hàng nhận thông báo về sự cố dịch vụ; họ không hiểu thuật ngữ 'redundant node'/'failover'.",
+     "prompt_for_learner": "Read the technical notes. Write a customer notice (80–100 words) in plain English, then record a 30-second explanation for a worried customer.",
+     "constraints": [
+      "Không dùng quá 2 thuật ngữ kỹ thuật và phải giải thích nếu dùng.",
+      "Không che giấu thời gian khắc phục.",
+      "Giọng điệu xin lỗi phù hợp, không đổ lỗi."
+     ],
+     "success_criteria": [
+      "Khách hàng hiểu được nguyên nhân/ảnh hưởng/thời gian khắc phục.",
+      "Không thêm cam kết không có trong báo cáo.",
+      "Bản nói phù hợp với bản viết và giọng điệu lịch sự."
+     ],
+     "evidence_required": "Bản thông báo + file ghi âm 30 giây; người chấm đối chiếu dữ kiện với báo cáo gốc.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B1-REG-01",
+     "cefr": "B1",
+     "anchor_days": [
+      1100,
+      1200
+     ],
+     "anchor_content": "Ngày 1100 (Bài học sau sự cố kỹ thuật) + Ngày 1200 (Thảo luận tiến độ dự án lịch sự)",
+     "skills": [
+      "register",
+      "writing"
+     ],
+     "title_vi": "Báo sự cố kỹ thuật cho quản lý trực tiếp vs ban lãnh đạo",
+     "can_do_statement": "Có thể viết hai phiên bản báo cáo cùng sự cố: tin nhắn ngắn cho quản lý trực tiếp và email trang trọng 120 từ cho ban lãnh đạo.",
+     "scenario_vi": "Cùng một sự cố máy chủ bị treo 40 phút; viết tin nhắn nội bộ cho quản lý và email cho ban lãnh đạo.",
+     "prompt_for_learner": "Write (A) a 40–60 word internal chat message to your direct manager and (B) a 110–130 word formal email to the board. Same facts, different register.",
+     "constraints": [
+      "Bản A ngắn, trực tiếp, có đề xuất xử lý ngay.",
+      "Bản B có tiêu đề, kính ngữ, nêu tác động và biện pháp.",
+      "Không bịa thêm dữ kiện."
+     ],
+     "success_criteria": [
+      "Hai bản khác nhau rõ về độ trang trọng, xưng hô, cấu trúc.",
+      "Không xúc phạm cá nhân hay đổ lỗi cảm tính.",
+      "Ban lãnh đạo đọc xong nắm được tác động và hành động."
+     ],
+     "evidence_required": "Hai bản viết + bảng 4 khác biệt register người học tự liệt kê.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B1-PRO-01",
+     "cefr": "B1",
+     "anchor_days": [
+      900,
+      1200
+     ],
+     "anchor_content": "Ngày 900 (Thương lượng giá & điều khoản) + Ngày 1200 (Thảo luận tiến độ dự án lịch sự)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Đọc thông điệp đàm phán với trọng âm tương phản",
+     "can_do_statement": "Có thể nói 4 câu đàm phán, nhấn trọng âm tương phản đúng ý (giá vs thời hạn, không phải mọi từ).",
+     "scenario_vi": "Bạn cần phản hồi khách hàng: 'We can accept the later delivery, but not the higher price.'",
+     "prompt_for_learner": "Say four negotiation sentences chosen by the assessor. Mark the contrastive stress in each and explain the meaning change.",
+     "constraints": [
+      "Không nhấn đều mọi từ.",
+      "Nhấn đúng từ tương phản trong ít nhất 3/4 câu.",
+      "Ngữ điệu xuống ở cuối câu khẳng định, lên nhẹ ở câu đề nghị."
+     ],
+     "success_criteria": [
+      "Người nghe nhận ra đúng ý tương phản.",
+      "Tốc độ nói ổn định, không nuốt âm cuối quan trọng.",
+      "Giải thích được ý nghĩa khi đổi trọng âm."
+     ],
+     "evidence_required": "File ghi âm 4 câu + đánh dấu trọng âm; người chấm nghe và xác nhận.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    }
+   ]
+  },
+  {
+   "cefr": "B2",
+   "day_range": [
+    1211,
+    1560
+   ],
+   "phase": "Trung cấp công việc (nửa sau)",
+   "can_do_summary": "Có thể xử lý khiếu nại, đàm phán hợp đồng, đánh giá hiệu suất và cảnh báo rủi ro tài chính; viết email/hợp đồng rõ ràng và điều tiết giọng điệu theo mức rủi ro.",
+   "tasks": [
+    {
+     "id": "EN-B2-SPK-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1500,
+      1450
+     ],
+     "anchor_content": "Ngày 1500 (Cảnh báo rủi ro thanh khoản và nguy cơ vỡ nợ) + Ngày 1450 (Đàm phán hợp đồng và xử lý số liệu doanh thu)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Cảnh báo rủi ro thanh khoản trong cuộc họp khẩn",
+     "can_do_statement": "Có thể trình bày 2–3 phút cảnh báo rủi ro: dữ kiện, 2 kịch bản, khuyến nghị và yêu cầu quyết định.",
+     "scenario_vi": "Bạn là trưởng bộ phận rủi ro báo cáo ban điều hành về nguy cơ vỡ nợ trong 2 tuần tới.",
+     "prompt_for_learner": "Give a 2–3 minute risk briefing using the assessor's figures: state the risk, compare two scenarios, recommend one action, and ask for a decision.",
+     "constraints": [
+      "Dùng ít nhất 2 cấu trúc điều kiện/giả định.",
+      "Phân biệt rõ dữ kiện và dự đoán.",
+      "Không đọc nguyên văn."
+     ],
+     "success_criteria": [
+      "Nêu đúng con số và mức độ rủi ro.",
+      "So sánh 2 kịch bản có lý lẽ.",
+      "Đề nghị quyết định cụ thể, trả lời được 1 câu hỏi phản biện."
+     ],
+     "evidence_required": "File ghi âm 2–3 phút + ghi chú số liệu 5 dòng + câu hỏi phản biện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B2-WRT-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1300,
+      1250
+     ],
+     "anchor_content": "Ngày 1300 (Rà soát hợp đồng pháp lý doanh nghiệp) + Ngày 1250 (Xử lý khiếu nại bằng ngôn ngữ ngoại giao)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Email xử lý khiếu nại hóa đơn sai lệch",
+     "can_do_statement": "Có thể viết email 160–200 từ thừa nhận sai lệch, trích điều khoản hợp đồng, đề xuất điều chỉnh và giữ thiện chí.",
+     "scenario_vi": "Khách hàng phát hiện hóa đơn cao hơn hợp đồng 12%; bạn là quản lý tài khoản viết thư phản hồi.",
+     "prompt_for_learner": "Write a 160–200 word email: acknowledge the concern, cite the relevant contract clause, explain the correction, and propose a next step.",
+     "constraints": [
+      "Không thừa nhận trách nhiệm pháp lý ngoài hợp đồng.",
+      "Có ít nhất 2 câu điều kiện/giả định lịch sự.",
+      "Giọng điệu bình tĩnh, không phòng thủ."
+     ],
+     "success_criteria": [
+      "Nêu đúng sai lệch 12% và điều khoản liên quan.",
+      "Đề xuất điều chỉnh rõ ràng, có thời hạn.",
+      "Giữ quan hệ, mời khách xác nhận."
+     ],
+     "evidence_required": "Bản email + bản nháp trước/sau và gạch chân các câu thể hiện register.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B2-INT-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1400,
+      1360
+     ],
+     "anchor_content": "Ngày 1400 (Buổi đánh giá hiệu suất công việc) + Ngày 1360 (Chốt thỏa thuận & hẹn qua điện thoại)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Đánh giá hiệu suất có bất đồng về chỉ tiêu",
+     "can_do_statement": "Có thể dẫn dắt 4–5 phút đánh giá: nêu điểm mạnh, phản hồi bất đồng của nhân viên, thống nhất 2 mục tiêu SMART.",
+     "scenario_vi": "Nhân viên cho rằng chỉ tiêu doanh số quý không công bằng vì thiếu dữ liệu thị trường.",
+     "prompt_for_learner": "Role-play a performance review. Listen to the employee's objection, ask one clarifying question, and agree on two measurable goals for next quarter.",
+     "constraints": [
+      "Không tranh cãi cá nhân; dùng 'I understand... however...'.",
+      "Ghi lại 2 mục tiêu SMART có số lượng/thời hạn.",
+      "Xác nhận lại bằng câu hỏi."
+     ],
+     "success_criteria": [
+      "Giải quyết được bất đồng dựa trên dữ kiện.",
+      "Hai mục tiêu đủ Specific/Measurable/Time-bound.",
+      "Nhân viên xác nhận đồng ý sau cuộc họp."
+     ],
+     "evidence_required": "File ghi âm 4–5 phút + biên bản 2 mục tiêu; người đóng vai nhân viên ký xác nhận.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B2-MED-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1300,
+      1500
+     ],
+     "anchor_content": "Ngày 1300 (Rà soát hợp đồng pháp lý doanh nghiệp) + Ngày 1500 (Cảnh báo rủi ro thanh khoản)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Tóm tắt điều khoản hợp đồng cho khách không chuyên",
+     "can_do_statement": "Có thể đọc 4 điều khoản hợp đồng (bản gốc assessor) và viết bản giải thích 120–150 từ bằng tiếng Anh đơn giản, nêu 2 rủi ro chính và việc cần hỏi luật sư.",
+     "scenario_vi": "Một khách hàng nhỏ không có luật sư nhờ bạn giải thích hợp đồng cung cấp dịch vụ.",
+     "prompt_for_learner": "Read four contract clauses. Write a 120–150 word plain-English summary: key obligations, two risks, and two questions to ask a lawyer.",
+     "constraints": [
+      "Không đưa lời khuyên pháp lý khẳng định.",
+      "Đánh dấu rõ 2 câu hỏi cần hỏi luật sư.",
+      "Không bỏ sót điều khoản phạt/thanh toán."
+     ],
+     "success_criteria": [
+      "Tóm tắt đúng nghĩa 4 điều khoản.",
+      "Nêu đủ 2 rủi ro thật từ điều khoản.",
+      "Người đọc không chuyên hiểu được nghĩa vụ của mình."
+     ],
+     "evidence_required": "Bản tóm tắt + 4 điều khoản gốc; người chấm đối chiếu từng nghĩa vụ.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B2-REG-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1250,
+      1500
+     ],
+     "anchor_content": "Ngày 1250 (Xử lý khiếu nại bằng ngôn ngữ ngoại giao) + Ngày 1500 (Cảnh báo rủi ro)",
+     "skills": [
+      "register",
+      "speaking",
+      "writing"
+     ],
+     "title_vi": "Đổi giọng điệu từ thân mật sang ngoại giao trong xử lý khiếu nại",
+     "can_do_statement": "Có thể nói cùng một lời từ chối theo 3 mức: thân mật với đồng nghiệp, lịch sự với khách, ngoại giao trong email chính thức.",
+     "scenario_vi": "Khách yêu cầu hoàn tiền 100% nhưng hợp đồng chỉ hoàn 50%; bạn cần từ chối khéo theo 3 ngữ cảnh.",
+     "prompt_for_learner": "Record/ write the same refusal in three versions: (1) chat to a colleague, (2) phone call to the customer, (3) formal email. Explain one linguistic choice for each.",
+     "constraints": [
+      "Không nói 'No' trần trụi ở bản 2/3.",
+      "Bản 3 có lời xin lỗi, lý do hợp đồng, phương án thay thế.",
+      "Giải thích được ít nhất 1 lựa chọn từ vựng/ngữ pháp mỗi bản."
+     ],
+     "success_criteria": [
+      "Ba bản giữ nguyên sự thật 50% và khác nhau rõ register.",
+      "Khách vẫn thấy được tôn trọng và có lối thoát.",
+      "Giải thích register thuyết phục."
+     ],
+     "evidence_required": "3 bản ghi chữ/ghi âm + bảng giải thích lựa chọn ngôn ngữ.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-B2-PRO-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1500,
+      1450
+     ],
+     "anchor_content": "Ngày 1500 (Cảnh báo rủi ro thanh khoản) + Ngày 1450 (Đàm phán hợp đồng & doanh thu)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Thuyết trình số liệu với nhịp nói và trọng âm thông tin mới",
+     "can_do_statement": "Có thể đọc 3 câu báo cáo tài chính, nhấn đúng thông tin mới/tương phản và ngắt câu đúng chỗ để người nghe theo kịp.",
+     "scenario_vi": "Bạn đọc báo cáo cho ban điều hành: 'Revenue fell by 12 percent, while costs rose by 4 percent.'",
+     "prompt_for_learner": "Read three financial briefing sentences. Mark thought groups and stress, then deliver them twice at a measured pace.",
+     "constraints": [
+      "Ngắt hơi đúng ít nhất 2/3 thought groups.",
+      "Nhấn từ mang thông tin mới/tương phản.",
+      "Không đọc nhanh hơn 140 từ/phút."
+     ],
+     "success_criteria": [
+      "Người nghe ghi lại đúng 3 con số.",
+      "Ngữ điệu thể hiện cảnh báo, không đều đều.",
+      "Phát âm rõ các phụ âm cuối của số/động từ."
+     ],
+     "evidence_required": "File ghi âm + bản đánh dấu thought group; người chấm đối chiếu con số nghe được.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    }
+   ]
+  },
+  {
+   "cefr": "C1",
+   "day_range": [
+    1561,
+    2160
+   ],
+   "phase": "Cao cấp học thuật",
+   "can_do_summary": "Có thể tổng hợp nhiều nguồn, phản biện học thuật, tranh luận chính sách, phỏng vấn/đàm phán phức tạp và điều chỉnh ngôn ngữ theo đối tượng chuyên môn.",
+   "tasks": [
+    {
+     "id": "EN-C1-SPK-01",
+     "cefr": "C1",
+     "anchor_days": [
+      1600,
+      2000
+     ],
+     "anchor_content": "Ngày 1600 (Quarterly Macro Trend Analysis Briefing) + Ngày 2000 (Vạch trần rủi ro điều khoản miễn trừ/bồi thường)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Thuyết trình tổng hợp số liệu vĩ mô và phản biện",
+     "can_do_statement": "Có thể trình bày 3 phút tổng hợp 2 nguồn số liệu mâu thuẫn, nêu giả định, phản biện và khuyến nghị có điều kiện.",
+     "scenario_vi": "Bạn trình bày trước hội đồng đầu tư; hai nguồn số liệu lạm phát lệch nhau 1,2%.",
+     "prompt_for_learner": "Give a 3-minute briefing reconciling two conflicting datasets: explain the discrepancy, state assumptions, critique both, and give a conditional recommendation.",
+     "constraints": [
+      "Phải nêu rõ chỗ chưa chắc chắn, không che giấu.",
+      "Dùng ngôn ngữ giảm nhẹ/điều kiện hợp lý.",
+      "Trả lời 2 câu hỏi Q&A."
+     ],
+     "success_criteria": [
+      "Chỉ ra đúng mâu thuẫn và giả định.",
+      "Khuyến nghị có điều kiện, phân biệt dữ kiện và suy luận.",
+      "Trả lời Q&A nhất quán, thừa nhận giới hạn."
+     ],
+     "evidence_required": "File ghi âm 3 phút + ghi chú 1 trang + 2 câu hỏi Q&A và câu trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C1-WRT-01",
+     "cefr": "C1",
+     "anchor_days": [
+      1950,
+      2050
+     ],
+     "anchor_content": "Ngày 1950 (Institutional Ethics Review & Compliance Dispute) + Ngày 2050 (Vượt qua bế tắc trong đàm phán hợp đồng)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Báo cáo đạo đức nghiên cứu và xung đột lợi ích",
+     "can_do_statement": "Có thể viết báo cáo 250–300 từ phân tích một xung đột lợi ích: dữ kiện, chuẩn đạo đức, 2 phương án xử lý và khuyến nghị.",
+     "scenario_vi": "Một nghiên cứu viên chưa công bố khoản tài trợ từ công ty được đánh giá trong bài báo.",
+     "prompt_for_learner": "Write a 250–300 word ethics review memo using the case facts: identify the conflict, cite two applicable principles, compare two remedies, and recommend one.",
+     "constraints": [
+      "Không suy diễn ý định cá nhân khi chưa có bằng chứng.",
+      "Dùng ít nhất 2 cấu trúc nhượng bộ/giả định.",
+      "Có phần khuyến nghị tách riêng."
+     ],
+     "success_criteria": [
+      "Xác định đúng xung đột và bên liên quan.",
+      "Hai phương án có lợi/hại rõ ràng.",
+      "Khuyến nghị khả thi, tôn trọng quy trình."
+     ],
+     "evidence_required": "Bản memo + ghi chú dữ kiện của assessor và bảng đối chiếu nguyên tắc.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C1-INT-01",
+     "cefr": "C1",
+     "anchor_days": [
+      2100,
+      1900
+     ],
+     "anchor_content": "Ngày 2100 (STAR Mock Interview & Conflict Resolution Practice) + Ngày 1900 (Job Interview: Self-Introduction & Strengths)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Phỏng vấn hành vi STAR và xử lý câu hỏi khó",
+     "can_do_statement": "Có thể trả lời 2 câu hỏi hành vi theo STAR, xử lý câu hỏi vặn về điểm yếu và đặt 2 câu hỏi ngược cho nhà tuyển dụng.",
+     "scenario_vi": "Bạn phỏng vấn vị trí chuyên viên phân tích; người phỏng vấn hỏi về xung đột nhóm và điểm yếu.",
+     "prompt_for_learner": "Role-play a 6-minute interview: answer two behavioural questions using STAR, handle one pressure follow-up, and ask two thoughtful questions.",
+     "constraints": [
+      "Mỗi câu trả lời STAR ≤ 90 giây, có kết quả đo được.",
+      "Không nói 'I have no weakness'.",
+      "Hai câu hỏi ngược phải gắn với công việc/công ty."
+     ],
+     "success_criteria": [
+      "Đủ S-T-A-R và kết quả cụ thể.",
+      "Xử lý câu hỏi vặn bình tĩnh, không phòng thủ.",
+      "Câu hỏi ngược thể hiện đã tìm hiểu vai trò."
+     ],
+     "evidence_required": "File ghi âm 6 phút + phiếu chấm STAR của người phỏng vấn.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C1-MED-01",
+     "cefr": "C1",
+     "anchor_days": [
+      1800,
+      2050
+     ],
+     "anchor_content": "Ngày 1800 (Nghệ thuật trào phúng & đảo ngữ nhấn mạnh) + Ngày 2050 (Vượt qua bế tắc trong đàm phán hợp đồng)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Trung gian hòa giải hai bản tường thuật về bế tắc đàm phán",
+     "can_do_statement": "Có thể đọc hai bản tường thuật 150 từ về cùng một phiên đàm phán thất bại (một bản dùng ngôn ngữ cảm tính/trào phúng) và viết bản trung gian 180–220 từ tách dữ kiện khỏi cách diễn đạt.",
+     "scenario_vi": "Hai bên gửi hai bản tường thuật rất khác nhau về cùng một cuộc đàm phán hợp đồng thất bại; bạn viết bản tóm tắt trung lập cho cấp trên.",
+     "prompt_for_learner": "Compare two 150-word accounts. Write a 180–220 word neutral synthesis: verified facts, framing differences, and two questions for further verification.",
+     "constraints": [
+      "Tách rõ 'fact' và 'interpretation'.",
+      "Không dùng lại cách diễn đạt cảm tính/trào phúng mà không trích dẫn.",
+      "Nêu ít nhất 2 điểm khác biệt khung diễn đạt."
+     ],
+     "success_criteria": [
+      "Dữ kiện trung lập, không thiên vị bản nào.",
+      "Chỉ ra đúng khác biệt trong cách diễn đạt và tác động của nó.",
+      "Câu hỏi kiểm chứng cụ thể, có thể trả lời được."
+     ],
+     "evidence_required": "Bản tổng hợp + bảng đối chiếu 2 bản tường thuật; người chấm kiểm dữ kiện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C1-REG-01",
+     "cefr": "C1",
+     "anchor_days": [
+      1750,
+      1650
+     ],
+     "anchor_content": "Ngày 1750 (Phỏng vấn xin việc: kinh nghiệm & động lực) + Ngày 1650 (Nghệ thuật tự giễu và đối đáp trong phòng biên kịch Sitcom)",
+     "skills": [
+      "register",
+      "speaking",
+      "writing"
+     ],
+     "title_vi": "Điều tiết giọng điệu trong phòng biên kịch và email nhà đầu tư",
+     "can_do_statement": "Có thể chuyển cùng một ý phê bình kịch bản thành 3 phiên bản: hài tự giễu trong phòng biên kịch, góp ý chuyên môn trực tiếp, và email trang trọng cho nhà đầu tư.",
+     "scenario_vi": "Kịch bản có lỗi logic ở hồi 2; bạn cần góp ý mà không làm mất mặt biên kịch mới và vẫn báo nhà đầu tư đúng mức rủi ro.",
+     "prompt_for_learner": "Write/ record three versions of one critique (60–80 words each): (A) self-deprecating humor in the writers' room, (B) direct professional feedback to the writer, (C) formal risk note to an investor. Explain the register shifts.",
+     "constraints": [
+      "Bản A có yếu tố hài nhẹ, không xúc phạm.",
+      "Bản B rõ lỗi và đề xuất sửa.",
+      "Bản C không dùng tiếng lóng, nêu rủi ro và phương án."
+     ],
+     "success_criteria": [
+      "Cùng một sự thật nhưng ba mức độ/đối tượng khác nhau rõ.",
+      "Không làm mất mặt cá nhân ở bản A/B.",
+      "Nhà đầu tư thấy được rủi ro mà không hoảng loạn."
+     ],
+     "evidence_required": "3 bản viết/ghi âm + bảng giải thích 3 chiến lược register.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C1-PRO-01",
+     "cefr": "C1",
+     "anchor_days": [
+      1800,
+      1600
+     ],
+     "anchor_content": "Ngày 1800 (Đảo ngữ nhấn mạnh 'Under no circumstances...' & trào phúng) + Ngày 1600 (Quarterly Macro Trend Analysis Briefing)",
+     "skills": [
+      "pronunciation",
+      "listening",
+      "speaking"
+     ],
+     "title_vi": "Nghe bài phát biểu và tái hiện ngữ điệu nhấn mạnh/đảo ngữ",
+     "can_do_statement": "Có thể nghe 45–60 giây bài nói có đảo ngữ/nhấn mạnh, ghi lại 3 điểm nhấn và tái hiện 2 câu với ngữ điệu phù hợp.",
+     "scenario_vi": "Người chấm đọc một đoạn 60 giây về rủi ro chính sách có câu 'Under no circumstances should we ignore...' và 'What this means for you is...'.",
+     "prompt_for_learner": "Listen twice. Note three stressed/emphatic phrases and the speaker's stance, then re-record two sentences with matching intonation.",
+     "constraints": [
+      "Không nhìn chữ ở lần nghe đầu.",
+      "Xác định đúng thái độ (cảnh báo/phản biện).",
+      "Tái hiện đúng trọng âm tương phản và ngắt câu."
+     ],
+     "success_criteria": [
+      "Ghi đúng ≥2/3 cụm nhấn.",
+      "Xác định đúng thái độ người nói.",
+      "Bản đọc lại giữ được ý nhấn, dễ nghe."
+     ],
+     "evidence_required": "Phiếu ghi chú + file ghi âm; người thật nghe so sánh bản gốc.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    }
+   ]
+  },
+  {
+   "cefr": "C2",
+   "day_range": [
+    2161,
+    2520
+   ],
+   "phase": "Như người bản xứ",
+   "can_do_summary": "Có thể xử lý ngôn ngữ tinh tế (doubletalk, euphemism, châm biếm, register đa tầng), tổng hợp và bảo vệ nghiên cứu, dẫn dắt đàm phán/ngoại giao và nói tự nhiên với nối âm/ngữ điệu.",
+   "tasks": [
+    {
+     "id": "EN-C2-SPK-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2500,
+      2200
+     ],
+     "anchor_content": "Ngày 2500 (Diplomatic Corporate Parlance) + Ngày 2200 (Political Doublespeak and Bureaucratic Euphemisms)",
+     "skills": [
+      "speaking",
+      "mediation"
+     ],
+     "title_vi": "Phát biểu ngoại giao và trả lời họp báo về một điều khoản gây tranh cãi",
+     "can_do_statement": "Có thể phát biểu 2 phút về một điều khoản hợp đồng gây tranh cãi, thừa nhận rủi ro nhưng không che giấu, rồi trả lời 3 câu hỏi báo chí khó.",
+     "scenario_vi": "Bạn là phát ngôn viên công ty sau khi điều khoản miễn trừ bị báo chí chất vấn.",
+     "prompt_for_learner": "Deliver a 2-minute press statement and handle 3 tough questions. Be diplomatic but do not deny documented facts; state next steps clearly.",
+     "constraints": [
+      "Không dùng doublespeak để phủ nhận dữ kiện đã công bố.",
+      "Có ít nhất 2 cấu trúc giảm nhẹ/điều kiện.",
+      "Xác nhận lại thông tin quan trọng khi bị hỏi vặn."
+     ],
+     "success_criteria": [
+      "Báo chí ghi đúng 3 dữ kiện cốt lõi.",
+      "Giữ thiện chí, không công kích cá nhân.",
+      "Đưa ra bước tiếp theo có mốc thời hạn."
+     ],
+     "evidence_required": "File ghi âm 3–4 phút + 3 câu hỏi báo chí và câu trả lời; người đóng vai phóng viên xác nhận.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C2-WRT-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2520,
+      2450
+     ],
+     "anchor_content": "Ngày 2520 (Narrowing Down the Capstone Inquiry) + Ngày 2450 (Bảo vệ đề cương nghiên cứu tiến sĩ)",
+     "skills": [
+      "writing",
+      "mediation"
+     ],
+     "title_vi": "Bảo vệ đề cương tiến sĩ và phản hồi phản biện",
+     "can_do_statement": "Có thể viết bản phản hồi 300–350 từ cho 2 nhận xét phản biện: chấp nhận điểm đúng, bảo vệ có giới hạn điểm khác, đề xuất chỉnh sửa cụ thể.",
+     "scenario_vi": "Hội đồng nhận xét phạm vi nghiên cứu quá rộng và phương pháp chưa đủ kiểm chứng.",
+     "prompt_for_learner": "Write a 300–350 word response to two reviewer critiques: concede valid points, defend where justified, and specify concrete revisions.",
+     "constraints": [
+      "Không thay đổi trọng tâm nghiên cứu mà không giải thích.",
+      "Trích dẫn ít nhất 2 tiêu chí/nguồn phương pháp.",
+      "Phân biệt rõ điều chỉnh bắt buộc và đề xuất bổ sung."
+     ],
+     "success_criteria": [
+      "Trả lời đủ cả 2 nhận xét, có lý lẽ và giới hạn.",
+      "Thể hiện giọng học thuật điềm tĩnh, không phòng thủ cảm tính.",
+      "Người đọc hình dung được đề cương sửa đổi."
+     ],
+     "evidence_required": "Bản phản hồi + bản nháp gạch đầu dòng; người chấm đối chiếu từng nhận xét.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C2-INT-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2250,
+      2350
+     ],
+     "anchor_content": "Ngày 2250 (Chiến lược bảo vệ luận điểm và đàm phán học thuật) + Ngày 2350 (Mastering Academic Citations and Avoiding Plagiarism)",
+     "skills": [
+      "interaction",
+      "speaking",
+      "mediation"
+     ],
+     "title_vi": "Điều phối xung đột học thuật và bảo vệ trích dẫn",
+     "can_do_statement": "Có thể dẫn dắt 5–6 phút trao đổi giữa hai quan điểm về trích dẫn: làm rõ khác biệt, hỏi lại nguồn, tóm tắt điểm đồng thuận và đề xuất bước xử lý.",
+     "scenario_vi": "Một đồng nghiệp cáo buộc bài của bạn thiếu trích dẫn; bạn cho rằng đó là kiến thức phổ thông; có người thứ ba chứng kiến.",
+     "prompt_for_learner": "Role-play a three-person mediation: clarify the disputed passage, ask for the exact source, summarize both positions, and propose a fair correction process.",
+     "constraints": [
+      "Không ngắt lời người khác quá 5 giây.",
+      "Phải hỏi lại ít nhất 2 câu làm rõ.",
+      "Tóm tắt được lập trường hai bên không thiên vị."
+     ],
+     "success_criteria": [
+      "Làm rõ đúng đoạn tranh chấp và nguồn.",
+      "Đề xuất quy trình sửa công bằng, có thời hạn.",
+      "Hai bên xác nhận tóm tắt là đúng."
+     ],
+     "evidence_required": "File ghi âm 5–6 phút + biên bản tóm tắt 3–4 dòng; người thứ ba xác nhận tính trung lập.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C2-MED-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2400,
+      2300
+     ],
+     "anchor_content": "Ngày 2400 (Tinh thông lời nói kết nối trong diễn ngôn tự nhiên) + Ngày 2300 (Bình luận kinh tế vĩ mô & quyết sách tiền tệ)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Chuyển bài bình luận kinh tế thành 2 bản cho 2 khán giả",
+     "can_do_statement": "Có thể viết hai bản giải thích cùng một bài kinh tế 200 từ: bản A 120 từ cho công chúng phổ thông, bản B 100 từ cho nhà đầu tư chuyên nghiệp.",
+     "scenario_vi": "Bạn là biên tập viên phải chuyển bài phân tích chính sách tiền tệ cho hai đối tượng khác nhau.",
+     "prompt_for_learner": "Write two adaptations of the assessor's 200-word economic text: (A) 120 words for a general audience, (B) 100 words for professional investors. Keep facts accurate.",
+     "constraints": [
+      "Bản A không dùng quá 2 thuật ngữ chuyên ngành, phải giải thích.",
+      "Bản B giữ đúng thuật ngữ và con số.",
+      "Không thêm dự đoán không có trong bài gốc."
+     ],
+     "success_criteria": [
+      "Cả hai bản đúng dữ kiện và không làm sai ý gốc.",
+      "Bản A dễ hiểu, bản B súc tích chuyên nghiệp.",
+      "Khác biệt ngôn ngữ thể hiện rõ đối tượng."
+     ],
+     "evidence_required": "Hai bản viết + bảng đối chiếu thuật ngữ/khán giả; người chấm kiểm dữ kiện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C2-REG-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2520,
+      2200
+     ],
+     "anchor_content": "Ngày 2520 (Narrowing Down the Capstone Inquiry) + Ngày 2200 (Political Doublespeak & Bureaucratic Euphemisms)",
+     "skills": [
+      "register",
+      "speaking",
+      "writing"
+     ],
+     "title_vi": "Đổi register qua 3 tầng: bạn bè – đồng nghiệp – hội đồng",
+     "can_do_statement": "Có thể trình bày cùng một đề xuất nghiên cứu theo 3 mức: nói nhanh với bạn (30 giây), họp nhóm chuyên môn (60 giây), phát biểu hội đồng (90 giây), có chuyển đổi từ vựng/ngữ pháp rõ.",
+     "scenario_vi": "Bạn xin ý kiến về đề tài capstone: với bạn thân, với nhóm nghiên cứu, với hội đồng xét duyệt.",
+     "prompt_for_learner": "Record three versions of the same research proposal for (A) a close friend, (B) a peer research group, (C) a formal committee. Then explain the 3 main register shifts.",
+     "constraints": [
+      "Không dùng từ chuyên ngành chưa giải thích ở bản A.",
+      "Bản C có lời chào, mục tiêu, phương pháp, giới hạn, kết thúc lịch sự.",
+      "Không đọc nguyên văn cùng một script cho cả ba."
+     ],
+     "success_criteria": [
+      "Ba bản khác nhau rõ về độ dài, từ vựng, cấu trúc câu và xưng hô.",
+      "Nội dung học thuật nhất quán giữa ba bản.",
+      "Giải thích được các chuyển đổi register bằng ví dụ."
+     ],
+     "evidence_required": "3 file ghi âm + bảng 3 chuyển đổi register; người chấm xác nhận.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    },
+    {
+     "id": "EN-C2-PRO-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2400,
+      2500
+     ],
+     "anchor_content": "Ngày 2400 (Tinh thông lời nói kết nối trong diễn ngôn tự nhiên) + Ngày 2500 (Diplomatic Corporate Parlance)",
+     "skills": [
+      "pronunciation",
+      "speaking",
+      "listening"
+     ],
+     "title_vi": "Nói tự nhiên với nối âm, nhịp và ngữ điệu diễn ngôn",
+     "can_do_statement": "Có thể trình bày 90 giây không nhìn chữ, dùng nối âm/giản lược tự nhiên, ngắt nhịp theo ý và nhấn từ khóa đúng; người nghe hiểu không cần nhắc lại.",
+     "scenario_vi": "Bạn trình bày miệng một đoạn lập luận 90 giây về một điều khoản chính sách; người chấm nghe và ghi lại các chỗ cần nhắc lại.",
+     "prompt_for_learner": "Deliver a 90-second unscripted talk on a policy clause. Use at least three connected-speech patterns; then answer one clarification question without repeating the whole talk.",
+     "constraints": [
+      "Không đọc.",
+      "Có ít nhất 3 chỗ nối âm/giảm âm tự nhiên.",
+      "Trả lời câu hỏi làm rõ trong ≤ 20 giây."
+     ],
+     "success_criteria": [
+      "Người nghe ghi đúng luận điểm chính và không phải nhắc lại quá 1 lần.",
+      "Nhịp nói tự nhiên, không ngắt vụn từng từ.",
+      "Trả lời câu hỏi làm rõ đúng trọng tâm."
+     ],
+     "evidence_required": "File ghi âm 90 giây + câu hỏi làm rõ; người thật nghe và ghi nhận các chỗ phải nhắc lại.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "bands": 6,
+  "tasks": 36,
+  "skills": {
+   "speaking": 23,
+   "pronunciation": 9,
+   "writing": 17,
+   "interaction": 6,
+   "mediation": 9,
+   "register": 6,
+   "listening": 3
+  }
+ },
+ "integrity": {
+  "all_anchor_days_exist": true,
+  "anchors_within_band": true,
+  "human_assessment_required_all": true,
+  "rubric_axes": 4,
+  "scale_max": 3
+ }
+}

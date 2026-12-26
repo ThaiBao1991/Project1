@@ -8,8 +8,22 @@
 //     trong CacheStorage "vocab-media-v1" (xem _fetchBundleBytes).
 //
 // Äá»•i VERSION khi sá»­a app shell Ä‘á»ƒ buá»™c cáº­p nháº­t.
-const VERSION = "vocab-v20";
-const SHELL = [
+// Parity 2026-12-26: 2520-day listening + local parity audio via VocabularyAudio; retain offline lessons.
+const VERSION = "vocab-v21"; // refresh reference-quiz and optional score-version UI R4 2026-12-24; preserve same offline day cache
+const SHELL = [ // source681 reviewed supplement documents; keep the installed cache namespace
+    "./ja-listen-practice/day-signatures.json", // Keep the large page out of install; cache it only on actual use.
+    "./communication-lab/source-catalog-v1.json", // New approved supplements are verified and cached on relevant day, not all during install.
+    "./communication-lab/performance-checkpoints.html",
+    "./communication-lab/early-transfer.html",
+    "./communication-lab/label-workshop.html",
+    "./communication-lab/source681-158.html",
+    "./communication-lab/source681-166.html",
+    "./communication-lab/source681-232.html",
+    "./communication-lab/source681-284.html",
+    "./communication-lab/source681-332.html",
+    "./communication-lab/source681-913.html",
+    "./communication-lab/advanced.html", // Two optional long-form JA practice units; keep the existing user cache.
+    "./communication-lab/index.html", // optional, small self-contained Japanese activity; no progress cache changed
     "./",
     "./index.html",
     "./style.css",
@@ -54,7 +68,7 @@ self.addEventListener("fetch", (e) => {
     let url;
     try { url = new URL(req.url); } catch (_) { return; }
     const publicRecording = url.origin === "https://raw.githubusercontent.com" &&
-        /^\/ThaiBao1991\/VocabularyData\/main\/course-audio\/[0-9a-f]{2}\/[0-9a-f]{16}\.mp3$/.test(url.pathname);
+        /^\/ThaiBao1991\/(?:VocabularyData|VocabularyAudio)\/main\/course-audio\/[0-9a-f]{2}\/[0-9a-f]{16}\.mp3$/.test(url.pathname);
     if (url.origin !== self.location.origin && !publicRecording) return;
 
     if ((url.pathname.includes("/lessons/") || url.pathname.includes("/course-audio/")) && url.pathname.endsWith(".mp3")) {

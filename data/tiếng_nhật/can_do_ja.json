@@ -1,0 +1,1599 @@
+{
+ "schema": "vocabapp.can_do_taskbank.v1",
+ "language": "Tiếng Nhật",
+ "slug": "tiếng_nhật",
+ "created_at": "2026-12-25T22:18:11",
+ "scope": "DEV3 JA Phase 2 — additive data only; no shared UI files modified; productive Can-do tasks anchored to live days after Phase 2",
+ "reference": "CEFR Companion Volume (Council of Europe) & JF Standard Can-do task design; not a certification",
+ "rubric": {
+  "scale": [
+   {
+    "score": 0,
+    "label": "Chưa làm được",
+    "desc": "Không hoàn thành nhiệm vụ hoặc không thể hiện được ý định giao tiếp bằng tiếng Nhật."
+   },
+   {
+    "score": 1,
+    "label": "Cần làm mẫu",
+    "desc": "Hoàn thành một phần khi có mẫu/gợi ý; lỗi trợ từ, chia thể, kính ngữ hoặc phát âm cản trở người nghe/đọc hiểu ở nhiều chỗ."
+   },
+   {
+    "score": 2,
+    "label": "Tự làm đủ ý",
+    "desc": "Tự hoàn thành mục đích trong tình huống quen; lỗi nhỏ về trợ từ/chia thể/âm không làm thay đổi kết quả."
+   },
+   {
+    "score": 3,
+    "label": "Thích nghi",
+    "desc": "Tự xử lý khi điều kiện, đối tượng hoặc mức lịch sự thay đổi; diễn đạt tự nhiên, mạch lạc, đúng register です・ます/thân mật/kính ngữ."
+   }
+  ],
+  "axes": [
+   {
+    "id": "task",
+    "name": "Hiểu đúng dữ kiện & hoàn thành mục đích",
+    "desc": "Trả lời đúng câu hỏi/đủ thông tin bắt buộc; không bỏ sót dữ kiện quyết định (giờ, giá, địa điểm, điều kiện, tên, con số)."
+   },
+   {
+    "id": "language",
+    "name": "Độ chính xác tiếng Nhật",
+    "desc": "Trợ từ, chia động từ/tính từ, thể lịch sự/thân mật, kính ngữ, chữ kana/kanji; khi nói rõ âm dài, âm ngắt っ, trường âm và ngữ điệu đủ để hiểu."
+   },
+   {
+    "id": "register",
+    "name": "Register & xưng hô",
+    "desc": "Chọn đúng です・ます/thân mật/kính ngữ, cách gọi người nghe, mức khiêm nhường/tôn kính phù hợp với khách, cấp trên, bạn bè hoặc người lạ."
+   },
+   {
+    "id": "interaction",
+    "name": "Tương tác & xử lý thay đổi",
+    "desc": "Hỏi lại, xác nhận, diễn đạt lại, phản hồi khi dữ kiện/người nghe thay đổi; giữ mạch hội thoại hoặc văn bản."
+   }
+  ],
+  "pass_rule": "Đề xuất đạt một Can-do khi đạt ≥2 ở cả 4 trục (trong đó trục task và trục trọng tâm kỹ năng đạt 3) trên HAI tình huống mới khác nhau, không có lỗi làm sai kết quả quyết định; cần người chấm độc lập.",
+  "evidence_rule": "Mỗi lần đánh giá lưu: bản ghi âm/bản viết của người học, tình huống (đã ẩn đáp án mẫu), ngày/chặng, người chấm, ngày chấm, điểm 4 trục, ghi chú lỗi cụ thể (trợ từ, chia thể, kính ngữ, âm dài/âm ngắt)."
+ },
+ "bands": [
+  {
+   "cefr": "A1",
+   "day_range": [
+    1,
+    300
+   ],
+   "phase": "Vỡ lòng chữ cái & phát âm + Ghép âm & Từ đơn sinh tồn",
+   "can_do_summary": "Có thể chào hỏi, tự giới thiệu tên/nghề/gia đình, gọi món/giá đơn giản, hỏi đường/thủ tục ngắn, nhờ giúp lịch sự và đọc rõ âm dài/âm ngắt cơ bản.",
+   "tasks": [
+    {
+     "id": "JA-A1-SPK-01",
+     "cefr": "A1",
+     "anchor_days": [
+      1,
+      2,
+      3,
+      42
+     ],
+     "anchor_content": "Ngày 1 (Chào buổi sáng và đọc tên màu trên tấm thẻ) + Ngày 2 (Nhìn ảnh gia đình: bác gái hay bà?) + Ngày 3 (Giới thiệu tên và nghề ở buổi học đầu tiên) + Ngày 42 (— Nhận ra người thân trong ảnh)",
+     "skills": [
+      "speaking",
+      "pronunciation"
+     ],
+     "title_vi": "Tự giới thiệu tên, nghề và hai người thân trong 50 giây",
+     "can_do_statement": "Có thể tự giới thiệu tên, nghề nghiệp, hai thành viên gia đình bằng câu lịch sự です・ます và kết thúc bằng lời cảm ơn.",
+     "scenario_vi": "Bạn vào buổi học tiếng Nhật đầu tiên; hãy giới thiệu bản thân, nghề nghiệp và chỉ hai người trong ảnh gia đình (bố/mẹ/anh/chị).",
+     "prompt_for_learner": "Nói 45–60 giây: mở đầu bằng はじめまして, nói tên và nghề bằng 〜です, giới thiệu 2 người thân (ví dụ これは父です / 母です), kết thúc bằng ありがとうございます. Không đọc nguyên văn hội thoại mẫu.",
+     "constraints": [
+      "Không đọc nguyên văn hội thoại mẫu.",
+      "Dùng ít nhất 4 từ thuộc ngày 1–3, 42 (ví dụ おはよう, お父さん, お母さん, 運転手, 建築家).",
+      "Dùng です・ます khi nói với người mới gặp; không dùng thể thân mật.",
+      "Nói rõ âm dài/âm ngắt ở các từ katakana nếu có."
+     ],
+     "success_criteria": [
+      "Người nghe nắm được tên, nghề và 2 người thân.",
+      "Có câu mở đầu và kết thúc lịch sự.",
+      "Không lỗi nặng khiến người nghe không hiểu."
+     ],
+     "evidence_required": "File ghi âm 45–60 giây + phiếu tự đánh giá 4 trục; người chấm ghi lỗi phát âm/trợ từ cụ thể.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "はじめまして",
+      "お父さん",
+      "お母さん",
+      "おはよう",
+      "ありがとう"
+     ]
+    },
+    {
+     "id": "JA-A1-WRT-02",
+     "cefr": "A1",
+     "anchor_days": [
+      5,
+      65
+     ],
+     "anchor_content": "Ngày 5 (— Xin trà ở căng tin) + Ngày 65 (— Gọi cơm cá mòi ở quán ăn)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Tin nhắn gọi trà và cơm trưa ở căng tin",
+     "can_do_statement": "Có thể viết 4 dòng tiếng Nhật gọi món đơn giản, hỏi món có kèm gì và cảm ơn.",
+     "scenario_vi": "Bạn ở căng tin trường, muốn gọi trà và một suất cơm cá mòi; bạn nhắn cho nhân viên hoặc viết vào phiếu gọi món.",
+     "prompt_for_learner": "Viết 4 câu ngắn: (1) chào/hỏi, (2) gọi お茶 và 定食, (3) hỏi set có kèm ご飯/味噌汁 không, (4) cảm ơn. Có thể dùng mẫu 〜をください, 〜はありますか, 見せてください.",
+     "constraints": [
+      "Mỗi câu tối đa 12 từ.",
+      "Dùng ít nhất 3 danh từ trong ngày 5/65.",
+      "Dùng です・ます hoặc mẫu ください phù hợp người phục vụ.",
+      "Không chép nguyên đoạn hội thoại mẫu."
+     ],
+     "success_criteria": [
+      "Đủ 4 ý: chào, gọi món, hỏi món kèm, cảm ơn.",
+      "Không nhầm お茶 với ご飯 hoặc 水.",
+      "Câu có trợ từ を/は/の cơ bản rõ ràng."
+     ],
+     "evidence_required": "Ảnh/bản chữ 4 dòng do người học tự viết; người chấm đối chiếu món gọi.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "お茶",
+      "ご飯",
+      "定食",
+      "見せてください",
+      "ついていますか"
+     ]
+    },
+    {
+     "id": "JA-A1-INT-03",
+     "cefr": "A1",
+     "anchor_days": [
+      20,
+      26,
+      27
+     ],
+     "anchor_content": "Ngày 20 (— Tìm phòng họp và lấy tài liệu) + Ngày 26 (Đổi sân ga trước khi lên tàu) + Ngày 27 (— Lấy số chờ khám khi đau họng)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Hỏi phòng họp, đổi sân ga và lấy số chờ khám",
+     "can_do_statement": "Có thể hỏi và xác nhận lại địa điểm, sân ga, giờ và thủ tục ở ba tình huống công cộng.",
+     "scenario_vi": "Ba đoạn hội thoại ngắn: (1) tìm phòng họp tầng hai, (2) nghe thông báo đổi từ sân ga 2 sang sân ga 4, (3) đến phòng khám hỏi cách lấy số và điền tờ khai.",
+     "prompt_for_learner": "Đóng vai với người thật/người chấm: mỗi tình huống hỏi ít nhất 2 câu, nhắc lại thông tin vừa nghe để xác nhận, cảm ơn khi xong.",
+     "constraints": [
+      "Không xem script khi nói.",
+      "Phải hỏi lại hoặc nhắc lại khi nghe đổi sân ga/giờ.",
+      "Dùng すみません, 〜はどこですか / どの部屋ですか, 〜番ホーム, お願いします.",
+      "Giữ です・ます với người lạ."
+     ],
+     "success_criteria": [
+      "Xác định đúng phòng, sân ga và thủ tục khám.",
+      "Có ít nhất 1 câu xác nhận lại thông tin.",
+      "Phản hồi được khi người đối thoại đổi dữ kiện (ví dụ đổi sân ga)."
+     ],
+     "evidence_required": "File ghi âm 3 tình huống + phiếu quan sát của người đối thoại.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "どの部屋",
+      "持ってきてください",
+      "四番ホーム",
+      "診ていただきたい",
+      "書いてください"
+     ]
+    },
+    {
+     "id": "JA-A1-MED-04",
+     "cefr": "A1",
+     "anchor_days": [
+      6,
+      65,
+      300
+     ],
+     "anchor_content": "Ngày 6 (Hỏi quầy bán vé ở nhà ga) + Ngày 65 (— Gọi cơm cá mòi ở quán ăn) + Ngày 300 (— Mùa hè trong khu vườn)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Giải thích bảng chỉ dẫn/món ăn cho bạn mới bằng tiếng Nhật đơn giản",
+     "can_do_statement": "Có thể đọc thông tin ngắn về quầy vé, suất ăn và khu vườn rồi viết lại 4 dòng dễ hiểu cho người mới.",
+     "scenario_vi": "Một bạn mới chưa biết tiếng Nhật nhờ bạn giải thích: quầy vé ở đâu, suất 定食 có gì, và vườn nhà trồng rau gì. Người chấm cung cấp 3 thông tin ngắn.",
+     "prompt_for_learner": "Viết 4 dòng tiếng Nhật đơn giản: mỗi dòng 1 thông tin, dùng です/ます và từ chỉ vị trí/hiện diện. Giữ đúng dữ kiện, không thêm điều không có trong nguồn.",
+     "constraints": [
+      "Không sao chép nguyên câu của người chấm.",
+      "Mỗi dòng tối đa 12 từ.",
+      "Phải giữ đúng vị trí quầy, thành phần món và loại rau.",
+      "Dùng ít nhất 2 mẫu đã học như 〜はどこですか, 〜があります, 〜です."
+     ],
+     "success_criteria": [
+      "Người đọc làm theo được mà không hỏi lại.",
+      "Đúng cả 3 dữ kiện quầy/món/rau.",
+      "Không suy diễn thêm giá cả hay địa chỉ không nêu."
+     ],
+     "evidence_required": "Bản 4 dòng + 3 thông tin gốc của người chấm; người chấm đối chiếu từng dữ kiện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "切符",
+      "窓口",
+      "定食",
+      "ご飯",
+      "野菜"
+     ]
+    },
+    {
+     "id": "JA-A1-REG-05",
+     "cefr": "A1",
+     "anchor_days": [
+      5,
+      18,
+      29
+     ],
+     "anchor_content": "Ngày 5 (— Xin trà ở căng tin) + Ngày 18 (— Thử áo sơ mi trong cửa hàng) + Ngày 29 (Mượn từ điển trước tiết học)",
+     "skills": [
+      "register",
+      "speaking"
+     ],
+     "title_vi": "Xin phép thử áo/mượn từ điển/xin trà theo hai mức lịch sự",
+     "can_do_statement": "Có thể nói cùng một lời nhờ ở mức thân mật với bạn và mức lịch sự với thầy/cô hoặc nhân viên.",
+     "scenario_vi": "Bạn cần: thử áo sơ mi, mượn từ điển trước giờ học và xin cốc trà. Hãy nói hai phiên bản cho mỗi việc: với bạn thân và với giáo viên/nhân viên.",
+     "prompt_for_learner": "Ghi 2 phiên bản cho 2 việc do người chấm chọn: bản thân mật và bản lịch sự です・ます. Sau đó chỉ ra 1 khác biệt về từ ngữ/đuôi câu.",
+     "constraints": [
+      "Bản lịch sự phải dùng 〜てもいいですか hoặc 〜をください / お願いします.",
+      "Bản thân mật không dùng kính ngữ với bạn bè.",
+      "Không dùng giọng ra lệnh với giáo viên.",
+      "Giải thích được ít nhất 1 khác biệt."
+     ],
+     "success_criteria": [
+      "Người nghe phân biệt được bạn thân và giáo viên.",
+      "Hai bản giữ cùng nội dung nhưng khác mức lịch sự rõ.",
+      "Không có lỗi khiến người nghe hiểu nhầm là ra lệnh."
+     ],
+     "evidence_required": "2 file ghi âm + ghi chú khác biệt register của người học; người chấm xác nhận.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "してもいいですか",
+      "辞書",
+      "先生",
+      "コップ",
+      "ください"
+     ]
+    },
+    {
+     "id": "JA-A1-PRO-06",
+     "cefr": "A1",
+     "anchor_days": [
+      6,
+      10,
+      120
+     ],
+     "anchor_content": "Ngày 6 (Hỏi quầy bán vé ở nhà ga) + Ngày 10 (Từ vựng về công nghệ 10) + Ngày 120 (— Xác nhận âm dài trong tên sản phẩm)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Đọc to 6 từ có âm dài/âm ngắt và 1 câu hỏi ngắn",
+     "can_do_statement": "Có thể đọc rõ các từ katakana có trường âm ー và từ có っ nhỏ, ngắt đúng chỗ, không thêm/bớt âm.",
+     "scenario_vi": "Người chấm đưa thẻ gồm 6 từ (ví dụ パソコン, スマホ, インターネット, メール, ケーキ, きっぷ) và 1 câu hỏi ngắn trong ngày 6/10/120.",
+     "prompt_for_learner": "Đọc to lần 1 khi chưa nhìn dấu; người chấm đánh dấu; sau đó đọc lần 2 sau khi người học tự đánh dấu ー và っ. Không đọc theo IPA/phiên âm máy.",
+     "constraints": [
+      "Không xem trước dấu ở lần đọc 1.",
+      "Đọc đủ 6 từ và 1 câu.",
+      "Không đọc きっぷ thành きぷ hay ケーキ thành ケキ.",
+      "Tốc độ vừa phải, không kéo dài âm không có ー."
+     ],
+     "success_criteria": [
+      "Đúng ít nhất 5/6 từ về trường âm/âm ngắt.",
+      "Câu hỏi có ngữ điệu hỏi dễ nhận ra.",
+      "Người nghe hiểu đúng từ được đọc."
+     ],
+     "evidence_required": "2 file ghi âm + bảng chấm của người chấm (người thật nghe, không tự động chấm).",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "パソコン",
+      "スマホ",
+      "インターネット",
+      "メール",
+      "ケーキ",
+      "きっぷ"
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "A2",
+   "day_range": [
+    301,
+    860
+   ],
+   "phase": "Sơ cấp đời sống",
+   "can_do_summary": "Có thể xử lý tình huống đời sống quen thuộc (thời tiết, đặt chỗ, đổi trả, hỏi đường, sức khỏe đơn giản), viết tin nhắn/email ngắn có lý do và điều chỉnh register.",
+   "tasks": [
+    {
+     "id": "JA-A2-SPK-01",
+     "cefr": "A2",
+     "anchor_days": [
+      328,
+      342,
+      595
+     ],
+     "anchor_content": "Ngày 328 (— Trời có thể nhiều mây: nhờ kiểm tra xe, chưa phải đặt xe) + Ngày 342 (— Nhớ mang ô sau trận mưa bất chợt hôm qua) + Ngày 595 (— Nói về thời tiết khi có bão)",
+     "skills": [
+      "speaking",
+      "pronunciation"
+     ],
+     "title_vi": "Kể kế hoạch cuối tuần thay đổi vì thời tiết trong 75 giây",
+     "can_do_statement": "Có thể nói về dự báo thời tiết, lí do đổi kế hoạch và việc sẽ làm, có xác nhận lại với người nghe.",
+     "scenario_vi": "Bạn dự định đi chơi cuối tuần nhưng dự báo có mưa/bão. Hãy kể cho bạn cùng lớp nghe dự định ban đầu, thay đổi và kế hoạch mới.",
+     "prompt_for_learner": "Nói 60–90 giây: dự định ban đầu, thời tiết dự báo (曇り/雨/台風), lí do đổi (vì ... nên ...), kế hoạch mới, hỏi lại bạn. Trả lời 1 câu hỏi follow-up.",
+     "constraints": [
+      "Dùng ít nhất 1 mẫu nguyên nhân/lí do (ので/から/て).",
+      "Nêu rõ ít nhất 1 dữ kiện thời tiết cụ thể.",
+      "Không đọc bài viết sẵn.",
+      "Trả lời được câu hỏi follow-up."
+     ],
+     "success_criteria": [
+      "Đủ trình tự: dự định – thay đổi – kế hoạch mới.",
+      "Dùng đúng thể quá khứ/không quá khứ cơ bản.",
+      "Phát âm rõ 雨/台風/曇り và trợ từ."
+     ],
+     "evidence_required": "File ghi âm 60–90 giây + câu hỏi follow-up của người nghe và câu trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "天気",
+      "曇り",
+      "傘",
+      "台風",
+      "予報"
+     ]
+    },
+    {
+     "id": "JA-A2-WRT-02",
+     "cefr": "A2",
+     "anchor_days": [
+      489,
+      622,
+      657
+     ],
+     "anchor_content": "Ngày 489 (— Chọn phòng cho hai người gần nhà ga) + Ngày 622 (— Đặt lịch chăm sóc da ở salon) + Ngày 657 (— Hẹn gửi địa chỉ và bản đồ đến nhà mới)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Tin nhắn/email đặt phòng, đặt lịch và gửi địa chỉ mới",
+     "can_do_statement": "Có thể viết 80–100 từ để đặt dịch vụ, hỏi điều kiện/giờ trống và cung cấp thông tin liên hệ.",
+     "scenario_vi": "Bạn viết tin nhắn cho khách sạn/salon/nhà trọ: nêu yêu cầu đặt chỗ, hỏi ngày giờ còn trống, hỏi giá/thời gian và gửi thông tin để liên hệ.",
+     "prompt_for_learner": "Viết tin nhắn 80–100 từ: chào, mục đích, 2 điều kiện cụ thể (ngày/giờ/số người), câu hỏi xác nhận, cảm ơn. Có thể dùng mẫu 〜をお願いしたいのですが, 〜はありますか, 〜を教えていただけますか.",
+     "constraints": [
+      "Có lời chào và kết thúc.",
+      "Dùng ít nhất 2 mẫu hỏi/đề nghị lịch sự đã học.",
+      "Không quá 110 từ.",
+      "Không bịa giá/giờ không có trong đề của người chấm."
+     ],
+     "success_criteria": [
+      "Nêu đủ ngày giờ/số người và câu hỏi còn chỗ.",
+      "Giọng lịch sự, không ra lệnh trống không.",
+      "Người đọc có thể trả lời bằng thông tin cụ thể."
+     ],
+     "evidence_required": "Bản tin nhắn 80–100 từ + đề dữ kiện của người chấm.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "予約",
+      "空き",
+      "希望",
+      "料金",
+      "引っ越す",
+      "伝える"
+     ]
+    },
+    {
+     "id": "JA-A2-INT-03",
+     "cefr": "A2",
+     "anchor_days": [
+      372,
+      421,
+      480
+     ],
+     "anchor_content": "Ngày 372 (— Chọn đường đi bộ ra cảng) + Ngày 421 (— Hỏi đổi cỡ áo tại cửa hàng outlet) + Ngày 480 (— Chọn món rau cho người không ăn được cay)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Hỏi đường ra cảng, đổi cỡ áo và gọi món không cay",
+     "can_do_statement": "Có thể hỏi đường, xử lý khi cửa hàng hết cỡ/màu và hỏi món phù hợp với điều kiện ăn uống.",
+     "scenario_vi": "Ba tình huống: (1) hỏi đường đi bộ ra cảng, (2) đổi cỡ áo ở cửa hàng outlet, (3) hỏi quán ăn có món không cay cho người không ăn cay được.",
+     "prompt_for_learner": "Đóng vai cả 3 tình huống: hỏi ít nhất 2 câu mỗi tình huống, lặp lại thông tin chốt, hỏi phương án thay thế khi người đối thoại báo hết cỡ/hết món.",
+     "constraints": [
+      "Phải hỏi lại hoặc xác nhận khi nghe thông tin mới.",
+      "Dùng ít nhất 1 mẫu điều kiện/đề nghị thay thế (例えば 〜なら, 〜てもいいですか).",
+      "Không xem script.",
+      "Giữ lịch sự với nhân viên."
+     ],
+     "success_criteria": [
+      "Chốt được đường đi/cỡ áo/món phù hợp.",
+      "Xử lý được thay đổi dữ kiện.",
+      "Có câu xác nhận cuối cùng."
+     ],
+     "evidence_required": "File ghi âm 3–4 phút + phiếu chấm của người đóng vai.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "港",
+      "この通りをまっすぐ",
+      "サイズ",
+      "色違い",
+      "無理"
+     ]
+    },
+    {
+     "id": "JA-A2-MED-04",
+     "cefr": "A2",
+     "anchor_days": [
+      306,
+      370,
+      595
+     ],
+     "anchor_content": "Ngày 306 (— Cả nhà bị lây cảm lạnh) + Ngày 370 (— Tiếng gió trong đêm bão) + Ngày 595 (— Nói về thời tiết khi có bão)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Tóm tắt thông tin bệnh/thời tiết cho người thân bằng tiếng Nhật đơn giản",
+     "can_do_statement": "Có thể nghe/đọc thông tin ngắn về bệnh cảm hoặc bão rồi viết 4 gạch đầu dòng ngắn, rõ, không thêm điều chưa có.",
+     "scenario_vi": "Người chấm đưa 3 thông báo ngắn: cả nhà bị cảm, đêm bão gió mạnh, cảnh báo bão và việc cần làm. Bạn chuyển ý cho bạn cùng nhà.",
+     "prompt_for_learner": "Viết 4 gạch đầu dòng tiếng Nhật đơn giản (mỗi dòng ≤12 từ): ai bị gì/có chuyện gì, lúc nào, việc cần làm, lời nhắc. Không bỏ sót mốc thời gian hoặc việc cần làm.",
+     "constraints": [
+      "Không thêm thông tin y tế/thời tiết không có trong nguồn.",
+      "Giữ đúng thứ tự việc cần làm.",
+      "Dùng ít nhất 2 mẫu đã học (ví dụ 〜ので, 〜てください, 〜そうです).",
+      "Không chép nguyên văn cả đoạn."
+     ],
+     "success_criteria": [
+      "Đủ 4 ý và đúng mốc thời gian/việc cần làm.",
+      "Người đọc làm theo được.",
+      "Không suy diễn quá mức."
+     ],
+     "evidence_required": "Bản 4 dòng + thông báo gốc; người chấm đối chiếu từng dữ kiện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "風邪",
+      "熱",
+      "台風",
+      "雨",
+      "窓"
+     ]
+    },
+    {
+     "id": "JA-A2-REG-05",
+     "cefr": "A2",
+     "anchor_days": [
+      421,
+      489,
+      622
+     ],
+     "anchor_content": "Ngày 421 (— Hỏi đổi cỡ áo tại cửa hàng outlet) + Ngày 489 (— Chọn phòng cho hai người gần nhà ga) + Ngày 622 (— Đặt lịch chăm sóc da ở salon)",
+     "skills": [
+      "register",
+      "writing"
+     ],
+     "title_vi": "Viết lại cùng một lời đề nghị cho bạn thân và nhân viên",
+     "can_do_statement": "Có thể viết hai phiên bản cùng nội dung: tin nhắn thân mật cho bạn và email/tin nhắn lịch sự cho cửa hàng/dịch vụ.",
+     "scenario_vi": "Bạn muốn đổi cỡ áo/đổi ngày đặt phòng hoặc đổi lịch hẹn. Hãy viết 2 phiên bản 40–60 từ: cho bạn thân và cho nhân viên.",
+     "prompt_for_learner": "Viết bản A (bạn thân) và bản B (nhân viên): cùng một sự việc, khác cách xưng hô và mức lịch sự; bản B có lời chào, lí do, đề nghị rõ và cảm ơn.",
+     "constraints": [
+      "Bản A dùng thể thân mật, không kính ngữ.",
+      "Bản B dùng です・ます và mẫu nhờ lịch sự.",
+      "Không sao chép nguyên văn hai bản.",
+      "Nêu đủ ngày/món/đồ cần đổi."
+     ],
+     "success_criteria": [
+      "Hai bản khác register rõ rệt.",
+      "Cả hai giữ đúng sự thật và yêu cầu.",
+      "Bản B có thể gửi cho nhân viên mà không gây khó chịu."
+     ],
+     "evidence_required": "Hai bản viết + bảng 3 khác biệt register do người học tự nêu.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "アウトレット",
+      "交換",
+      "部屋",
+      "予約",
+      "空き"
+     ]
+    },
+    {
+     "id": "JA-A2-PRO-06",
+     "cefr": "A2",
+     "anchor_days": [
+      313,
+      353,
+      489
+     ],
+     "anchor_content": "Ngày 313 (— Hỏi phí vào cửa và giá chuyến xe: mức giá rẻ chưa phải báo giá) + Ngày 353 (— Cùng đến nhà thi đấu: kiểm tra đúng lịch xe buýt) + Ngày 489 (— Chọn phòng cho hai người gần nhà ga)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Đọc to giá vé, giờ tàu và thời gian đi bộ với số/đếm đúng",
+     "can_do_statement": "Có thể đọc rõ số tiền, giờ, thời lượng và trợ từ đi kèm mà người nghe ghi đúng con số.",
+     "scenario_vi": "Người chấm đưa 3 câu có số: phí vào cửa cho người lớn/học sinh, lịch xe buýt, thời gian đi bộ từ ga đến khách sạn (trong ngày 313/353/489).",
+     "prompt_for_learner": "Đọc to 3 câu lần 1; đánh dấu chỗ ngắt hơi/nhấn số; đọc lần 2 chậm hơn. Người chấm ghi lại các con số nghe được.",
+     "constraints": [
+      "Không đọc nhanh hơn 120 từ/phút.",
+      "Phân biệt 円/時/分 và đơn vị đếm trong câu.",
+      "Ngắt hơi sau cụm số hoặc trợ từ phù hợp.",
+      "Không thêm âm vào sau っ/ん."
+     ],
+     "success_criteria": [
+      "Người chấm ghi đúng ít nhất 2/3 con số.",
+      "Ngắt đúng cụm chính.",
+      "Phát âm đúng các đơn vị tiền/giờ/phút."
+     ],
+     "evidence_required": "2 file ghi âm + bảng số người chấm ghi được và nhận xét.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "大人",
+      "無料",
+      "駅",
+      "五分",
+      "部屋"
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "B1",
+   "day_range": [
+    861,
+    1210
+   ],
+   "phase": "Trung cấp công việc (nửa đầu)",
+   "can_do_summary": "Có thể báo cáo tiến độ, viết email công việc, thương lượng lịch/điều kiện, giải thích quy trình cho đồng nghiệp và giữ đúng kính ngữ nơi làm việc.",
+   "tasks": [
+    {
+     "id": "JA-B1-SPK-01",
+     "cefr": "B1",
+     "anchor_days": [
+      861,
+      880,
+      936
+     ],
+     "anchor_content": "Ngày 861 (— Kiểm tra chéo số liệu trước khi gửi báo cáo) + Ngày 880 (— Trao đổi về dự án ứng dụng) + Ngày 936 (— Xếp lịch viết báo cáo và ôn thi quanh ca làm thêm)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Báo cáo tiến độ 2 phút trước nhóm: số liệu, rủi ro và việc tiếp theo",
+     "can_do_statement": "Có thể trình bày ngắn gọn tiến độ công việc, nêu rủi ro số liệu và đề nghị kiểm tra chéo trước khi gửi.",
+     "scenario_vi": "Bạn là nhân viên báo cáo cho nhóm 3 người về tiến độ báo cáo/dự án; một người hỏi lại về chỗ số liệu chưa khớp.",
+     "prompt_for_learner": "Trình bày 2 phút: mục tiêu, 2 việc đã làm, 1 rủi ro/chỗ dễ sót, đề nghị người khác kiểm tra trước khi gửi; trả lời 1 phản biện về số liệu.",
+     "constraints": [
+      "Dùng ít nhất 2 mẫu đã học (ví dụ どんなに〜ても, 〜てもらってから).",
+      "Có ít nhất 2 mốc thời gian/số liệu rõ.",
+      "Không đọc nguyên văn tài liệu.",
+      "Trả lời phản biện bằng dữ kiện, không lảng tránh."
+     ],
+     "success_criteria": [
+      "Nêu đủ 4 phần: mục tiêu, đã làm, rủi ro, đề nghị.",
+      "Người nghe tóm tắt lại được việc tiếp theo.",
+      "Trả lời được câu hỏi về chỗ số liệu chưa khớp."
+     ],
+     "evidence_required": "File ghi âm 2 phút + ghi chú 5 dòng + câu hỏi phản biện và câu trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "確認",
+      "報告",
+      "予定",
+      "提出",
+      "見てもらってから"
+     ]
+    },
+    {
+     "id": "JA-B1-WRT-02",
+     "cefr": "B1",
+     "anchor_days": [
+      876,
+      882,
+      978
+     ],
+     "anchor_content": "Ngày 876 (— Tìm giấy chứng nhận để nộp hồ sơ xin việc) + Ngày 882 (— Gọi điện hay gửi email cho khách xin tài liệu?) + Ngày 978 (— Kể kinh nghiệm mở quầy ở lễ hội trường khi phỏng vấn)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Email xin tài liệu/giấy chứng nhận cho hồ sơ xin việc",
+     "can_do_statement": "Có thể viết email công việc 140–170 từ: tự giới thiệu, nêu kinh nghiệm phù hợp, xin tài liệu/điều kiện và cảm ơn.",
+     "scenario_vi": "Bạn ứng tuyển hoặc phối hợp với khách/công ty; cần xin tài liệu tuyển dụng/giấy chứng nhận và nêu kinh nghiệm mở quầy lễ hội trường.",
+     "prompt_for_learner": "Viết email 140–170 từ: tiêu đề, chào, giới thiệu bản thân, 2 điểm kinh nghiệm, yêu cầu tài liệu/điều kiện cụ thể, câu hỏi xác nhận, kết thúc lịch sự.",
+     "constraints": [
+      "Có tiêu đề email.",
+      "Không quá 180 từ.",
+      "Dùng ít nhất 3 từ/mẫu công việc trong ngày 876/882/978.",
+      "Không bịa công ty/ngày tháng ngoài dữ kiện người chấm."
+     ],
+     "success_criteria": [
+      "Đủ kinh nghiệm, yêu cầu tài liệu và thông tin liên hệ.",
+      "Giọng lịch sự, đúng ngôi kính ngữ cơ bản.",
+      "Người nhận biết cần gửi gì/trả lời gì."
+     ],
+     "evidence_required": "Bản email 140–170 từ + dữ kiện của người chấm.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "資料",
+      "請求",
+      "経験",
+      "確認",
+      "就職"
+     ]
+    },
+    {
+     "id": "JA-B1-INT-03",
+     "cefr": "B1",
+     "anchor_days": [
+      913,
+      929,
+      1070
+     ],
+     "anchor_content": "Ngày 913 (— Thống nhất giờ cuộc họp với đối tác trước khi đổi lịch nội bộ) + Ngày 929 (— Chốt đồ ăn cho buổi họp công ty) + Ngày 1070 (— Tìm cách để đề xuất không bị kẹt giữa hai phòng)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Thương lượng lịch họp, suất ăn và người phê duyệt",
+     "can_do_statement": "Có thể trao đổi với đối tác/nội bộ để chốt giờ họp, điều chỉnh phương án và xác nhận lại bằng câu hỏi.",
+     "scenario_vi": "Ba đoạn: (1) đối tác chưa chốt giờ họp, (2) chốt suất ăn cho cuộc họp, (3) đề xuất bị kẹt giữa hai phòng/thiếu phê duyệt.",
+     "prompt_for_learner": "Đóng vai: hỏi 2 câu làm rõ, đưa 1 phương án thay thế, xác nhận lại quyết định cuối bằng cách nhắc lại giờ/món/người phê duyệt.",
+     "constraints": [
+      "Không đồng ý ngay khi chưa hỏi rõ.",
+      "Dùng ít nhất 1 mẫu đề nghị/điều kiện lịch sự đã học.",
+      "Phải chốt bằng câu xác nhận.",
+      "Không nói trống không với đối tác."
+     ],
+     "success_criteria": [
+      "Chốt được giờ/món/ý kiến phê duyệt.",
+      "Hỏi đúng điểm chưa rõ.",
+      "Xác nhận lại đúng thông tin cuối."
+     ],
+     "evidence_required": "File ghi âm 3–4 phút + biên bản 2–3 dòng; người đóng vai xác nhận.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "会議",
+      "時間",
+      "いかがでしょう",
+      "許可",
+      "返事"
+     ]
+    },
+    {
+     "id": "JA-B1-MED-04",
+     "cefr": "B1",
+     "anchor_days": [
+      870,
+      891,
+      965
+     ],
+     "anchor_content": "Ngày 870 (— Tập dùng máy ở chỗ làm mới) + Ngày 891 (— Việc nào cần cuộc họp khi làm việc từ xa?) + Ngày 965 (— Chọn đúng từ khi dịch lời thoại trong trò chơi)",
+     "skills": [
+      "mediation",
+      "writing",
+      "speaking"
+     ],
+     "title_vi": "Chuyển quy trình dùng máy/thay đổi công việc thành hướng dẫn dễ hiểu",
+     "can_do_statement": "Có thể tóm tắt quy trình/khó khăn thành 4 bước dễ hiểu và giải thích 30 giây cho đồng nghiệp mới.",
+     "scenario_vi": "Một đồng nghiệp mới chưa quen máy và cách làm việc từ xa; bạn nhận ghi chú kỹ thuật và phải giải thích lại bằng tiếng Nhật đơn giản.",
+     "prompt_for_learner": "Viết 4 bước ngắn (mỗi bước ≤12 từ), rồi ghi âm 30 giây giải thích cho đồng nghiệp. Giữ đúng thứ tự, không thêm cam kết không có trong ghi chú.",
+     "constraints": [
+      "Không dùng quá 2 thuật ngữ khó mà không giải thích.",
+      "Giữ đủ 4 bước và thời gian/lưu ý quan trọng.",
+      "Giọng hỗ trợ, không ra lệnh.",
+      "Bản nói khớp với bản viết."
+     ],
+     "success_criteria": [
+      "Đồng nghiệp hiểu được việc cần làm và thứ tự.",
+      "Không bỏ sót lưu ý an toàn/quy trình.",
+      "Bản nói và bản viết nhất quán."
+     ],
+     "evidence_required": "Bản 4 bước + file ghi âm 30 giây; người chấm đối chiếu ghi chú gốc.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "経験",
+      "難しい",
+      "移動",
+      "翻訳",
+      "画面"
+     ]
+    },
+    {
+     "id": "JA-B1-REG-05",
+     "cefr": "B1",
+     "anchor_days": [
+      882,
+      913,
+      1194
+     ],
+     "anchor_content": "Ngày 882 (— Gọi điện hay gửi email cho khách xin tài liệu?) + Ngày 913 (— Thống nhất giờ cuộc họp với đối tác trước khi đổi lịch nội bộ) + Ngày 1194 (— Trao đổi về việc đi làm bằng tàu)",
+     "skills": [
+      "register",
+      "writing"
+     ],
+     "title_vi": "Cùng một thông báo cho đối tác và cho đồng nghiệp thân",
+     "can_do_statement": "Có thể viết hai phiên bản cùng nội dung: tin nhắn nội bộ ngắn cho đồng nghiệp và email lịch sự cho đối tác/khách.",
+     "scenario_vi": "Bạn cần thông báo việc đổi giờ họp hoặc xin tài liệu. Viết bản A cho đồng nghiệp thân và bản B cho đối tác/khách.",
+     "prompt_for_learner": "Viết bản A 40–60 từ (thân mật, ngắn) và bản B 110–130 từ (có chào, cảm ơn, lí do, đề nghị, kết thúc). Cùng dữ kiện, khác register.",
+     "constraints": [
+      "Bản A không dùng kính ngữ quá mức.",
+      "Bản B dùng です・ます và cách gọi khách phù hợp.",
+      "Có ít nhất 3 khác biệt về từ ngữ/cấu trúc.",
+      "Không bịa dữ kiện."
+     ],
+     "success_criteria": [
+      "Hai bản khác register rõ và đúng đối tượng.",
+      "Bản B không gây cảm giác ra lệnh.",
+      "Đối tác biết cần làm gì."
+     ],
+     "evidence_required": "Hai bản viết + bảng 3 khác biệt register do người học nêu.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "お客様",
+      "メール",
+      "会議",
+      "先方",
+      "普段",
+      "基本"
+     ]
+    },
+    {
+     "id": "JA-B1-PRO-06",
+     "cefr": "B1",
+     "anchor_days": [
+      861,
+      975,
+      1104
+     ],
+     "anchor_content": "Ngày 861 (— Kiểm tra chéo số liệu trước khi gửi báo cáo) + Ngày 975 (— Hỏi giá vé cho đoàn học sinh và chỗ đỗ xe buýt) + Ngày 1104 (— Ước tính chi phí phòng và vé bảo tàng)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Đọc báo giá và số liệu với nhịp chậm, ngắt đúng cụm số",
+     "can_do_statement": "Có thể đọc rõ số tiền, tỉ lệ/đơn vị và câu báo giá để người nghe ghi đúng số liệu.",
+     "scenario_vi": "Người chấm đưa 3 câu báo giá/số liệu (ví dụ phí đoàn học sinh, tiền phòng + vé bảo tàng, số liệu kiểm tra báo cáo).",
+     "prompt_for_learner": "Đọc 3 câu 2 lần: lần 1 tự nhiên, lần 2 chậm hơn sau khi đánh dấu chỗ ngắt. Người chấm ghi lại các con số nghe được.",
+     "constraints": [
+      "Không đọc dính các đơn vị 円/人/泊.",
+      "Đọc đúng trường âm trong 料金, 無料, 団体.",
+      "Ngắt hơi sau cụm số.",
+      "Không đọc nhanh hơn 120 từ/phút."
+     ],
+     "success_criteria": [
+      "Người chấm ghi đúng ít nhất 2/3 số liệu.",
+      "Ngắt cụm số rõ.",
+      "Không lỗi trường âm làm đổi nghĩa."
+     ],
+     "evidence_required": "2 file ghi âm + bảng số người chấm ghi được.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "円",
+      "団体",
+      "生徒十人につき",
+      "宿泊",
+      "料金"
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "B2",
+   "day_range": [
+    1211,
+    1560
+   ],
+   "phase": "Trung cấp công việc (nửa sau)",
+   "can_do_summary": "Có thể đề xuất phương án có điều kiện, xử lý khiếu nại/sự cố, viết email đặt chỗ/điều kiện, tóm tắt cảnh báo và điều chỉnh giọng điệu theo mức rủi ro.",
+   "tasks": [
+    {
+     "id": "JA-B2-SPK-01",
+     "cefr": "B2",
+     "anchor_days": [
+      1212,
+      1222,
+      1310,
+      1239
+     ],
+     "anchor_content": "Ngày 1212 (— Chọn chuyến tham quan rừng phù hợp với trẻ chín tuổi) + Ngày 1222 (— Hỏi điều kiện tham gia chuyến tham quan bằng Segway) + Ngày 1310 (— Chọn tuyến đi bộ miễn phí có dốc thoải ở Kyoto) + Ngày 1239 (— Xem dự báo để sắp xếp chuyến đi bộ)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Đề xuất phương án đi chơi cho nhóm có trẻ em trong 2 phút",
+     "can_do_statement": "Có thể so sánh 2–3 phương án theo điều kiện (tuổi, sức khỏe, thời tiết, chi phí) và đề xuất một phương án có điều kiện.",
+     "scenario_vi": "Nhóm bạn có trẻ 9 tuổi, một người thích đi bộ nhẹ, dự báo thời tiết có thể đổi. Hãy trình bày 2 phương án và đề xuất một.",
+     "prompt_for_learner": "Nói 2 phút: nêu 2 phương án, điều kiện từng phương án, 1 rủi ro thời tiết/sức khỏe, đề xuất và trả lời 1 câu hỏi đổi điều kiện.",
+     "constraints": [
+      "Dùng ít nhất 2 mẫu so sánh/điều kiện đã học.",
+      "Có ít nhất 2 điều kiện cụ thể (tuổi, thời gian, độ dốc).",
+      "Không đọc nguyên văn.",
+      "Đề xuất có điều kiện, không khẳng định chắc chắn."
+     ],
+     "success_criteria": [
+      "Nêu đủ 2 phương án và điều kiện.",
+      "Đề xuất phù hợp trẻ 9 tuổi/người lớn.",
+      "Trả lời được khi người nghe đổi thời tiết."
+     ],
+     "evidence_required": "File ghi âm 2 phút + ghi chú 5 dòng + câu hỏi phản biện.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "対象",
+      "条件",
+      "階段",
+      "予約",
+      "気候"
+     ]
+    },
+    {
+     "id": "JA-B2-WRT-02",
+     "cefr": "B2",
+     "anchor_days": [
+      1225,
+      1481,
+      1500
+     ],
+     "anchor_content": "Ngày 1225 (— Hỏi phụ phí phòng riêng trước khi chọn quán ăn) + Ngày 1481 (— Chọn món không có lúa mì) + Ngày 1500 (— Đặt chỗ nghỉ và hỏi ngày còn trống)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Email xác nhận đặt chỗ có điều kiện (phòng riêng, không lúa mì, ngày trống)",
+     "can_do_statement": "Có thể viết email 150–180 từ xác nhận yêu cầu đặt chỗ, nêu điều kiện ăn ở/phòng riêng và hỏi phương án nếu không đáp ứng.",
+     "scenario_vi": "Bạn đặt bàn/phòng cho nhóm, cần phòng riêng (có phụ phí), món không dùng lúa mì và còn chỗ đúng ngày; bạn viết email cho nơi đặt.",
+     "prompt_for_learner": "Viết email 150–180 từ: tiêu đề, chào, xác nhận ngày/số người, 2 điều kiện, câu hỏi xác nhận phí/khả năng đáp ứng, phương án thay thế, cảm ơn.",
+     "constraints": [
+      "Có tiêu đề và kết thúc.",
+      "Dùng ít nhất 3 mẫu lịch sự (ví dụ うかがってもよろしいですか, 〜ていただけますか).",
+      "Không quá 190 từ.",
+      "Không tự bịa mức phí/ngày."
+     ],
+     "success_criteria": [
+      "Nêu đủ ngày, số người, phòng riêng và lúa mì.",
+      "Đề nghị phương án thay thế nếu không đáp ứng.",
+      "Giọng bình tĩnh, lịch sự."
+     ],
+     "evidence_required": "Bản email 150–180 từ + dữ kiện của người chấm.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "予約",
+      "料金",
+      "小麦",
+      "空き",
+      "確認"
+     ]
+    },
+    {
+     "id": "JA-B2-INT-03",
+     "cefr": "B2",
+     "anchor_days": [
+      1347,
+      1417,
+      1507
+     ],
+     "anchor_content": "Ngày 1347 (— Đổi yêu cầu khi không tìm được cửa hàng điện máy) + Ngày 1417 (— Tìm lại túi để quên trên taxi trước khi đi mua sắm) + Ngày 1507 (— Hỏi đường đến quán cà ri)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Xử lý ba tình huống: mất túi trên taxi, đổi điều kiện tìm cửa hàng, hỏi đường",
+     "can_do_statement": "Có thể xử lý tình huống bất ngờ, hỏi lại thông tin và thương lượng phương án thay thế trong 3 vai.",
+     "scenario_vi": "Ba tình huống: (1) để quên túi trên taxi, (2) không tìm được cửa hàng điện máy đúng điều kiện, (3) hỏi đường đến quán cà ri gần ga.",
+     "prompt_for_learner": "Đóng vai cả 3: mỗi tình huống hỏi ít nhất 2 câu, xác nhận lại tên/địa điểm/giờ, đề nghị phương án thay thế khi bị từ chối.",
+     "constraints": [
+      "Phải hỏi lại khi nghe tên hãng taxi/điều kiện chưa rõ.",
+      "Dùng ít nhất 2 mẫu điều kiện/đề nghị thay thế.",
+      "Không xem script.",
+      "Giữ lịch sự khi người đối thoại đổi yêu cầu."
+     ],
+     "success_criteria": [
+      "Tìm được hướng xử lý đúng cho từng tình huống.",
+      "Xác nhận đúng thông tin cuối.",
+      "Không bỏ cuộc khi bị đổi điều kiện."
+     ],
+     "evidence_required": "File ghi âm 4–5 phút + phiếu chấm của người đóng vai.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "忘れ物",
+      "条件",
+      "確認",
+      "近く",
+      "店"
+     ]
+    },
+    {
+     "id": "JA-B2-MED-04",
+     "cefr": "B2",
+     "anchor_days": [
+      1218,
+      1239,
+      1408
+     ],
+     "anchor_content": "Ngày 1218 (— Chọn giờ về thăm gia đình để tránh kẹt xe) + Ngày 1239 (— Xem dự báo để sắp xếp chuyến đi bộ) + Ngày 1408 (— Dùng bản đồ do học sinh vẽ để hướng dẫn nhân viên mới)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Tóm tắt cảnh báo giao thông/thời tiết và bản đồ thành 4 dòng cho nhóm",
+     "can_do_statement": "Có thể chuyển thông tin đường đi/thời tiết/bản đồ thành 4 gạch đầu dòng có mốc thời gian, điều kiện và việc cần làm.",
+     "scenario_vi": "Ban tổ chức gửi thông tin về kẹt xe, dự báo tuyết/mưa và bản đồ phòng học; bạn tóm tắt cho cả nhóm đang chuẩn bị đi.",
+     "prompt_for_learner": "Viết 4 gạch đầu dòng tiếng Nhật (mỗi dòng ≤14 từ): giờ/điều kiện, rủi ro, việc cần làm, điểm đến. Không thêm dữ kiện ngoài nguồn.",
+     "constraints": [
+      "Không bỏ mốc giờ/điều kiện thời tiết.",
+      "Không suy diễn con đường không có trong bản đồ.",
+      "Có ít nhất 2 mẫu trích dẫn/điều kiện đã học.",
+      "Câu ngắn dễ đọc."
+     ],
+     "success_criteria": [
+      "Đủ 4 ý và đúng dữ kiện.",
+      "Người mới đọc làm theo được.",
+      "Không gây hiểu nhầm về tuyến đường/giờ."
+     ],
+     "evidence_required": "Bản 4 dòng + thông báo/bản đồ gốc; người chấm đối chiếu.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "高速",
+      "混んだので",
+      "雪のち曇り",
+      "教室",
+      "迷わず"
+     ]
+    },
+    {
+     "id": "JA-B2-REG-05",
+     "cefr": "B2",
+     "anchor_days": [
+      1225,
+      1335,
+      1481
+     ],
+     "anchor_content": "Ngày 1225 (— Hỏi phụ phí phòng riêng trước khi chọn quán ăn) + Ngày 1335 (— Đổi điều kiện tìm quán ăn trưa) + Ngày 1481 (— Chọn món không có lúa mì)",
+     "skills": [
+      "register",
+      "speaking",
+      "writing"
+     ],
+     "title_vi": "Cùng một yêu cầu/đề nghị thay thế theo 3 mức: bạn, điện thoại, email trang trọng",
+     "can_do_statement": "Có thể điều chỉnh giọng điệu từ thân mật sang lịch sự/trang trọng khi trình bày cùng một yêu cầu hoặc đề nghị thay thế.",
+     "scenario_vi": "Bạn cần đổi điều kiện đặt chỗ (phòng riêng/lúa mì/thời gian). Hãy thể hiện cùng nội dung cho: bạn thân, nhân viên qua điện thoại, email trang trọng.",
+     "prompt_for_learner": "Viết/ghi 3 phiên bản 40–60 từ (bản email có thể dài hơn): (1) chat bạn thân, (2) điện thoại lịch sự, (3) email trang trọng. Giải thích 1 lựa chọn ngôn ngữ mỗi bản.",
+     "constraints": [
+      "Bản 1 thân mật, bản 2 dùng です・ます, bản 3 có kính ngữ/tiêu đề.",
+      "Không nói 'không' trống không ở bản 2/3.",
+      "Giải thích được ít nhất 1 khác biệt mỗi bản.",
+      "Giữ đúng cùng một sự thật."
+     ],
+     "success_criteria": [
+      "Ba bản khác register rõ nhưng cùng nội dung.",
+      "Bản 3 có thể gửi khách mà vẫn lịch sự.",
+      "Giải thích thuyết phục."
+     ],
+     "evidence_required": "3 bản viết/ghi âm + bảng giải thích lựa chọn ngôn ngữ.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "検討",
+      "希望",
+      "料金",
+      "小麦",
+      "確認"
+     ]
+    },
+    {
+     "id": "JA-B2-PRO-06",
+     "cefr": "B2",
+     "anchor_days": [
+      1315,
+      1498,
+      1500
+     ],
+     "anchor_content": "Ngày 1315 (— Hỏi về buổi ngắm sao và phí sử dụng kính) + Ngày 1498 (— Hỏi về nhiệt độ và dự báo mưa) + Ngày 1500 (— Đặt chỗ nghỉ và hỏi ngày còn trống)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Đọc dự báo và điều kiện đặt chỗ với ngắt hơi/đơn vị đúng",
+     "can_do_statement": "Có thể đọc rõ nhiệt độ, khả năng mưa, giờ trống và điều kiện tham gia để người nghe không nghe nhầm số.",
+     "scenario_vi": "Người chấm đưa 3 câu về dự báo nhiệt độ/mưa, giờ mở cửa và điều kiện tham gia (ngày 1315/1498/1500).",
+     "prompt_for_learner": "Đọc 3 câu 2 lần, đánh dấu chỗ ngắt hơi và từ cần nhấn (số, phủ định, điều kiện). Người chấm ghi lại thông tin nghe được.",
+     "constraints": [
+      "Không đọc đều không ngắt hơi.",
+      "Phân biệt số và đơn vị 度/時/分/円.",
+      "Không bỏ qua phủ định (〜ない/〜ません).",
+      "Tốc độ vừa phải."
+     ],
+     "success_criteria": [
+      "Người chấm ghi đúng ít nhất 2/3 câu.",
+      "Ngữ điệu rõ ở câu hỏi/điều kiện.",
+      "Không lỗi âm dài/âm ngắt."
+     ],
+     "evidence_required": "2 file ghi âm + bảng thông tin người chấm ghi được.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "無料",
+      "子ども",
+      "気温",
+      "雨",
+      "予約"
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "C1",
+   "day_range": [
+    1561,
+    2160
+   ],
+   "phase": "Cao cấp học thuật",
+   "can_do_summary": "Có thể tổng hợp/phản biện dữ liệu, viết báo cáo học thuật ngắn, thảo luận phản biện lịch sự, trung gian hóa kiến thức và điều chỉnh văn phong theo người đọc.",
+   "tasks": [
+    {
+     "id": "JA-C1-SPK-01",
+     "cefr": "C1",
+     "anchor_days": [
+      1564,
+      1565,
+      1583
+     ],
+     "anchor_content": "Ngày 1564 (— Đọc số liệu về các tuyến xe buýt sau bão) + Ngày 1565 (— Phản biện kết luận từ số túi rác thu gom ở bờ biển) + Ngày 1583 (— Đánh giá nhân viên làm việc từ xa)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Phản biện một kết luận từ số liệu trong 3 phút",
+     "can_do_statement": "Có thể trình bày số liệu, tách dữ kiện quan sát khỏi suy luận, nêu giới hạn và đưa khuyến nghị có điều kiện.",
+     "scenario_vi": "Bạn trình bày trước nhóm về số liệu xe buýt sau bão và số túi rác thu gom ở bờ biển; có người hỏi vì sao không thể kết luận ngay.",
+     "prompt_for_learner": "Nói 3 phút: tóm tắt 2 số liệu, chỉ ra điểm có thể gây hiểu nhầm, nêu giả định, đưa khuyến nghị có điều kiện, trả lời 2 câu Q&A.",
+     "constraints": [
+      "Dùng ít nhất 2 mẫu giới hạn/phản biện (ví dụ とは限りません, からといって).",
+      "Phân biệt rõ dữ kiện quan sát và suy luận.",
+      "Không che giấu chỗ chưa chắc chắn.",
+      "Trả lời Q&A nhất quán."
+     ],
+     "success_criteria": [
+      "Chỉ ra đúng giới hạn của kết luận.",
+      "Khuyến nghị có điều kiện, không khẳng định quá mức.",
+      "Thừa nhận giới hạn khi trả lời Q&A."
+     ],
+     "evidence_required": "File ghi âm 3 phút + ghi chú 1 trang + 2 câu Q&A và trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "被害",
+      "調査",
+      "観察",
+      "とは限りません",
+      "評価"
+     ]
+    },
+    {
+     "id": "JA-C1-WRT-02",
+     "cefr": "C1",
+     "anchor_days": [
+      1688,
+      1747,
+      2016
+     ],
+     "anchor_content": "Ngày 1688 (— Một ngày chuẩn bị tài liệu đào tạo) + Ngày 1747 (— Thảo luận về sự khác biệt giữa thiết kế và toán học) + Ngày 2016 (— Không hợp món tàu hũ ky)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Báo cáo ngắn 180–220 từ: tách dữ kiện, phản biện và phản hồi",
+     "can_do_statement": "Có thể viết báo cáo/email học thuật ngắn nêu dữ kiện, phản biện một cách diễn giải và đề xuất bước tiếp theo.",
+     "scenario_vi": "Bạn viết bản ghi nhớ cho nhóm nghiên cứu/đào tạo về tài liệu chuẩn bị, khác biệt thiết kế–toán học hoặc phản hồi về trải nghiệm món ăn.",
+     "prompt_for_learner": "Viết 180–220 từ: bối cảnh, 2 dữ kiện, 1 phản biện có lí do, 1 khuyến nghị. Dùng văn phong です・ます hoặc thể trang trọng phù hợp báo cáo.",
+     "constraints": [
+      "Có ít nhất 1 câu nêu giới hạn/chưa chắc chắn.",
+      "Không quá 230 từ.",
+      "Có ít nhất 3 từ/mẫu học thuật trong ngày 1688/1747/2016.",
+      "Không bịa số liệu ngoài đề."
+     ],
+     "success_criteria": [
+      "Đủ bối cảnh, dữ kiện, phản biện, khuyến nghị.",
+      "Phân biệt ý kiến và dữ kiện.",
+      "Người đọc nắm được việc cần làm."
+     ],
+     "evidence_required": "Bản viết 180–220 từ + đề dữ kiện của người chấm.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "研修",
+      "資料",
+      "数学",
+      "分野",
+      "苦手"
+     ]
+    },
+    {
+     "id": "JA-C1-INT-03",
+     "cefr": "C1",
+     "anchor_days": [
+      1583,
+      1655,
+      1949
+     ],
+     "anchor_content": "Ngày 1583 (— Đánh giá nhân viên làm việc từ xa) + Ngày 1655 (— Thảo luận về từ ngữ và địa điểm quen thuộc) + Ngày 1949 (— So Sánh Sống Ở Nông Thôn Và Đô Thị)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Thảo luận phản biện lịch sự về đánh giá công việc và nông thôn–đô thị",
+     "can_do_statement": "Có thể phản biện ý kiến, hỏi bằng chứng, thừa nhận một điểm đúng và cùng chốt bước tiếp theo trong cuộc họp.",
+     "scenario_vi": "Cuộc họp nhóm: một người đánh giá nhân viên làm việc từ xa chỉ theo thời gian online; người khác so sánh nông thôn–đô thị. Bạn cần phản biện lịch sự.",
+     "prompt_for_learner": "Đóng vai 4–5 phút: hỏi lại ít nhất 2 câu, diễn đạt lại ý người kia, đưa 1 phản biện dựa trên dữ kiện, thừa nhận 1 điểm, chốt việc tiếp theo.",
+     "constraints": [
+      "Không công kích cá nhân.",
+      "Dùng ít nhất 2 mẫu lịch sự/giảm nhẹ (ví dụ でしょうか, かどうか, ですよね).",
+      "Phải diễn đạt lại ý người khác trước khi phản biện.",
+      "Chốt được 1 hành động cụ thể."
+     ],
+     "success_criteria": [
+      "Giữ được không khí thảo luận.",
+      "Phản biện dựa trên dữ kiện, không áp đặt.",
+      "Có câu tóm tắt và xác nhận cuối."
+     ],
+     "evidence_required": "File ghi âm 4–5 phút + biên bản 3 dòng; người đóng vai xác nhận.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "評価",
+      "通勤",
+      "都会",
+      "田舎",
+      "違い"
+     ]
+    },
+    {
+     "id": "JA-C1-MED-04",
+     "cefr": "C1",
+     "anchor_days": [
+      1715,
+      1976,
+      2061
+     ],
+     "anchor_content": "Ngày 1715 (— Thảo luận về biện pháp thay thế thuốc trừ sâu) + Ngày 1976 (— Tìm sách về lịch sử) + Ngày 2061 (— Tìm hiểu văn hóa qua các hình thức bói toán)",
+     "skills": [
+      "mediation",
+      "writing",
+      "speaking"
+     ],
+     "title_vi": "Giải thích một chủ đề học thuật cho người không chuyên",
+     "can_do_statement": "Có thể tóm tắt nguồn học thuật/văn hóa thành 120 từ dễ hiểu và giải thích 45 giây, không thêm khẳng định ngoài nguồn.",
+     "scenario_vi": "Một người ngoài chuyên ngành nhờ bạn giải thích: biện pháp thay thế thuốc trừ sâu, chọn sách lịch sử, hoặc bói toán như một hiện tượng văn hóa.",
+     "prompt_for_learner": "Viết bản tóm tắt 120 từ tiếng Nhật dễ hiểu (hoặc song ngữ Việt–Nhật nếu người chấm yêu cầu), rồi ghi âm 45 giây. Nêu rõ đâu là dữ kiện, đâu là cách hiểu.",
+     "constraints": [
+      "Không dùng quá 2 thuật ngữ khó mà không giải thích.",
+      "Không biến tương quan thành quan hệ nhân quả.",
+      "Có ít nhất 1 câu nêu giới hạn.",
+      "Bản nói khớp bản viết."
+     ],
+     "success_criteria": [
+      "Người nghe hiểu được ý chính và giới hạn.",
+      "Không thêm dữ kiện không có.",
+      "Giải thích được ít nhất 1 thuật ngữ."
+     ],
+     "evidence_required": "Bản tóm tắt + file ghi âm 45 giây + nguồn của người chấm.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "対策",
+      "薬品以外",
+      "歴史",
+      "研究",
+      "文化"
+     ]
+    },
+    {
+     "id": "JA-C1-REG-05",
+     "cefr": "C1",
+     "anchor_days": [
+      1700,
+      1740,
+      2150
+     ],
+     "anchor_content": "Ngày 1700 (— Thảo luận về giá trị của bằng cấp) + Ngày 1740 (— Một bộ phim làm tôi nghĩ khác về môi trường) + Ngày 2150 (— Lên lịch dịch lời thoại cho trò chơi)",
+     "skills": [
+      "register",
+      "writing"
+     ],
+     "title_vi": "Viết lại cùng một nội dung cho ba đối tượng khác nhau",
+     "can_do_statement": "Có thể điều chỉnh văn phong theo người đọc: bạn thân, email nội bộ trang trọng, thông báo/ý kiến công khai.",
+     "scenario_vi": "Bạn có một ý kiến phản hồi về tài liệu/khóa đào tạo/dự án. Hãy viết 3 phiên bản: tin nhắn bạn thân, email nội bộ trang trọng, đoạn thông báo công khai.",
+     "prompt_for_learner": "Viết 3 phiên bản 40–60 từ mỗi bản, cùng một sự thật; bản 2/3 dùng です・ます/kính ngữ phù hợp, có lời mở/kết; chỉ ra 3 khác biệt register.",
+     "constraints": [
+      "Bản 1 thân mật, không kính ngữ.",
+      "Bản 2 và 3 không dùng giọng ra lệnh.",
+      "Giải thích được lựa chọn xưng hô/đuôi câu.",
+      "Không thêm dữ kiện ngoài đề."
+     ],
+     "success_criteria": [
+      "Ba bản khác người đọc rõ rệt.",
+      "Cùng nội dung cốt lõi, không mâu thuẫn.",
+      "Người học giải thích được register."
+     ],
+     "evidence_required": "3 bản viết + bảng 3 khác biệt register.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "大した",
+      "考え",
+      "翻訳",
+      "確認",
+      "変更"
+     ]
+    },
+    {
+     "id": "JA-C1-PRO-06",
+     "cefr": "C1",
+     "anchor_days": [
+      1565,
+      1688,
+      1852
+     ],
+     "anchor_content": "Ngày 1565 (— Phản biện kết luận từ số túi rác thu gom ở bờ biển) + Ngày 1688 (— Một ngày chuẩn bị tài liệu đào tạo) + Ngày 1852 (— Đánh giá về việc nấu ăn và xây nhà)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Trình bày học thuật có ngắt hơi, nhấn tương phản và trả lời Q&A",
+     "can_do_statement": "Có thể nói mạch lạc 2 phút, ngắt hơi đúng cụm, nhấn từ phủ định/tương phản và điều chỉnh ngữ điệu khi trả lời câu hỏi.",
+     "scenario_vi": "Bạn trình bày ngắn trước hội đồng/người chấm về số liệu/quy trình/đánh giá; người chấm đặt 1 câu hỏi khó.",
+     "prompt_for_learner": "Ghi âm 2 phút: mở đầu, 2 luận điểm, 1 câu giới hạn, kết luận; đánh dấu chỗ ngắt/nhấn. Trả lời 1 câu hỏi bằng 2–3 câu.",
+     "constraints": [
+      "Ngắt hơi đúng ít nhất 3/4 cụm.",
+      "Nhấn ít nhất 2 câu phủ định/tương phản.",
+      "Không đọc đều đều.",
+      "Trả lời Q&A có thừa nhận giới hạn."
+     ],
+     "success_criteria": [
+      "Người nghe ghi được ý chính và giới hạn.",
+      "Ngữ điệu thể hiện tương phản/phản biện.",
+      "Trả lời Q&A đúng trọng tâm."
+     ],
+     "evidence_required": "File ghi âm 2 phút + bản đánh dấu ngắt/nhấn + câu hỏi Q&A.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "発表",
+      "資料",
+      "研究",
+      "面倒",
+      "簡単"
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "C2",
+   "day_range": [
+    2161,
+    2520
+   ],
+   "phase": "“Như người bản xứ”",
+   "can_do_summary": "Có thể thuyết phục/đàm phán có điều kiện, viết đề xuất chính sách có giới hạn, dàn xếp bất đồng, trung gian sắc thái văn hóa và điều chỉnh register/ngữ điệu linh hoạt.",
+   "tasks": [
+    {
+     "id": "JA-C2-SPK-01",
+     "cefr": "C2",
+     "anchor_days": [
+      2161,
+      2350,
+      2424
+     ],
+     "anchor_content": "Ngày 2161 (— Mua chiếc Wrangler mới) + Ngày 2350 (— Mua thực phẩm qua Mercari) + Ngày 2424 (— Tự lắp ráp máy tính theo sở thích)",
+     "skills": [
+      "speaking"
+     ],
+     "title_vi": "Thuyết phục lựa chọn mua/đầu tư có điều kiện trong 2,5 phút",
+     "can_do_statement": "Có thể trình bày một khuyến nghị trước phản biện, nêu rủi ro/điều kiện, dùng lập luận cân bằng và giữ đúng giọng lịch sự.",
+     "scenario_vi": "Bạn chọn giữa xe mới, mua thực phẩm qua Mercari hay tự lắp máy tính; người nghe phản biện về giá/độ bền.",
+     "prompt_for_learner": "Nói 2–3 phút: nêu tiêu chí, so sánh 2 phương án, thừa nhận nhược điểm, đưa khuyến nghị có điều kiện; trả lời 2 câu phản biện.",
+     "constraints": [
+      "Dùng ít nhất 2 cấu trúc điều kiện/nhấn mạnh đã học (ví dụ 〜ば〜ほど, 〜しか〜ない).",
+      "Phân biệt rõ sự kiện và dự đoán.",
+      "Không đọc nguyên văn.",
+      "Không phớt lờ phản biện."
+     ],
+     "success_criteria": [
+      "Nêu đủ tiêu chí, so sánh, rủi ro, khuyến nghị.",
+      "Thừa nhận ít nhất 1 nhược điểm của phương án mình.",
+      "Trả lời phản biện có dữ kiện/điều kiện."
+     ],
+     "evidence_required": "File ghi âm 2–3 phút + ghi chú 6 dòng + 2 câu phản biện và trả lời.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "通常",
+      "大事",
+      "購入",
+      "余裕",
+      "こだわる"
+     ]
+    },
+    {
+     "id": "JA-C2-WRT-02",
+     "cefr": "C2",
+     "anchor_days": [
+      2342,
+      2348,
+      2502
+     ],
+     "anchor_content": "Ngày 2342 (— Tin tuyết rơi và số liệu khí hậu) + Ngày 2348 (— Trao đổi về xã hội và quan điểm) + Ngày 2502 (— Đưa bia thủ công ra thị trường)",
+     "skills": [
+      "writing"
+     ],
+     "title_vi": "Bài viết chính sách/đề xuất 200–240 từ có trích dẫn và giới hạn",
+     "can_do_statement": "Có thể viết bài đề xuất/email chính sách nêu dữ liệu, phản biện giả định, đề xuất bước đi và thừa nhận giới hạn.",
+     "scenario_vi": "Bạn viết bản đề xuất về ứng phó khí hậu, quan điểm xã hội hoặc đưa sản phẩm thủ công ra thị trường; người đọc là người ra quyết định.",
+     "prompt_for_learner": "Viết 200–240 từ: bối cảnh, 2 dữ kiện, 1 phản biện/gịới hạn, 2 hành động đề xuất, kết luận. Dùng văn phong lịch sự/trang trọng.",
+     "constraints": [
+      "Có tiêu đề và kết luận rõ.",
+      "Không quá 250 từ.",
+      "Dùng ít nhất 3 từ/mẫu trong ngày 2342/2348/2502.",
+      "Không bịa số liệu/số tiền ngoài đề."
+     ],
+     "success_criteria": [
+      "Đủ bối cảnh, dữ kiện, phản biện, hành động.",
+      "Phân biệt đề xuất và dữ kiện đã kiểm.",
+      "Giọng chuyên nghiệp, không cường điệu."
+     ],
+     "evidence_required": "Bản viết 200–240 từ + đề dữ kiện của người chấm.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "データ",
+      "炭素",
+      "地球",
+      "貯金",
+      "流通"
+     ]
+    },
+    {
+     "id": "JA-C2-INT-03",
+     "cefr": "C2",
+     "anchor_days": [
+      2221,
+      2308,
+      2491
+     ],
+     "anchor_content": "Ngày 2221 (— Thảo luận về tương lai và gia đình) + Ngày 2308 (— Công việc của kỹ sư hệ thống) + Ngày 2491 (— Nói chuyện với con khi cả hai đã bình tĩnh)",
+     "skills": [
+      "interaction",
+      "speaking"
+     ],
+     "title_vi": "Dàn xếp bất đồng gia đình/công việc có nhượng bộ và chốt bước tiếp",
+     "can_do_statement": "Có thể lắng nghe, diễn đạt lại, thừa nhận điểm hợp lý, đàm phán điều kiện và chốt thỏa thuận tạm thời mà không làm mất quan hệ.",
+     "scenario_vi": "Ba tình huống: (1) bất đồng với gia đình về tương lai, (2) đàm phán công việc với kỹ sư hệ thống/đối tác, (3) nói chuyện với con sau khi cả hai bình tĩnh.",
+     "prompt_for_learner": "Đóng vai 4–5 phút: hỏi 2 câu làm rõ, tóm tắt ý người kia, thừa nhận 1 điểm, đề xuất điều kiện/nhượng bộ, chốt việc tiếp theo.",
+     "constraints": [
+      "Không ngắt lời/không quy kết cá nhân.",
+      "Dùng ít nhất 2 mẫu giảm nhẹ/điều kiện phù hợp.",
+      "Có câu tóm tắt thỏa thuận.",
+      "Giữ đúng mức lịch sự với người lớn/đối tác."
+     ],
+     "success_criteria": [
+      "Đạt được bước tiếp theo cụ thể.",
+      "Giữ được quan hệ và thể diện hai bên.",
+      "Tóm tắt đúng ý hai bên."
+     ],
+     "evidence_required": "File ghi âm 4–5 phút + biên bản 3 dòng; người đóng vai xác nhận.",
+     "rubric_primary_axis": "interaction",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "将来",
+      "親戚",
+      "交渉",
+      "システム",
+      "会話"
+     ]
+    },
+    {
+     "id": "JA-C2-MED-04",
+     "cefr": "C2",
+     "anchor_days": [
+      2216,
+      2316,
+      2333,
+      2497
+     ],
+     "anchor_content": "Ngày 2216 (— Hai cái kết cho truyền thuyết về con đường biến mất) + Ngày 2316 (— Hỏi chuyện người thắng cuộc thi thiết kế trang phục) + Ngày 2333 (— Về tác phẩm văn học và sự khó khăn) + Ngày 2497 (— Đá bào mùa hè và chuyện tự làm tại nhà)",
+     "skills": [
+      "mediation",
+      "writing"
+     ],
+     "title_vi": "Trung gian hóa sắc thái văn hóa/văn học cho người đọc khác ngôn ngữ",
+     "can_do_statement": "Có thể tóm tắt và giải thích sắc thái của một truyền thuyết, tác phẩm văn học hoặc trào lưu văn hóa mà không làm phẳng ý nghĩa.",
+     "scenario_vi": "Bạn đọc một đoạn truyền thuyết có hai kết, một phỏng vấn người thắng thiết kế hoặc một bình luận về ẩm thực mùa hè; người nghe không biết tiếng Nhật.",
+     "prompt_for_learner": "Viết 150–180 từ (tiếng Việt hoặc tiếng Nhật đơn giảm theo yêu cầu người chấm) tóm tắt ý chính, sắc thái và điểm chưa chắc chắn; ghi rõ đâu là suy luận.",
+     "constraints": [
+      "Không biến cách hiểu thành sự thật khách quan.",
+      "Nêu ít nhất 1 sắc thái văn hóa/ngữ cảnh.",
+      "Không bỏ sót ý phản biện của nguồn.",
+      "Không thêm chi tiết không có."
+     ],
+     "success_criteria": [
+      "Người đọc hiểu được ý và sắc thái chính.",
+      "Phân biệt rõ nguồn và suy luận.",
+      "Không làm sai lệch thông điệp."
+     ],
+     "evidence_required": "Bản tóm tắt 150–180 từ + nguồn của người chấm.",
+     "rubric_primary_axis": "task",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "伝説",
+      "評価",
+      "小説",
+      "実際",
+      "再現"
+     ]
+    },
+    {
+     "id": "JA-C2-REG-05",
+     "cefr": "C2",
+     "anchor_days": [
+      2350,
+      2406,
+      2477,
+      2491
+     ],
+     "anchor_content": "Ngày 2350 (— Mua thực phẩm qua Mercari) + Ngày 2406 (— Tìm lại những bài hát đã lưu khi đổi gói nghe nhạc) + Ngày 2477 (— Kể lại vụ tai nạn sáng nay) + Ngày 2491 (— Nói chuyện với con khi cả hai đã bình tĩnh)",
+     "skills": [
+      "register",
+      "writing",
+      "speaking"
+     ],
+     "title_vi": "Đổi register cho cùng một nội dung nhạy cảm (tai nạn/hợp đồng/gia đình)",
+     "can_do_statement": "Có thể kể cùng một sự việc cho bạn thân, cơ quan/khách hàng và người nhà với mức lịch sự, trách nhiệm và xưng hô khác nhau.",
+     "scenario_vi": "Bạn phải kể lại vụ tai nạn, sự cố hợp đồng/thanh toán hoặc cuộc trò chuyện gia đình; người nghe thay đổi giữa bạn thân, cảnh sát/công ty, người nhà.",
+     "prompt_for_learner": "Viết/ghi 3 phiên bản ngắn 50–70 từ: (1) bạn thân, (2) cơ quan/khách hàng (です・ます/kính ngữ), (3) người nhà (mềm hơn). Với mỗi bản nêu 1 từ/đuôi câu thể hiện register.",
+     "constraints": [
+      "Bản 2 không dùng tiếng lóng/giọng suồng sã.",
+      "Bản 1 không kính ngữ quá mức.",
+      "Không thay đổi sự thật cốt lõi giữa các bản.",
+      "Giải thích được 3 lựa chọn ngôn ngữ."
+     ],
+     "success_criteria": [
+      "Ba bản khác register rõ và phù hợp người nghe.",
+      "Cùng sự thật, không đổ lỗi cảm tính.",
+      "Giải thích register thuyết phục."
+     ],
+     "evidence_required": "3 bản viết/ghi âm + bảng giải thích lựa chọn ngôn ngữ.",
+     "rubric_primary_axis": "register",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "事故",
+      "警察",
+      "購入",
+      "契約",
+      "会話"
+     ]
+    },
+    {
+     "id": "JA-C2-PRO-06",
+     "cefr": "C2",
+     "anchor_days": [
+      2349,
+      2424,
+      2490,
+      2497
+     ],
+     "anchor_content": "Ngày 2349 (— Chuẩn bị bài thuyết trình về khách du lịch) + Ngày 2424 (— Tự lắp ráp máy tính theo sở thích) + Ngày 2490 (— Kế hoạch đi biển khi trời bớt nóng) + Ngày 2497 (— Đá bào mùa hè và chuyện tự làm tại nhà)",
+     "skills": [
+      "pronunciation",
+      "speaking"
+     ],
+     "title_vi": "Trình bày 2,5 phút có ngữ điệu điều kiện và phản biện, so sánh 2 phiên bản",
+     "can_do_statement": "Có thể điều chỉnh tốc độ, ngắt hơi, nhấn điều kiện/phản biện giữa phiên bản trình bày trang trọng và phiên bản nói thân mật cho bạn.",
+     "scenario_vi": "Bạn trình bày đề xuất về du lịch/ẩm thực/thiết bị; sau đó giải thích lại cùng ý cho bạn thân, người chấm so sánh ngữ điệu và độ rõ.",
+     "prompt_for_learner": "Ghi 2 phiên bản 60–90 giây cho cùng 1 luận điểm: bản trang trọng trước nhóm và bản thân mật cho bạn. Đánh dấu chỗ ngắt, nhấn và từ nối trước khi ghi.",
+     "constraints": [
+      "Bản trang trọng dùng です・ます, bản thân mật không kính ngữ.",
+      "Ngắt hơi đúng ít nhất 3 cụm mỗi bản.",
+      "Nhấn đúng từ điều kiện/phản biện.",
+      "Không đọc nhanh hơn 140 từ/phút."
+     ],
+     "success_criteria": [
+      "Người nghe nhận ra sự khác biệt register qua ngữ điệu/từ ngữ.",
+      "Các điều kiện/phản biện được nhấn rõ.",
+      "Không lỗi âm dài/âm ngắt ở từ khóa."
+     ],
+     "evidence_required": "2 file ghi âm + bản đánh dấu ngắt/nhấn; người chấm nghe và xác nhận.",
+     "rubric_primary_axis": "language",
+     "human_assessment_required": true,
+     "no_model_answer_shown_before_attempt": true,
+     "ja_targets": [
+      "発表",
+      "詳細",
+      "機会",
+      "涼しい",
+      "種類"
+     ]
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "bands": 6,
+  "tasks": 36,
+  "skills": {
+   "speaking": 23,
+   "pronunciation": 8,
+   "writing": 17,
+   "interaction": 6,
+   "mediation": 6,
+   "register": 6
+  },
+  "anchor_days_unique": 90
+ },
+ "integrity": {
+  "all_anchor_days_exist": true,
+  "anchors_within_band": true,
+  "all_task_ids_unique": true,
+  "bands": 6,
+  "tasks_per_band": {
+   "A1": 6,
+   "A2": 6,
+   "B1": 6,
+   "B2": 6,
+   "C1": 6,
+   "C2": 6
+  },
+  "rubric_axes": 4,
+  "scale_max": 3,
+  "human_assessment_required_all": true,
+  "no_model_answer_first_all": true,
+  "ja_targets_count": 183,
+  "anchor_days_unique": 90,
+  "validation_failures": []
+ }
+}
