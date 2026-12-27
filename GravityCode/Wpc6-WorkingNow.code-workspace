@@ -1,6 +1,10 @@
 {
 	"folders": [
 		{
+			"name": "Collap",
+			"path": "../../Project3/Game/Collap"
+		},
+		{
 			"name": "Download truyen",
 			"path": "../../Project3/Download truyen"
 		},
