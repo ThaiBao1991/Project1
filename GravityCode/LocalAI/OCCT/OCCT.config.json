@@ -1,9 +1,9 @@
 {
   "Version": 1210,
   "EulaVersion": 20240402,
-  "WindowTop": 7,
-  "WindowLeft": -25,
-  "WindowWidth": 1524,
+  "WindowTop": 46,
+  "WindowLeft": -787,
+  "WindowWidth": 1539,
   "WindowHeight": 873,
   "WindowState": 0,
   "EnabledTemperatureSensors": [
@@ -99,17 +99,17 @@
       "LocationIndex": 0
     },
     {
+      "DeviceName": "AMD Radeon Vega",
+      "Name": "GPU Memory Usage",
+      "LocationIndex": 0
+    },
+    {
       "DeviceName": "NVIDIA GeForce RTX 3050 Ti Laptop",
       "Name": "GPU Core Load",
       "LocationIndex": 0
     },
     {
       "DeviceName": "NVIDIA GeForce RTX 3050 Ti Laptop",
-      "Name": "GPU Memory Usage",
-      "LocationIndex": 0
-    },
-    {
-      "DeviceName": "AMD Radeon Vega",
       "Name": "GPU Memory Usage",
       "LocationIndex": 0
     }
@@ -221,7 +221,7 @@
         "Duration": "01:00:00",
         "Version": "170020042000",
         "IsInfinite": false,
-        "TestType": "CpuOcct",
+        "TestType": "CpuLinpack",
         "CpuOcctConfig": {
           "DataSet": "Large",
           "OcctInstructionSet": "Auto",
@@ -270,13 +270,38 @@
           "LoadType": "Variable",
           "Mode": "Normal",
           "Threads": "Auto",
-          "FixedThreadCount": 0,
+          "FixedThreadCount": 12,
           "StartAtCycle": 1,
           "AdvancedThreadConfig": {
             "AdvancedThreadType": "CycleAllCores",
             "CycleActiveCoreInterval": 5,
             "CycleActiveCoreIntervalUnit": "Minutes",
-            "CoreConfigs": [],
+            "CoreConfigs": [
+              {
+                "CoreNumber": 0,
+                "State": 2
+              },
+              {
+                "CoreNumber": 1,
+                "State": 1
+              },
+              {
+                "CoreNumber": 2,
+                "State": 1
+              },
+              {
+                "CoreNumber": 3,
+                "State": 1
+              },
+              {
+                "CoreNumber": 4,
+                "State": 1
+              },
+              {
+                "CoreNumber": 5,
+                "State": 1
+              }
+            ],
             "NumThreadsPerGroup": 2
           },
           "Priority": "Normal"
@@ -1539,7 +1564,7 @@
     "Periods": []
   },
   "SelectedMonitoringSummaryCpuIndex": -1,
-  "SelectedMonitoringSummaryGpuIndex": 0,
+  "SelectedMonitoringSummaryGpuIndex": 1,
   "EnableSound": true,
   "AutoIntelHwp": true,
   "SwitchToMonitoringTabWhenTestIsRunning": true,
